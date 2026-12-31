@@ -1,0 +1,184 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-10 13:57 H.B. 80
+1 Peace Officer and Dispatcher Citizenship Qualifications
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Ryan D. Wilcox
+Senate Sponsor: Calvin R. Musselman
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses qualifications for peace officers and dispatchers.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ removes the ability of a lawful permanent resident of the United States to:
+9 ● be admitted to a certified academy and to take a peace officer certification
+10 examination; or
+11 ● take a dispatcher certification examination; and
+1 2 ▸ makes technical and conforming changes.
+13 Money Appropriated in this Bill:
+14 None
+15 Other Special Clauses:
+16 None
+17 Utah Code Sections Affected:
+18 AMENDS:
+19 17-76-208, as renumbered and amended by Laws of Utah 2025, First Special Session,
+20 Chapter 14
+21 17-76-308, as renumbered and amended by Laws of Utah 2025, First Special Session,
+22 Chapter 14
+23 53-6-203, as last amended by Laws of Utah 2024, Chapter 175
+24 53-6-302, as last amended by Laws of Utah 2024, Chapters 175, 194
+25
+26 Be it enacted by the Legislature of the state of Utah:
+27 Section 1. Section 17-76-208 is amended to read:
+28 17-76-208 . Disqualification of applicant for examination -- Appeal to
+29 commission.
+30 (1) The commission shall disqualify an applicant from taking an examination who:
+H.B.
+80
+
+H.B. 80 12-10 13:57
+31 (a) does not meet advertised qualifications for peace officer;
+32 (b) has been convicted of a criminal offense inimical to the public service, or involving
+33 moral turpitude;
+34 (c) has practiced or attempted deception or fraud in the applicant's application or
+35 examination, or in securing eligibility for appointment; or
+36 (d) is not[:]
+37 [(i)] a citizen of the United States[; or] .
+38 [(ii) a lawful permanent resident of the United States who:]
+39 [(A) has been in the United States legally for the five years immediately before the
+40 day on which the application is made; and]
+41 [(B) has legal authorization to work in the United States.]
+42 (2) If the commission disqualifies an applicant in accordance with Subsection (1), the
+43 commission shall notify the applicant by mail at the applicant's last known address.
+44 (3) At any time before the day on which the examination is held, an applicant may:
+45 (a) correct a defect in the applicant's application; or
+46 (b) appeal in writing to the commission the commission's decision to disqualify the
+47 applicant.
+48 Section 2. Section 17-76-308 is amended to read:
+49 17-76-308 . Disqualification of applicant for examination -- Appeal to
+50 commission.
+51 (1) In accordance with this section and rules adopted by a commission, the commission
+52 may disqualify an applicant if the applicant:
+53 (a) does not meet minimum qualifications;
+54 (b) has been convicted of a criminal offense inimical to the public service or involving
+55 moral turpitude;
+56 (c) has practiced or attempted deception or fraud in the application or examination
+57 process or in securing eligibility for appointment; or
+58 (d) is not[:]
+59 [(i)] a citizen of the United States[; or] .
+60 [(ii) a lawful permanent resident of the United States who:]
+61 [(A) has been in the United States legally for the five years immediately before the
+62 day on which the application is made; and]
+63 [(B) has legal authorization to work in the United States.]
+64 (2) If an applicant is rejected, the commission shall promptly notify the applicant.
+- 2 -
+
+12-10 13:57 H.B. 80
+65 (3) At any time before the day on which the examination is held, an applicant may correct a
+66 defect in the applicant's application.
+67 (4) An applicant may file a written appeal regarding the application process with the
+68 commission at any time before the day on which the examination is held.
+69 Section 3. Section 53-6-203 is amended to read:
+70 53-6-203 . Applicants for admission to training programs or for certification
+71 examination -- Requirements.
+72 (1) Before being accepted for admission to the training programs conducted by a certified
+73 academy, and before being allowed to take a certification examination, each applicant
+74 for admission or certification examination shall meet the following requirements:
+75 (a) be:
+76 (i) a United States citizen; or
+77 (ii) a United States national;[ or]
+78 [(iii) a lawful permanent resident of the United States who:]
+79 [(A) has been in the United States legally for the five years immediately before the
+80 day on which the application is made; and]
+81 [(B) has legal authorization to work in the United States;]
+82 (b) be at least:
+83 (i) 19 years old at the time of certification as a special function officer or correctional
+84 officer; or
+85 (ii) 21 years old at the time of certification as a law enforcement officer;
+86 (c) be a high school graduate or furnish evidence of successful completion of an
+87 examination indicating an equivalent achievement;
+88 (d) have not been convicted of a crime for which the applicant could have been punished
+89 by imprisonment in a federal penitentiary or by imprisonment in the penitentiary of
+90 this or another state;
+91 (e) have demonstrated good moral character, as determined by a background
+92 investigation;
+93 (f) be free of any physical, emotional, or mental condition that might adversely affect the
+94 performance of the applicant's duties as a peace officer; and
+95 (g) meet all other standards required by POST.
+96 (2)(a) An application for admission to a training program shall be accompanied by a
+97 criminal history background check of local, state, and national criminal history files
+98 and a background investigation.
+- 3 -
+
+H.B. 80 12-10 13:57
+99 (b) The costs of the background check and investigation shall be borne by the applicant
+100 or the applicant's employing agency.
+101 (3)(a) Notwithstanding any expungement statute or rule of any other jurisdiction, any
+102 conviction obtained in this state or other jurisdiction, including a conviction that has
+103 been expunged, dismissed, or treated in a similar manner to either of these
+104 procedures, may be considered for purposes of this section.
+105 (b) This provision applies to convictions entered both before and after the effective date
+106 of this section.
+107 (4) Any background check or background investigation performed under the requirements
+108 of this section shall be to determine eligibility for admission to training programs or
+109 qualification for certification examinations and may not be used as a replacement for
+110 any background investigations that may be required of an employing agency.
+111 (5) An applicant shall be considered to be of good moral character under Subsection (1)(e)
+112 if the applicant has not engaged in conduct that would be a violation of Subsection
+113 53-6-211(1).
+114 (6) An applicant seeking certification as a law enforcement officer, as defined in Section
+115 53-13-103, shall be qualified to possess a firearm under state and federal law.
+116 Section 4. Section 53-6-302 is amended to read:
+117 53-6-302 . Applicants for certification examination -- Requirements.
+118 (1) Before being allowed to take a dispatcher certification examination, each applicant shall
+119 meet the following requirements:
+120 (a) be:
+121 (i) a United States citizen; or
+122 (ii) a United States national;[ or]
+123 [(iii) a lawful permanent resident of the United States who:]
+124 [(A) has been in the United States legally for the five years immediately before the
+125 day on which the application is made; and]
+126 [(B) has legal authorization to work in the United States;]
+127 (b) be 18 years old or older at the time of employment as a dispatcher;
+128 (c) be a high school graduate or have a G.E.D. equivalent;
+129 (d) have not been convicted of a crime for which the applicant could have been punished
+130 by imprisonment in a federal penitentiary or by imprisonment in the penitentiary of
+131 this or another state;
+132 (e) have demonstrated good moral character, as determined by a background
+- 4 -
+
+12-10 13:57 H.B. 80
+133 investigation;
+134 (f) be free of any physical, emotional, or mental condition that might adversely affect the
+135 performance of the applicant's duty as a dispatcher; and
+136 (g) meet all other standards required by POST.
+137 (2)(a) An application for certification shall be accompanied by a criminal history
+138 background check of local, state, and national criminal history files and a background
+139 investigation.
+140 (b) The costs of the background check and investigation shall be borne by the applicant
+141 or the applicant's employing agency.
+142 (3)(a) Notwithstanding Title 77, Chapter 40a, Expungement of Criminal Records,
+143 regarding expungements, or a similar statute or rule of any other jurisdiction, any
+144 conviction obtained in this state or other jurisdiction, including a conviction that has
+145 been expunged, dismissed, or treated in a similar manner to either of these
+146 procedures, may be considered for purposes of this section.
+147 (b) Subsection (3)(a) applies to convictions entered both before and after May 1, 1995.
+148 (4) Any background check or background investigation performed under the requirements
+149 of this section shall be to determine eligibility for admission to training programs or
+150 qualification for certification examinations and may not be used as a replacement for
+151 any background investigations that may be required of an employing agency.
+152 (5) An applicant is considered to be of good moral character under Subsection (1)(e) if the
+153 applicant has not engaged in conduct that would be a violation of Subsection 53-6-309(1).
+154 Section 5. Effective Date.
+155 This bill takes effect on May 5, 2027.
+- 5 -

@@ -1,0 +1,401 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-15 12:11 H.B. 132
+1 Artificial Intelligence in Criminal Sentencing Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Doug Owens
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill modifies provisions relating to the use of artificial intelligence and automated
+6 decision systems in criminal sentencing and probation decisions.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ defines terms;
+1 0 ▸ prohibits the use of automated decision systems to determine criminal sentences or
+11 probation decisions;
+1 2 ▸ requires disclosure of data sources, methodology, and other information before a court
+13 may consider algorithms or risk assessment tools in sentencing or probation decisions;
+14 and
+1 5 ▸ makes technical and conforming changes.
+16 Money Appropriated in this Bill:
+17 None
+18 Other Special Clauses:
+19 None
+20 Utah Code Sections Affected:
+21 AMENDS:
+22 77-18-102, as last amended by Laws of Utah 2025, Chapter 243
+23 77-18-103, as last amended by Laws of Utah 2025, First Special Session, Chapter 17
+24 77-18-105, as last amended by Laws of Utah 2026, Chapter 291
+25
+26 Be it enacted by the Legislature of the state of Utah:
+27 Section 1. Section 77-18-102 is amended to read:
+28 77-18-102 . Definitions.
+29 As used in this chapter:
+30 (1) "Artificial intelligence system" means a machine-based system that makes predictions,
+H.B.
+132
+
+H.B. 132 12-15 12:11
+31 recommendations, decisions, or provides analysis influencing real or virtual
+32 environments and that operates without complete human review and independent
+33 evaluation before the prediction, recommendation, decision, or analysis is presented to
+34 or relied upon by a court.
+35 (2) "Assessment" means the same as the term "risk and needs assessment" in Section 77-1-3.
+36 (3) "Automated decision system" means any system, software, or process that uses artificial
+37 intelligence, machine learning, or other computational techniques to make or
+38 substantially assist in making sentencing recommendations without complete disclosure
+39 of the system's methodology and data sources.
+40 [(2)] (4) "Board" means the Board of Pardons and Parole.
+41 [(3)] (5) "Civil accounts receivable" means the same as that term is defined in Section
+42 77-32b-102.
+43 [(4)] (6) "Civil judgment of restitution" means the same as that term is defined in Section
+44 77-32b-102.
+45 [(5)] (7) "Convicted" means the same as that term is defined in Section 76-3-201.
+46 [(6)] (8) "Criminal accounts receivable" means the same as that term is defined in Section
+47 77-32b-102.
+48 [(7)] (9) "Default" means the same as that term is defined in Section 77-32b-102.
+49 [(8)] (10) "Delinquent" means the same as that term is defined in Section 77-32b-102.
+50 [(9)] (11) "Department" means the Department of Corrections created in Section 64-13-2.
+51 [(10)] (12) "Division" means the Division of Adult Probation and Parole created in Section
+52 64-14-202.
+53 [(11)] (13) "Habitual offender" means an individual who:
+54 (a)(i) has been convicted in at least five previous cases for one or more felony
+55 offenses in each case; and
+56 (ii) the conviction for each case referred to in Subsection [(11)(a)(i)] (13)(a)(i)
+57 occurred within the five-year period immediately preceding the day on which the
+58 defendant is convicted of the new felony offense before the court;
+59 (b)(i) has been charged with one or more felony offenses in at least nine separate
+60 cases; and
+61 (ii) a felony charge in each case referred to in Subsection [(11)(b)(i)] (13)(b)(i) was
+62 issued within the five-year period immediately preceding the day on which the
+63 defendant is convicted of the new felony offense before the court;
+64 (c)(i) has been convicted in at least nine previous cases for one or more misdemeanor
+- 2 -
+
+12-15 12:11 H.B. 132
+65 offenses in each case; and
+66 (ii) the conviction for each case referred to in Subsection [(11)(b)(i) ] (13)(b)(i)
+67 occurred within the three-year period immediately preceding the day on which the
+68 defendant is convicted of a new misdemeanor or felony offense before the court; or
+69 (d)(i) has been charged with one or more misdemeanor offenses in at least 19
+70 separate cases; and
+71 (ii) a misdemeanor charge in each case referred to in Subsection [(11)(d)(i)] (11)(d)(i)
+72 was issued within the three-year period immediately preceding the day on which
+73 the defendant is convicted of the new misdemeanor or felony offense before the
+74 court.
+75 [(12)] (14) "Payment schedule" means the same as that term is defined in Section
+76 77-32b-102.
+77 [(13)] (15) "Restitution" means the same as that term is defined in Section 77-38b-102.
+78 [(14)] (16) "Screening" means a tool or questionnaire that is designed to determine whether
+79 an individual needs further assessment or any additional resource or referral for
+80 treatment.
+81 [(15)] (17) "Substance use disorder treatment" means treatment obtained through a
+82 substance use disorder program that is licensed by the Office of Licensing within the
+83 Department of Health and Human Services.
+84 Section 2. Section 77-18-103 is amended to read:
+85 77-18-103 . Presentence investigation report -- Classification of presentence
+86 investigation report -- Evidence or other information at sentencing.
+87 (1) Before the imposition of a sentence, the court may:
+88 (a) upon agreement of the defendant, continue the date for the imposition of the sentence
+89 for a reasonable period of time for the purpose of obtaining a presentence
+90 investigation report from the department or a law enforcement agency, or information
+91 from any other source about the defendant; and
+92 (b) if the defendant is convicted of a felony or a class A misdemeanor, request that the
+93 department or a law enforcement agency prepare a presentence investigation report
+94 for the defendant.
+95 (2)(a) Notwithstanding Subsection (1), if a defendant is convicted of an offense and the
+96 defendant is a habitual offender, the prosecuting attorney shall notify the court that
+97 the defendant is a habitual offender.
+98 (b) Upon a notification under Subsection (2)(a), the court may not impose a sentence for
+- 3 -
+
+H.B. 132 12-15 12:11
+99 the conviction without ordering and obtaining a presentence investigation report,
+100 unless the court finds good cause to proceed with sentencing without the presentence
+101 investigation report.
+102 (3) If a presentence investigation report is required under Subsection (2) or the standards
+103 established by the department described in Section 77-18-109, the presentence
+104 investigation report under Subsection (1) shall include:
+105 (a) any impact statement provided by a victim as described in Subsection
+106 77-38b-203(3)(c);
+107 (b) information on restitution as described in Subsections 77-38b-203(3)(a) and (b);
+108 (c) recommendations for treatment for the defendant; and
+109 (d) the number of days since the commission of the offense that the defendant has spent
+110 in the custody of the jail and the number of days, if any, the defendant was released
+111 to a supervised release program or an alternative incarceration program under Section
+112 17-72-402.
+113 (4) The department or law enforcement agency shall provide the presentence investigation
+114 report to the defendant's attorney, or the defendant if the defendant is not represented by
+115 counsel, the prosecuting attorney, and the court for review within three working days
+116 before the day on which the defendant is sentenced.
+117 (5)(a)(i) If there is an alleged inaccuracy in the presentence investigation report that
+118 is not resolved by the parties and the department or law enforcement agency
+119 before sentencing:
+120 (A) the alleged inaccuracy shall be brought to the attention of the court at
+121 sentencing; and
+122 (B) the court may grant an additional 10 working days after the day on which the
+123 alleged inaccuracy is brought to the court's attention to allow the parties and
+124 the department to resolve the alleged inaccuracy in the presentence
+125 investigation report.
+126 (ii) If the court does not grant additional time under Subsection (5)(a)(i)(B), or the
+127 alleged inaccuracy cannot be resolved after 10 working days, and if the court finds
+128 that there is an inaccuracy in the presentence investigation report, the court shall:
+129 (A) enter a written finding as to the relevance and accuracy of the challenged
+130 portion of the presentence investigation report; and
+131 (B) provide the written finding to the department or the law enforcement agency.
+132 (b) The department shall attach the written finding to the presentence investigation
+- 4 -
+
+12-15 12:11 H.B. 132
+133 report as an addendum.
+134 (c) If a party fails to challenge the accuracy of the presentence investigation report at the
+135 time of sentencing, the matter shall be considered waived.
+136 (6) The contents of the presentence investigation report are protected and not available
+137 except by court order for purposes of sentencing as provided by rule of the Judicial
+138 Council or for use by the department or law enforcement agency.
+139 (7)(a) A presentence investigation report is classified as protected in accordance with
+140 Title 63G, Chapter 2, Government Records Access and Management Act.
+141 (b) Notwithstanding Sections 63G-2-403 and 63G-2-404, the director of the State
+142 Records Office, created in Section 63A-12-202, may not order the disclosure of a
+143 presentence investigation report.
+144 (8) Except for disclosure at the time of sentencing in accordance with this section, the
+145 department or law enforcement agency may disclose a presentence investigation only
+146 when:
+147 (a) ordered by the court in accordance with Subsection 63G-2-202(7);
+148 (b) requested by a law enforcement agency or other agency approved by the department
+149 for purposes of supervision, confinement, and treatment of a defendant;
+150 (c) requested by the board;
+151 (d) requested by the subject of the presentence investigation report or the subject's
+152 authorized representative;
+153 (e) requested by the victim of the offense discussed in the presentence investigation
+154 report, or the victim's authorized representative, if the disclosure is only information
+155 relating to:
+156 (i) statements or materials provided by the victim;
+157 (ii) the circumstances of the offense, including statements by the defendant; or
+158 (iii) the impact of the offense on the victim or the victim's household; or
+159 (f) requested by a sex offender treatment provider:
+160 (i) who is certified to provide treatment under the certification program established in
+161 Subsection 64-13-25(2);
+162 (ii) who is providing, at the time of the request, sex offender treatment to the offender
+163 who is the subject of the presentence investigation report; and
+164 (iii) who provides written assurance to the department that the report:
+165 (A) is necessary for the treatment of the defendant;
+166 (B) will be used solely for the treatment of the defendant; and
+- 5 -
+
+H.B. 132 12-15 12:11
+167 (C) will not be disclosed to an individual or entity other than the defendant.
+168 (9)(a) At the time of sentence, the court shall receive any testimony, evidence, or
+169 information that the defendant or the prosecuting attorney desires to present
+170 concerning the appropriate sentence.
+171 (b) Testimony, evidence, or information under Subsection (9)(a) shall be presented in
+172 open court on record and in the presence of the defendant.
+173 (10)(a) A court may not:
+174 (i) use an automated decision system to determine a sentence for a defendant; or
+175 (ii) rely solely on an algorithm or a risk assessment tool score in determining the
+176 appropriate sentence for a defendant.
+177 (b) Before a court may consider any algorithm, risk assessment tool, data analysis, or
+178 other computational method used in preparing a sentencing recommendation, the
+179 individual or entity that prepared the recommendation shall disclose to the defendant
+180 and the court:
+181 (i) a complete description of all data sources used;
+182 (ii) the methodology, including any algorithmic processes, statistical models, or
+183 computational techniques employed;
+184 (iii) how factors are weighted or scored;
+185 (iv) the identity of any third-party vendor or proprietary system used;
+186 (v) any known limitations, error rates, or validation studies related to the tool or
+187 methodology; and
+188 (vi) whether the tool or methodology has been tested for bias or disparate impact.
+189 (c) The disclosure described in Subsection (10)(b) shall be provided:
+190 (i) in writing;
+191 (ii) at least 14 days before the day of the sentencing hearing; and
+192 (iii) in a format that is reasonably understandable.
+193 (d) A court may not consider a sentencing recommendation if the individual or entity
+194 that prepared the recommendation fails to comply with the disclosure requirements in
+195 Subsection (10)(b).
+196 [(10) The court may not rely solely on an algorithm or a risk assessment tool score in
+197 determining the appropriate sentence for a defendant.]
+198 Section 3. Section 77-18-105 is amended to read:
+199 77-18-105 . Pleas held in abeyance -- Suspension of a sentence -- Probation --
+200 Supervision -- Terms and conditions of probation -- Time periods for probation -- Bench
+- 6 -
+
+12-15 12:11 H.B. 132
+201 supervision for payments on criminal accounts receivable.
+202 (1) If a defendant enters a plea of guilty or no contest in conjunction with a plea in
+203 abeyance agreement, the court may hold the plea in abeyance:
+204 (a) in accordance with Chapter 2a, Pleas in Abeyance; and
+205 (b) under the terms of the plea in abeyance agreement.
+206 (2) If a defendant is convicted, the court:
+207 (a) shall impose a sentence in accordance with Section 76-3-201; and
+208 (b) subject to Subsection (5), may suspend the execution of the sentence and place the
+209 defendant:
+210 (i) on probation under the supervision of the division;
+211 (ii) on probation under the supervision of an agency of a local government or a
+212 private organization; or
+213 (iii) on court probation under the jurisdiction of the sentencing court.
+214 (3)(a) The legal custody of all probationers under the supervision of the division is with
+215 the department.
+216 (b) The legal custody of all probationers under the jurisdiction of the sentencing court is
+217 vested as ordered by the court.
+218 (c) The court has continuing jurisdiction over all probationers.
+219 (4)(a) Court probation may include an administrative level of services, including
+220 notification to the sentencing court of scheduled periodic reviews of the probationer's
+221 compliance with conditions.
+222 (b) Supervised probation services provided by the division, an agency of a local
+223 government, or a private organization shall specifically address the defendant's risk
+224 of reoffending as identified by a screening or an assessment.
+225 (c) If a court orders supervised probation and determines that a public probation
+226 provider is unavailable or inappropriate to supervise the defendant, the court shall
+227 make available to the defendant the list of private probation providers prepared by a
+228 criminal justice coordinating council under Section 17E-2-201.
+229 (5)(a) Before ordering supervised probation, the court shall consider the supervision
+230 costs to the defendant for each entity that can supervise the defendant.
+231 (b)(i) A court may order an agency of a local government to supervise the probation
+232 for an individual convicted of any crime if:
+233 (A) the agency has the capacity to supervise the individual; and
+234 (B) the individual's supervision needs will be met by the agency.
+- 7 -
+
+H.B. 132 12-15 12:11
+235 (ii) A court may only order:
+236 (A) except as provided in Subsection (5)(b)(iii), the division to supervise the
+237 probation for an individual convicted of a class A misdemeanor or any felony;
+238 or
+239 (B) a private organization to supervise the probation for an individual convicted of
+240 a class A, B, or C misdemeanor or an infraction.
+241 (iii) A court may order the division to supervise the probation for an individual
+242 convicted of a class B misdemeanor if:
+243 (A) the individual has previously been convicted of five or more class B
+244 misdemeanors;
+245 (B) the court determines the individual is currently homeless; and
+246 (C) the division consents to supervise the individual.
+247 (c) A court may not order a specific private organization to supervise an individual
+248 unless there is only one private organization that can provide the specific supervision
+249 services required to meet the individual's supervision needs.
+250 (6)(a) If a defendant is placed on probation, the court may order the defendant as a
+251 condition of the defendant's probation:
+252 (i) to provide for the support of persons for whose support the defendant is legally
+253 liable;
+254 (ii) to participate in available treatment programs, including any treatment program in
+255 which the defendant is currently participating if the program is acceptable to the
+256 court;
+257 (iii) be voluntarily admitted to the custody of the [Division] Office of Substance Use
+258 and Mental Health for treatment at the Utah State Hospital in accordance with
+259 Section 77-18-106;
+260 (iv) if the defendant is on probation for a felony offense, to serve a period of time as
+261 an initial condition of probation that does not exceed one year in a county jail
+262 designated by the department, after considering any recommendation by the court
+263 as to which jail the court finds most appropriate;
+264 (v) to serve a term of home confinement in accordance with Section 77-18-107;
+265 (vi) to participate in compensatory service programs, including the compensatory
+266 service program described in Section 76-3-410;
+267 (vii) to pay for the costs of investigation, probation, or treatment services;
+268 (viii) to pay restitution to a victim with interest in accordance with Chapter 38b,
+- 8 -
+
+12-15 12:11 H.B. 132
+269 Crime Victims Restitution Act; or
+270 (ix) to comply with other terms and conditions the court considers appropriate to
+271 ensure public safety or increase a defendant's likelihood of success on probation.
+272 (b) If a defendant is placed on probation and a condition of the defendant's probation is
+273 routine or random drug testing, the defendant shall sign a waiver, in compliance with
+274 federal health information disclosure laws, that allows the treatment provider
+275 conducting the drug testing to share the results of the defendant's drug testing with:
+276 (i) the defendant's supervising probation officer; and
+277 (ii) treatment staff employed by or working under a contract with the department.
+278 (c)(i) Notwithstanding Subsection (6)(a)(iv), the court may modify the probation of a
+279 defendant to include a period of time that is served in a county jail immediately
+280 before the termination of probation as long as that period of time does not exceed
+281 one year.
+282 (ii) If a defendant is ordered to serve time in a county jail as a sanction for a
+283 probation violation, the one-year limitation described in Subsection (6)(a)(iv) or
+284 (6)(c)(i) does not apply to the period of time that the court orders the defendant to
+285 serve in a county jail under this Subsection (6)(c)(ii).
+286 (7)(a) Except as provided in Subsection (7)(b), probation of an individual placed on
+287 probation after December 31, 2018:
+288 (i) may not exceed the individual's maximum sentence;
+289 (ii) shall be for a period of time that is in accordance with the adult sentencing and
+290 supervision length guidelines, as defined in Section 75E-4-101, to the extent the
+291 guidelines are consistent with the requirements of the law; and
+292 (iii) shall be terminated in accordance with the adult sentencing and supervision
+293 length guidelines, as defined in Section 75E-4-101, to the extent the guidelines are
+294 consistent with the requirements of the law.
+295 (b) Probation of an individual placed on probation after December 31, 2018, whose
+296 maximum sentence is one year or less, may not exceed 36 months.
+297 (c) Probation of an individual placed on probation on or after October 1, 2015, but
+298 before January 1, 2019, may be terminated at any time at the discretion of the court
+299 or upon completion without violation of 36 months probation in felony or class A
+300 misdemeanor cases, 12 months in cases of class B or C misdemeanors or infractions,
+301 or as allowed in accordance with Section 64-14-204 regarding earned credits.
+302 (d) This Subsection (7) does not apply to the probation of an individual convicted of an
+- 9 -
+
+H.B. 132 12-15 12:11
+303 offense for criminal nonsupport under Section 76-7-201.
+304 (8)(a) Notwithstanding Subsection (7), if there is an unpaid balance of the criminal
+305 accounts receivable for the defendant upon termination of the probation period for
+306 the defendant under Subsection (7), the court may require the defendant to continue
+307 to make payments towards the criminal accounts receivable in accordance with the
+308 payment schedule established by the court under Section 77-32b-103.
+309 (b) A court may not require the defendant to make payments as described in Subsection
+310 (8)(a) beyond the expiration of the defendant's sentence.
+311 (c) If the court requires a defendant to continue to pay in accordance with the payment
+312 schedule for the criminal accounts receivable under this Subsection (8) and the
+313 defendant defaults on the criminal accounts receivable, the court shall proceed with
+314 an order for a civil judgment of restitution and a civil accounts receivable for the
+315 defendant as described in Section 77-18-114.
+316 (d)(i) Upon a motion from the prosecuting attorney, the victim, or upon the court's
+317 own motion, the court may require a defendant to show cause as to why the
+318 defendant's failure to pay in accordance with the payment schedule should not be
+319 treated as contempt of court.
+320 (ii) A court may hold a defendant in contempt for failure to make payments for a
+321 criminal accounts receivable in accordance with Title 78B, Chapter 6, Part 3,
+322 Contempt.
+323 (e) This Subsection (8) does not apply to the probation of an individual convicted of an
+324 offense for criminal nonsupport under Section 76-7-201.
+325 (9)(a) When making any decision regarding probation:
+326 [(a)] (i) the court shall consider information provided by the Department of
+327 Corrections regarding a defendant's individual case action plan, including any
+328 progress the defendant has made in satisfying the case action plan's completion
+329 requirements; and
+330 [(b)] (ii) the court may not:
+331 (A) use an automated decision system to make a probation decision for a
+332 defendant; or[ ]
+333 (B) rely solely on an algorithm or a risk assessment tool score.
+334 (b) Before a court may consider any algorithm, risk assessment tool, data analysis, or
+335 other computational method used in making a probation decision, the individual or
+336 entity that prepared the recommendation or assessment shall disclose to the defendant
+- 10 -
+
+12-15 12:11 H.B. 132
+337 and the court:
+338 (i) a complete description of all data sources used;
+339 (ii) the methodology, including any algorithmic processes, statistical models, or
+340 computational techniques employed;
+341 (iii) how factors are weighted or scored;
+342 (iv) the identity of any third-party vendor or proprietary system used;
+343 (v) any known limitations, error rates, or validation studies related to the tool or
+344 methodology; and
+345 (vi) whether the tool or methodology has been tested for bias or disparate impact.
+346 (c) The disclosure described in Subsection (9)(b) shall be provided:
+347 (i) in writing;
+348 (ii) at least 14 days before the day of the probation hearing or decision; and
+349 (iii) in a format that is reasonably understandable.
+350 (d) A court may not consider a probation recommendation or assessment if the
+351 individual or entity that prepared the recommendation or assessment fails to comply
+352 with the disclosure requirements in Subsection (9)(b).
+353 Section 4. Effective Date.
+354 This bill takes effect on May 5, 2027.
+- 11 -

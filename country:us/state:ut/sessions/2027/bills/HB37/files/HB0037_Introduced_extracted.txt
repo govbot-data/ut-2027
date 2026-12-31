@@ -1,0 +1,742 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-04 15:56 H.B. 37
+1 Municipal Incorporation Modifications
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Rex P. Shipp
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Political Subdivisions Interim Committee recommended this bill.
+6 Legislative Vote: 11 voting for 2 voting against 2 absent
+7 General Description:
+8 This bill amends provisions relating to the incorporation of a preliminary municipality.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ provides that, after the effective date of this bill:
+12 ● a person may not apply to incorporate an area as a preliminary municipality by filing a
+13 feasibility request or petition to incorporate;
+14 ● the lieutenant governor shall cease processing feasibility requests and notify any
+15 engaged feasibility consultants to cease work immediately;
+16 ● a person may not amend or modify a feasibility request or petition to incorporate; and
+17 ● a person may not file, and the lieutenant governor may not process, a petition to
+18 incorporate;
+1 9 ▸ limits the powers of a preliminary municipality;
+2 0 ▸ requires the lieutenant governor to issue a certificate dissolving a preliminary
+21 municipality within 10 days of the effective date of this bill;
+2 2 ▸ provides that, upon dissolution of a preliminary municipality:
+23 ● all roads and infrastructure within the preliminary municipality revert to the county in
+24 which the preliminary municipality is located; and
+25 ● the area within the proposed municipality falls under the jurisdiction of the county and
+26 is no longer incorporated;
+2 7 ▸ provides that, to the extent a court determines a landowner within a preliminary
+28 municipality or a former preliminary municipality has vested rights as the result of the
+29 preliminary municipality's government action, no new vested rights may be created for
+30 the landowner after the effective date of this bill unless the vested rights are the result of
+H.B.
+37
+
+H.B. 37 12-04 15:56
+31 the county's actions;
+3 2 ▸ repeals provisions related to the process to transition a preliminary municipality into a
+33 town;
+3 4 ▸ sunsets Title 10, Chapter 2a, Part 5, Incorporation of a Preliminary Municipality, on July
+35 1, 2027; and
+3 6 ▸ makes technical and conforming changes.
+37 Money Appropriated in this Bill:
+38 None
+39 Other Special Clauses:
+40 This bill provides a special effective date.
+41 Utah Code Sections Affected:
+42 AMENDS:
+43 10-2a-502 (Effective upon governor's approval) (Repealed 01/01/31), as enacted by Laws
+44 of Utah 2024, Chapter 534
+45 10-2a-503 (Effective upon governor's approval) (Repealed 01/01/31), as enacted by Laws
+46 of Utah 2024, Chapter 534
+47 10-2a-504 (Effective upon governor's approval) (Repealed 01/01/31), as enacted by Laws
+48 of Utah 2024, Chapter 534
+49 10-2a-505 (Effective upon governor's approval) (Repealed 01/01/31), as enacted by Laws
+50 of Utah 2024, Chapter 534
+51 10-2a-506 (Effective upon governor's approval) (Repealed 01/01/31), as last amended by
+52 Laws of Utah 2025, Chapter 399
+53 10-2a-507 (Effective upon governor's approval) (Repealed 01/01/31), as enacted by Laws
+54 of Utah 2024, Chapter 534
+55 10-2a-508 (Effective upon governor's approval) (Repealed 01/01/31), as last amended by
+56 Laws of Utah 2026, Chapter 324
+57 10-2a-509 (Effective upon governor's approval) (Repealed 01/01/31), as enacted by Laws
+58 of Utah 2024, Chapter 534
+59 63I-1-210 (Effective upon governor's approval), as last amended by Laws of Utah 2026,
+60 Chapter 165
+61 REPEALS:
+62 10-2a-510 (Effective upon governor's approval) (Repealed 01/01/31), as enacted by Laws
+63 of Utah 2024, Chapter 534
+64
+- 2 -
+
+12-04 15:56 H.B. 37
+65 Be it enacted by the Legislature of the state of Utah:
+66 Section 1. Section 10-2a-502 is amended to read:
+67 10-2a-502 (Effective upon governor's approval) (Repealed 01/01/31).
+68 Incorporation of a preliminary municipality -- Feasibility request -- Requirements.
+69 (1)(a) [A] Except as provided in Subsection (1)(b), a person may apply to incorporate an
+70 area as a preliminary municipality by filing a feasibility request in accordance with
+71 this section.
+72 (b) A person may not apply to incorporate an area as a preliminary municipality by
+73 filing a feasibility request after the effective date of this bill.
+74 (2) Subject to [Subsection] Subsections (1) and (6), a person may file a feasibility request in
+75 relation to an area that the person seeks to incorporate as a preliminary municipality if:
+76 (a) the area is contiguous;
+77 (b) no part of the area is within a county of the first class or second class;
+78 (c) no part of the area is within, or within .25 miles of, a municipality;
+79 (d) on the day on which the person files the feasibility request:
+80 (i) the area is owned by no more than three persons, all of whom consent to
+81 incorporation as a preliminary municipality; and
+82 (ii) at least 50% of the area is undeveloped;
+83 (e) the persons who sign the feasibility request intend to develop the area to the point
+84 that:
+85 (i) at least 100 individuals reside in the area;
+86 (ii) the area will have an average population density of no less than seven individuals
+87 per square mile, unless:
+88 (A) a population density of less than seven individuals per square mile is
+89 necessary in order to connect separate areas that share a demonstrable
+90 community interest; and
+91 (B) the average population of the area has a population density of no less than
+92 seven individuals per square mile if the land necessary to connect the separate
+93 areas described in Subsection (2)(e)(ii)(A) is not included in the calculation;
+94 and
+95 (iii) at least 10% of the housing in the preliminary municipality is affordable housing;
+96 (f) the area does not include land owned by the United States government unless:
+97 (i) the area, including the land owned by the United States government, is
+98 contiguous; and
+- 3 -
+
+H.B. 37 12-04 15:56
+99 (ii)(A) incorporating the land is necessary to connect separate areas that share a
+100 demonstrable community interest; or
+101 (B) excluding the land from the area would create an unincorporated island within
+102 the proposed preliminary municipality;
+103 (g) the area is entirely within one county; and
+104 (h) the feasibility request complies with Subsection (3).
+105 (3)(a) A proposed preliminary municipality area may not include all or part of a pending
+106 annexation area, unless:
+107 (i) the portion of the pending annexation area included in the proposed preliminary
+108 municipality area does not exceed 20% of the proposed preliminary municipality
+109 area; and
+110 (ii) the feasibility request would comply with the requirements of this section
+111 regardless of whether the portion of the pending annexation area included in the
+112 proposed preliminary municipality area is excluded from, or remains included in,
+113 the proposed preliminary municipality area.
+114 (b) A proposed preliminary municipality area may not include all or part of an area that
+115 is the subject of a completed feasibility study or supplemental feasibility study that
+116 qualifies to proceed under Subsection 10-2a-205(5)(a), unless:
+117 (i) the proposed incorporation that is the subject of the completed feasibility study or
+118 supplemental feasibility study has been defeated by the voters at an election under
+119 Section 10-2a-210; or
+120 (ii) the time described in Subsection 10-2a-208(1) for filing an incorporation petition
+121 based on the completed feasibility study or supplemental feasibility study has
+122 elapsed without the sponsors filing an incorporation petition under Section
+123 10-2a-208.
+124 (c) A proposed preliminary municipality area may not include all or part of an area that
+125 is the subject of a completed feasibility study or supplemental feasibility study whose
+126 results comply with Subsection 10-2a-504(4), unless the time described in Subsection
+127 10-2a-507(1) for filing a petition for incorporation based on the completed feasibility
+128 study or supplemental feasibility study has elapsed without the sponsors filing a
+129 petition for incorporation under Section 10-2a-507.
+130 (4) Except as provided in Section 10-2a-505, the lieutenant governor shall consider each
+131 feasibility request that includes an area described in Subsection (3)(a) as if the request
+132 does not include the area described in Subsection (3)(a).
+- 4 -
+
+12-04 15:56 H.B. 37
+133 (5) A person who files a feasibility request under this section shall file the feasibility
+134 request with the lieutenant governor, including in the feasibility request:
+135 (a) the signatures of all owners of real property included in the proposed preliminary
+136 municipality area, showing that the owners consent to including the real property in
+137 the proposed preliminary municipality area;
+138 (b) the name, address, and phone number of each owner signing the feasibility request;
+139 (c) a designation of one individual who signs the feasibility request as the primary
+140 sponsor contact for the feasibility request;
+141 (d) a description of the proposed preliminary municipality area;
+142 (e) an accurate map or plat, prepared by a licensed surveyor, showing:
+143 (i) a legal description of the boundaries of the proposed preliminary municipality area
+144 and each phase of the proposed preliminary municipality area;
+145 (ii) all development planned for the proposed preliminary municipality area; and
+146 (iii) that the first phase of the proposed preliminary municipality area is projected to
+147 have at least 100 residents when completed; and
+148 (f) a request that the lieutenant governor commission a study to determine the feasibility
+149 of incorporating the area as a preliminary municipality.
+150 (6)(a) The provisions of this part, providing for the incorporation of a preliminary
+151 municipality, is a pilot project that ends on January 1, 2031.
+152 (b) Except as provided in Subsection (7), a person may not file a feasibility request
+153 under this part in a calendar year during which two or more requests have already
+154 been filed in the state.
+155 (7)(a) [A] Except as provided in Subsection (7)(b), a feasibility request does not count
+156 towards the limit described in Subsection (6)(b) if:
+157 [(a)] (i) the sponsors who file the request withdraw the request;
+158 [(b)] (ii) the lieutenant governor rejects the feasibility request under Subsection
+159 10-2a-503(4) or (5)(b), and the sponsors:
+160 [(i)] (A) do not timely amend the feasibility request under Subsection
+161 10-2a-503(7)(b); or
+162 [(ii)] (B) are prohibited from amending the feasibility request under Subsection
+163 10-2a-503(7)(c); or
+164 [(c)] (iii) the process to incorporate is prohibited from proceeding under Subsection
+165 10-2a-504(5)(a) and the sponsors:
+166 [(i)] (A) do not timely file a modified feasibility request under Subsection
+- 5 -
+
+H.B. 37 12-04 15:56
+167 10-2a-505(1)(b)(i); or
+168 [(ii)] (B) are prohibited from filing a modified feasibility request under Subsection
+169 10-2a-505(3).
+170 (b) Beginning January 1, 2027, a feasibility request counts toward the limit described in
+171 Subsection (6)(b) once the feasibility request is first filed with the lieutenant
+172 governor, regardless of whether the request is withdrawn, rejected, or prohibited from
+173 proceeding.
+174 Section 2. Section 10-2a-503 is amended to read:
+175 10-2a-503 (Effective upon governor's approval) (Repealed 01/01/31). Processing
+176 a feasibility request -- Certification or rejection -- Processing priority -- Determination
+177 by the Utah Population Committee.
+178 (1)(a) [Within ] Subject to Subsection (1)(b), within 45 days after the day on which an
+179 individual files a feasibility request under Section 10-2a-502, the lieutenant governor
+180 shall:
+181 [(a)] (i) determine whether the feasibility request complies with Section 10-2a-502;
+182 and
+183 [(b)] (ii) notify the clerk of the county where the proposed preliminary municipality
+184 area is located, in writing, of the determination made under Subsection [(1)(a)]
+185 (1)(a)(i) and the grounds for the determination.
+186 (b) After the effective date of this bill, the lieutenant governor shall cease taking any
+187 action on a feasibility request as described in this part.
+188 (2) A county clerk shall comply with a request by the lieutenant governor to provide
+189 information or a record to the lieutenant governor or to a sponsor of the feasibility
+190 request, to assist in complying with this part, within five calendar days after the day on
+191 which the lieutenant governor makes the request.
+192 (3) If the lieutenant governor determines that the feasibility request complies with Section
+193 10-2a-502, the lieutenant governor shall:
+194 (a) certify the feasibility request; and
+195 (b) transmit written notification of the certification to the primary sponsor contact, the
+196 county clerk, and the Utah Population Committee.
+197 (4) If the lieutenant governor determines that the feasibility request fails to comply with
+198 Section 10-2a-502, the lieutenant governor shall reject the feasibility request and notify
+199 the primary sponsor contact and the county clerk, in writing, of the rejection and the
+200 grounds for the rejection.
+- 6 -
+
+12-04 15:56 H.B. 37
+201 (5)(a) Within 20 days after the day on which the lieutenant governor transmits written
+202 notification under Subsection (3)(b), the Utah Population Committee shall:
+203 (i) determine whether, based on the map or plat described in Subsection
+204 10-2a-502(5)(e), the proposed preliminary municipality will, when all phases of
+205 the map or plat are completed, likely comply with the population, population
+206 density, and contiguity requirements described in Section 10-2a-502; and
+207 (ii) provide notice of the determination to the lieutenant governor and the county
+208 clerk.
+209 (b) If the Utah Population Committee determines, under Subsection (5)(a)(i), that, when
+210 all phases of the plan or plat are completed, the proposed preliminary[ ] municipality
+211 will not likely comply with the population, population density, and contiguity
+212 requirements described in Section 10-2a-502, the lieutenant governor shall rescind
+213 the certification described in Subsection (3) and reject the feasibility request.
+214 (6) The lieutenant governor shall certify or reject feasibility requests in the order in which
+215 the requests are filed.
+216 (7)(a) If the lieutenant governor determines, under Subsection (4), that the feasibility
+217 request fails to comply with Section 10-2a-502, or rejects the feasibility request under
+218 Subsection (5)(b), the sponsors may, subject to Subsection (7)(c) and Section
+219 10-2a-505, amend the feasibility request to correct the deficiencies and refile the
+220 feasibility request with the lieutenant governor.
+221 (b) Except as provided in Subsection (7)(c), the sponsors may submit an amended
+222 feasibility request within 90 days after the day on which the lieutenant governor
+223 makes the determination or rejection described in Subsection (7)(a).
+224 (c) The sponsors may not submit an amended feasibility request:
+225 (i) more than once; or
+226 (ii) after the effective date of this bill.
+227 (d) [The ] Subject to Subsection (1)(b), the lieutenant governor shall consider a
+228 feasibility request that is amended and refiled under Subsection (7)(a) as a newly
+229 filed feasibility request and process the feasibility request in accordance with this
+230 section.
+231 Section 3. Section 10-2a-504 is amended to read:
+232 10-2a-504 (Effective upon governor's approval) (Repealed 01/01/31). Feasibility
+233 study -- Feasibility study consultant -- Qualifications for proceeding with incorporation.
+234 (1)(a) Unless the lieutenant governor rescinds the certification under Subsection
+- 7 -
+
+H.B. 37 12-04 15:56
+235 10-2a-503(5)(b), the lieutenant governor shall, within 90 days after the day on which
+236 the lieutenant governor certifies a feasibility request under Subsection
+237 10-2a-503(3)(a), in accordance with Subsection (2), engage a feasibility consultant to
+238 conduct a feasibility study.
+239 (b) Notwithstanding Subsection (1)(a), the lieutenant governor may not engage a
+240 feasibility consultant to conduct a feasibility study described in this part after the
+241 effective date of this bill.
+242 (c) If the lieutenant governor has engaged a feasibility consultant as described in this
+243 section and the feasibility consultant has not completed the feasibility study or a
+244 supplemental feasibility study on or before the effective date of this bill, the
+245 lieutenant governor shall direct the feasibility consultant to immediately cease work
+246 on the feasibility study.
+247 (2) The lieutenant governor shall:
+248 (a) select a feasibility consultant in accordance with Title 63G, Chapter 6a, Utah
+249 Procurement Code;
+250 (b) ensure that the feasibility consultant:
+251 (i) has expertise in the processes and economics of local government; and
+252 (ii) is not affiliated with a sponsor of the feasibility request or the county in which the
+253 proposed municipality is located; and
+254 (c) if applicable, require the feasibility consultant to:
+255 (i) submit a draft of the feasibility study to each applicable person with whom the
+256 feasibility consultant is required to consult under Subsection (3)(c) within 90 days
+257 after the day on which the lieutenant governor engages the feasibility consultant to
+258 conduct the study;
+259 (ii) allow each person to whom the consultant provides a draft under Subsection
+260 (2)(c)(i) to review and provide comment on the draft;
+261 (iii) submit a completed feasibility study, including a one-page summary of the
+262 results, to the following within 120 days after the day on which the lieutenant
+263 governor engages the feasibility consultant to conduct the feasibility study:
+264 (A) the lieutenant governor;
+265 (B) the county legislative body of the county in which the proposed preliminary
+266 municipality area is located;
+267 (C) the primary sponsor contact; and
+268 (D) each person to whom the consultant provided a draft under Subsection (2)(c)(i);
+- 8 -
+
+12-04 15:56 H.B. 37
+269 and
+270 (iv) attend the public hearings described in Section 10-2a-506 to present the
+271 feasibility study results and respond to questions from the public.
+272 (3)(a) The feasibility study shall include:
+273 (i) an analysis of:
+274 (A) the likely population and population density within the proposed preliminary
+275 municipality area when all phases of the map or plat for the proposed
+276 preliminary municipality area are completed; and
+277 (B) the population and population density of the area surrounding the proposed
+278 preliminary municipality area on the day on which the feasibility request was
+279 submitted;
+280 (ii) an analysis of the following, determined as if, at the time of the analysis, the
+281 proposed preliminary municipality area is incorporated as a town with a
+282 population of 100 people:
+283 (A) the initial and projected five-year demographics and tax base within the
+284 boundaries of the proposed preliminary municipality area and the surrounding
+285 area, including household size and income, commercial and industrial
+286 development, and public facilities;
+287 (B) subject to Subsection (3)(b), the initial and five-year projected cost of
+288 providing municipal services to the proposed preliminary municipality area,
+289 including administrative costs;
+290 (C) assuming the same tax categories and tax rates as imposed by the county and
+291 all other current service providers at the time during which the feasibility
+292 consultant prepares the feasibility study, the initial and five-year projected
+293 revenue for the proposed preliminary municipality area;
+294 (D) the risks and opportunities that might affect the actual costs described in
+295 Subsection (3)(a)(ii)(B) or the revenues described in Subsection (3)(a)(ii)(C) of
+296 the proposed preliminary municipality area;
+297 (E) new revenue sources that may be available to the proposed preliminary
+298 municipality area that are not available before the area incorporates, including
+299 an analysis of the amount of revenues the proposed preliminary municipality
+300 area might obtain from those revenue sources;
+301 (F) the projected tax burden per household of any new taxes that may be levied
+302 within the proposed preliminary municipality area within five years after
+- 9 -
+
+H.B. 37 12-04 15:56
+303 incorporation as a town; and
+304 (G) the fiscal impact of the proposed preliminary municipality area's incorporation
+305 as a town on unincorporated areas, other municipalities, special districts,
+306 special service districts, and other governmental entities in the county; and
+307 (iii) an analysis regarding whether sufficient water will be available to support the
+308 proposed preliminary municipality area when the development of the area is
+309 complete.
+310 (b)(i) In calculating the projected costs under Subsection (3)(a)(ii)(B), the feasibility
+311 consultant shall assume the proposed preliminary municipality area will provide a
+312 level and quality of municipal services that fairly and reasonably approximate the
+313 level and quality of municipal services that are provided to the area surrounding
+314 the proposed preliminary municipality area at the time the feasibility consultant
+315 conducts the feasibility study.
+316 (ii) In calculating the current cost of a municipal service under Subsection
+317 (3)(a)(ii)(B), the feasibility consultant shall consider:
+318 (A) the amount it would cost the proposed preliminary municipality area to
+319 provide the municipal service for the first five years after the area incorporates
+320 as a town; and
+321 (B) the proposed or current municipal service provider's initial and five-year
+322 projected cost of providing the municipal service after the proposed
+323 preliminary municipality area incorporates as a town.
+324 (iii) In calculating costs under Subsection (3)(a)(ii)(B), the feasibility consultant shall
+325 account for inflation and anticipated growth.
+326 (c) In conducting the feasibility study, the feasibility consultant shall consult with the
+327 following before submitting a draft of the feasibility study under Subsection (2)(c)(iii):
+328 (i) if the proposed preliminary municipality will include lands owned by the United
+329 States federal government, the entity within the United States federal government
+330 that has jurisdiction over the land;
+331 (ii) if the proposed preliminary municipality will include lands owned by the state,
+332 the entity within state government that has jurisdiction over the land;
+333 (iii) each entity that provides, or is proposed to provide, a municipal service to a
+334 portion of the proposed preliminary municipality area; and
+335 (iv) each other special service district that provides, or is proposed to provide,
+336 services to a portion of the proposed preliminary municipality area.
+- 10 -
+
+12-04 15:56 H.B. 37
+337 (4) If the five-year projected revenues calculated under Subsection (3)(a)(ii)(C) exceed the
+338 five-year projected costs calculated under Subsection (3)(a)(ii)(B) by more than 5%, the
+339 feasibility consultant shall project and report the expected annual revenue surplus to the
+340 primary sponsor contact and the lieutenant governor.
+341 (5)(a) Except as provided in Subsection (5)(b), if the results of the feasibility study, or a
+342 supplemental feasibility study described in Section 10-2a-505, show that the average
+343 annual amount of revenue calculated under Subsection (3)(a)(ii)(C) does not exceed
+344 the average annual cost calculated under Subsection (3)(a)(ii)(B) by more than 5%,
+345 the process to incorporate the area that is the subject of the feasibility study or
+346 supplemental feasibility study may not proceed.
+347 (b) Except as provided in Subsection 10-2a-505(3), the process to incorporate an area
+348 described in Subsection (5)(a) may proceed if a subsequent supplemental feasibility
+349 study conducted under Section 10-2a-505 for the proposed incorporation
+350 demonstrates compliance with Subsection (5)(a).
+351 (6) If the results of the feasibility study or revised feasibility study do not comply with
+352 Subsection (5), and if requested by the sponsors of the request, the feasibility consultant
+353 shall, as part of the feasibility study or revised feasibility study, make recommendations
+354 regarding how the proposed preliminary municipality area may be altered to comply
+355 with Subsection (5), unless the sponsors are precluded from modifying the feasibility
+356 request under [Subsection 10-2a-505(3)] Section 10-2a-505.
+357 (7) The lieutenant governor shall post a copy of the feasibility study, and any supplemental
+358 feasibility study described in Section 10-2a-505, on the lieutenant governor's website
+359 and make a copy available for public review at the lieutenant governor's office.
+360 Section 4. Section 10-2a-505 is amended to read:
+361 10-2a-505 (Effective upon governor's approval) (Repealed 01/01/31). Modified
+362 feasibility request -- Supplemental feasibility study.
+363 (1)(a) [The ] On or before the effective date of this bill, the sponsors of a feasibility
+364 request may modify the request to alter the boundaries of the proposed preliminary
+365 municipality area and refile the modified feasibility request with the lieutenant
+366 governor if:
+367 (i) the results of the feasibility study do not comply with Subsection 10-2a-504(5)(a);
+368 or
+369 (ii)(A) the feasibility request complies with Subsection 10-2a-502(3)(a);
+370 (B) the annexation petition described in Subsection 10-2a-502(3)(a) that proposed
+- 11 -
+
+H.B. 37 12-04 15:56
+371 the annexation of an area that is part of the proposed preliminary municipality
+372 area has been denied; and
+373 (C) a petition for incorporation described in Section 10-2a-507, based on the
+374 feasibility request, has not been filed.
+375 (b)[(i)] The sponsors of a feasibility request may not file a modified request:
+376 (i) under Subsection (1)(a)(i) more than 90 days after the day on which the feasibility
+377 consultant submits the final results of the feasibility study under Subsection
+378 10-2a-504(2)(c)(iii)[.] ;
+379 (ii) [The sponsors of a feasibility request may not file a modified request ]under
+380 Subsection (1)(a)(ii) more than 18 months after filing the original feasibility
+381 request under Section 10-2a-502[.] ; or
+382 (iii) after the effective date of this bill.
+383 (c) A modified feasibility request under Subsection (1)(a) shall comply with Subsections
+384 10-2a-502(1) through (4).
+385 (d) Within 20 days after the day on which the lieutenant governor receives the modified
+386 request, the lieutenant governor shall follow the same procedure described in
+387 Subsections 10-2a-503(1) through (4) for the modified feasibility request as for an
+388 original feasibility request.
+389 (2) The timely filing of a modified feasibility request under Subsection (1) gives the
+390 modified feasibility request the same processing priority under Subsection 10-2a-503(6)
+391 as the original feasibility request.
+392 [(3) The sponsors of a feasibility request may not file a modified feasibility request under
+393 Subsection (1)(a)(i) more than once.]
+394 [(4)] (3) Within 10 days after the day on which the county clerk receives a modified
+395 feasibility request under Subsection (1)(a) that relates to a request for which a feasibility
+396 study has already been completed, the lieutenant governor shall commission the
+397 feasibility consultant who conducted the feasibility study to conduct a supplemental
+398 feasibility study that accounts for the modified feasibility request.
+399 [(5)] (4) [The ] Subject to Subsection 10-2a-504(1)(c), the lieutenant governor shall require
+400 the feasibility consultant to:
+401 (a) submit a draft of the supplemental feasibility study to each applicable person with
+402 whom the feasibility consultant is required to consult under Subsection
+403 10-2a-504(3)(c) within 30 days after the day on which the feasibility consultant is
+404 engaged to conduct the supplemental study;
+- 12 -
+
+12-04 15:56 H.B. 37
+405 (b) allow each person to whom the consultant provided a draft under Subsection [(5)(a)]
+406 (4)(a) to review and provide comment on the draft; and
+407 (c) submit a completed supplemental feasibility study, to the following within 45 days
+408 after the day on which the feasibility consultant is engaged to conduct the feasibility
+409 study:
+410 (i) the lieutenant governor;
+411 (ii) the county legislative body of the county in which the incorporation is proposed;
+412 (iii) the primary sponsor contact; and
+413 (iv) each person to whom the consultant provided a draft under Subsection [(5)(a)]
+414 (4)(a).
+415 [(6)] (5)(a) Subject to [Subsections (3) and (6)(b)] Subsection (5)(b), if the results of the
+416 supplemental feasibility study do not comply with Subsection 10-2a-504(4), the
+417 sponsors may further modify the request in accordance with Subsection (1).
+418 (b) Subsections [(1)(d), (4), and (5) ] (1), (3), and (4) apply to a modified feasibility
+419 request described in Subsection [(6)(a)] (5)(a).
+420 (c) The lieutenant governor shall consider a modified feasibility request described in
+421 Subsection [(6)(a)] (5)(a) as an original feasibility request for purposes of determining
+422 the modified feasibility request's processing priority under Subsection 10-2a-503(6).
+423 Section 5. Section 10-2a-506 is amended to read:
+424 10-2a-506 (Effective upon governor's approval) (Repealed 01/01/31). Public
+425 hearings on feasibility study results -- Notice of hearings.
+426 (1)(a) [If ] Subject to Subsection (1)(b), if the results of the feasibility study or
+427 supplemental feasibility study comply with Subsection 10-2a-504(4), the lieutenant
+428 governor shall, after receipt of the results of the feasibility study or supplemental
+429 feasibility study, conduct public hearings in accordance with this section.
+430 (b) The lieutenant governor may not conduct public hearings in accordance with this
+431 section after the effective date of this bill.
+432 (2)(a) If a portion of the proposed preliminary municipality area is approved for
+433 annexation after the feasibility study or supplemental feasibility study is conducted
+434 but before the lieutenant governor conducts a public hearing under Subsection (4),
+435 the lieutenant governor may not conduct the public hearing under Subsection (4)
+436 unless:
+437 (i) the sponsors of the feasibility study file a modified feasibility request in
+438 accordance with Section 10-2a-505; and
+- 13 -
+
+H.B. 37 12-04 15:56
+439 (ii) the results of the supplemental feasibility study comply with Subsection
+440 10-2a-504(4).
+441 (b) For purposes of Subsection (2)(a), an area is approved for annexation if a municipal
+442 legislative body:
+443 (i) approves an annexation petition proposing the annexation of an area that is part of
+444 the proposed preliminary municipality area under Section 10-2-810 or 10-2-811; or
+445 (ii) adopts an ordinance approving the annexation of an area that is part of the
+446 proposed preliminary municipality area under Section 10-2-812.
+447 (3) The lieutenant governor shall conduct a public hearing:
+448 (a) within 60 days after the day on which the lieutenant governor receives the results
+449 under Subsection (1) or (2)(a)(ii);
+450 (b) at a location within or near the proposed preliminary municipality; and
+451 (c) to allow the feasibility consultant to present the results of the feasibility study and
+452 inform the public about the results.
+453 (4) The lieutenant governor shall:
+454 (a) conduct an additional public hearing following each occasion when, after the day of
+455 the initial public hearing, the lieutenant governor receives the results of a
+456 supplemental feasibility study that comply with Subsection 10-2a-504(4); and
+457 (b) hold the public hearing described in Subsection (4)(a):
+458 (i) within 30 days after the day on which the lieutenant governor receives the results
+459 of the supplemental feasibility study;
+460 (ii) at a location within or near the proposed preliminary municipality;
+461 (iii) to inform the public that the feasibility presented to the public at the preceding
+462 public hearing does not apply; and
+463 (iv) to allow the feasibility consultant to present the results of the supplemental
+464 feasibility study and inform the public about the results.
+465 (5) At each public hearing required under this section, the lieutenant governor shall:
+466 (a) provide a map or plat of the boundary of the proposed preliminary municipality;
+467 (b) provide a copy of the applicable feasibility study for public review;
+468 (c) allow members of the public to express views about the proposed preliminary
+469 municipality, including views about the proposed boundaries; and
+470 (d) allow the public to ask the feasibility consultant questions about the applicable
+471 feasibility study.
+472 (6) The lieutenant governor shall publish notice of each public hearing required under this
+- 14 -
+
+12-04 15:56 H.B. 37
+473 section for the proposed preliminary municipality area, as a class B notice under Section
+474 63G-30-102, for at least three weeks before the day of the public hearing.
+475 (7)(a) Except as provided in Subsection (7)(b), for a hearing described in this section,
+476 the notice described in Subsection (6) shall:
+477 (i) include the feasibility study summary described in Subsection 10-2a-504(2)(c)(iii);
+478 and
+479 (ii) indicate that a full copy of the feasibility study is available on the lieutenant
+480 governor's website and for inspection at the lieutenant governor's office.
+481 (b) Instead of publishing the feasibility summary under Subsection (7)(a)(i), the
+482 lieutenant governor may publish a statement that specifies the following sources
+483 where a person may view or obtain a copy of the feasibility study:
+484 (i) the lieutenant governor's website;
+485 (ii) the lieutenant governor's office; and
+486 (iii) a mailing address and telephone number.
+487 Section 6. Section 10-2a-507 is amended to read:
+488 10-2a-507 (Effective upon governor's approval) (Repealed 01/01/31). Petition for
+489 incorporation -- Requirements and form.
+490 (1) At any time on or before the effective date of this bill and within one year after the day
+491 on which the lieutenant governor completes the public hearings required under Section
+492 10-2a-506, the owners of the property who filed the feasibility request under Section
+493 10-2a-502 for the proposed preliminary municipality area may proceed with the
+494 incorporation process by filing a petition for incorporation of the proposed preliminary
+495 municipality that:
+496 (a) includes the typed or printed name, signature, address, and phone number of the
+497 initial landowners;
+498 (b) describes the proposed preliminary municipality area, as described in the feasibility
+499 request or the modified feasibility request;
+500 (c) demonstrates compliance with Subsection 10-2a-504(4);
+501 (d) states the proposed name for the proposed preliminary municipality;
+502 (e) designates the primary sponsor contact for the proposed preliminary municipality;
+503 (f) designates the board chair and three of the four board members who will serve as a
+504 five member council form of government for the preliminary municipality, described
+505 in Section 10-3b-402, for the preliminary municipality;
+506 (g) is accompanied by an accurate map or plat, prepared by a licensed surveyor, showing:
+- 15 -
+
+H.B. 37 12-04 15:56
+507 (i) the boundaries of the proposed preliminary municipality; and
+508 (ii) a single development plan for the proposed municipality, depicting each phase of
+509 the development;
+510 (h) is accompanied by a bond, cash deposit, or letter of credit that:
+511 (i) is posted by the initial landowners;
+512 (ii) is in favor of the proposed preliminary municipality, to guarantee that the initial
+513 landowners will complete the system infrastructure no later than six years after the
+514 day on which the initial landowners file the petition for incorporation described in
+515 this section; and
+516 (iii) will be refunded to the initial landowners in percentages that reflect the progress
+517 toward completing the system infrastructure; and
+518 (i) is accompanied by payment in full, from the initial landowners, of the costs incurred
+519 by the lieutenant governor for the feasibility study, the public notices, the hearings,
+520 and the other expenses incurred by the lieutenant governor to comply with the
+521 requirements of this part in relation to the proposed preliminary municipality.
+522 (2) If, within six years after the day on which the initial landowners file a petition for
+523 incorporation under Subsection (1), the system infrastructure for the preliminary
+524 municipality is not completed, the portion of the bond, cash deposit, or letter of credit
+525 described in Subsection (1)(h) that has not been refunded to the initial landowners shall
+526 forfeit to the preliminary municipality.
+527 [(3) If, within four years after the day on which the first residential certificate of occupancy
+528 is issued for the development described in Subsection 10-2a-503(5)(e), or six years after
+529 the day on which the initial landowners file a petition for incorporation under Subsection
+530 (1), the preliminary municipality has not transitioned to a town:]
+531 [(a) the lieutenant governor shall issue a certificate dissolving the preliminary
+532 municipality;]
+533 [(b) all roads and infrastructure within the preliminary municipality revert to the county
+534 in which the preliminary municipality is located;]
+535 [(c) the area within the proposed municipality falls under the jurisdiction of the county
+536 and is no longer incorporated; and]
+537 [(d) the initial landowners are liable to the county for damages caused to the county due
+538 to the dissolution of the preliminary municipality.]
+539 Section 7. Section 10-2a-508 is amended to read:
+540 10-2a-508 (Effective upon governor's approval) (Repealed 01/01/31). Processing
+- 16 -
+
+12-04 15:56 H.B. 37
+541 of petition by lieutenant governor -- Certification or rejection -- Petition modification.
+542 (1) Within 45 days after the day on which a petition for incorporation is filed under Section
+543 10-2a-507, but no later than the effective date of this bill, the lieutenant governor shall:
+544 (a) determine whether the petition for incorporation complies with Section 10-2a-507;
+545 and
+546 (b)(i) if the lieutenant governor determines that the petition for incorporation
+547 complies with Section 10-2a-507, incorporate the preliminary municipality, issue
+548 a certificate of incorporation, and appoint the board chair and three board
+549 members designated under Subsection 10-2a-507(1)(f); or
+550 (ii) if the lieutenant governor determines that the petition for incorporation fails to
+551 comply with Section 10-2a-507, reject the petition for incorporation and notify the
+552 primary sponsor contact in writing of the rejection and the reasons for the
+553 rejection.
+554 (2)(a) [If ] Subject to Subsection (2)(b), if the lieutenant governor rejects a petition for
+555 incorporation under Subsection (1)(b)(ii), the sponsors of the petition for
+556 incorporation may correct the deficiencies for which the petition for incorporation
+557 was rejected and refile the petition for incorporation with the lieutenant governor.
+558 (b)(i) Notwithstanding the deadline described in Subsection 10-2a-507(1) and subject
+559 to Subsection (2)(b)(ii), the sponsors of the petition for incorporation may file a
+560 modified petition for incorporation under Subsection (2)(a) no later than 30 days
+561 after the day on which the lieutenant governor notifies the primary sponsor contact
+562 of the rejection under Subsection (1)(b)(ii).
+563 (ii) After the effective date of this bill, the sponsors of a petition for incorporation
+564 that is rejected under Subsection (1)(b)(ii) may not refile the petition for
+565 incorporation.
+566 (3)(a) Within 20 days after the day on which the lieutenant governor receives a modified
+567 petition for incorporation under Subsection (2)(a), but before the effective date of this
+568 bill, the lieutenant governor shall review the modified petition for incorporation in
+569 accordance with Subsection (1).
+570 (b) The sponsors of a petition for incorporation may not modify the petition for
+571 incorporation more than once.
+572 Section 8. Section 10-2a-509 is amended to read:
+573 10-2a-509 (Effective upon governor's approval) (Repealed 01/01/31).
+574 Governance of preliminary municipality -- Utilities -- Road maintenance.
+- 17 -
+
+H.B. 37 12-04 15:56
+575 (1)(a) Within 30 days after the day on which the lieutenant governor issues a certificate
+576 of incorporation described in Subsection 10-2a-508(1)(b)(i), the county in which the
+577 preliminary municipality is located shall appoint one board member for the
+578 preliminary municipality.
+579 (b) If the county fails to timely comply with Subsection (1)(a), the board chair and the
+580 three board members appointed under Subsection 10-2a-508(1)(b)(i) shall, by
+581 majority vote, appoint the final board member.
+582 (2) The board chair and board members, described in Subsection (1), of a preliminary
+583 municipality:
+584 (a) are not required to be residents of the preliminary municipality; and
+585 (b) shall serve as the board for the preliminary municipality until replaced by election
+586 under Section 10-2a-510.
+587 (3)(a) Within 14 days after the day on which the first residential certificate of occupancy
+588 is issued for the development described in Subsection 10-2a-503(5)(e), the engineer
+589 described in Subsection [10-2a-509(6),] (7) shall notify the county and the lieutenant
+590 governor, in writing:
+591 (i) that the first residential certificate of occupancy has been issued for the
+592 preliminary municipality;
+593 (ii) of the date on which the first residential certificate of occupancy was issued; and
+594 (iii) of the physical address for which the first residential certificate of occupancy
+595 was issued.
+596 (b) No later than the next municipal general election, or regular general election, that is
+597 at least 30 days after the date described in Subsection (3)(a)(ii), the initial landowners
+598 shall:
+599 (i) replace the board chair or a board member with an individual who is a resident of
+600 the preliminary municipality; and
+601 (ii) notify the county and the lieutenant governor of the appointment, in writing.
+602 (4)(a) [Subject to Subsection (4)(b), a ] A preliminary municipality has all the [powers
+603 and ]duties of a municipality and only the municipal powers described in Subsection
+604 (4)(b).
+605 (b) A preliminary municipality:
+606 (i) may not impose a tax;
+607 (ii) may enter into an interlocal agreement with the county, a municipality, or a
+608 special district to provide municipal services or utility services to the preliminary
+- 18 -
+
+12-04 15:56 H.B. 37
+609 municipality;
+610 (iii) has the [same ]authority [as another municipality ]to make decisions regarding
+611 zoning and land use within the boundaries of the preliminary municipality;
+612 (iv) may not receive an allocation of sales tax or gas tax; and
+613 (v) may not exercise eminent domain authority.
+614 (5) As needed, the county shall provide all services and utility connections to the
+615 preliminary municipality that the county provides other areas in the county if the
+616 preliminary municipality:
+617 (a) pays the uniformly assessed rates for the services and utilities and reasonable
+618 connection fees; and
+619 (b) complies with the county's established regulations and specifications for the
+620 construction and connection of the local improvements.
+621 (6) The preliminary municipality shall maintain and repair any roadway that, on the day on
+622 which the individual filed the feasibility request under Section 10-2a-502:
+623 (a) existed within the preliminary municipality;
+624 (b) was within a public right of way that abuts the preliminary municipality; or
+625 (c) was within 1/2 mile of the preliminary municipality and connected to, or was
+626 proposed in the feasibility request to be connected to, the preliminary municipality.
+627 (7) Before the preliminary municipality [submits a petition to transition] transitions to a
+628 town, the preliminary municipality shall select an independent third-party engineer to
+629 review and approve all building permit applications within the preliminary municipality
+630 to ensure compliance with the law.
+631 (8)(a) Chapter 2, Classification, Boundaries, Consolidation, and Dissolution of
+632 Municipalities, does not apply to a preliminary municipality.
+633 (b) The lieutenant governor shall issue a certificate dissolving a preliminary
+634 municipality within 10 days of the effective date of this bill.
+635 (c) After a preliminary municipality is dissolved in accordance with Subsection (8)(b):
+636 (i) all roads and infrastructure within the preliminary municipality revert to the
+637 county in which the preliminary municipality is located; and
+638 (ii) the area within the proposed municipality falls under the jurisdiction of the
+639 county and is no longer incorporated.
+640 (9) To the extent that a court determines a landowner within a preliminary municipality or a
+641 former preliminary municipality has vested rights as the result of the preliminary
+642 municipality's government action, no new vested rights may be created for the
+- 19 -
+
+H.B. 37 12-04 15:56
+643 landowner after the effective date of this bill unless the vested rights are the result of the
+644 county's actions.
+645 Section 9. Section 63I-1-210 is amended to read:
+646 63I-1-210 (Effective upon governor's approval). Repeal dates: Title 10.
+647 (1) Subsection 10-1-104(5)(c), regarding a preliminary municipality, is repealed January 1,
+648 2031.
+649 (2) Subsection 10-2a-201.5(1)(b), regarding a preliminary municipality, is repealed January
+650 1, 2031.
+651 (3) Subsection 10-2a-202(5), regarding a feasibility request, is repealed January 1, 2031.
+652 (4) Title 10, Chapter 2a, Part 5, Incorporation of a Preliminary Municipality, is repealed [
+653 January 1, 2031] July 1, 2027.
+654 (5) Subsection 10-20-305(2), authorizing a municipality to coordinate with the exempted
+655 government landowner to develop a prospective land use regulation or general plan
+656 amendment for a parcel of state-owned land, is repealed January 1, 2036.
+657 Section 10. Repealer.
+658 This bill repeals:
+659 Section 10-2a-510, Transitioning from a preliminary municipality to a town -- Petition --
+660 Election of officers.
+661 Section 11. Effective Date.
+662 This bill takes effect:
+663 (1) except as provided in Subsection (2), May 5, 2027; or
+664 (2) if approved by two-thirds of all members elected to each house:
+665 (a) upon approval by the governor;
+666 (b) without the governor's signature, the day following the constitutional time limit of
+667 Utah Constitution, Article VII, Section 8; or
+668 (c) in the case of a veto, the date of veto override.
+- 20 -

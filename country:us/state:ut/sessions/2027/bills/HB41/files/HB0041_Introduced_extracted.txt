@@ -1,0 +1,169 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-07 13:33 H.B. 41
+1 Tier I Lump-Sum Payment Option
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Kay J. Christofferson
+Senate Sponsor: Todd Weiler
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Retirement and Independent Entities Interim Committee recommended this bill.
+6 Legislative Vote: 8 voting for 0 voting against 5 absent
+7 General Description:
+8 This bill provides a lump-sum payment option for certain members of the Public
+9 Employees' Noncontributory Retirement System.
+10 Highlighted Provisions:
+11 This bill:
+1 2 ▸ allows certain members of the Tier I Public Employees' Noncontributory Retirement
+13 System to elect to receive the member's benefit as a lump-sum payment in lieu of an
+14 allowance;
+1 5 ▸ provides conditions and processes for a member to make a lump-sum payment election;
+16 and
+1 7 ▸ makes technical and conforming changes.
+18 Money Appropriated in this Bill:
+19 None
+20 Other Special Clauses:
+21 None
+22 Utah Code Sections Affected:
+23 AMENDS:
+24 49-11-612, as last amended by Laws of Utah 2020, Chapter 24
+25 ENACTS:
+26 49-13-409, Utah Code Annotated 1953
+27
+28 Be it enacted by the Legislature of the state of Utah:
+29 Section 1. Section 49-11-612 is amended to read:
+30 49-11-612 . Domestic relations order benefits -- Nonassignability of benefits or
+H.B.
+41
+
+H.B. 41 12-07 13:33
+31 payments -- Exemption from legal process.
+32 (1) As used in this section, "domestic relations order benefits" means:
+33 (a) an allowance;
+34 (b) a defined contribution account established under:
+35 (i) Part 8, Defined Contribution Plans;
+36 (ii) Chapter 22, New Public Employees' Tier II Contributory Retirement Act; or
+37 (iii) Chapter 23, New Public Safety and Firefighter Tier II Contributory Retirement
+38 Act;
+39 (c) a continuing monthly death benefit established under:
+40 (i) Chapter 14, Part 5, Death Benefit;
+41 (ii) Chapter 15, Part 5, Death Benefit;
+42 (iii) Chapter 16, Part 5, Death Benefit;
+43 (iv) Chapter 17, Part 5, Death Benefit;
+44 (v) Chapter 18, Part 5, Death Benefit; or
+45 (vi) Chapter 19, Part 5, Death Benefit;
+46 (d) a lump sum death benefit provided under:
+47 (i) Chapter 12, Part 5, Death Benefit;
+48 (ii) Chapter 13, Part 5, Death Benefit;
+49 (iii) Chapter 22, Part 5, Death Benefit; or
+50 (iv) Chapter 23, Part 5, Death Benefit; [or]
+51 (e) a refund of member contributions upon termination[.] ; or
+52 (f) a lump-sum payment under Section 49-13-409.
+53 (2) Except as provided in Subsections (3), (4), and (5), the right of any member, retiree,
+54 participant, covered individual, or beneficiary to any retirement benefit, retirement
+55 payment, or any other retirement right accrued or accruing under this title and the assets
+56 of the funds created by this title are not subject to alienation or assignment by the
+57 member, retiree, participant, or their beneficiaries and are not subject to attachment,
+58 execution, garnishment, or any other legal or equitable process.
+59 (3)(a) The office may, upon the request of the retiree, deduct from the retiree's
+60 allowance, insurance premiums or other dues payable on behalf of the retiree, but
+61 only to those entities that have received the deductions prior to February 1, 2002.
+62 (b) The office may, upon the request of a retiree of a public safety or firefighter system,
+63 deduct insurance premiums from the retiree's allowance or defined contribution plan
+64 administered by the board.
+- 2 -
+
+12-07 13:33 H.B. 41
+65 (4)(a) The office shall provide for the division of domestic relations order benefits with
+66 former spouses and family members under an order of a court of competent
+67 jurisdiction with respect to domestic relations matters on file with the office.
+68 (b) The court order shall specify the manner in which the domestic relations order
+69 benefits shall be partitioned, whether as a fixed amount or as a percentage of the
+70 benefit.
+71 (c) Domestic relations order benefits split under a domestic relations order are subject to
+72 the following:
+73 (i) the amount to be paid or the period for which payments shall be made under the
+74 original domestic relations order may not be altered if the alteration affects the
+75 actuarial calculation of the allowance;
+76 (ii) payments to an alternate payee shall begin at the time the member or beneficiary
+77 begins receiving payments; and
+78 (iii) the alternate payee shall receive payments in the same form as allowances
+79 received by the member or beneficiary.
+80 (d)(i) Except as provided under Subsection (4)(d)(ii), to be valid, a court order under
+81 this section must be on file with the office before the member's date of death.
+82 (ii) A court order under this section received by the office after the member's date of
+83 death shall be considered valid if it is received in good order before benefits
+84 relating to the member's death are paid or settled.
+85 (e) A court order under this section may not require and may not be interpreted in any
+86 way to require the office to provide any type of benefit or any option not otherwise
+87 provided under this title.
+88 (5) In accordance with federal law, the board may deduct the required amount from any
+89 benefit, payment, or other right accrued or accruing to any member or beneficiary of a
+90 system, plan, or program under this title to offset any amount that member or beneficiary
+91 owes to a system, plan, or program administered by the board.
+92 (6) The board shall make rules to implement this section.
+93 Section 2. Section 49-13-409 is enacted to read:
+94 49-13-409 . Lump-sum payment option for certain members at least 59 and
+95 one-half years old.
+96 (1) As used in this section:
+97 (a)(i) "Eligible member" means a member who:
+98 (A) is at least 59 and one-half years old;
+- 3 -
+
+H.B. 41 12-07 13:33
+99 (B) has accrued at least four years of service credit in this system, all of which is
+100 with on-the-job Social Security coverage through a participating employer;
+101 (C) does not have service credit in a system other than this system;
+102 (D) had a bona fide termination of employment at least one year before the day on
+103 which the member submits an application under this section; and
+104 (E) does not qualify under Section 49-13-401 to receive an unreduced allowance
+105 from this system.
+106 (ii) "Eligible member" does not include a member whose allowance is subject to
+107 Section 49-13-403.
+108 (b) "Lump-sum election" means an election to receive a lump-sum payment in lieu of an
+109 allowance from this system.
+110 (c) "Lump-sum payment" means an amount that is actuarially equivalent to the
+111 member's allowance from this system, including the age-based reductions required
+112 under Subsection 49-13-402(2)(b).
+113 (2)(a) Subject to the provisions of this section and board rule made in accordance with
+114 this section, an eligible member may make a lump-sum election by submitting an
+115 application to the office.
+116 (b) The office shall accept applications for a lump-sum election beginning on a date
+117 determined by the board that is no later than January 3, 2028.
+118 (3) The office may not approve an application for a lump-sum election if, as of the date the
+119 member submits the application, the member's allowance is subject to a domestic
+120 relations order on file with the office as provided in Section 49-11-612, unless the
+121 member files with the office an enforceable court order vacating the domestic relations
+122 order or modifying the domestic relations order to provide for the division of the
+123 lump-sum payment.
+124 (4) The office shall transfer any lump-sum payment to an account in the member's name
+125 under a defined contribution plan that is qualified under Section 401(k) of the Internal
+126 Revenue Code and sponsored by the board.
+127 (5) A lump-sum election is irrevocable and payment of the lump-sum payment constitutes a
+128 full and complete settlement of the member's benefits from this system.
+129 (6)(a) The board shall make rules necessary to implement this section.
+130 (b) The board may require that a member use a specified calculator to receive an
+131 estimated lump-sum payment before the member submits an application for a
+132 lump-sum election.
+- 4 -
+
+12-07 13:33 H.B. 41
+133 (7)(a) The office may reasonably delay a lump-sum payment to protect the fiduciary
+134 investment activities of the Utah State Retirement Investment Fund and maintain the
+135 fund on a financially and actuarially sound basis.
+136 (b) If the office delays more than one lump-sum payment, the office shall make the
+137 delayed lump-sum payments in the order the office received the members'
+138 applications for a lump-sum election.
+139 Section 3. Effective Date.
+140 This bill takes effect on May 5, 2027.
+- 5 -

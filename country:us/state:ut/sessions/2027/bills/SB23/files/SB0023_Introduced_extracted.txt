@@ -1,0 +1,82 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-04 15:17 S.B. 23
+1 Tax Notice Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Lincoln Fillmore
+House Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Revenue and Taxation Interim Committee recommended this bill.
+6 Legislative Vote: 11 voting for 0 voting against 7 absent
+7 General Description:
+8 This bill modifies tax notice provisions.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ defines terms;
+1 2 ▸ authorizes county auditors to provide a text message notification in lieu of a complete
+13 notice to property owners who opt-in;
+1 4 ▸ requires a county auditor to make the complete notice available online for property
+15 owners who opt-in to receive the text message notification;
+1 6 ▸ specifies the form and content of the text message notification; and
+1 7 ▸ establishes timing and content requirements for the online notice available for property
+18 owners who opt-in to the text message notification.
+19 Money Appropriated in this Bill:
+20 None
+21 Other Special Clauses:
+22 None
+23 Utah Code Sections Affected:
+24 ENACTS:
+25 59-2-919.3, Utah Code Annotated 1953
+26
+27 Be it enacted by the Legislature of the state of Utah:
+28 Section 1. Section 59-2-919.3 is enacted to read:
+29 59-2-919.3 . Text message notification in lieu of mailed valuation notice.
+30 (1) As used in this section, "text message" means the same at that term is defined in Section
+S.B.
+23
+
+S.B. 23 12-04 15:17
+31 76-12-207.
+32 (2) Subject to the provisions of this section, a county auditor may provide to an owner of
+33 real property a text message notification in lieu of mailing the notice required by Section
+34 59-2-919.1 if:
+35 (a) the owner elects to receive the text message notification in accordance with
+36 procedures established by the county auditor; and
+37 (b) the county auditor makes the complete notice required by Section 59-2-919.1
+38 available to the owner on a website maintained by the county.
+39 (3)(a) For a county in which a taxing entity is subject to the notice and public hearing
+40 requirements of Section 59-2-919 for proposing a tax increase, the text message
+41 notification described in Subsection (2) shall substantially be in the following form
+42 and content:
+43 "OFFICIAL TAX VALUATION NOTICE
+44 The following taxing entities are proposing to increase your property taxes:
+45 (each taxing entity proposing a tax increase)
+46 For your complete property valuation information, including details regarding
+47 these proposed tax increases, please visit (link to website described in Subsection
+48 (2)(b))."
+49 (b) For a county in which no taxing entities are subject to the notice and public hearing
+50 requirements of Section 59-2-919 for proposing a tax increase, the text message
+51 notification described in Subsection (2) shall be in the following form and content:
+52 "OFFICIAL TAX VALUATION NOTICE
+53 Please visit (link to website described in Subsection (2)(b)) for your complete
+54 property valuation information."
+55 (4) The county auditor shall ensure that the website described in Subsection (2)(b):
+56 (a) contains all information required under Section 59-2-919.1;
+57 (b) is available to the owner at the time the county auditor sends to the owner the text
+58 message notification described in Subsection (2); and
+59 (c) remains available to the owner through the deadline for appealing the valuation or
+60 equalization of the owner's property.
+61 Section 2. Effective Date.
+62 This bill takes effect on May 5, 2027.
+- 2 -

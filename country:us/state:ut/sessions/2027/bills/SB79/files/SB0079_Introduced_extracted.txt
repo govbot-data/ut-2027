@@ -1,0 +1,76 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-15 12:25 S.B. 79
+1 Construction Fraud Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Calvin R. Musselman
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses construction fraud.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ creates the offense of construction fraud related to an actor's failure to perform
+9 improvements to real property under a contract.
+10 Money Appropriated in this Bill:
+11 None
+12 Other Special Clauses:
+13 None
+14 Utah Code Sections Affected:
+15 ENACTS:
+16 76-6-527, Utah Code Annotated 1953
+17
+18 Be it enacted by the Legislature of the state of Utah:
+19 Section 1. Section 76-6-527 is enacted to read:
+20 76-6-527 . Construction fraud.
+21 (1)(a) As used in this section, "payment" means money, property, or anything else of
+22 value.
+23 (b) Terms defined in Sections 76-1-101.5 and 76-6-501 apply to this section.
+24 (2) Under circumstances not amounting to an offense with a greater penalty, an actor
+25 commits construction fraud if the actor intentionally or knowingly:
+26 (a) enters into a contract with another person to perform construction, repairs, or any
+27 other improvement on commercial or residential real property;
+28 (b) receives, either in full or in part, payment from the person in exchange for the actor's
+29 agreement to perform the construction, repairs, or other improvements under the
+30 contract;
+S.B.
+79
+
+S.B. 79 12-15 12:25
+31 (c) fails to commence or ceases the construction, repairs, or other improvement required
+32 by the contract, under circumstances demonstrating an intent not to begin or complete
+33 the construction, repairs, or other improvements; and
+34 (d) fails to refund to the person the entire portion of the payment that has not already
+35 been used for actual expenses directly related to any work completed on the
+36 construction, repairs, or other improvements under the contract within 30 days after
+37 the day on which the person described in Subsection (2)(a):
+38 (i) contacts the actor to request a refund from the actor; or
+39 (ii) attempts to contact the actor to request a refund from the actor using the last
+40 known contact information provided by the actor.
+41 (3) A violation of Subsection (2) is a third degree felony.
+42 (4) It is an affirmative defense to a criminal charge brought for a violation of Subsection (2)
+43 that the actor refunded to the person the amount described in Subsection (2)(d) within 30
+44 days from the day on which the actor received notice of:
+45 (a) the filing of a criminal complaint against the actor for the violation of Subsection (2);
+46 or
+47 (b) a pending or ongoing criminal investigation of the violation of Subsection (2).
+48 (5)(a) An actor does not violate this section solely by commingling a payment received
+49 under Subsection (2)(b) with other property in the actor's possession.
+50 (b) A dispute solely regarding the quality of construction, repairs, or other improvement
+51 that an actor performs under a contract does not constitute a violation of Subsection
+52 (2).
+53 (6) This section does not displace any other available remedy or rights authorized under the
+54 laws of this state or the United States.
+55 Section 2. Effective Date.
+56 This bill takes effect on May 5, 2027.
+- 2 -

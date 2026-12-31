@@ -1,0 +1,513 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-14 15:10 H.B. 122
+1 Course Choice Empowerment Program Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Sahara Hayes
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill provides for the wind down and repeal of the Utah Private Course Choice
+6 Empowerment program.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ provides for the wind down of the Utah Private Course Choice Empowerment program;
+1 0 ▸ repeals the program on July 1, 2028; and
+1 1 ▸ makes technical and conforming changes.
+12 Money Appropriated in this Bill:
+13 None
+14 Other Special Clauses:
+15 None
+16 Utah Code Sections Affected:
+17 AMENDS:
+18 53F-6-501, as last amended by Laws of Utah 2026, Chapter 475
+19 63I-2-253, as last amended by Laws of Utah 2026, Chapter 413
+20
+21 Be it enacted by the Legislature of the state of Utah:
+22 Section 1. Section 53F-6-501 is amended to read:
+23 53F-6-501 . Utah Private Course Choice Empowerment program.
+24 (1) As used in this section:
+25 (a) "Authorized online course provider" or "provider" means a provider approved by the
+26 program manager to offer online courses through the program.
+27 (b) "Blended learning" means an education model that:
+28 (i) combines in-person and online or digital instruction and learning activities;
+29 (ii) allows students to receive instruction through:
+30 (A) direct, in-person interaction with an instructor;
+H.B.
+122
+
+H.B. 122 12-14 15:10
+31 (B) digital or online content and activities; or
+32 (C) a combination of both in-person and online methods;
+33 (iii) may include hybrid teaching formats where:
+34 (A) some students participate in-person while others participate remotely; or
+35 (B) instruction alternates between in-person and online delivery; and
+36 (iv) provides students flexibility in time, place, path, or pace of learning.
+37 (c) "Contract administrator" means the state board's appointed deputy superintendent of
+38 operations that ensures the program manager meets contractual obligations.
+39 (d) "Contract oversight and compliance" means the oversight and coordination functions
+40 performed by the Department of Operations contract administrator, including:
+41 (i) establishing and maintaining program standards within a contract with a program
+42 manager;
+43 (ii) determining operational requirements and structures;
+44 (iii) procuring and managing contracts for program services and standards;
+45 (iv) ensuring program integrity through direct or contracted oversight;
+46 (v) coordinating program functions and contracted services with a program manager;
+47 and
+48 (vi) maintaining appropriate separation between government oversight and
+49 independent program operations.
+50 (e) "Contracted entity" means an organization that:
+51 (i) contracts with the state board to perform duties and functions necessary for
+52 program administration and operations;
+53 (ii) is not affiliated with any international organization;
+54 (iii) does not harvest data for the purpose of reproducing or distributing the data to
+55 other entities;
+56 (iv) has no involvement in guiding or directing any curriculum or curriculum
+57 standards; and
+58 (v) performs the specific duties and functions assigned in the contract with the state
+59 board.
+60 (f) "Department of Operations" means the section of the state board that oversees
+61 financial operations, procurement operations, data and statistics operations, school
+62 land trust, and information technology operations for the state board.
+63 (g) "Eligible student" means a student:
+64 (i) who attends a private school whose parent is a resident of Utah; or
+- 2 -
+
+12-14 15:10 H.B. 122
+65 (ii) who is an exchange student residing in Utah and enrolled in a private school in
+66 Utah.
+67 (h) "Online course" means a course of instruction for grades 6 through 12 offered
+68 through the program using digital technology, including:
+69 (i) an exclusively online learning and instructional model; or
+70 (ii) blended learning models.
+71 (i) "Private school" means the same as that term is defined in Section 53F-6-401.
+72 (j) "Program" means the Utah Private Course Choice Empowerment program created in
+73 this section.
+74 (k) "Program manager" means a contracted entity that, at the time of application,
+75 demonstrates the ability without external contracts to internally meet the
+76 qualifications specified in this section, that is contracted by the state board to
+77 administer the Utah Private Course Choice Empowerment program, including:
+78 (i) the ability to manage, distribute, and transact program funds;
+79 (ii) capacity to create and maintain a user-friendly website;
+80 (iii) the ability to verify a student's eligibility based on the requirements of this part;
+81 (iv) capacity to process provider payments and maintain financial records;
+82 (v) the ability to track, monitor, and report program enrollment, participation, and
+83 outcomes at both provider and individual student levels; and
+84 (vi) maintenance of a publicly accessible provider list, including:
+85 (A) the capability to allow a student or a student's parent to rate, review, and share
+86 information about providers; and
+87 (B) appropriate links to a provider's course catalog.
+88 (2) The program is created to enable an eligible student to engage in taking online courses.
+89 (3) The purposes of the program are to:
+90 (a) provide a student with access to online learning options regardless of where the
+91 student attends school, including blended learning settings;
+92 (b) provide digital learning options for a student regardless of language, residence,
+93 family income, or special needs;
+94 (c) utilize the power and scalability of technology to customize education so that a
+95 student may learn in the student's own style preference and at the student's own pace;
+96 (d) provide greater access to self-paced programs enabling a high achieving student to
+97 accelerate academically, while a struggling student may have additional time and
+98 help to gain competency;
+- 3 -
+
+H.B. 122 12-14 15:10
+99 (e) allow a student to customize the student's schedule to better meet the student's
+100 academic goals;
+101 (f) provide quality learning options to better prepare a student for post-secondary
+102 education and career opportunities; and
+103 (g) support flexible learning environments through blended learning options that
+104 combine the benefits of both in-person and online instruction to enhance student
+105 engagement and achievement.
+106 (4) An eligible student may enroll in an online course offered through the program if:
+107 (a) the student meets the course prerequisites; and
+108 (b) the course is open for enrollment.
+109 (5)(a) An eligible student may enroll in online courses up to the equivalent of six credits
+110 per school year.
+111 (b) Notwithstanding Subsection (5)(a), if an eligible student is also a scholarship student
+112 as defined in Section 53F-6-401, the student may enroll in online courses up to the
+113 equivalent of four credits per school year.
+114 (c) Beginning July 1, 2027, an eligible student participating in the program that is a
+115 scholarship student, as that term is defined in Section 53F-6-401, shall use
+116 scholarship funds, as that term is defined in Section 53F-6-401, to participate in the
+117 program.
+118 (6)(a) No later than April 1, 2025, the state board shall:
+119 (i) in accordance with Title 63G, Chapter 6a, Utah Procurement Code, enter [in] into
+120 an agreement with one or more contracted entities to serve as a program manager
+121 for the program, including management of the funds appropriated for the program;
+122 (ii) ensure the initial contract is no more than a three-year contract with annual
+123 renewal options subject to performance review and compliance with Title 63G,
+124 Chapter 6a, Utah Procurement Code; and
+125 (iii) ensure the contract:
+126 (A) clearly delineates the specific duties and functions to be performed;
+127 (B) ensures the efficiency and success of the program;
+128 (C) maintains appropriate separation between program and contract administration
+129 and direct educational services;
+130 (D) preserves the independence of educational decisions made between parents
+131 and providers; and
+132 (E) does not impose any requirements on the program manager that are not
+- 4 -
+
+12-14 15:10 H.B. 122
+133 essential to the basic administration of the program or create restrictions,
+134 directions, or mandates regarding instructional content or curriculum.
+135 (b) The state board shall perform contract oversight and compliance through the contract
+136 administrator, who shall:
+137 (i) regulate and take enforcement action as necessary against a program manager in
+138 accordance with the provisions of the state board's agreement with the program
+139 manager;
+140 (ii) ensure the program manager adheres to all contractual obligations;
+141 (iii) review all program reports and financial records;
+142 (iv) conduct regular compliance audits; and
+143 (v) evaluate the program manager's performance annually.
+144 (c) The state board shall not include a provision in any rule that creates or implies a
+145 restriction, direction, or mandate regarding program administration, including student
+146 enrollment, payments to providers, instructional content, or curriculum.
+147 (d) The state board, in collaboration with the contract administrator, may:
+148 (i) distribute program functions among multiple contracted entities, including:
+149 (A) program management functions;
+150 (B) financial processing and payment functions;
+151 (C) provider management functions; and
+152 (D) other administrative functions as needed; and
+153 (ii) ensure appropriate coordination between all contracted entities through clearly
+154 defined roles and responsibilities in each contract.
+155 (7)(a) The program manager shall:
+156 (i) administer the program;
+157 (ii) ensure an eligible student can navigate to all authorized online course providers'
+158 enrollment platforms or tools for the program;
+159 (iii) approve and oversee authorized online course providers;
+160 (iv) establish guidelines for qualifying providers and courses;
+161 (v) manage funds appropriated for the program;
+162 (vi) make payments to authorized online course providers that may not include
+163 transaction fees of any kind;
+164 (vii) as described in Subsection (19), provide an annual report on the performance of
+165 the program to the Education Interim Committee; and
+166 (viii) ensure compliance with applicable laws and regulations.
+- 5 -
+
+H.B. 122 12-14 15:10
+167 (b) The program manager shall maintain detailed financial records subject to review by
+168 the contract administrator, including:
+169 (i) all course payments processed;
+170 (ii) provider payment histories;
+171 (iii) administrative costs; and
+172 (iv) audit results.
+173 (8) The state board may regulate and take enforcement action as necessary against a
+174 program manager in accordance with the provisions of the state board's agreement with
+175 the program manager.
+176 (9)(a) If the state board determines that a program manager has violated a provision of
+177 this part or a provision of the state board's agreement with the program manager, the
+178 state board shall send written notice to the program manager explaining the violation
+179 and the remedial action required to correct the violation.
+180 (b) A program manager that receives a notice described in Subsection (9)(a) shall, no
+181 later than 60 days after the day on which the program manager receives the notice,
+182 correct the violation and report the correction to the state board.
+183 (c)(i) If a program manager that receives a notice described in Subsection (9)(a) fails
+184 to correct a violation in the time period described in Subsection (9)(b), the state
+185 board may bar the program manager from further participation in the program.
+186 (ii) A program manager may appeal a decision of the state board under Subsection
+187 (9)(c)(i) in accordance with Title 63G, Chapter 4, Administrative Procedures Act.
+188 (d) A program manager may not accept state funds while the program manager:
+189 (i) is barred from participating in the program under Subsection (9)(c)(i); or
+190 (ii) has an appeal pending under Subsection (9)(c)(ii).
+191 (e) A program manager that has an appeal pending under Subsection (9)(c)(ii) may
+192 continue to administer online courses during the pending appeal.
+193 (10) The program manager shall approve online course providers to offer courses through
+194 the program.
+195 (11)(a) Subject to Subsection (11)(b), the program manager shall establish a process to
+196 approve an entity as an authorized online course provider, including:
+197 (i) the entity's demonstration of at least three years of experience in either:
+198 (A) developing and delivering proprietary digital coursework for students; or
+199 (B) successfully aggregating and managing third-party digital education providers
+200 and courses for students;
+- 6 -
+
+12-14 15:10 H.B. 122
+201 (ii) the ability to provide a publicly available user-friendly website for an eligible
+202 student, including:
+203 (A) an accessible course enrollment system;
+204 (B) comprehensive provider and course information; and
+205 (C) program participation metrics;
+206 (iii) verification that within the past five years, the entity:
+207 (A) has not been subject to sanctions;
+208 (B) has not undergone investigations;
+209 (C) has not had adverse findings in malfeasance audits; and
+210 (D) has not received other official censures in any state where it delivers digital
+211 courses;
+212 (iv) certification that the entity is not currently named in any lawsuit or ongoing civil
+213 litigation in any state where the entity delivers digital courses; and
+214 (v) the entity's demonstrated capacity to:
+215 (A) evaluate and monitor course quality and content;
+216 (B) verify instructor qualifications and experience;
+217 (C) ensure instructor technical competency;
+218 (D) conduct instructor background checks;
+219 (E) provide regular professional development;
+220 (F) implement student safety policies;
+221 (G) maintain data privacy and security;
+222 (H) enforce a learner code of conduct; and
+223 (I) uphold academic integrity standards.
+224 (b) In accordance with Subsection (13), the program manager shall allow all authorized
+225 online course providers and courses the state board has approved up to July 1, 2024,
+226 for the Statewide Online Education Program described in Title 53F, Chapter 4, Part
+227 5, Statewide Online Education Program, to be offered to private school students.
+228 (12) The program manager may revoke approval of an authorized online course provider
+229 for non-compliance with program requirements described in this section or poor
+230 performance as the program manager determines.
+231 (13) The program manager shall establish a process for reviewing and approving courses to
+232 be offered through the program, including:
+233 (a) submission of the following course information:
+234 (i) course title;
+- 7 -
+
+H.B. 122 12-14 15:10
+235 (ii) course fee;
+236 (iii) subject area; and
+237 (iv) if applicable, credits earned;
+238 (b) description of course organization, including:
+239 (i) modules, units, or chapters;
+240 (ii) frequency of assessments; and
+241 (iii) overall course length;
+242 (c) course pacing information, including:
+243 (i) recommended standard course pace progression;
+244 (ii) expected weeks of study per semester of content; and
+245 (iii) acknowledgment of a student's flexibility to adjust course pace;
+246 (d) course withdrawal policy;
+247 (e) final completion deadline for the course;
+248 (f) summary description of course subject matter content;
+249 (g) course prerequisites, if any;
+250 (h) required course materials, including:
+251 (i) technology requirements; and
+252 (ii) tangible materials needed for course completion;
+253 (i) alignment with any applicable:
+254 (i) industry standards;
+255 (ii) state board standards;
+256 (iii) National Collegiate Athletic Association requirements; or
+257 (iv) accreditation requirements;
+258 (j) method of course instruction and delivery;
+259 (k) description of instructional support, including:
+260 (i) frequency of instructor-initiated one-on-one progress checks;
+261 (ii) frequency of instructor-led tutoring;
+262 (iii) availability of small-group tutoring;
+263 (iv) frequency of synchronous one-on-one instructor-led checks for a student's
+264 understanding; and
+265 (v) regular student interaction with educators;
+266 (l) student-to-teacher ratio;
+267 (m) for blended or hybrid format courses:
+268 (i) a description of in-person instruction components; and
+- 8 -
+
+12-14 15:10 H.B. 122
+269 (ii) any waiver for online instructional support requirements when a student receives
+270 real-time in-person instruction for a portion of the course; and
+271 (n) prohibiting credit recovery courses or packet-based courses.
+272 (14) The program manager shall ensure the review process described in Subsection (13):
+273 (a) does not require an authorized online course provider to alter the provider's:
+274 (i) creed;
+275 (ii) practices;
+276 (iii) admissions policies;
+277 (iv) hiring practices; or
+278 (v) curricula, including any religious course or course content;
+279 (b) maintains an authorized online course provider's autonomy while accepting program
+280 funds; and
+281 (c) provides for a regular renewal of:
+282 (i) a course approval; and
+283 (ii) an authorized online course provider's authorization based on criteria, including:
+284 (A) a course completion rate of at least 80%;
+285 (B) reviews of the courses provided by a parent or eligible student; and
+286 (C) if applicable, fidelity to the approval criteria described in Subsection (11).
+287 (15) An authorized online course provider shall:
+288 (a) for each course offered, establish reasonable:
+289 (i) course lengths;
+290 (ii) standardized completion deadlines that are the same for all courses offered by the
+291 provider;
+292 (iii) standardized withdrawal deadlines that are the same for all courses offered by the
+293 provider; and
+294 (iv) course fees;
+295 (b) submit the information described in Subsections (13) and (15)(a) to the program
+296 manager for approval;
+297 (c) ensure the information described in Subsections (13) and (15)(a) are correctly posted
+298 with each course listing; and
+299 (d) report enrollment and withdrawal data to the program manager within five business
+300 days.
+301 (16) Subject to legislative appropriation, the program manager shall manage program funds
+302 to administer the program, including:
+- 9 -
+
+H.B. 122 12-14 15:10
+303 (a) paying a course fee to an authorized online course provider as follows:
+304 (i) 60% of the course fee paid upon an eligible student's enrollment; and
+305 (ii) 40% of the course fee paid upon the eligible student's completion of the course;
+306 (b) if the student does not complete the course by the deadline the authorized online
+307 course provider establishes as described in Subsection (15), disqualifying an
+308 authorized online course provider from receiving the 40% of the course fee as
+309 described in Subsection (16)(a)(ii);
+310 (c) processing payments to a provider within 30 days of relevant deadlines for
+311 enrollment, withdrawal, or course completion; and
+312 (d) establishing a payment structure for payments made to a provider that ensures no
+313 transaction fees are passed on to the provider.
+314 (17) Subject to legislative appropriation, the Legislature shall:
+315 (a) provide funds for the program that are separate from funding for public education
+316 programs; and
+317 (b) adjust the appropriation based on anticipated enrollment increases in the program.
+318 (18) The program manager may use a percentage of the appropriation described in
+319 Subsection (17) for administrative costs as follows:
+320 (a) up to 8% of the appropriation for administrative costs when the total annual
+321 appropriation from the Legislature is $10,000,000 or less; and
+322 (b) up to 5% of the appropriation for administrative costs when the total annual
+323 appropriation from the Legislature exceeds $10,000,000.
+324 (19) The program manager shall provide an annual report to the Education Interim
+325 Committee regarding the performance of the program, including:
+326 (a) number of students served;
+327 (b) courses offered and completed;
+328 (c) student progress and completion rates; and
+329 (d) financial information and use of funds.
+330 (20) The program manager shall establish a comprehensive system for monitoring
+331 providers, including:
+332 (a) regular performance reviews based on:
+333 (i) student completion rates;
+334 (ii) student academic progress metrics;
+335 (iii) instructor qualifications and performance;
+336 (iv) course content quality and alignment; and
+- 10 -
+
+12-14 15:10 H.B. 122
+337 (v) technical system reliability;
+338 (b) annual compliance audits of:
+339 (i) financial records;
+340 (ii) student data privacy practices; and
+341 (iii) security protocols; and
+342 (c) regular provider site visits that occur at least once per academic year.
+343 (21) On or before July 1, 2025, and as frequently as necessary to maintain the information,
+344 the state board shall provide information on the state board's website, including:
+345 (a) information on the program manager, including the program manager's contact
+346 information; and
+347 (b) an overview of the program.
+348 (22) In the event of the expiration or termination of a program manager contract, or the
+349 inability of a program manager to perform required duties:
+350 (a) the Department of Operations shall serve as a temporary bridge program
+351 administrator solely during the time required to:
+352 (i) maintain essential program operations; and
+353 (ii) complete the procurement process for selecting a new program manager;
+354 (b) the Department of Operations shall immediately initiate and complete the
+355 procurement process described in this section in an expedited manner;
+356 (c) the Department of Operations shall establish clear timelines and procedures for the
+357 transition process between the previous program manager to the Department of
+358 Operations to the new program manager; and
+359 (d) the Department of Operations shall provide proper notice to and coordinate with:
+360 (i) authorized online course providers;
+361 (ii) parents;
+362 (iii) the state board; and
+363 (iv) other affected parties.
+364 (23)(a) Beginning May 5, 2027, the state board and the program manager may not, as
+365 applicable:
+366 (i) accept or approve a new student enrollment in the program;
+367 (ii) approve a new online course or authorized online course provider for the
+368 program; or
+369 (iii) enter into or renew a contract for program administration, course delivery, or
+370 another program function, except as necessary to wind down the program in
+- 11 -
+
+H.B. 122 12-14 15:10
+371 accordance with this Subsection (23).
+372 (b) Notwithstanding Subsection (23)(a), before July 1, 2028, the state board and the
+373 program manager may, subject to legislative appropriations:
+374 (i) administer and pay a lawful program obligation incurred before July 1, 2027;
+375 (ii) allow an eligible student enrolled in an online course before July 1, 2027, to
+376 complete the course on or before June 30, 2028, and make a payment required for
+377 the student's completion of the course;
+378 (iii) exercise a right under a program contract, including a right to terminate for
+379 convenience or for nonappropriation, to terminate the contract on or before June
+380 30, 2028; and
+381 (iv) take another action reasonably necessary to wind down the program before July
+382 1, 2028.
+383 (c) A contract entered into or renewed under Subsection (23)(a)(iii) may not extend
+384 beyond June 30, 2028.
+385 (d) On or before June 30, 2028, the state board shall:
+386 (i) ensure that program records are preserved, transferred, or disposed of in
+387 accordance with applicable state records laws; and
+388 (ii) after satisfying the obligations described in Subsection (23)(b) and subject to
+389 legislative action, return any unencumbered program money.
+390 (e) If the state board or the program manager cannot terminate a program contract
+391 entered into before July 1, 2027, on or before June 30, 2028, under the contract's
+392 terms, the state board shall:
+393 (i) negotiate with the contracting party to amend or terminate the contract on or
+394 before June 30, 2028; and
+395 (ii) if the state board cannot amend or terminate the contract as described in
+396 Subsection (23)(e)(i), report the contract, the remaining term, and any remaining
+397 financial obligation to the Office of the Legislative Fiscal Analyst on or before
+398 January 1, 2028.
+399 Section 2. Section 63I-2-253 is amended to read:
+400 63I-2-253 . Repeal dates: Titles 53 through 53H.
+401 (1) Subsection 53-1-106(4), regarding a feasibility study to consolidate motor
+402 vehicle-related divisions, is repealed on July 1, 2027.
+403 (2) Title 53, Chapter 2c, COVID-19 Health and Economic Response Act, is repealed July 1,
+404 2026.
+- 12 -
+
+12-14 15:10 H.B. 122
+405 (3) Section 53-25-103, Airport dangerous weapon possession reporting requirements, is
+406 repealed December 31, 2031.
+407 (4) Subsection 53-29-302(3)(b)(ii), regarding the requirement for the Department of
+408 Corrections to submit the results of risk assessments for sex offenders to the Department
+409 of Criminal Justice, is repealed January 1, 2030.
+410 (5) Section 53E-4-204.1, regarding ethnic studies core standards and curriculum
+411 requirements, is repealed July 1, 2026.
+412 (6) Subsection 53E-3-501(7)(e)(ii), regarding a report on the packet method, is repealed
+413 July 1, 2028.
+414 (7) Subsection 53E-6-102(3)(c)(ii), regarding a credential from the State Board of
+415 Education, is repealed July 1, 2031.
+416 (8) Subsection 53E-6-702(1)(b)(ii)(B), regarding a credential from the State Board of
+417 Education, is repealed July 1, 2031.
+418 (9) Subsection 53F-2-310(1)(b)(i)(B), regarding a credential from the State Board of
+419 Education, is repealed July 1, 2031.
+420 (10) Subsection 53F-2-405(1)(a)(ii)(B), regarding a position as a speech pathologist, is
+421 repealed July 1, 2031.
+422 (11) Subsection 53F-2-405(1)(a)(ii)(H), regarding a position as an audiologist, is repealed
+423 July 1, 2031.
+424 (12) Subsection 53F-2-504(6), regarding a report on the Salary Supplement for Highly
+425 Needed Educators, is repealed July 1, 2026.
+426 (13) Section 53F-4-518, regarding small school student access to courses, is repealed July
+427 1, 2027.
+428 (14) Subsection 53F-5-217(1)(b)(ii)(B), regarding a credential from the State Board of
+429 Education, is repealed July 1, 2031.
+430 (15) Section 53F-5-221, Management of energy and water use pilot program, is repealed
+431 July 1, 2028.
+432 (16) Section 53F-5-223, Stipends for Future Educators Grant Program, is repealed July 1,
+433 2028.
+434 (17) Title 53F, Chapter 5, Part 5, Personalized, Competency-based Learning Grants
+435 Program, is repealed July 1, 2027.
+436 (18) Section 53F-6-501, Utah Private Course Choice Empowerment program, is repealed
+437 July 1, 2028.
+438 [(18)] (19) Subsection 53G-11-501(7), regarding a credential from the State Board of
+- 13 -
+
+H.B. 122 12-14 15:10
+439 Education, is repealed July 1, 2031.
+440 [(19)] (20) Subsection 53G-11-502(1), regarding implementation of the educator evaluation
+441 process, is repealed July 1, 2029.
+442 [(20)] (21) Section 53G-11-506, Establishment of educator evaluation program -- Joint
+443 committee, is repealed July 1, 2029.
+444 [(21)] (22) Section 53G-11-507, Components of educator evaluation program, is repealed
+445 July 1, 2029.
+446 [(22)] (23) Section 53G-11-508, Summative evaluation timelines -- Review of summative
+447 evaluations, is repealed July 1, 2029.
+448 [(23)] (24) Section 53G-11-509, Mentor for provisional educator, is repealed July 1, 2029.
+449 [(24)] (25) Section 53G-11-510, State board to describe a framework for the evaluation of
+450 educators, is repealed July 1, 2029.
+451 [(25)] (26) Section 53G-11-511, Rulemaking for privacy protection, is repealed July 1, 2029.
+452 [(26)] (27) Subsection 53G-11-520(1), regarding optional alternative educator evaluation
+453 processes, is repealed July 1, 2029.
+454 [(27)] (28) Subsection 53G-11-520(2), regarding an exception from educator evaluation
+455 process requirements, is repealed July 1, 2029.
+456 Section 3. Effective Date.
+457 This bill takes effect on May 5, 2027.
+- 14 -

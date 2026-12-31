@@ -1,0 +1,207 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-09 11:19 H.B. 69
+1 Open Carry of a Firearm Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Verona Mauga
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses the open carrying of a firearm.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ creates the offense of prohibited open carry of a firearm at a large public gathering; and
+9 ▸ makes technical and conforming changes.
+10 Money Appropriated in this Bill:
+11 None
+12 Other Special Clauses:
+13 None
+14 Utah Code Sections Affected:
+15 AMENDS:
+16 53-5a-102.2, as last amended by Laws of Utah 2026, Chapter 171
+17 ENACTS:
+18 76-11-221, Utah Code Annotated 1953
+19
+20 Be it enacted by the Legislature of the state of Utah:
+21 Section 1. Section 53-5a-102.2 is amended to read:
+22 53-5a-102.2 . Open and concealed carry of a firearm outside of an individual's
+23 residence.
+24 (1) To effectuate the Second Amendment to the United States Constitution and Utah
+25 Constitution, Article I, Section 6, that prohibit the infringement of the right of the people
+26 of Utah to keep and bear arms for security and defense of self, family, others, property,
+27 or the state, as well as for other lawful purposes, and consistent with the Legislature's
+28 ability to define the lawful use of arms:
+29 (a) subject to Subsections (2)(a) and (b), an individual 18 years old or older but younger
+30 than 21 years old without a provisional concealed carry permit issued under Section
+H.B.
+69
+
+H.B. 69 12-09 11:19
+31 53-5a-305 and who may otherwise lawfully possess firearms, may only carry in an
+32 open manner:
+33 (i) an unloaded rifle, shotgun, or muzzle-loading rifle in a vehicle in which the
+34 individual is lawfully present;
+35 (ii) an unloaded or loaded handgun in a vehicle in which the individual is lawfully
+36 present; and
+37 (iii) an unloaded firearm that the individual may otherwise lawfully carry:
+38 (A) on a public street; or
+39 (B) in any other public location not prohibited by, or in accordance with, state
+40 statute or federal law;
+41 (b) subject to Subsection (2)(b), an individual 21 years old or older who may otherwise
+42 lawfully possess firearms, may open or conceal carry, without a conceal carry permit:
+43 (i) an unloaded or loaded firearm:
+44 (A) on a public street; or
+45 (B) in any other place not prohibited by, or pursuant to, state statute or federal law;
+46 (ii) an unloaded or loaded handgun in a vehicle in which the individual is lawfully
+47 present; and
+48 (iii) an unloaded rifle, shotgun, or muzzle-loading rifle in a vehicle in which the
+49 individual is lawfully present; and
+50 (c) subject to Subsections (2)(c) and (d), an individual 18 years old or older with a
+51 concealed carry permit issued under Section 53-5a-303, a temporary concealed carry
+52 permit issued under Section 53-5a-304, a provisional concealed carry permit issued
+53 under Section 53-5a-305, or a concealed carry permit lawfully issued by or in another
+54 state, who may otherwise lawfully possess firearms, may open or conceal carry a
+55 loaded or unloaded firearm:
+56 (i) in a vehicle in which the individual is lawfully present;
+57 (ii) on a public street; or
+58 (iii) in any other place not prohibited by, or pursuant to, state statute or federal law.
+59 (2)(a) An individual 18 years old or older but younger than 21 years old under
+60 Subsection (1)(a) without a provisional concealed carry permit issued under Section
+61 53-5a-305 may not carry a firearm in any manner:
+62 (i) in a secure area established in accordance with Section 76-8-311.1 in which
+63 dangerous weapons are prohibited and notice of the prohibition is posted;
+64 (ii) on or about the premises of a public or private elementary school or secondary
+- 2 -
+
+12-09 11:19 H.B. 69
+65 school as described in Section 76-11-205;
+66 (iii) on or about the premises of an institution of higher education as described in
+67 Section 76-11-205.5;
+68 (iv) on or about the premises of a daycare as described in Section 76-11-206;
+69 (v) in an airport secure area as described in Section 76-11-218;
+70 (vi) in a house of worship or in any private residence where dangerous weapons are
+71 prohibited as described in Section 76-11-219;
+72 (vii) within 500 feet of a large public gathering as described in Section 76-11-221; or
+73 [(vii)] (viii) in any other place prohibited by, or pursuant to, another state statute or
+74 federal law.
+75 (b) An individual 21 years old or older without a concealed carry permit under
+76 Subsection (1)(b) may not:
+77 (i) carry a firearm in any manner:
+78 (A) in a secure area established in accordance with Section 76-8-311.1 in which
+79 dangerous weapons are prohibited and notice of the prohibition is posted;
+80 (B) on or about the school premises of a public or private elementary school or
+81 secondary school as described in Section 76-11-205;
+82 (C) on or about a daycare premises as described in Section 76-11-206;
+83 (D) in an airport secure area as described in Section 76-11-218;
+84 (E) in a house of worship or in any private residence where dangerous weapons
+85 are prohibited as described in Section 76-11-219; or
+86 (F) in any other place prohibited by, or pursuant to, another state statute or federal
+87 law; or
+88 (ii) openly carry a firearm, unless lawfully responding to an active threat in
+89 accordance with Section 76-2-402, 76-2-405, or 76-2-407, on or about the
+90 premises of an institution of higher education as described in Section 76-11-205.5.
+91 (c) Subject to Subsection (2)(d), an individual with a concealed carry permit under
+92 Subsection (1)(c) may not:
+93 (i) carry a firearm in any manner:
+94 (A) in a secure area established in accordance with Section 76-8-311.1 in which
+95 dangerous weapons are prohibited and notice of the prohibition posted;
+96 (B) in an airport secure area as described in Section 76-11-218;
+97 (C) in a house of worship or in any private residence where dangerous weapons
+98 are prohibited as described in Section 76-11-219; or
+- 3 -
+
+H.B. 69 12-09 11:19
+99 (D) in any other place prohibited by, or pursuant to, another state statute or federal
+100 law; or
+101 (ii) openly carry a firearm, unless lawfully responding to an active threat in
+102 accordance with Section 76-2-402, 76-2-405, or 76-2-407:
+103 (A) on or about the premises of a public or private elementary school or secondary
+104 school as described in Section 76-11-205;[ or]
+105 (B) on or about the premises of an institution of higher education as described in
+106 Section 76-11-205.5[.] ; or
+107 (C) within 500 feet of a large public gathering as described in Section 76-11-221.
+108 (d) In addition to the restrictions described in Subsection (2)(c):
+109 (i) an individual 18 years old but younger than 21 years old with a provisional
+110 concealed carry permit under Section 53-5a-304 may not carry a firearm in any
+111 manner on or about the premises of a public or private elementary school or
+112 secondary school as described in Section 76-11-205; and
+113 (ii) an individual with only a concealed carry permit lawfully issued by or in another
+114 state may not carry a firearm in any manner:
+115 (A) on or about the premises of a public or private elementary school or secondary
+116 school as described in Section 76-11-205; or
+117 (B) on or about the premises of a daycare as described in Section 76-11-206.
+118 (3) This section does not prohibit:
+119 (a) the owner or lawful possessor of a vehicle from prohibiting another individual from
+120 carrying a firearm in the owner or lawful possessor's vehicle; or
+121 (b) except as provided in Section 53-5a-102.3, the owner or lawful lessee of private real
+122 property from prohibiting another individual from possessing a firearm on the
+123 property.
+124 (4) An individual is lawfully present in a vehicle while carrying a firearm under this section
+125 if:
+126 (a) the vehicle is in the lawful possession of the individual; or
+127 (b) the individual has the consent of the person lawfully in possession of the vehicle to
+128 carry the firearm in the vehicle.
+129 Section 2. Section 76-11-221 is enacted to read:
+130 76-11-221 . Prohibited open carry of a firearm at a large public gathering.
+131 (1)(a) As used in this section:
+132 (i) "Large public gathering" means a group of 200 or more individuals who are
+- 4 -
+
+12-09 11:19 H.B. 69
+133 gathered together at a public place for a joint purpose to participate in, or be a
+134 spectator at:
+135 (A) a demonstration;
+136 (B) a rally;
+137 (C) a protest;
+138 (D) a picket;
+139 (E) a march;
+140 (F) a parade;
+141 (G) a vigil; or
+142 (H) another event held to allow individuals to express rights protected under the
+143 First Amendment to the United States Constitution and Utah Constitution,
+144 Article I, Section 15.
+145 (ii) "Public place" means a location owned by the state, or a political subdivision of
+146 the state, to which the public or a substantial group of the public has access.
+147 (b) Terms defined in Sections 76-1-101.5, 76-11-101, and 76-11-201 apply to this
+148 section.
+149 (2) An actor commits prohibited open carry of a firearm at a public gathering if the actor:
+150 (a) openly carries a loaded or unloaded firearm within 500 feet of a large public
+151 gathering;
+152 (b) has been verbally notified by a law enforcement officer that a large public gathering
+153 is taking place and that open carrying of firearms is prohibited within 500 feet of the
+154 large public gathering; and
+155 (c) after receiving the verbal notification described in Subsection (2)(b), either:
+156 (i) fails to:
+157 (A) promptly conceal the firearm if lawful for the actor to do so; or
+158 (B) move more than 500 feet away from the large public gathering: or
+159 (ii)(A) initially complies with the notification and conceals the firearm if lawful
+160 for the actor to do so, or moves more than 500 feet away from the large public
+161 gathering; and
+162 (B) subsequently again openly carries a loaded or unloaded firearm within 500
+163 feet of the large public gathering.
+164 (3) A violation of Subsection (2) is a class B misdemeanor.
+165 (4) This section does not apply if:
+166 (a) the actor is an individual exempt from certain weapons laws as described in
+- 5 -
+
+H.B. 69 12-09 11:19
+167 Subsection 53-5a-108(1)(a), (b), (c) or (d);
+168 (b) the actor is lawfully concealing the dangerous weapon and accidentally or
+169 inadvertently exposes the dangerous weapon to public view;
+170 (c) the actor is openly carrying the dangerous weapon while lawfully responding to an
+171 active threat in accordance with Section 76-2-402, 76-2-405, or 76-2-407; or
+172 (d) the actor is openly carrying the dangerous weapon at the actor's place of residence or
+173 on the actor's real property.
+174 Section 3. Effective Date.
+175 This bill takes effect on May 5, 2027.
+- 6 -

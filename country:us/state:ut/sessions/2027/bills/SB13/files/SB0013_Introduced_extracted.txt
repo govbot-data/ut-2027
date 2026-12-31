@@ -1,0 +1,53 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-04 12:34 S.B. 13
+1 Workers' Compensation Advisory Council Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Stephanie Pitcher
+House Sponsor: Ashlee Matthews
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Business and Labor Interim Committee recommended this bill.
+6 Legislative Vote: 14 voting for 0 voting against 6 absent
+7 General Description:
+8 This bill amends provisions related to the Workers' Compensation Advisory Council.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ extends the sunset date of the Workers' Compensation Advisory Council by 10 years.
+12 Money Appropriated in this Bill:
+13 None
+14 Other Special Clauses:
+15 None
+16 Utah Code Sections Affected:
+17 AMENDS:
+18 63I-1-234, as last amended by Laws of Utah 2026, Chapter 468
+19
+20 Be it enacted by the Legislature of the state of Utah:
+21 Section 1. Section 63I-1-234 is amended to read:
+22 63I-1-234 . Repeal dates: Titles 34 and 34A.
+23 (1) Subsection 34A-1-202(2)(b)(i), regarding the Workers' Compensation Advisory
+24 Council, is repealed [July 1, 2027] July 1, 2037.
+25 (2) Subsection 34A-1-202(2)(b)(iii), regarding the Coal Miner Certification Panel, is
+26 repealed July 1, 2034.
+27 (3) Section 34A-2-107, Appointment of workers' compensation advisory council --
+28 Composition -- Terms of members -- Duties -- Compensation, is repealed [July 1, 2027]
+29 July 1, 2037.
+30 (4) Section 34A-2-202.5, Offset for occupational health and safety related donations, is
+S.B.
+13
+
+S.B. 13 12-04 12:34
+31 repealed December 31, 2030.
+32 Section 2. Effective Date.
+33 This bill takes effect on May 5, 2027.
+- 2 -

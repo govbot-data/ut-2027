@@ -1,0 +1,94 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-17 14:03 S.B. 84
+1 Social Security Income Tax Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Chris H. Wilson
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill modifies the social security benefits income tax credit.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ expands eligibility for the social security benefits income tax credit to claimants of any
+9 income; and
+1 0 ▸ makes technical and conforming changes.
+11 Money Appropriated in this Bill:
+12 None
+13 Other Special Clauses:
+14 This bill provides retrospective operation.
+15 Utah Code Sections Affected:
+16 AMENDS:
+17 59-10-1042, as last amended by Laws of Utah 2025, Chapter 182
+18
+19 Be it enacted by the Legislature of the state of Utah:
+20 Section 1. Section 59-10-1042 is amended to read:
+21 59-10-1042 . Nonrefundable tax credit for social security benefits.
+22 (1) As used in this section[:] ,
+23 [(a) "Head of household filing status" means the same as that term is defined in Section
+24 59-10-1018.]
+25 [(b) "Joint filing status" means the same as that term is defined in Section 59-10-1018.]
+26 [(c) "Married filing separately status" means a married individual who:]
+27 [(i) does not file a single federal individual income tax return jointly with that
+28 married individual's spouse for the taxable year; and]
+29 [(ii) files a single federal individual income tax return for the taxable year.]
+30 [(d) "Modified adjusted gross income" means the sum of the following for a claimant or,
+S.B.
+84
+
+S.B. 84 12-17 14:03
+31 if the claimant's return under this chapter is allowed a joint filing status, the claimant
+32 and the claimant's spouse:]
+33 [(i) adjusted gross income for the taxable year for which a tax credit is claimed under
+34 this section;]
+35 [(ii) any interest income that is not included in adjusted gross income for the taxable
+36 year described in Subsection (1)(d)(i); and]
+37 [(iii) any addition to adjusted gross income required by Section 59-10-114 for the
+38 taxable year described in Subsection (1)(d)(i).]
+39 [(e) "Single filing status" means a single individual who files a single federal individual
+40 income tax return for the taxable year.]
+41 [(f) "Social] "social security benefit" means an amount received by a claimant as a
+42 monthly benefit in accordance with the Social Security Act, 42 U.S.C. Sec. 401 et seq.
+43 (2) Except as provided in Section 59-10-1002.2 and [Subsections (3) and (4)] Subsection (3),
+44 each claimant on a return [that] who receives a social security benefit may claim a
+45 nonrefundable tax credit against taxes [otherwise ]due under this part equal to the
+46 product of:
+47 (a) the percentage listed in [Subsection 59-10-104(2)] Section 59-10-104; and
+48 (b) the claimant's social security benefit that is included in the claimant's state taxable
+49 income for the taxable year.
+50 (3) A claimant may not:
+51 (a) carry forward or carry back the amount of a tax credit under this section that exceeds
+52 the claimant's tax liability for the taxable year; or
+53 (b) claim a tax credit under this section for a taxable year if a tax credit under Section
+54 59-10-1019 is claimed on the claimant's return for the same taxable year.
+55 [(4) The tax credit allowed by Subsection (2) claimed on a return filed under this part shall
+56 be reduced by $.025 for each dollar by which modified adjusted gross income for
+57 purposes of the return exceeds:]
+58 [(a) for a return filed under this chapter that is allowed a married filing separately status,
+59 $45,000;]
+60 [(b) for a return filed under this chapter that is allowed a single filing status, $54,000;]
+61 [(c) for a return filed under this chapter that is allowed a head of household filing status,
+62 $90,000; or]
+63 [(d) for a return filed under this chapter that is allowed a joint filing status, $90,000.]
+64 [(5)] (4) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+- 2 -
+
+12-17 14:03 S.B. 84
+65 commission may make rules governing the calculation and method for claiming the tax
+66 credit described in this section.
+67 Section 2. Effective Date.
+68 This bill takes effect on May 5, 2027.
+69 Section 3. Retrospective operation.
+70 This bill has retrospective operation for a taxable year beginning on or after January 1,
+71 2027.
+- 3 -

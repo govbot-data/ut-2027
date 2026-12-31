@@ -1,0 +1,65 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-28 12:53 H.B. 151
+1 Uniform Commercial Code Negotiable Instruments Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: David Shallenberger
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions relating to the loss, destruction, or theft of a negotiable
+6 instrument.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ authorizes a person to enforce a negotiable instrument if the person was not in possession
+10 of the negotiable instrument at the time the negotiable instrument was lost, if the person
+11 acquired the negotiable instrument from a person that was entitled to enforce the
+12 negotiable instrument at the time the instrument was lost.
+13 Money Appropriated in this Bill:
+14 None
+15 Other Special Clauses:
+16 None
+17 Utah Code Sections Affected:
+18 AMENDS:
+19 70A-3-309, as enacted by Laws of Utah 1993, Chapter 237
+20
+21 Be it enacted by the Legislature of the state of Utah:
+22 Section 1. Section 70A-3-309 is amended to read:
+23 70A-3-309 . Enforcement of lost, destroyed, or stolen instrument.
+24 (1) A person not in possession of an instrument is entitled to enforce the instrument if:
+25 (a) the person seeking to enforce the instrument:
+26 [(a)](i) [the person was in possession of the instrument and] was entitled to enforce it
+27 when loss of possession occurred; or
+28 (ii) has directly or indirectly acquired ownership of the instrument from a person who
+29 was entitled to enforce the instrument when loss of possession occurred;
+30 (b) the loss of possession was not the result of a transfer by the person or a lawful
+H.B.
+151
+
+H.B. 151 12-28 12:53
+31 seizure; and
+32 (c) the person cannot reasonably obtain possession of the instrument because the
+33 instrument was destroyed, its whereabouts cannot be determined, or it is in the
+34 wrongful possession of an unknown person or a person that cannot be found or is not
+35 amenable to service of process.
+36 (2) A person seeking enforcement of an instrument under Subsection (1) must prove the
+37 terms of the instrument and the person's right to enforce the instrument. If that proof is
+38 made, Section 70A-3-308 applies to the case as if the person seeking enforcement had
+39 produced the instrument. The court may not enter judgment in favor of the person
+40 seeking enforcement unless it finds that the person required to pay the instrument is
+41 adequately protected against loss that might occur by reason of a claim by another
+42 person to enforce the instrument. Adequate protection may be provided by any
+43 reasonable means.
+44 Section 2. Effective Date.
+45 This bill takes effect on May 5, 2027.
+- 2 -

@@ -1,0 +1,745 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-11 11:10 H.B. 99
+1 Water Conservancy District Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Colin W. Jack
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill modifies land use provisions relating to water conservancy district facilities and
+6 infrastructure.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ makes water facilities or infrastructure located within the Lower Basin a permitted use in
+10 each zoning district within a municipality or county; and
+1 1 ▸ makes technical and conforming changes.
+12 Money Appropriated in this Bill:
+13 None
+14 Other Special Clauses:
+15 None
+16 Utah Code Sections Affected:
+17 AMENDS:
+18 10-20-304, as last amended by Laws of Utah 2026, Chapter 225
+19 10-20-902, as last amended by Laws of Utah 2026, Chapter 166
+20 17-79-305, as last amended by Laws of Utah 2026, Chapter 225
+21 17-79-803, as last amended by Laws of Utah 2026, Chapter 166
+22
+23 Be it enacted by the Legislature of the state of Utah:
+24 Section 1. Section 10-20-304 is amended to read:
+25 10-20-304 . Political subdivisions required to conform to municipality's land use
+26 ordinances -- Exceptions.
+27 (1)(a) Each county, municipality, school district, charter school, special district, special
+28 service district, and political subdivision of the state shall conform to any applicable
+29 land use ordinance of any municipality when installing, constructing, operating, or
+30 otherwise using any area, land, or building situated within that municipality.
+H.B.
+99
+
+H.B. 99 12-11 11:10
+31 (b) In addition to any other remedies provided by law, when a municipality's land use
+32 ordinance is violated or about to be violated by another political subdivision, that
+33 municipality may institute an injunction, mandamus, abatement, or other appropriate
+34 action or proceeding to prevent, enjoin, abate, or remove the improper installation,
+35 improvement, or use.
+36 (2)(a) Except as provided in Subsection (3), a school district or charter school is subject
+37 to a municipality's land use ordinances.
+38 (b)(i) Notwithstanding Subsection (3), a municipality may:
+39 (A) subject a charter school to standards within each zone pertaining to setback,
+40 height, bulk and massing regulations, off-site parking, curb cut, traffic
+41 circulation, and construction staging; and
+42 (B) impose regulations upon the location of a project that are necessary to avoid
+43 unreasonable risks to health or safety, as provided in Subsection (3)(f).
+44 (ii) The standards to which a municipality may subject a charter school under
+45 Subsection (2)(b)(i) shall be objective standards only and may not be subjective.
+46 (iii) Except as provided in Subsection (7)(d), the only basis upon which a
+47 municipality may deny or withhold approval of a charter school's land use
+48 application is the charter school's failure to comply with a standard imposed under
+49 Subsection (2)(b)(i).
+50 (iv) Nothing in Subsection (2)(b)(iii) may be construed to relieve a charter school of
+51 an obligation to comply with a requirement of an applicable building or safety
+52 code to which it is otherwise obligated to comply.
+53 (3) A municipality may not:
+54 (a) impose requirements for landscaping, fencing, aesthetic considerations, construction
+55 methods or materials, additional building inspections, municipal building codes,
+56 building use for educational purposes, or the placement or use of temporary
+57 classroom facilities on school property;
+58 (b) except as otherwise provided in this section, require a school district or charter
+59 school to participate in the cost of any roadway or sidewalk, or a study on the impact
+60 of a school on a roadway or sidewalk, that is not reasonably necessary for the safety
+61 of school children and not located on or contiguous to school property, unless the
+62 roadway or sidewalk is required to connect an otherwise isolated school site to an
+63 existing roadway;
+64 (c) require a district or charter school to pay fees not authorized by this section;
+- 2 -
+
+12-11 11:10 H.B. 99
+65 (d) provide for inspection of school construction or assess a fee or other charges for
+66 inspection;
+67 (e) require a school district or charter school to pay any impact fee for an improvement
+68 project unless the impact fee is imposed as provided in Title 11, Chapter 36a, Impact
+69 Fees Act;
+70 (f) impose regulations upon the location of an educational facility except as necessary to
+71 avoid unreasonable risks to health or safety; or
+72 (g) for a land use or a structure owned or operated by a school district or charter school
+73 that is not an educational facility but is used in support of providing instruction to
+74 pupils, impose a regulation that:
+75 (i) is not imposed on a similar land use or structure in the zone in which the land use
+76 or structure is approved; or
+77 (ii) uses the tax exempt status of the school district or charter school as criteria for
+78 prohibiting or regulating the land use or location of the structure.
+79 (4) Subject to Section 53E-3-703 and in accordance with standards the Division of
+80 Facilities Construction and Management establishes in rule, a school district or charter
+81 school shall coordinate the siting of a new school with the municipality in which the
+82 school is to be located, to:
+83 (a) avoid or mitigate existing and potential traffic hazards, including consideration of the
+84 impacts between the new school and future highways; and
+85 (b) maximize school, student, and site safety.
+86 (5) Notwithstanding Subsection (3)(d), a municipality may, at the municipality's discretion:
+87 (a) request a walk-through of school construction at no cost and at a time convenient to
+88 the school district or charter school; and
+89 (b) provide recommendations based upon the walk-through to:
+90 (i) the school district or charter school; and
+91 (ii) the Division of Facilities Construction and Management.
+92 (6)(a) The Division of Facilities Construction and Management has the sole authority to
+93 approve inspectors for school construction projects under Title 63A, Chapter 5b, Part
+94 12, Public School Construction Oversight.
+95 (b) A school district may only use inspectors approved by the Division of Facilities
+96 Construction and Management as follows:
+97 (i) a Division of Facilities Construction and Management inspector;
+98 (ii) a municipal building inspector who is on the division's approved roster under
+- 3 -
+
+H.B. 99 12-11 11:10
+99 Section 63A-5b-1220; or
+100 (iii) a certified building inspector, which may include a qualified school district
+101 inspector, who meets all of the following requirements:
+102 (A) is on the Division of Facilities Construction and Management's approved
+103 roster under Section 63A-5b-1220;
+104 (B) is not an employee of the contractor;
+105 (C) is licensed to perform the inspection requested; and
+106 (D) maintains current certifications as required by Division of Facilities
+107 Construction and Management's rule.
+108 (7)(a) A charter school, home-based microschool, or micro-education entity shall be
+109 considered a permitted use in all zoning districts within a municipality.
+110 (b) Each land use application for any approval required for a charter school, home-based
+111 microschool, or micro-education entity, including an application for a building
+112 permit, shall be processed on a first priority basis.
+113 (c) Parking requirements for a charter school or a micro-education entity may not exceed
+114 the minimum parking requirements for schools or other institutional public uses
+115 throughout the municipality.
+116 (d) If a municipality has designated zones for a sexually oriented business, or a business
+117 which sells alcohol, a charter school or a micro-education entity may be prohibited
+118 from a location which would otherwise defeat the purpose for the zone unless the
+119 charter school or micro-education entity provides a waiver.
+120 (e)(i) A certificate authorizing permanent occupancy issued by the Division of
+121 Facilities Construction and Management under Section 63A-5b-1208 shall be the
+122 exclusive certificate required, and the municipality shall accept the Division of
+123 Facilities Construction and Management's certificate as satisfying all local
+124 occupancy requirements.
+125 (ii) A micro-education entity is not subject to the requirements of Title 63A, Chapter
+126 5b, Part 12, Public School Construction Oversight, and shall comply with local
+127 building codes and permitting requirements through municipal or county building
+128 officials.
+129 (f) A micro-education entity may operate in a facility only if the micro-education entity
+130 complies with all applicable ordinances of the political subdivision, which may
+131 include provisions described in Subsection [(10)] (11) or other relevant provisions,
+132 and the facility:
+- 4 -
+
+12-11 11:10 H.B. 99
+133 (i) meets Group E Occupancy requirements as defined by the International Building
+134 Code, as incorporated by Section 15A-2-103; or
+135 (ii) is subject to and complies with the same occupancy requirements as a Class A-1,
+136 A-3, B, or M Occupancy as defined by the International Building Code, as
+137 incorporated by Section 15A-2-103, if:
+138 (A) the facility has a code compliant fire alarm system and carbon monoxide
+139 detection system;
+140 (B) each classroom in the facility has an exit directly to the outside at the level of
+141 exit or discharge, orthe structure has a code compliant fire sprinkler system; and
+142 (C) the facility has an automatic fire sprinkler system in fire areas of the facility
+143 that are greater than 12,000 square feet.
+144 (g)(i) The number of students that a micro-education entity may have in a facility
+145 described in Subsection (7)(f) is:
+146 (A) determined by the facility's occupancy classification and occupant capacity
+147 under the state construction codes, as incorporated by Section 15A-2-103; and
+148 (B) subject to applicable zoning and land use regulations.
+149 (ii) Notwithstanding the facility's occupant capacity, a micro-education entity may
+150 not have more than 100 students.
+151 (h) A person may alter or convert the use of a structure located within any zone into a
+152 facility described in Subsection (7)(f) for operation by a micro-education entity if the
+153 facility:
+154 (i) complies with the state construction codes, as incorporated by Section 15A-2-103,
+155 including any permit, plan review, or inspection required for a change in
+156 occupancy classification; and
+157 (ii) complies with any applicable ordinances of the political subdivision, which may
+158 include provisions described in Subsection [(10)] (11) or other relevant provisions.
+159 (i)(i) A [ ]home-based microschool is not subject to additional occupancy
+160 requirements beyond occupancy requirements that apply to a primary dwelling.
+161 (ii) If a floor that is below grade in a home-based microschool is used for home-based
+162 microschool purposes, the below grade floor of the home-based microschool shall
+163 have at least one emergency escape or rescue window that complies with the
+164 requirements for emergency escape and rescue windows as defined by the
+165 International Residential Code, as incorporated by Section 15A-2-103.
+166 (8) A facility or infrastructure owned, operated, constructed, or maintained by a water
+- 5 -
+
+H.B. 99 12-11 11:10
+167 conservancy district, as that term is defined in Section 73-10-32, that is located within
+168 the Lower Basin, as that term is defined in Section 73-12a-2, is a permitted use in each
+169 zoning district within a municipality.
+170 [(8)] (9)(a) A specified public agency intending to develop its land shall submit to the
+171 land use authority a development plan and schedule:
+172 (i) as early as practicable in the development process, but no later than the
+173 commencement of construction; and
+174 (ii) with sufficient detail to enable the land use authority to assess:
+175 (A) the specified public agency's compliance with applicable land use ordinances;
+176 (B) the demand for public facilities listed in Subsections 11-36a-102(17)(a), (b),
+177 (c), (d), (e), and (g) caused by the development;
+178 (C) the amount of any applicable fee described in Sections 10-20-904 and
+179 10-20-910;
+180 (D) any credit against an impact fee; and
+181 (E) the potential for waiving an impact fee.
+182 (b) The land use authority shall respond to a specified public agency's submission under
+183 Subsection [(8)(a)] (9)(a) with reasonable promptness in order to allow the specified
+184 public agency to consider information the municipality provides under Subsection [
+185 (8)(a)(ii)] (9)(a)(ii) in the process of preparing the budget for the development.
+186 [(9)] (10) Nothing in this section may be construed to:
+187 (a) modify or supersede Section 10-20-305; or
+188 (b) authorize a municipality to enforce an ordinance in a way, or enact an ordinance, that
+189 fails to comply with Title 57, Chapter 21, Utah Fair Housing Act, the federal Fair
+190 Housing Amendments Act of 1988, 42 U.S.C. Sec. 3601 et seq., the Americans with
+191 Disabilities Act of 1990, 42 U.S.C. Sec. 12102, or any other provision of federal law.
+192 [(10)] (11)(a) Nothing in Subsection (7) prevents a political subdivision from:
+193 (i) requiring a home-based microschool or micro-education entity to comply with
+194 municipal zoning and land use regulations that do not conflict with this section,
+195 including:
+196 (A) parking;
+197 (B) traffic, including types or sizes of streets on which a microschool or
+198 micro-education entity may be located based on the projected number of
+199 students or impact and circulation requirements;
+200 (C) noise ordinances;
+- 6 -
+
+12-11 11:10 H.B. 99
+201 (D) graduated square footage requirements for lot sizes based on the projected
+202 number of students; and
+203 (E) hours of operation;
+204 (ii) requiring a home-based microschool or micro-education entity to obtain a
+205 business license;
+206 (iii) enacting municipal ordinances and regulations consistent with this section;
+207 (iv) subjecting a micro-education entity to standards within each zone pertaining to
+208 setback, height, bulk and massing regulations, off-site parking, curb cut, traffic
+209 circulation, and construction staging; and
+210 (v) imposing regulations on the location of a project that are necessary to avoid risks
+211 to health or safety.
+212 (b) Nothing in Subsection (7) or this Subsection [(10)] (11) requires a political
+213 subdivision to enact an ordinance.
+214 (c) A political subdivision may:
+215 (i) include in an ordinance one or more of the provisions described in Subsection [
+216 (10)(a)] (11)(a); and
+217 (ii) include other relevant provisions not described in Subsection [(10)(a)] (11)(a) in
+218 an ordinance.
+219 [(11)] (12)(a) Section 63A-5b-1218 governs the requirements for permitting and
+220 inspection of public school buildings.
+221 (b) A municipality may not enact any ordinance, policy, or regulation relating to the
+222 permitting or inspection of public school buildings.
+223 [(12)] (13) Nothing in this section shall prohibit the required regulation or subsequent
+224 inspection by a local health department.
+225 Section 2. Section 10-20-902 is amended to read:
+226 10-20-902 . Applicant's entitlement to land use application approval --
+227 Municipality's requirements and limitations -- Vesting upon submission of development
+228 plan and schedule.
+229 (1)(a)(i) An applicant who has submitted a complete land use application as
+230 described in Subsection (1)(c), including the payment of all application fees, is
+231 entitled to substantive review of the application under the land use regulations:
+232 (A) in effect on the date that the application is complete; and
+233 (B) applicable to the application or to the information shown on the application.
+234 (ii) An applicant is entitled to approval of a land use application if the application
+- 7 -
+
+H.B. 99 12-11 11:10
+235 conforms to the requirements of the applicable land use regulations, land use
+236 decisions, and development standards in effect when the applicant submits a
+237 complete application and pays application fees, unless:
+238 (A) the land use authority, on the record, formally finds that a compelling,
+239 countervailing public interest would be jeopardized by approving the
+240 application and specifies the compelling, countervailing public interest in
+241 writing; or
+242 (B) in the manner provided by local ordinance and before the applicant submits
+243 the application, the municipality formally initiates proceedings to amend the
+244 municipality's land use regulations in a manner that would prohibit approval of
+245 the application as submitted.
+246 (b) The municipality shall process an application without regard to proceedings the
+247 municipality initiated to amend the municipality's ordinances as described in
+248 Subsection (1)(a)(ii)(B) if:
+249 (i) 180 days have passed since the municipality initiated the proceedings; and
+250 (ii)(A) the proceedings have not resulted in an enactment that prohibits approval
+251 of the application as submitted; or
+252 (B) during the 12 months before the municipality processing the application, or
+253 multiple applications of the same type, are impaired or prohibited under the
+254 terms of a temporary land use regulation adopted under Section 10-20-504.
+255 (c) A land use application is considered submitted and complete when the applicant
+256 provides the application in a form that complies with the requirements of applicable
+257 ordinances and pays all applicable fees.
+258 (d) A subsequent incorporation of a municipality or a petition that proposes the
+259 incorporation of a municipality does not affect a land use application approved by a
+260 county in accordance with Section 17-79-803.
+261 (e) Unless a phasing sequence is required in an executed development agreement, a
+262 municipality shall, without regard to any other separate and distinct land use
+263 application, accept and process a complete land use application.
+264 (f) The continuing validity of an approval of a land use application is conditioned upon
+265 the applicant proceeding after approval to implement the approval with reasonable
+266 diligence.
+267 (g) A municipality may not impose on an applicant who has submitted a complete
+268 application a requirement that is not expressed in:
+- 8 -
+
+12-11 11:10 H.B. 99
+269 (i) this chapter;
+270 (ii) a municipal ordinance in effect on the date that the applicant submits a complete
+271 application, subject to Subsection 10-20-902(1)(a)(ii); or
+272 (iii) a municipal specification for public improvements applicable to a subdivision or
+273 development that is in effect on the date that the applicant submits an application.
+274 (h) A municipality may not impose on a holder of an issued land use permit or a final,
+275 unexpired subdivision plat a requirement that is not expressed:
+276 (i) in a land use permit;
+277 (ii) on the subdivision plat;
+278 (iii) in a document on which the land use permit or subdivision plat is based;
+279 (iv) in the written record evidencing approval of the land use permit or subdivision
+280 plat;
+281 (v) in this chapter;
+282 (vi) in a municipal ordinance; or
+283 (vii) in a municipal specification for residential roadways in effect at the time a
+284 residential subdivision was approved.
+285 (i) Except as provided in Subsection (1)(j) or (k), a municipality may not withhold
+286 issuance of a certificate of occupancy or acceptance of subdivision improvements
+287 because of an applicant's failure to comply with a requirement that is not expressed:
+288 (i) in the building permit or subdivision plat, documents on which the building permit
+289 or subdivision plat is based, or the written record evidencing approval of the land
+290 use permit or subdivision plat; or
+291 (ii) in this chapter or the municipality's ordinances.
+292 (j) A municipality may not unreasonably withhold issuance of a certificate of occupancy
+293 where an applicant has met all requirements essential for the public health, public
+294 safety, and general welfare of the occupants, in accordance with this chapter, unless:
+295 (i) the applicant and the municipality have agreed in a written document to the
+296 withholding of a certificate of occupancy; or
+297 (ii) the applicant has not provided a financial assurance for required and uncompleted
+298 public landscaping improvements or infrastructure improvements in accordance
+299 with an applicable local ordinance.
+300 (k) A municipality may not conduct a final inspection required before issuing a
+301 certificate of occupancy for a residential unit that is within the boundary of an
+302 infrastructure financing district, as defined in Section 17B-1-102, until the applicant
+- 9 -
+
+H.B. 99 12-11 11:10
+303 for the certificate of occupancy provides adequate proof to the municipality that any
+304 lien on the unit arising from the infrastructure financing district's assessment against
+305 the unit under Title 11, Chapter 42, Assessment Area Act, has been released after
+306 payment in full of the infrastructure financing district's assessment against that unit.
+307 (l) A municipality:
+308 (i) may require the submission of a private landscaping plan, as defined in Section
+309 10-20-807, before landscaping is installed; and
+310 (ii) may not withhold an applicant's building permit or certificate of occupancy
+311 because the applicant has not submitted a private landscaping plan.
+312 (2) A municipality is bound by the terms and standards of applicable land use regulations
+313 and shall comply with mandatory provisions of those regulations.
+314 (3)(a) Beginning on October 1, 2026, and except as provided in Subsection (3)(b), a
+315 municipality shall publish on the municipality's website an application checklist for
+316 each land use application type that includes a checklist of all required plans and
+317 documents that make a complete application.
+318 (b) A municipality that does have a maintained and active website shall provide for
+319 inspection of the information described in Subsection (3)(a) at the municipality's
+320 place of business during normal business hours.
+321 (4) A municipality may not, as a condition of land use application approval, require a
+322 person filing a land use application to obtain documentation regarding a school district's
+323 willingness, capacity, or ability to serve the development proposed in the land use
+324 application.
+325 (5) Upon a specified public agency's submission of a development plan and schedule as
+326 required in Subsection [10-20-304(8)] 10-20-304(9) that complies with the requirements
+327 of that subsection, the specified public agency vests in the municipality's applicable land
+328 use maps, zoning map, hookup fees, impact fees, other applicable development fees, and
+329 land use regulations in effect on the date of submission.
+330 (6)(a) If sponsors of a referendum timely challenge a project in accordance with
+331 Subsection 20A-7-601(6), the project's affected owner may rescind the project's land
+332 use approval by delivering a written notice:
+333 (i) to the local clerk as defined in Section 20A-7-101; and
+334 (ii) no later than seven days after the day on which a petition for a referendum is
+335 determined sufficient under Subsection 20A-7-607(5).
+336 (b) Upon delivery of a written notice described in Subsection (6)(a) the following are
+- 10 -
+
+12-11 11:10 H.B. 99
+337 rescinded and are of no further force or effect:
+338 (i) the relevant land use approval; and
+339 (ii) any land use regulation enacted specifically in relation to the land use approval.
+340 (7)(a) After issuance of a building permit, a municipality may not:
+341 (i) change or add to the requirements expressed in the building permit, unless the
+342 change or addition is:
+343 (A) requested by the building permit holder; or
+344 (B) necessary to comply with an applicable state building code; or
+345 (ii) revoke the building permit or take action that has the effect of revoking the
+346 building permit.
+347 (b) Subsection (7)(a) does not prevent a municipality from issuing a building permit that
+348 contains an expiration date defined in the building permit.
+349 Section 3. Section 17-79-305 is amended to read:
+350 17-79-305 . Other entities required to conform to county's land use ordinances --
+351 Exceptions -- School districts, charter schools, home-based microschools, and
+352 micro-education entities -- Submission of development plan and schedule.
+353 (1)(a) Each county, municipality, school district, charter school, special district, special
+354 service district, and political subdivision of the state shall conform to any applicable
+355 land use ordinance of any county when installing, constructing, operating, or
+356 otherwise using any area, land, or building situated within a mountainous planning
+357 district or the unincorporated portion of the county, as applicable.
+358 (b) In addition to any other remedies provided by law, when a county's land use
+359 ordinance is violated or about to be violated by another political subdivision, that
+360 county may institute an injunction, mandamus, abatement, or other appropriate action
+361 or proceeding to prevent, enjoin, abate, or remove the improper installation,
+362 improvement, or use.
+363 (2)(a) Except as provided in Subsection (3), a school district or charter school is subject
+364 to a county's land use ordinances.
+365 (b)(i) Notwithstanding Subsection (3), a county may:
+366 (A) subject a charter school to standards within each zone pertaining to setback,
+367 height, bulk and massing regulations, off-site parking, curb cut, traffic
+368 circulation, and construction staging; and
+369 (B) impose regulations upon the location of a project that are necessary to avoid
+370 unreasonable risks to health or safety, as provided in Subsection (3)(f).
+- 11 -
+
+H.B. 99 12-11 11:10
+371 (ii) The standards to which a county may subject a charter school under Subsection
+372 (2)(b)(i) shall be objective standards only and may not be subjective.
+373 (iii) Except as provided in Subsection (7)(d), the only basis upon which a county may
+374 deny or withhold approval of a charter school's land use application is the charter
+375 school's failure to comply with a standard imposed under Subsection (2)(b)(i).
+376 (iv) Nothing in Subsection (2)(b)(iii) may be construed to relieve a charter school of
+377 an obligation to comply with a requirement of an applicable building or safety
+378 code to which it is otherwise obligated to comply.
+379 (3) A county may not:
+380 (a) impose requirements for landscaping, fencing, aesthetic considerations, construction
+381 methods or materials, additional building inspections, county building codes,
+382 building use for educational purposes, or the placement or use of temporary
+383 classroom facilities on school property;
+384 (b) except as otherwise provided in this section, require a school district or charter
+385 school to participate in the cost of any roadway or sidewalk, or a study on the impact
+386 of a school on a roadway or sidewalk, that is not reasonably necessary for the safety
+387 of school children and not located on or contiguous to school property, unless the
+388 roadway or sidewalk is required to connect an otherwise isolated school site to an
+389 existing roadway;
+390 (c) require a district or charter school to pay fees not authorized by this section;
+391 (d) provide for inspection of school construction or assess a fee or other charges for
+392 inspection;
+393 (e) require a school district or charter school to pay any impact fee for an improvement
+394 project unless the impact fee is imposed as provided in Title 11, Chapter 36a, Impact
+395 Fees Act;
+396 (f) impose regulations upon the location of an educational facility except as necessary to
+397 avoid unreasonable risks to health or safety; or
+398 (g) for a land use or a structure owned or operated by a school district or charter school
+399 that is not an educational facility but is used in support of providing instruction to
+400 pupils, impose a regulation that:
+401 (i) is not imposed on a similar land use or structure in the zone in which the land use
+402 or structure is approved; or
+403 (ii) uses the tax exempt status of the school district or charter school as criteria for
+404 prohibiting or regulating the land use or location of the structure.
+- 12 -
+
+12-11 11:10 H.B. 99
+405 (4) Subject to Section 53E-3-703 and in accordance with standards the Division of
+406 Facilities Construction and Management establishes in rule, a school district or charter
+407 school shall coordinate the siting of a new school with the county in which the school is
+408 to be located, to:
+409 (a) avoid or mitigate existing and potential traffic hazards, including consideration of the
+410 impacts between the new school and future highways; and
+411 (b) maximize school, student, and site safety.
+412 (5) Notwithstanding Subsection (3)(d), a county may, at the county's discretion:
+413 (a) request a walk-through of school construction at no cost and at a time convenient to
+414 the school district or charter school; and
+415 (b) provide recommendations based upon the walk-through to:
+416 (i) the school district or charter school; and
+417 (ii) the Division of Facilities Construction and Management.
+418 (6)(a) The Division of Facilities Construction and Management has the sole authority to
+419 approve inspectors for school construction projects under Title 63A, Chapter 5b, Part
+420 12, Public School Construction Oversight.
+421 (b) A school district may only use inspectors approved by the Division of Facilities
+422 Construction and Management as follows:
+423 (i) a Division of Facilities Construction and Management inspector;
+424 (ii) a county building inspector who is on the Division of Facilities Construction and
+425 Management's approved roster under Section 63A-5b-1220; or
+426 (iii) a certified building inspector, which may include a qualified school district
+427 inspector, who meets all of the following requirements:
+428 (A) is on the Division of Facilities Construction and Management's approved
+429 roster under Section 63A-5b-1220;
+430 (B) is not an employee of the contractor;
+431 (C) is licensed to perform the inspection requested; and
+432 (D) maintains current certifications as required by Division of Facilities
+433 Construction and Management rule.
+434 (7)(a) A charter school, home-based microschool, or micro-education entity shall be
+435 considered a permitted use in all zoning districts within a county.
+436 (b) Each land use application for any approval required for a charter school, home-based
+437 microschool, or micro-education entity, including an application for a building
+438 permit, shall be processed on a first priority basis.
+- 13 -
+
+H.B. 99 12-11 11:10
+439 (c) Parking requirements for a charter school or micro-education entity may not exceed
+440 the minimum parking requirements for schools or other institutional public uses
+441 throughout the county.
+442 (d) If a county has designated zones for a sexually oriented business, or a business which
+443 sells alcohol, a charter school or micro-education entity may be prohibited from a
+444 location which would otherwise defeat the purpose for the zone unless the charter
+445 school or micro-education entity provides a waiver.
+446 (e)(i) A certificate authorizing permanent occupancy issued by the Division of
+447 Facilities Construction and Management under Section 63A-5b-1208 shall be the
+448 exclusive certificate required, and a county shall accept the division's certificate as
+449 satisfying all local occupancy requirements.
+450 (ii) A micro-education entity is not subject to the requirements of Title 63A, Chapter
+451 5b, Part 12, Public School Construction Oversight, and shall comply with local
+452 building codes and permitting requirements through county building officials.
+453 (f) A micro-education entity may operate a facility only if the micro-education entity
+454 complies with all applicable ordinances of the political subdivision, which may
+455 include provisions described in Subsection [(10)] (11) or other relevant provisions,
+456 and the facility:
+457 (i) meets Group E Occupancy requirements as defined by the International Building
+458 Code, as incorporated by Subsection 15A-2-103(1)(a); or
+459 (ii) is subject to and complies with the same occupancy requirements as a Class A-1,
+460 A-3, B, or M Occupancy as defined by the International Building Code, as
+461 incorporated by Subsection 15A-2-103(1)(a), if:
+462 (A) the facility has a code compliant fire alarm system and carbon monoxide
+463 detection system;
+464 (B) each classroom in the facility has an exit directly to the outside at the level of
+465 exit discharge, orthe structure has a code compliant fire sprinkler system; and
+466 (C) the facility has an automatic fire sprinkler system in fire areas of the facility
+467 that are greater than 12,000 square feet.
+468 (g)(i) The number of students that a micro-education entity may have in a facility
+469 described in Subsection (7)(f) is:
+470 (A) determined by the facility's occupancy classification and occupant capacity
+471 under the state construction codes, as incorporated by Section 15A-2-103; and
+472 (B) subject to applicable zoning and land use regulations.
+- 14 -
+
+12-11 11:10 H.B. 99
+473 (ii) Notwithstanding the facility's occupant capacity, a micro-education entity may
+474 not have more than 100 students.
+475 (h) A person may alter or convert the use of a structure located within any zone into a
+476 facility described in Subsection (7)(f) for operation by a micro-education entity if the
+477 facility:
+478 (i) complies with the state construction codes, as incorporated by Section 15A-2-103,
+479 including any permit, plan review, or inspection required for a change in
+480 occupancy classification; and
+481 (ii) complies with any applicable ordinances of the political subdivision, which may
+482 include provisions described in Subsection [(10)] (11) or other relevant provisions.
+483 (i)(i) A home-based microschool is not subject to additional occupancy requirements
+484 beyond occupancy requirements that apply to a primary dwelling.
+485 (ii) If a floor that is below grade in a home-based microschool is used for home-based
+486 microschool purposes, the below grade floor of the home-based microschool shall
+487 have at least one emergency escape or rescue window that complies with the
+488 requirements for emergency escape and rescue windows as defined by the
+489 International Residential Code, as incorporated by Section 15A-1-210.
+490 (8) A facility or infrastructure owned, operated, constructed, or maintained by a water
+491 conservancy district, as that term is defined in Section 73-10-32, that is located within
+492 the Lower Basin, as that term is defined in Section 73-12a-2, is a permitted use in each
+493 zoning district within a county.
+494 [(8)] (9)(a) A specified public agency intending to develop its land shall submit to the
+495 land use authority a development plan and schedule:
+496 (i) as early as practicable in the development process, but no later than the
+497 commencement of construction; and
+498 (ii) with sufficient detail to enable the land use authority to assess:
+499 (A) the specified public agency's compliance with applicable land use ordinances;
+500 (B) the demand for public facilities listed in Subsections 11-36a-102(17)(a), (b),
+501 (c), (d), (e), and (g) caused by the development;
+502 (C) the amount of any applicable fee described in Section 17-79-804;
+503 (D) any credit against an impact fee; and
+504 (E) the potential for waiving an impact fee.
+505 (b) The land use authority shall respond to a specified public agency's submission under
+506 Subsection [(8)(a)] (9)(a) with reasonable promptness in order to allow the specified
+- 15 -
+
+H.B. 99 12-11 11:10
+507 public agency to consider information the [municipality] county provides under
+508 Subsection (8)(a)(ii) in the process of preparing the budget for the development.
+509 [(9)] (10) Nothing in this section may be construed to:
+510 (a) modify or supersede Section 17-79-306; or
+511 (b) authorize a county to enforce an ordinance in a way, or enact an ordinance, that fails
+512 to comply with Title 57, Chapter 21, Utah Fair Housing Act, the federal Fair Housing
+513 Amendments Act of 1988, 42 U.S.C. Sec. 3601 et seq., the Americans with
+514 Disabilities Act of 1990, 42 U.S.C. Sec. 12102, or any other provision of federal law.
+515 [(10)] (11)(a) Nothing in Subsection (7) prevents a political subdivision from:
+516 (i) requiring a home-based microschool or micro-education entity to comply with
+517 local zoning and land use regulations that do not conflict with this section,
+518 including:
+519 (A) parking;
+520 (B) traffic, including types or sizes of streets on which a microschool or
+521 micro-education entity may be located based on the projected number of
+522 students or impact and circulation requirements;
+523 (C) noise ordinances;
+524 (D) graduated square footage requirements for lot sizes based on the projected
+525 number of students; and
+526 (E) hours of operation;
+527 (ii) requiring a home-based microschool or micro-education entity to obtain a
+528 business license;
+529 (iii) enacting county ordinances and regulations consistent with this section;
+530 (iv) subjecting a micro-education entity to standards within each zone pertaining to
+531 setback, height, bulk and massing regulations, off-site parking, curb cut, traffic
+532 circulation, and construction staging; and
+533 (v) imposing regulations on the location of a project that are necessary to avoid risks
+534 to health or safety.
+535 (b) Nothing in Subsection (7) or this Subsection [(10)] (11) requires a political
+536 subdivision to enact an ordinance.
+537 (c) A political subdivision may:
+538 (i) include in an ordinance one or more of the provisions described in Subsection [
+539 (10)(a)] (11)(a); and
+540 (ii) include other relevant provisions not described in Subsection [(10)(a)] (11)(a) in
+- 16 -
+
+12-11 11:10 H.B. 99
+541 an ordinance.
+542 [(11)] (12) Notwithstanding any other provision of law, the proximity restrictions that apply
+543 to community locations do not apply to a micro-education entity.
+544 [(12)] (13)(a) Section 63A-5b-1218 governs the requirements for permitting and
+545 inspection of public school buildings.
+546 (b) A county may not enact any ordinance, policy, or regulation relating to the
+547 permitting or inspection of public school buildings.
+548 [(13)] (14) Nothing in this section shall prohibit the required regulation or subsequent
+549 inspection by a local health department.
+550 Section 4. Section 17-79-803 is amended to read:
+551 17-79-803 . Applicant's entitlement to land use application approval --
+552 Application relating to land in a high priority transportation corridor -- County's
+553 requirements and limitations -- Vesting upon submission of development plan and
+554 schedule.
+555 (1)(a)(i) Subject to Subsection (8), an applicant who has submitted a complete land
+556 use application, including the payment of all application fees, is entitled to
+557 substantive review of the application under the land use regulations:
+558 (A) in effect on the date that the application is complete; and
+559 (B) applicable to the application or to the information shown on the submitted
+560 application.
+561 (ii) An applicant is entitled to approval of a land use application if the application
+562 conforms to the requirements of the applicable land use regulations, land use
+563 decisions, and development standards in effect when the applicant submits a
+564 complete application and pays all application fees, unless:
+565 (A) the land use authority, on the record, formally finds that a compelling,
+566 countervailing public interest would be jeopardized by approving the
+567 application and specifies the compelling, countervailing public interest in
+568 writing; or
+569 (B) in the manner provided by local ordinance and before the applicant submits
+570 the application, the county formally initiates proceedings to amend the county's
+571 land use regulations in a manner that would prohibit approval of the
+572 application as submitted.
+573 (b) The county shall process an application without regard to proceedings the county
+574 initiated to amend the county's ordinances as described in Subsection (1)(a)(ii)(B) if:
+- 17 -
+
+H.B. 99 12-11 11:10
+575 (i) 180 days have passed since the county initiated the proceedings; and
+576 (ii)(A) the proceedings have not resulted in an enactment that prohibits approval
+577 of the application as submitted; or
+578 (B) during the 12 months before the county processing the application or multiple
+579 applications of the same type, the application is impaired or prohibited under
+580 the terms of a temporary land use regulation adopted under Section 17-79-504.
+581 (c) A land use application is considered submitted and complete when the applicant
+582 provides the application in a form that complies with the requirements of applicable
+583 ordinances and pays all applicable fees.
+584 (d) Unless a phasing sequence is required in an executed development agreement, a
+585 county shall, without regard to any other separate and distinct land use application,
+586 accept and process a complete land use application in accordance with this chapter.
+587 (e) The continuing validity of an approval of a land use application is conditioned upon
+588 the applicant proceeding after approval to implement the approval with reasonable
+589 diligence.
+590 (f) Subject to Subsection (8), a county may not impose on an applicant who has
+591 submitted a complete application a requirement that is not expressed in:
+592 (i) this chapter;
+593 (ii) a county ordinance in effect on the date that the applicant submits a complete
+594 application, subject to Subsection (1)(a)(ii); or
+595 (iii) a county specification for public improvements applicable to a subdivision or
+596 development that is in effect on the date that the applicant submits an application.
+597 (g) A county may not impose on a holder of an issued land use permit or a final,
+598 unexpired subdivision plat a requirement that is not expressed:
+599 (i) in a land use permit;
+600 (ii) on the subdivision plat;
+601 (iii) in a document on which the land use permit or subdivision plat is based;
+602 (iv) in the written record evidencing approval of the land use permit or subdivision
+603 plat;
+604 (v) in this chapter;
+605 (vi) in a county ordinance; or
+606 (vii) in a county specification for residential roadways in effect at the time a
+607 residential subdivision was approved.
+608 (h) Except as provided in Subsection (1)(i) or (j), a county may not withhold issuance of
+- 18 -
+
+12-11 11:10 H.B. 99
+609 a certificate of occupancy or acceptance of subdivision improvements because of an
+610 applicant's failure to comply with a requirement that is not expressed:
+611 (i) in the building permit or subdivision plat, documents on which the building permit
+612 or subdivision plat is based, or the written record evidencing approval of the
+613 building permit or subdivision plat; or
+614 (ii) in this chapter or the county's ordinances.
+615 (i) A county may not unreasonably withhold issuance of a certificate of occupancy
+616 where an applicant has met all requirements essential for the public health, public
+617 safety, and general welfare of the occupants, in accordance with this chapter, unless:
+618 (i) the applicant and the county have agreed in a written document to the withholding
+619 of a certificate of occupancy; or
+620 (ii) the applicant has not provided a financial assurance for required and uncompleted
+621 public landscaping improvements or infrastructure improvements in accordance
+622 with an applicable local ordinance.
+623 (j) A county may not conduct a final inspection required before issuing a certificate of
+624 occupancy for a residential unit that is within the boundary of an infrastructure
+625 financing district, as defined in Section 17B-1-102, until the applicant for the
+626 certificate of occupancy provides adequate proof to the county that any lien on the
+627 unit arising from the infrastructure financing district's assessment against the unit
+628 under Title 11, Chapter 42, Assessment Area Act, has been released after payment in
+629 full of the infrastructure financing district's assessment against that unit.
+630 (k) A county:
+631 (i) may require the submission of a private landscaping plan, as defined in Section
+632 17-79-707, before landscaping is installed; and
+633 (ii) may not withhold an applicant's building permit or certificate of occupancy
+634 because the applicant has not submitted a private landscaping plan.
+635 (2) A county is bound by the terms and standards of applicable land use regulations and
+636 shall comply with mandatory provisions of those regulations.
+637 (3) Beginning on October 1, 2026, a county shall publish on the county's website an
+638 application checklist for each land use application type that includes a checklist of all
+639 required plans and documents that make a complete application.
+640 (4) A county may not, as a condition of land use application approval, require a person
+641 filing a land use application to obtain documentation regarding a school district's
+642 willingness, capacity, or ability to serve the development proposed in the land use
+- 19 -
+
+H.B. 99 12-11 11:10
+643 application.
+644 (5) Subject to Subsection (8), upon a specified public agency's submission of a
+645 development plan and schedule as required in Subsection [17-79-305(8)] 17-79-305(9)
+646 that complies with the requirements of that subsection, the specified public agency vests
+647 in the county's applicable land use maps, zoning map, hookup fees, impact fees, other
+648 applicable development fees, and land use regulations in effect on the date of submission.
+649 (6)(a) If sponsors of a referendum timely challenge a project in accordance with
+650 Subsection 20A-7-601(6), the project's affected owner may rescind the project's land
+651 use approval by delivering a written notice:
+652 (i) to the local clerk as defined in Section 20A-7-101; and
+653 (ii) no later than seven days after the day on which a petition for a referendum is
+654 determined sufficient under Subsection 20A-7-607(4).
+655 (b) Upon delivery of a written notice described in Subsection (6)(a) the following are
+656 rescinded and are of no further force or effect:
+657 (i) the relevant land use approval; and
+658 (ii) any land use regulation enacted specifically in relation to the land use approval.
+659 (7)(a) After issuance of a building permit, a county may not:
+660 (i) change or add to the requirements expressed in the building permit, unless the
+661 change or addition is:
+662 (A) requested by the building permit holder; or
+663 (B) necessary to comply with an applicable state building code; or
+664 (ii) revoke the building permit or take action that has the effect of revoking the
+665 building permit.
+666 (b) Subsection (7)(a) does not prevent a county from issuing a building permit that
+667 contains an expiration date defined in the building permit.
+668 (8) A county shall comply with the provisions of this chapter regarding all pending land use
+669 applications and new land use applications submitted under this chapter.
+670 Section 5. Effective Date.
+671 This bill takes effect on May 5, 2027.
+- 20 -

@@ -1,0 +1,261 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-21 14:43 S.B. 89
+1 Higher Education System Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Chris H. Wilson
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions and programs regarding the operation of the higher education
+6 system.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ removes the Utah Board of Higher Education from a list of bodies politic and corporate;
+1 0 ▸ allows a higher education institution's presidential search committee to advance a
+11 minimum number rather than a definite number of finalists to the Utah Board of Higher
+12 Education;
+1 3 ▸ amends definitions to authorize a wider range of state and federal agencies to participate
+14 in the Utah data research program;
+1 5 ▸ grants rulemaking authority to the Utah Data Research Center regarding data submissions
+16 to a data research program; and
+1 7 ▸ makes technical and conforming changes.
+18 Money Appropriated in this Bill:
+19 None
+20 Other Special Clauses:
+21 None
+22 Utah Code Sections Affected:
+23 AMENDS:
+24 53H-3-102, as renumbered and amended by Laws of Utah 2025, First Special Session,
+25 Chapter 8
+26 53H-3-302, as renumbered and amended by Laws of Utah 2025, First Special Session,
+27 Chapter 8
+28 53H-15-101, as last amended by Laws of Utah 2026, Chapter 355
+29 53H-15-203, as renumbered and amended by Laws of Utah 2025, First Special Session,
+30 Chapter 8
+S.B.
+89
+
+S.B. 89 12-21 14:43
+31 53H-15-302, as renumbered and amended by Laws of Utah 2025, First Special Session,
+32 Chapter 8
+33
+34 Be it enacted by the Legislature of the state of Utah:
+35 Section 1. Section 53H-3-102 is amended to read:
+36 53H-3-102 . Institutions of higher education -- Corporate bodies -- Powers.
+37 (1) The [ ]institutions of higher education [and the board ]listed in Section 53H-1-102 are
+38 bodies politic and corporate with perpetual succession and with all rights, immunities,
+39 and franchises necessary to function as [such] bodies politic and corporate.
+40 (2)(a) An institution of higher education and the board may have and use a corporate
+41 seal and may, subject to this title, take, hold, lease, sell, and convey real and personal
+42 property as the interest of the institution requires.
+43 (b) An institution of higher education and the board is vested with all the property,
+44 franchises, and endowments of, and is subject to, all the contracts, obligations, and
+45 liabilities of the institution's or the board's respective predecessor.
+46 (c)(i) An institution of higher education and the board may enter into business
+47 relationships or dealings with private seed or venture capital entities or
+48 partnerships consistent with Utah Constitution, Article VI, Section 29, Subsection
+49 (2).
+50 (ii) A business dealing or relationship entered into under Subsection (2)(c)(i) does not
+51 preclude the private entity or partnership from participating in or receiving
+52 benefits from a venture capital program authorized or sanctioned by the laws of
+53 this state, unless otherwise precluded by the specific law that authorizes or
+54 sanctions the program.
+55 Section 2. Section 53H-3-302 is amended to read:
+56 53H-3-302 . Appointment of institution of higher education presidents.
+57 (1) As used in this section:
+58 (a) "President" means the president of an institution of higher education.
+59 (b) "Search committee" means a committee that selects finalists for a position as an
+60 institution of higher education president.
+61 (2) The board shall appoint a president for each institution of higher education.
+62 (3) A president serves in accordance with the terms of employment that the board
+63 establishes as described in Section 53H-1-203.
+64 (4)(a)(i) Except as provided in Subsection (4)(a)(ii), to appoint a president, the board
+- 2 -
+
+12-21 14:43 S.B. 89
+65 shall establish a search committee that includes representatives of faculty, staff,
+66 students, the institution of higher education board of trustees, alumni, the outgoing
+67 president's executive council or cabinet, and the board.
+68 (ii) The board may delegate the authority to appoint the search committee to an
+69 institution of higher education board of trustees.
+70 (iii) The commissioner shall provide staff support to a search committee.
+71 (b)(i) Except as provided in Subsection (4)(b)(ii), a member of the board and a
+72 member of the institution of higher education board of trustees shall cochair a
+73 search committee.
+74 (ii) The board may delegate the authority to chair a search committee to the
+75 institution of higher education board trustees.
+76 (c) A search committee shall:
+77 (i) respect and protect candidate confidentiality; and
+78 (ii) through closed executive sessions:
+79 (A) review prospective candidates; and
+80 (B) forward at least three prioritized finalists to the board to consider for a
+81 position as a president.
+82 (d) A search committee may not forward an individual to the board as a finalist unless a
+83 majority of the search committee members, as verified by the commissioner, find the
+84 individual to be qualified and likely to succeed as a president.
+85 (5)(a) The board shall select an institution of higher education president from among the
+86 finalists a search committee presents to the board under Subsections (4)(c) and (5)(b).
+87 (b) If the board is not satisfied with the finalists a search committee presents to the
+88 board, the board may direct the search committee to resume the search process and
+89 submit three additional prioritized finalists until the search committee presents a
+90 finalist whom the board approves.
+91 (6) The board, through the commissioner, shall:
+92 (a) create a comprehensive, active recruiting plan to ensure a strong, diverse pool of
+93 potential candidates for presidents; and
+94 (b) review, in a closed executive session, individuals from within the system whose
+95 candidacy may be considered for future applicant pools in relation to the succession
+96 plan described in Section 53H-1-203.
+97 (7) A record or information gathered or generated during the search process, including a
+98 candidate's application and the search committee's deliberations, is confidential and is a
+- 3 -
+
+S.B. 89 12-21 14:43
+99 protected record under Section 63G-2-305.
+100 (8) The board shall take final hiring action of a president in an open and public board
+101 meeting.
+102 Section 3. Section 53H-15-101 is amended to read:
+103 53H-15-101 . General provisions -- Definitions.
+104 As used in this chapter:
+105 (1) "Advisory board" means the Utah Data Research Advisory Board created in Section
+106 53H-15-203.
+107 (2) "Agency head" means a participating entity's chief executive or administrative officer.
+108 [(2)] (3) "Center" means the Utah Data Research Center created in Section 53H-15-202.
+109 [(3)] (4) "Data" means any information about a person stored in a physical or electronic
+110 record.
+111 [(4)] (5) "Data research program" means the data maintained by the center in accordance
+112 with Section 53H-15-302.
+113 [(5)] (6) "De-identified data" means data about a person that cannot, without additional
+114 information, identify the person to another person or machine.
+115 [(6)] (7) "Director" means the director of the Utah Data Research Center created in Section
+116 53H-15-202.
+117 [(7)] (8) "Office" means the Office of the Legislative Auditor General created in Section
+118 36-12-15.
+119 [(8)] (9) "Participating entity" means:
+120 (a) the State Board of Education, which includes the director as defined in Section
+121 53E-10-701;
+122 (b) the board;
+123 (c) the Department of Workforce Services;
+124 (d) the Department of Health and Human Services;[ and]
+125 (e) the Department of Commerce[.] ;
+126 (f) the Department of Corrections; and
+127 (g) any other department, division, office, entity, agency, or other unit of state or federal
+128 government that has entered into an agreement with the center to contribute data to
+129 the research program in accordance with this chapter.
+130 [(9)] (10) "Participating state agency" means a department, division, office, entity, agency,
+131 or other unit of state government that provides data to the program described under
+132 Section 53H-15-305.
+- 4 -
+
+12-21 14:43 S.B. 89
+133 [(10)] (11) "Personal data" means data as defined in Subsection 63A-19-101(24).
+134 [(11)] (12) "Unique student identifier" means the same as that term is defined in Section
+135 53E-4-308.
+136 Section 4. Section 53H-15-203 is amended to read:
+137 53H-15-203 . Utah Data Research Advisory Board -- Composition --
+138 Appointment.
+139 (1) There is created the Utah Data Research Advisory Board.
+140 (2) The advisory board is composed of the following members:
+141 (a) the state superintendent of the State Board of Education or the state superintendent's
+142 designee;
+143 (b) the commissioner or the commissioner's designee; and
+144 (c) the agency head of each participating entity, or the agency head's designee.
+145 [(c) the executive director of the Department of Workforce Services or the executive
+146 director's designee;]
+147 [(d) the executive director of the Department of Health and Human Services or the
+148 executive director's designee; and]
+149 [(e) the executive director of the Department of Commerce or the executive director's
+150 designee.]
+151 (3) The commissioner or the commissioner's designee shall serve as chair.
+152 (4) A member of the advisory board:
+153 (a) except to the extent a member's service on the advisory board is related to the
+154 member's duties outside of the advisory board, may not receive compensation or
+155 benefits for the member's service; and
+156 (b) may receive per diem and travel expenses in accordance with:
+157 (i) Section 63A-3-106;
+158 (ii) Section 63A-3-107; and
+159 (iii) rules made by the Division of Finance under Sections 63A-3-106 and 63A-3-107.
+160 Section 5. Section 53H-15-302 is amended to read:
+161 53H-15-302 . Data research program.
+162 (1) The center shall establish a data research program for the purpose of analyzing data that
+163 is:
+164 (a) collected over time;
+165 (b) aggregated from multiple sources; and
+166 (c) connected and de-identified.
+- 5 -
+
+S.B. 89 12-21 14:43
+167 (2) The center may, in order to establish the data research program described in Subsection
+168 (1):
+169 (a) acquire property or equipment in order to store aggregated, connected, and
+170 de-identified data derived from data contributed by the participating entities; or
+171 (b) contract with a private entity in accordance with Title 63G, Chapter 6a, Utah
+172 Procurement Code, or with a state government entity to:
+173 (i) store aggregated, connected, and de-identified data derived from data contributed
+174 by the participating entities; or
+175 (ii) utilize existing aggregated, connected, and de-identified data maintained by a
+176 state government entity.
+177 (3)(a) The board may make rules, in accordance with Title 63G, Chapter 3, Utah
+178 Administrative Rulemaking Act, to establish procedures by which a participating
+179 entity contributes data to the data research program described in Subsection (1).
+180 (b) A participating entity shall contribute data to the data research program described in
+181 Subsection (1) [within guidelines established by the center] in accordance with the
+182 rules and procedures described in Subsection (3)(a).
+183 (4) The center may only release data maintained by the center in accordance with the
+184 procedures described in this chapter.
+185 (5) The center shall:
+186 (a) as directed by the board, serve as a repository in the state of data from institutions of
+187 higher education;
+188 (b) collaborate with the board and the State Board of Education to coordinate access to
+189 the unique student identifier of a public education student who later attends an
+190 institution of higher education in accordance with Sections 53H-1-207 and 53E-4-308;
+191 (c) develop, establish, and maintain programs that promote access to data from
+192 institutions of higher education;
+193 (d) identify initiatives that leverage education data that will improve a state citizen's
+194 ability to:
+195 (i) access services at an institution of higher education; or
+196 (ii) graduate with a postsecondary certificate or degree; and
+197 (e) perform all other duties provided in this chapter.
+198 (6) The director shall identify the resources necessary to successfully implement initiatives
+199 described in Subsection (5)(d), in accordance with Section 53H-8-202.
+200 (7) The center may:
+- 6 -
+
+12-21 14:43 S.B. 89
+201 (a) employ staff necessary to carry out the center's duties;
+202 (b) purchase, own, create, or maintain equipment necessary to:
+203 (i) collect data from the participating entities;
+204 (ii) connect and de-identify data collected by the center;
+205 (iii) store connected and de-identified data; or
+206 (iv) conduct research on data stored or obtained by the center; or
+207 (c) contract with a private entity, another state or federal entity, or a political subdivision
+208 of the state to carry out the center's duties as provided in this chapter.
+209 (8) The data research program is not subject to Title 63G, Chapter 2, Government Records
+210 Access and Management Act.
+211 (9)(a) The center:
+212 (i) shall, in connection with the office's audit of an entity, provide the office, at the
+213 office's request, with access to all records, data, and other materials in possession
+214 of the center; and
+215 (ii) is otherwise subject to the authority of the legislative auditor general in
+216 accordance with Utah Constitution, Article VI, Section 33, and Section 36-12-15.
+217 (b) The office's request for access to records, data, and other materials under Subsection
+218 (9)(a)(i) is not:
+219 (i) a data research request under Subsection 53H-15-303(3)(a) or (4); or
+220 (ii) a request for a data set under Subsection 53H-15-303(10).
+221 (c) The center, in complying with Subsection (9)(a)(i):
+222 (i) shall, upon the office's request, provide the office with records, data, and other
+223 materials that are not de-identified; and
+224 (ii) may not charge the office a fee for completing the request.
+225 Section 6. Effective Date.
+226 This bill takes effect on May 5, 2027.
+- 7 -

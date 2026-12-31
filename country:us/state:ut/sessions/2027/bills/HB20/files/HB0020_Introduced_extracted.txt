@@ -1,0 +1,202 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-03 16:25 H.B. 20
+1 Motorcycle Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Walt Brooks
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Transportation Interim Committee recommended this bill.
+6 Legislative Vote: 9 voting for 3 voting against 6 absent
+7 General Description:
+8 This bill amends provisions related to motorcycles, including lane filtering, side-marker
+9 lamps, and motorcycle rider education courses.
+10 Highlighted Provisions:
+11 This bill:
+1 2 ▸ removes the sunset related to lane filtering, and makes lane filtering permanent;
+1 3 ▸ changes the speed of highways on which lane filtering is allowed from 45 miles per hour
+14 to 55 miles per hour;
+1 5 ▸ allows a motorcycle to have an amber light on the side of the motorcycle to improve
+16 visibility to other motorists;
+1 7 ▸ allows a court to require participation in a motorcycle rider education course as part of a
+18 penalty for traffic offenses committed while the individual was operating a motorcycle;
+19 and
+2 0 ▸ makes technical changes.
+21 Money Appropriated in this Bill:
+22 None
+23 Other Special Clauses:
+24 None
+25 Utah Code Sections Affected:
+26 AMENDS:
+27 41-6a-704 (Effective 05/05/27) (Partially Repealed 07/01/27), as last amended by Laws
+28 of Utah 2024, Chapter 456
+29 41-6a-1506 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 334
+30 63I-1-241 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 334
+H.B.
+20
+
+H.B. 20 12-03 16:25
+31 ENACTS:
+32 41-6a-1514 (Effective 05/05/27), Utah Code Annotated 1953
+33
+34 Be it enacted by the Legislature of the state of Utah:
+35 Section 1. Section 41-6a-704 is amended to read:
+36 41-6a-704 (Effective 05/05/27) (Partially Repealed 07/01/27). Overtaking and
+37 passing vehicles proceeding in same direction.
+38 (1) As used in this section:
+39 (a)(i) "Off-ramp" means the portion of a roadway that connects a freeway or limited
+40 access highway to an intersection.
+41 (ii) "Off-ramp" does not include the portion of a roadway that connects two
+42 controlled access highways, two limited access highways, or a controlled access
+43 highway and a limited access highway.
+44 (b)(i) "On-ramp" means the portion of a roadway that connects an intersection to a
+45 freeway or limited access highway.
+46 (ii) "On-ramp" does not include the portion of a roadway that connects two controlled
+47 access highways, two limited access highways, or a controlled access highway
+48 and a limited access highway.
+49 (2)(a) Except as provided in Section 41-6a-718, on any highway:
+50 (i) the operator of a vehicle overtaking another vehicle proceeding in the same
+51 direction shall:
+52 (A) except as provided under Section 41-6a-705, promptly pass the overtaken
+53 vehicle on the left at a safe distance; and
+54 (B) enter a right-hand lane or the right side of the roadway only when safely clear
+55 of the overtaken vehicle; and
+56 (ii) the operator of an overtaken vehicle:
+57 (A) shall give way to the right in favor of the overtaking vehicle; and
+58 (B) may not increase the speed of the vehicle until completely passed by the
+59 overtaking vehicle.
+60 (b) The exemption from the minimum speed regulations for a vehicle operating on a
+61 grade under Section 41-6a-605 does not exempt the vehicle from promptly passing a
+62 vehicle as required under Subsection (2)(a)(i)(A).
+63 (3) On a highway having more than one lane in the same direction, the operator of a vehicle
+64 traveling in the left general purpose lane:
+- 2 -
+
+12-03 16:25 H.B. 20
+65 (a) shall, upon being overtaken by another vehicle in the same lane, yield to the
+66 overtaking vehicle by moving safely to a lane to the right; and
+67 (b) may not impede the movement or free flow of traffic in the left general purpose lane.
+68 (4) An operator of a vehicle traveling in the left general purpose lane that has a vehicle
+69 following directly behind the operator's vehicle at a distance so that less than two
+70 seconds elapse before reaching the location of the operator's vehicle when space is
+71 available for the operator to yield to the overtaking vehicle by traveling in the right-hand
+72 lane is prima facie evidence that the operator is violating Subsection (3).
+73 (5) The provisions of Subsection (3) do not apply to an operator of a vehicle traveling in the
+74 left general purpose lane when:
+75 (a) overtaking and passing another vehicle proceeding in the same direction in
+76 accordance with Subsection (2)(a)(i);
+77 (b) preparing to turn left or taking a different highway or an exit on the left;
+78 (c) responding to emergency conditions;
+79 (d) avoiding actual or potential traffic moving onto the highway from an acceleration or
+80 merging lane; or
+81 (e) following the direction of a traffic-control device that directs the use of a designated
+82 lane.
+83 (6) An individual may engage in lane filtering only when the following conditions exist:
+84 (a) the individual is operating a motorcycle;
+85 (b) the individual is:
+86 (i) on a roadway that is divided into two or more adjacent traffic lanes in the same
+87 direction of travel; or
+88 (ii) on an off-ramp that is divided into two or more adjacent traffic lanes in the same
+89 direction of travel;
+90 (c) the individual is:
+91 (i) on a roadway with a speed limit of [45] 55 miles per hour or less; or
+92 (ii) on an off-ramp;
+93 (d) the individual is not on an on-ramp;
+94 (e) the vehicle being overtaken in the same lane is stopped;
+95 (f) the motorcycle is traveling at a speed of 15 miles per hour or less; and
+96 (g) the movement may be made safely.
+97 (7) A violation of Subsection (2), (3), or (6) is an infraction.
+98 Section 2. Section 41-6a-1506 is amended to read:
+- 3 -
+
+H.B. 20 12-03 16:25
+99 41-6a-1506 (Effective 05/05/27). Motorcycles -- Required equipment -- Brakes.
+100 (1) A motorcycle shall be equipped with the following items:
+101 (a) one head lamp that, when factory equipped with an automatic lighting ignition
+102 system, may not be disconnected;
+103 (b) one tail lamp;
+104 (c) either a tail lamp or a separate lamp which illuminates the rear license plate with a
+105 white light;
+106 (d) one red reflector on the rear, either separate or as part of the tail lamp;
+107 (e) one stop lamp;
+108 (f) a braking system, other than parking brake, in accordance with Section 41-6a-1623;
+109 (g) a horn or warning device in accordance with Section 41-6a-1625;
+110 (h) a muffler and emission control system in accordance with Section 41-6a-1626;
+111 (i) a mirror in accordance with Section 41-6a-1627; and
+112 (j) tires in accordance with Section 41-6a-1636.
+113 (2)(a) A motorcycle may be equipped with amber lamps mounted on the side of the
+114 motorcycle for the purpose of increasing the visibility of the motorcycle to other
+115 motorists if:
+116 (i) the lamps display only a steady amber light;
+117 (ii) the lamps are mounted on the sides of the motorcycle and are oriented to improve
+118 side visibility;
+119 (iii) the lamps do not flash, oscillate, rotate, or otherwise imitate emergency vehicle
+120 lighting; and
+121 (iv) the lamps are not blue, red, or a combination of blue and red.
+122 (b) A lamp authorized under Subsection (2)(a) does not violate Section 41-6a-1604.
+123 [(2)] (3) An autocycle shall be equipped with the following items:
+124 (a) a seatbelt for each seat installed in the autocycle in accordance with Section
+125 41-6a-1628;
+126 (b) at least one head lamp that, when factory equipped with an automatic lighting
+127 ignition system, may not be disconnected;
+128 (c) at least one tail lamp;
+129 (d) either a tail lamp or a separate lamp that illuminates the rear license plate with a
+130 white light;
+131 (e) at least one red reflector, either separate or as part of the tail lamp or tail lamps;
+132 (f) at least one stop lamp;
+- 4 -
+
+12-03 16:25 H.B. 20
+133 (g) a braking system, other than a parking brake, in accordance with Section 41-6a-1623;
+134 (h) a horn or warning device in accordance with Section 41-6a-1625;
+135 (i) a muffler and emission control system in accordance with Section 41-6a-1626 that,
+136 when factory equipped, may not be removed;
+137 (j) a mirror in accordance with Section 41-6a-1627; and
+138 (k) tires in accordance with Section 41-6a-1636.
+139 [(3)] (4) A violation of this section is an infraction.
+140 Section 3. Section 41-6a-1514 is enacted to read:
+141 41-6a-1514 (Effective 05/05/27). Court-ordered motorcycle rider education
+142 course.
+143 (1) A court may order an individual convicted of a violation of this chapter committed
+144 while operating a motorcycle to successfully complete a motorcycle rider education
+145 course approved under Title 53, Chapter 3, Part 9, Motorcycle Rider Education Act.
+146 (2) A court may order an individual to complete a motorcycle rider education course
+147 described in Subsection (1):
+148 (a) in addition to another penalty authorized by law; or
+149 (b) as a condition of probation.
+150 (3) The court shall establish a deadline for completion of the motorcycle rider education
+151 course required as described in Subsection (1).
+152 (4) An individual ordered to complete a motorcycle rider education course under this
+153 section is responsible for the cost of the course unless the court orders otherwise.
+154 Section 4. Section 63I-1-241 is amended to read:
+155 63I-1-241 (Effective 05/05/27). Repeal dates: Title 41.
+156 (1) Subsection 41-1a-1201(8), regarding the Brain and Spinal Cord Injury Fund, is repealed
+157 July 1, 2029.
+158 [(2) Subsection 41-6a-102(39), regarding lane filtering, is repealed July 1, 2027.]
+159 [(3) Subsection 41-6a-704(6), regarding lane filtering, is repealed July 1, 2027.]
+160 [(4) Subsection 41-6a-710(1)(c), regarding lane filtering, is repealed July 1, 2027.]
+161 [(5)] (2) Subsection 41-6a-1406(7)(b)(iii), regarding the Brain and Spinal Cord Injury Fund,
+162 is repealed July 1, 2029.
+163 [(6)] (3) Subsection 41-22-2(1), regarding an advisory council addressing off-highway
+164 vehicle issues, is repealed July 1, 2027.
+165 [(7)] (4) Subsection 41-22-10(1), regarding an advisory council addressing off-highway
+166 vehicle issues, is repealed July 1, 2027.
+- 5 -
+
+H.B. 20 12-03 16:25
+167 [(8)] (5) Subsection 41-22-8(3)(b), regarding the Brain and Spinal Cord Injury Fund, is
+168 repealed July 1, 2029.
+169 Section 5. Effective Date.
+170 This bill takes effect on May 5, 2027.
+- 6 -

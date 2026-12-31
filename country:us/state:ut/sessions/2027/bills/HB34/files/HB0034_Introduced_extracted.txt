@@ -1,0 +1,63 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-04 13:45 H.B. 34
+1 Outdoor Recreation Sunset Extensions
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Logan J. Monson
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Natural Resources, Agriculture, and Environment Interim Committee recommended
+6 this bill.
+7 Legislative Vote: 11 voting for 0 voting against 8 absent
+8 General Description:
+9 This bill addresses sunset repeal provisions for a grant program and an advisory committee
+1 0 related to outdoor recreation.
+11 Highlighted Provisions:
+12 This bill:
+1 3 ▸ extends the sunset date for the Outdoor Recreational Infrastructure Grant Program to
+14 January 1, 2033; and
+1 5 ▸ extends the sunset date for the Utah Outdoor Recreation Infrastructure Advisory
+16 Committee to July 1, 2032.
+17 Money Appropriated in this Bill:
+18 None
+19 Other Special Clauses:
+20 None
+21 Utah Code Sections Affected:
+22 AMENDS:
+23 63I-1-279, as last amended by Laws of Utah 2025, Chapter 375
+24
+25 Be it enacted by the Legislature of the state of Utah:
+26 Section 1. Section 63I-1-279 is amended to read:
+27 63I-1-279 . Repeal dates: Title 79.
+28 (1) Subsection 79-2-201(2)(o), regarding the Utah Outdoor Recreation Infrastructure
+29 Advisory Committee, is repealed July 1, [2027] 2032.
+30 (2) Subsection 79-2-201(2)(p)(i), regarding an advisory council created by the Division of
+H.B.
+34
+
+H.B. 34 12-04 13:45
+31 Outdoor Recreation to advise on boating policies, is repealed July 1, 2029.
+32 (3) Subsection 79-2-201(2)(q), regarding the Wildlife Board Nominating Committee, is
+33 repealed July 1, 2028.
+34 (4) Subsection 79-2-201(2)(r), regarding regional advisory councils for the Wildlife Board,
+35 is repealed July 1, 2028.
+36 (5) Title 79, Chapter 6, Part 12, Nuclear Energy Consortium, is repealed July 1, 2027.
+37 (6) Section 79-7-206, Utah Outdoor Recreation Infrastructure Advisory Committee, is
+38 repealed July 1, [2027] 2032.
+39 (7) Title 79, Chapter 7, Part 7, Private Maintenance, is repealed July 1, 2029.
+40 (8) Title 79, Chapter 8, Part 4, Outdoor Recreational Infrastructure Grant Program, is
+41 repealed January 1, [2028] 2033.
+42 Section 2. Effective Date.
+43 This bill takes effect on May 5, 2027.
+- 2 -

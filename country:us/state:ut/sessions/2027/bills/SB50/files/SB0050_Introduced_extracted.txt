@@ -1,0 +1,168 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-10 12:32 S.B. 50
+1 School Employee and Former Student Relationship Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Chris H. Wilson
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses sexual relationships between school employees and former students.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ creates the criminal offense of prohibited sexual conduct with a former student that
+9 prohibits certain school employees from having a sexual relationship with a former
+10 student within one year of the student leaving the school where the school employee is
+11 or was employed;
+1 2 ▸ prohibits the State Board of Education from issuing, renewing, or reinstating an educator
+13 license if the license applicant or educator has been convicted of the offense of
+14 prohibited sexual conduct with a former student; and
+1 5 ▸ makes technical and conforming changes.
+16 Money Appropriated in this Bill:
+17 None
+18 Other Special Clauses:
+19 None
+20 Utah Code Sections Affected:
+21 AMENDS:
+22 53E-6-603, as last amended by Laws of Utah 2026, Chapter 490
+23 ENACTS:
+24 76-5-425, Utah Code Annotated 1953
+25
+26 Be it enacted by the Legislature of the state of Utah:
+27 Section 1. Section 53E-6-603 is amended to read:
+28 53E-6-603 . Ineligibility for educator license.
+29 (1) The state board may refuse to issue a license to a license applicant if the state board
+30 finds good cause for the refusal, including behavior of the applicant:
+S.B.
+50
+
+S.B. 50 12-10 12:32
+31 (a) found pursuant to a criminal, civil, or administrative matter after reasonable
+32 opportunity for the applicant to contest the allegation; and
+33 (b) considered, as behavior of an educator, to be:
+34 (i) immoral, unprofessional, or incompetent behavior; or
+35 (ii) a violation of standards of ethical conduct, performance, or professional
+36 competence.
+37 (2) The state board may not issue, renew, or reinstate an educator license if the license
+38 applicant or educator:
+39 (a) was convicted of a felony of a sexual nature;
+40 (b) pled guilty to a felony of a sexual nature;
+41 (c) entered a plea of no contest to a felony of a sexual nature;
+42 (d) entered a plea in abeyance to a felony of a sexual nature;
+43 (e) was convicted of a sexual offense under Title 76, Chapter 5, Part 4, Sexual Offenses,
+44 against a minor child;
+45 (f) was convicted of an offense described in Section 76-5-425;
+46 [(f)] (g) engaged in sexually explicit conduct, as defined in Section 76-5b-103, with a
+47 student who is a minor;
+48 [(g)] (h) engaged in sexually explicit conduct, as defined in Section 76-5b-103, with a
+49 student who:
+50 (i) is not enrolled in an adult education program in an LEA;
+51 (ii) is not a minor; and
+52 (iii)(A) is enrolled in an LEA where the license applicant or educator is employed;
+53 or
+54 (B) is a participant in an extracurricular program in which the educator is
+55 involved; or
+56 [(h)] (i) admits to the state board or UPPAC that the license applicant or educator
+57 committed conduct that amounts to:
+58 (i) a felony of a sexual nature; or
+59 (ii) a sexual offense or sexually explicit conduct described in Subsection (2)(e), (f), [
+60 or ](g), or (h).
+61 (3)(a) If an individual is ineligible for licensure under Subsection (2), a public school
+62 may not:
+63 (i) employ the individual in the public school in a paid or unpaid capacity; or
+64 (ii) allow the individual to volunteer in the public school.
+- 2 -
+
+12-10 12:32 S.B. 50
+65 (b) If an individual is ineligible for licensure under Subsection (1) for conduct that does
+66 not fall within Subsection (2), the restriction described in Subsection (3)(a) applies
+67 only if:
+68 (i) the conduct underlying the ineligibility determination involved:
+69 (A) actual physical, emotional, or psychological harm to a child;
+70 (B) a credible risk of harm to a child;
+71 (C) sexual misconduct, grooming, or boundary violations;
+72 (D) abuse, exploitation, violence, or serious endangerment; or
+73 (E) conduct demonstrating an ongoing threat to student safety; or
+74 (ii) the state board issues written findings demonstrating:
+75 (A) a specific, articulable risk to students or the school environment; and
+76 (B) that a lesser restriction is insufficient to protect student safety.
+77 (c) The restriction described in Subsection (3)(a) does not apply automatically to an
+78 individual who is ineligible for licensure under Subsection (1) if the underlying
+79 conduct involved:
+80 (i) administrative or documentation errors;
+81 (ii) procedural or communication failures;
+82 (iii) record keeping mistakes;
+83 (iv) unintentional misstatements unrelated to student safety; or
+84 (v) technical violations that lack evidence of actual harm or credible risk of harm to
+85 students.
+86 (4)(a) If the state board denies licensure under this section, the state board shall
+87 immediately notify the applicant of:
+88 (i) the denial; and
+89 (ii) the applicant's right to request a hearing before UPPAC.
+90 (b) Upon receipt of a notice described in Subsection (4)(a), an applicant may, within 30
+91 days after the day on which the applicant received the notice, request a hearing before
+92 UPPAC for the applicant to review and respond to all evidence upon which the state
+93 board based the denial.
+94 (c) If the state board receives a request for a hearing described in Subsection (4)(b), the
+95 state board shall direct UPPAC to hold a hearing.
+96 Section 2. Section 76-5-425 is enacted to read:
+97 76-5-425 . Prohibited sexual conduct with a former student.
+98 (1)(a) As used in this section:
+- 3 -
+
+S.B. 50 12-10 12:32
+99 (i) "Former student" means an individual who has left a school.
+100 (ii) "Indecent liberties" means the same as that term is defined in Section 76-5-401.1.
+101 (iii) "School" means a district, charter, or private elementary or secondary school.
+102 (iv)(A) "School employee" means an individual employed by the school.
+103 (B) "School employee" includes:
+104 (I) a teacher;
+105 (II) a substitute teacher;
+106 (III) an administrator;
+107 (IV) a counselor; and
+108 (V) an athletics coach.
+109 (v) "Sexual intercourse" means the same as that term is defined in Section 76-5-422.
+110 (b) Terms defined in Section 76-1-101.5 apply to this section.
+111 (2) Under circumstances not amounting to a greater offense, an actor commits prohibited
+112 sexual conduct with a former student if:
+113 (a) the actor is or was a school employee;
+114 (b)(i) the actor has sexual intercourse with a former student; or
+115 (ii) with the intent to cause substantial emotional or bodily pain to any individual or
+116 with the intent to arouse or gratify the sexual desire of any individual, the actor:
+117 (A) touches the anus, buttocks, pubic area, or any part of the genitals of a former
+118 student;
+119 (B) touches the breast of a former student who is a female; or
+120 (C) otherwise takes indecent liberties with a former student; and
+121 (c)(i) the former student was enrolled as a student at the school where the actor is or
+122 was employed;
+123 (ii) the actor had direct supervisory, disciplinary, instructional, or evaluative authority
+124 over the former student at any point when the former student was enrolled at the
+125 school;
+126 (iii) the actor knows, or reasonably should know, that the former student was under
+127 the actor's direct supervisory, disciplinary, instructional, or evaluative authority;
+128 and
+129 (iv) the acts described in Subsection (2)(b) occur within one year after the day on
+130 which the former student left the school.
+131 (3) A violation of Subsection (2) is a third degree felony.
+132 (4) Any touching, even if accomplished through clothing, is sufficient to constitute the
+- 4 -
+
+12-10 12:32 S.B. 50
+133 relevant element of a violation of Subsection (2)(b)(ii).
+134 (5) This section does not apply if the actor and the former student were legally married to
+135 each other at the time of the conduct described in Subsection (2)(b).
+136 (6) Consent of the former student to engage in the sexual activity described in Subsection
+137 (2)(b) is not a defense to a violation of Subsection (2).
+138 Section 3. Effective Date.
+139 This bill takes effect on May 5, 2027.
+- 5 -

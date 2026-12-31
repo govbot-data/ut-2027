@@ -1,0 +1,54 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-22 11:13 S.B. 40
+1 Housing Incentive Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Wayne A. Harper
+House Sponsor: Calvin Roberts
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Political Subdivisions Interim Committee recommended this bill.
+6 Legislative Vote: 12 voting for 1 voting against 2 absent
+7 General Description:
+8 This bill addresses affordable housing incentives.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ amends the "affordable housing unit" definition; and
+1 2 ▸ makes conforming changes.
+13 Money Appropriated in this Bill:
+14 None
+15 Other Special Clauses:
+16 None
+17 Utah Code Sections Affected:
+18 AMENDS:
+19 72-2-501, as last amended by Laws of Utah 2026, Chapter 371
+20
+21 Be it enacted by the Legislature of the state of Utah:
+22 Section 1. Section 72-2-501 is amended to read:
+23 72-2-501 . Definitions.
+24 As used in this part:
+25 (1) "Affordable housing unit" means a dwelling that is offered for sale to an owner-occupier
+26 at a purchase price that the board determines is affordable for the county in which the
+27 residential unit is offered for sale and is deed restricted for [up to] no fewer than five
+28 years.
+29 (2) "Board" means the Affordable Housing Infrastructure Grant Board created in Section
+30 72-2-503.
+S.B.
+40
+
+S.B. 40 12-22 11:13
+31 (3) "Grant" means a grant issued to a public entity in a county of the first class, as classified
+32 in Section 17-60-104, as provided in this part.
+33 Section 2. Effective Date.
+34 This bill takes effect on May 5, 2027.
+- 2 -

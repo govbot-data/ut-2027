@@ -1,0 +1,221 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-17 14:16 H.B. 138
+1 Statewide Water Storage
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Walt Brooks
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses water storage within the state.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ defines terms;
+9 ▸ authorizes the use of the Water Infrastructure Restricted Account for loans related to
+10 dams and reservoirs;
+1 1 ▸ addresses rulemaking related to the loans;
+1 2 ▸ provides for repayment for the loans;
+1 3 ▸ establishes the process for approving projects or proposals related to dams and reservoirs;
+1 4 ▸ requires reporting; and
+1 5 ▸ makes technical and conforming amendments.
+16 Money Appropriated in this Bill:
+17 None
+18 Other Special Clauses:
+19 None
+20 Utah Code Sections Affected:
+21 AMENDS:
+22 73-10g-102, as last amended by Laws of Utah 2024, Chapter 335
+23 73-10g-104, as last amended by Laws of Utah 2024, Chapter 522
+24 73-10g-105, as last amended by Laws of Utah 2020, Chapter 28
+25 73-10g-106, as enacted by Laws of Utah 2015, Chapter 458
+26 ENACTS:
+27 73-10g-108, Utah Code Annotated 1953
+28
+29 Be it enacted by the Legislature of the state of Utah:
+30 Section 1. Section 73-10g-102 is amended to read:
+H.B.
+138
+
+H.B. 138 12-17 14:16
+31 73-10g-102 . Definitions.
+32 As used in this chapter:
+33 (1) "Board" means the Board of Water Resources.
+34 (2) "Division" means the Division of Water Resources.
+35 (3) "Legislative Water Development Commission" means the commission created under
+36 Section 73-27-102.
+37 (4) "Local sponsor" means a state agency, a local government agency, a tribe, or other local
+38 organization that works with a federal agency or the state to plan, build, and maintain a
+39 dam and associated reservoir.
+40 [(3)] (5) "Restricted account" means the Water Infrastructure Restricted Account created in
+41 Section 73-10g-103.
+42 [(4)] (6) "Water Infrastructure Fund" means the enterprise fund created in Section
+43 73-10g-107.
+44 [(5)] (7) "Water infrastructure project" means:
+45 (a) the following for the supply, control, measurement, treatment, distribution, storage,
+46 or transport of water:
+47 (i) planning;
+48 (ii) design;
+49 (iii) construction;
+50 (iv) reconstruction;
+51 (v) improvement;
+52 (vi) renovation;
+53 (vii) acquisition; or
+54 (viii) seismic upgrade; or
+55 (b) a project to engage in planning consistent with Part 6, Planning and Prioritization.
+56 Section 2. Section 73-10g-104 is amended to read:
+57 73-10g-104 . Authorized use of the Water Infrastructure Restricted Account.
+58 Money in the restricted account is to be used, subject to appropriation, for:
+59 (1) the development of the state's undeveloped share of the Bear and Colorado rivers,
+60 pursuant to existing interstate compacts governing both rivers as described in Chapter
+61 26, Bear River Development Act, and Chapter 28, Lake Powell Pipeline Development
+62 Act;
+63 (2) repair, replacement, or improvement of federal water projects for local sponsors in the
+64 state when federal funds are not available;
+- 2 -
+
+12-17 14:16 H.B. 138
+65 (3) study and development of [rules, criteria, targets, processes, and plans] a rule, criteria,
+66 target, process, or plan, as described in Subsection 73-10g-105(3);
+67 (4) a project that benefits the Colorado River drainage in Utah, including [projects] a project
+68 for water reuse, desalinization, building of dams, or water conservation, if a county or
+69 municipality that benefits from the project:
+70 (a) requires a new residential subdivision follow the regional conservation level of .59
+71 acre-feet regardless of whether the outside water is potable, reuse, or secondary water;
+72 (b) adopts and implements the local water conservancy district's emergency drought
+73 contingency plan;
+74 (c) adopts and implements the local water conservancy district's grass rebate program's
+75 maximum grass restrictions;
+76 (d) prohibits grass in new retail, industrial, or commercial facility landscaping;
+77 (e) has reuse water be managed by the local water conservancy district;
+78 (f) does not withdraw water from an aquifer in excess of the safe yield of the aquifer as
+79 defined in Section 73-5-15;
+80 (g) adopts and implements excess water use surcharges;
+81 (h) prohibits private water features in new development, such as a fountain, pond, or ski
+82 lake; and
+83 (i) prohibits a large grassy [areas] area in new development, unless the large grassy area
+84 is open to the general public;[ and]
+85 (5) a project recommended to the Legislature by the Water District Water Development
+86 Council, created in Section 11-13-228, for generational water infrastructure, as defined
+87 in Section 11-13-228[.] ; and
+88 (6) a project to construct or proposal to increase the capacity of water storage in this state
+89 approved under Section 73-10g-108.
+90 Section 3. Section 73-10g-105 is amended to read:
+91 73-10g-105 . Loans -- Rulemaking.
+92 (1)(a) The division and the board shall make rules, in accordance with Title 63G,
+93 Chapter 3, Utah Administrative Rulemaking Act, in preparation to make [loans] a loan
+94 from available [funds] money to repair, replace, or improve an underfunded federal
+95 water infrastructure [projects] project.
+96 (b) Subject to Chapter 26, Bear River Development Act, and Chapter 28, Lake Powell
+97 Pipeline Development Act, the division and the board shall make rules, in accordance
+98 with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, in preparation to
+- 3 -
+
+H.B. 138 12-17 14:16
+99 make [loans] a loan from available [funds] money to develop the state's undeveloped
+100 share of the Bear and Colorado rivers.
+101 (c) Subject to Section 73-10g-108, the division and board shall make rules, in
+102 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, in
+103 preparation to make a loan from available money to facilitate a project to construct or
+104 proposal to increase the capacity of water storage in this state approved under Section
+105 73-10g-108.
+106 (2) The rules described in Subsection (1) shall:
+107 (a) specify the amount of money that [may be loaned] the board may loan;
+108 (b) specify the criteria the division and the board shall consider in prioritizing and
+109 awarding [loans] a loan;
+110 (c) specify the minimum qualifications for a person to receive a loan, including the
+111 amount of cost-sharing to be the responsibility of the person applying for a loan;
+112 (d) specify the terms of the loan, including the terms of repayment; and
+113 (e) require an applicant for a loan to apply on [forms] a form provided by the division
+114 and in a manner required by the division.
+115 (3) The division and the board shall, in making the rules described in Subsection (1) and in
+116 consultation with the Legislative Water Development Commission[ created in Section
+117 73-27-102]:
+118 (a) establish criteria for better water data and data reporting;
+119 (b) establish new conservation targets based on the data described in Subsection (3)(a);
+120 (c) institute a process for the independent verification of the data described in
+121 Subsection (3)(a);
+122 (d) establish a plan for an independent review of:
+123 (i) the proposed construction plan for an applicant's qualifying water infrastructure
+124 project; and
+125 (ii) the applicant's plan to repay the loan for the construction of the proposed water
+126 infrastructure project;
+127 (e) invite and recommend public involvement; and
+128 (f) set appropriate financing and repayment terms.
+129 (4) The division and the board shall provide regular updates to the Legislative Management
+130 Committee on the progress made under this section, including whether the division and
+131 board intend to issue a request for proposals.
+132 Section 4. Section 73-10g-106 is amended to read:
+- 4 -
+
+12-17 14:16 H.B. 138
+133 73-10g-106 . Requirement for repayment.
+134 (1) [Any money utilized] A recipient of money to construct water infrastructure to develop
+135 the state's share of the Bear and Colorado [Rivers are subject to] rivers shall repay the
+136 money in accordance with the repayment provisions of [Title 73, Chapter 26, Bear River
+137 Development Act] Chapter 26, Bear River Development Act, and Chapter 28, Lake
+138 Powell Pipeline Development Act.
+139 (2) [Any money utilized] A recipient of money for the repair, replacement, or improvement
+140 of federal water infrastructure projects when federal funds are not available shall [be
+141 repaid pursuant to] repay the money in accordance with the terms and conditions
+142 established by the division and the board by rule under Section 73-10g-105.
+143 (3) A local sponsor who receives money used to construct or increase the capacity of water
+144 storage in this state that is approved under Section 73-10g-108 shall repay the money in
+145 accordance with the terms and conditions established by the division and the board by
+146 rule under Section 73-10g-105.
+147 Section 5. Section 73-10g-108 is enacted to read:
+148 73-10g-108 . Increases to water storage.
+149 (1) As used in this section:
+150 (a) "Project" means the construction of a new dam site and the associated reservoir.
+151 (b) "Proposal" means actions proposed by a local sponsor to increase the capacity of a
+152 reservoir that exists at the time a local sponsor applies for a loan under Subsection (4).
+153 (2) The board shall consider an application submitted by a local sponsor and may issue a
+154 loan to the local sponsor for a project that meets the criteria listed in Subsection (3)(b).
+155 (3)(a) The board shall consider projects from a list of potential dam sites prepared by the
+156 division to determine whether a project is eligible for a loan issued under Subsection
+157 (2).
+158 (b) The board shall use the following criteria to determine whether a project is eligible
+159 for a loan under Subsection (2):
+160 (i) whether there exists water rights that authorize reservoir storage at the location of
+161 the project for which a local sponsor is applying;
+162 (ii) whether there is a measurable economic, environmental, or recreational benefit of
+163 the project to the county, region, or state;
+164 (iii) whether there exists a local sponsor that:
+165 (A) is pursuing the project, including financially supporting the project; and
+166 (B) will own and maintain the project;
+- 5 -
+
+H.B. 138 12-17 14:16
+167 (iv) whether construction of the project is anticipated to begin within five years of
+168 receipt of the loan;
+169 (v) the need for and affordability of the project; and
+170 (vi) any other item the board considers necessary to evaluate the potential project.
+171 (4)(a) The board may award a loan under this Subsection (4) to a local sponsor that
+172 applies for a loan for a proposal to increase the capacity of a reservoir that:
+173 (i) exists at the time the local sponsor applies for a loan; and
+174 (ii) has reduced capacity because of sedimentation.
+175 (b) A local sponsor shall include with an application for a loan under this Subsection (4)
+176 a feasibility study that recommends the method to increase the capacity of the
+177 reservoir for which the loan is sought.
+178 (c) The board may award a loan under this Subsection (4) at any time during a fiscal
+179 year.
+180 (5) The board shall report to the Legislative Water Development Commission each year by
+181 no later than October 1 the following information for the immediately preceding fiscal
+182 year:
+183 (a) the projects issued a loan and the amount of loans issued under Subsection (2);
+184 (b) the progress of each project listed in Subsection (5)(a);
+185 (c) a list of projects eligible for a loan under Subsection (3);
+186 (d) the proposals issued a loan and the amount of loans issued under Subsection (4); and
+187 (e) the progress of each proposal listed under Subsection (5)(d).
+188 Section 6. Effective Date.
+189 This bill takes effect on May 5, 2027.
+- 6 -

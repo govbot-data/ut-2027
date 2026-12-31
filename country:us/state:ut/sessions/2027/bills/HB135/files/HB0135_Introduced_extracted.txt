@@ -1,0 +1,101 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-15 13:43 H.B. 135
+1 Nurse Staffing Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Jake Fitisemanu
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions related to nurse staffing in hospitals.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ defines terms;
+9 ▸ requires hospitals to establish a nurse staffing committee and adopt a nurse staffing plan;
+1 0 ▸ establishes requirements for compliance with a nurse staffing plan; and
+1 1 ▸ requires certain disclosures and protections related to nurse staffing.
+12 Money Appropriated in this Bill:
+13 None
+14 Other Special Clauses:
+15 None
+16 Utah Code Sections Affected:
+17 ENACTS:
+18 26B-2-203.1, Utah Code Annotated 1953
+19
+20 Be it enacted by the Legislature of the state of Utah:
+21 Section 1. Section 26B-2-203.1 is enacted to read:
+22 26B-2-203.1 . Hospital nurse staffing committees.
+23 (1) As used in this section:
+24 (a) "Front-line nurse" means a registered nurse who:
+25 (i) routinely provides direct patient care; and
+26 (ii) does not have supervisory or managerial responsibilities for hospital employees.
+27 (b) "Hospital" means:
+28 (i) a general acute hospital; or
+29 (ii) a specialty hospital.
+30 (c) "Nurse staffing plan" means the plan established by the staffing committee under
+H.B.
+135
+
+H.B. 135 12-15 13:43
+31 Subsection (3).
+32 (d) "Staffing committee" means a hospital nurse staffing committee created under this
+33 section.
+34 (2) A hospital shall establish and maintain a staffing committee that:
+35 (a) includes a nurse representative from each clinical unit of the hospital that is elected
+36 by the nurse's peers who are nurses in the clinical unit;
+37 (b) consists of at least 60% front-line nurses; and
+38 (c) meets at least quarterly.
+39 (3) The staffing committee shall annually develop and adopt a nurse staffing plan that
+40 establishes minimum staffing levels for each clinical unit of the hospital.
+41 (4) A hospital shall implement the nurse staffing plan.
+42 (5) A hospital shall:
+43 (a) provide employees with the staffing committee's contact information;
+44 (b) provide employees with information regarding how to report noncompliance with the
+45 nurse staffing plan;
+46 (c) maintain procedures that prohibit retaliation against an employee who reports
+47 noncompliance with the nurse staffing plan; and
+48 (d) before March 1 of each year, make a report publicly available on the hospital's
+49 website that details the hospital's compliance with the nurse staffing plan for the
+50 previous calendar year.
+51 (6) If a clinical unit within a hospital complies with the minimum staffing level established
+52 for the clinical unit in the nurse staffing plan on fewer than 80% of the days during a
+53 calendar month, the hospital shall submit a corrective action plan to the department
+54 regarding the clinical unit.
+55 (7) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+56 department shall establish by rule:
+57 (a) the form and content of a corrective action plan;
+58 (b) reporting requirements under this section; and
+59 (c) procedures for monitoring compliance.
+60 (8)(a) The department may impose an administrative penalty against a hospital that:
+61 (i) fails to comply with a requirement of this section; or
+62 (ii) fails to comply with an approved corrective action plan.
+63 (b) The department shall fine a hospital $10,000 for each day that a clinical unit of the
+64 hospital fails to comply with a nurse staffing plan if the hospital:
+- 2 -
+
+12-15 13:43 H.B. 135
+65 (i) is subject to a corrective action plan; and
+66 (ii) fails to meet the staffing levels contained in the nurse staffing plan on fewer than
+67 80% of the days during a calendar month.
+68 (c) The department shall calculate the fine amount described in Subsection (8)(b) at the
+69 conclusion of each month that the hospital is subject to a corrective action plan.
+70 (9) A hospital shall make the hospital's staffing plan publicly available in a manner
+71 specified by the department.
+72 (10)(a) Service on a staffing committee by a hospital employee is part of the employee's
+73 regular work duties.
+74 (b) A hospital shall:
+75 (i) compensate an employee for time spent on staffing committee activities; and
+76 (ii) relieve the employee of other assigned duties during staffing committee meetings.
+77 Section 2. Effective Date.
+78 This bill takes effect on May 5, 2027.
+- 3 -

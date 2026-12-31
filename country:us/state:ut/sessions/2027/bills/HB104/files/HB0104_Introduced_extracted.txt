@@ -1,0 +1,149 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-11 14:30 H.B. 104
+1 Veterans and Military Affairs Commission Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Val L. Peterson
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions related to the Veterans and Military Affairs Commission.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ clarifies how certain members of the Veterans and Military Affairs Commission (the
+9 commission) are selected, appointed, or designated to sit on the commission;
+1 0 ▸ provides how often the commission may meet each year;
+1 1 ▸ provides that the term for a member of the commission is two years; and
+1 2 ▸ makes technical and conforming changes.
+13 Money Appropriated in this Bill:
+14 None
+15 Other Special Clauses:
+16 None
+17 Utah Code Sections Affected:
+18 AMENDS:
+19 36-28-102 (Effective 05/05/27) (Repealed 01/01/30), as last amended by Laws of Utah
+20 2026, Chapter 301
+21 36-28-103 (Effective 05/05/27) (Repealed 01/01/30), as enacted by Laws of Utah 2014,
+22 Chapter 150
+23 ENACTS:
+24 36-28-101.5 (Effective 05/05/27), Utah Code Annotated 1953
+25
+26 Be it enacted by the Legislature of the state of Utah:
+27 Section 1. Section 36-28-101.5 is enacted to read:
+28 36-28-101.5 (Effective 05/05/27). Definitions.
+29 As used in this chapter, "commission" means the Veterans and Military Affairs
+30 Commission created in Section 36-28-102.
+H.B.
+104
+
+H.B. 104 12-11 14:30
+31 Section 2. Section 36-28-102 is amended to read:
+32 36-28-102 (Effective 05/05/27) (Repealed 01/01/30). Veterans and Military
+33 Affairs Commission -- Creation -- Membership -- Chairs -- Terms -- Per diem and
+34 expenses.
+35 (1) There is created the Veterans and Military Affairs Commission.
+36 (2) The commission [membership ]is composed of [17] the following 16 permanent
+37 members[, but may not exceed 23 members, and is as follows]:
+38 (a) five legislative members to be appointed as follows:
+39 (i) three members from the House of Representatives, whom the speaker of the
+40 House of Representatives appoints, no more than two of whom may be from the
+41 same political party; and
+42 (ii) two members from the Senate, whom the president of the Senate appoints, no
+43 more than one of whom may be from the same political party;
+44 (b) the [executive director] commissioner of the Department of Veterans and Military
+45 Affairs or the [director's] commissioner's designee;
+46 (c) the chair of the Utah Veterans Advisory Council;
+47 (d) the [executive director] commissioner of the Department of Workforce Services or
+48 the [director's] commissioner's designee;
+49 (e) the [executive director] commissioner of the Department of Health and Human
+50 Services or the [director's] commissioner's designee;
+51 (f) the adjutant general of the Utah National Guard or the adjutant general's designee;
+52 [(g) the Guard and Reserve Transition Assistance Advisor;]
+53 [(h)] (g) a designee of the Utah Board of Higher Education[, whom] selected by the
+54 commissioner of higher education [selects, ]under the direction of the [board] Utah
+55 Board of Higher Education;
+56 [(i)] (h) subject to Subsection (3)(b), three representatives of veteran service
+57 organizations [whom] recommended by the Veterans Advisory Council[ recommends
+58 and the commission confirms];
+59 [(j)] (i) one member of the Executive Committee of the Utah Defense Alliance selected
+60 by the Executive Committee of the Utah Defense Alliance; and
+61 [(k)] (j) a representative invited from, and selected by, the Veterans Health
+62 Administration.
+63 (3)(a) [The] The commission may appoint up to six pro tempore members by majority
+64 vote of [the entire] current sitting commission [up to six pro tempore members,
+- 2 -
+
+12-11 14:30 H.B. 104
+65 representing:] members who have properly been selected, appointed, or otherwise
+66 designated.
+67 [(a) state or local government agencies;]
+68 [(b) interest groups concerned with veterans issues; or]
+69 [(c) the general public.]
+70 (b) Each representative recommended by the Veterans Advisory Council described in
+71 Subsection (2)(h) shall be confirmed by a majority vote of current sitting commission
+72 members who have properly been selected, appointed, or otherwise designated.
+73 (4)(a) The president of the Senate shall designate a member of the Senate appointed
+74 under Subsection (2)(a) as a cochair of the commission.
+75 (b) The speaker of the House of Representatives shall designate a member of the House
+76 of Representatives appointed under Subsection (2)(a) as a cochair of the commission.
+77 (5)(a) A majority of [the ] current sitting members of the commission[ shall constitute]
+78 who have properly been selected, appointed, or otherwise designated constitutes a
+79 quorum.
+80 (b) [ ]The action of a majority of a quorum described in Subsection (5)(a) constitutes [
+81 the] an action of the commission.
+82 (6) [The term for each pro tempore member appointed in accordance with Subsection (3)
+83 shall be two years from July 1 of the year of appointment. A pro tempore member may
+84 not serve more than three terms.] A member of the commission is appointed for a
+85 two-year term beginning July 1 of each odd-numbered year.
+86 (7)(a) If a member leaves office or is unable to serve, the vacancy shall be filled as it
+87 was originally appointed.[ ]
+88 (b) [A person] An individual appointed to fill a vacancy under Subsection [(6)] (7)(a)
+89 serves the remaining unexpired term of the member being replaced.[ If the remaining
+90 unexpired term is less than six months, the newly appointed member shall be
+91 reappointed on July 1. The time served until July 1 is not counted in the restriction set
+92 forth in Subsection (6).]
+93 (8) A member may not receive compensation or benefits for the member's service but may
+94 receive per diem and travel expenses in accordance with:
+95 (a) Section 63A-3-106;
+96 (b) Section 63A-3-107; and
+97 (c) rules made by the Division of Finance pursuant to Sections 63A-3-106 and
+98 63A-3-107.
+- 3 -
+
+H.B. 104 12-11 14:30
+99 (9) Salaries and expenses of the members of the commission who are legislators shall be
+100 paid in accordance with Section 36-2-2 and Legislative Joint Rules, Title 5, Chapter 3,
+101 Legislator Compensation.
+102 Section 3. Section 36-28-103 is amended to read:
+103 36-28-103 (Effective 05/05/27) (Repealed 01/01/30). Duties.
+105 (1) The commission shall:
+106 [(1)] (a) comply with [the rules of legislative interim committees] Legislative Joint Rules,
+107 Title 7, Chapter 1, Interim and Special Committees;
+108 [(2)] (b) study and make recommendations to the Legislature and governor on the
+109 following issues as [they] the issues impact active duty servicemembers, veterans, and [
+110 their ]dependents of active duty servicemembers and veterans:
+111 [(a)] (i) reintegration from military to civilian status;
+112 [(b)] (ii) employment;
+113 [(c)] (iii) finances;
+114 [(d)] (iv) education;
+115 [(e)] (v) health and mental health, including suicide prevention;
+116 [(f)] (vi) military affairs, including the impact of military bases; and
+117 [(g)] (vii) coordination of state and local government resources to assist active duty
+118 servicemembers, veterans, and their dependents; and
+119 [(3)] (c) consider the unique role of the Utah National Guard and [its] the Utah National
+120 Guard's servicemembers in regard to the issues described in Subsection [(2)] (1)(b).
+121 (2) The commission may meet up to six times per calendar year without approval from the
+122 Legislative Management Committee.
+123 Section 4. Effective Date.
+124 This bill takes effect on May 5, 2027.
+- 4 -

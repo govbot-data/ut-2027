@@ -1,0 +1,415 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-15 13:57 S.B. 83
+1 Untraceable Firearm Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Todd Weiler
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses firearms without serial numbers.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ requires the Bureau of Criminal Identification (bureau) to assign a serial number to a
+9 firearm upon request by an individual who makes or assembles a firearm that does not
+10 have a serial number;
+1 1 ▸ allows an individual who receives a serial number from the bureau to have the serial
+12 number permanently engraved or otherwise marked on the firearm by a federal firearms
+13 licensee;
+1 4 ▸ moves the offense of alteration of a number or mark on a handgun, which is currently in
+15 Title 53, Chapter 5a, Part 1, General Firearm Laws, to Title 76, Chapter 11, Part 2,
+16 General Weapons Violations;
+1 7 ▸ expands the offense of alteration of a number or mark on a handgun to be applicable to all
+18 firearms and renames the offense to reflect the offense's expanded scope;
+1 9 ▸ creates the criminal offense of selling a firearm without a lawful serial number or mark;
+20 and
+2 1 ▸ makes technical and conforming changes.
+22 Money Appropriated in this Bill:
+23 None
+24 Other Special Clauses:
+25 None
+26 Utah Code Sections Affected:
+27 AMENDS:
+28 53-5a-105, as renumbered and amended by Laws of Utah 2025, Chapter 208
+29 76-11-201, as last amended by Laws of Utah 2026, Chapter 200
+30 76-17-401, as last amended by Laws of Utah 2026, Chapter 330
+S.B.
+83
+
+S.B. 83 12-15 13:57
+31 ENACTS:
+32 76-11-222, Utah Code Annotated 1953
+33 RENUMBERS AND AMENDS:
+34 76-11-221, (Renumbered from 53-5a-106, as renumbered and amended by Laws of
+35 Utah 2025, Chapter 208)
+36
+37 Be it enacted by the Legislature of the state of Utah:
+38 Section 1. Section 53-5a-105 is amended to read:
+39 53-5a-105 . Serial number assigned to a firearm by the bureau.
+40 [(1) The department, upon request, may assign a distinguishing number or mark of
+41 identification to a handgun whenever it is without a manufacturer's number, or other
+42 mark of identification or whenever the manufacturer's number or other mark of
+43 identification or the distinguishing number or mark assigned by the department has been
+44 destroyed or obliterated.]
+45 (1) As used in this section:
+46 (a) "Federal firearms licensee" means the same as that term is defined in Section
+47 53-5a-601.
+48 (b) "Licensed importer" means the same as that term is defined in 18 U.S.C. Sec.
+49 921(a)(9).
+50 (c) "Licensed manufacturer" means the same as that term is defined in 18 U.S.C. Sec.
+51 921(a)(10).
+52 (2) The bureau shall:
+53 (a) upon a request by an individual who makes or assembles a firearm that does not have
+54 a serial number, assign a serial number to the firearm that complies with applicable
+55 federal requirements; and
+56 (b) maintain a record of each serial number assigned under Subsection (2)(a).
+57 (3) An individual who receives a serial number under Subsection (2) may have a federal
+58 firearms licensee permanently engrave or otherwise mark the serial number on the
+59 firearm in accordance with applicable federal requirements.
+60 [(2)] (4) Except as provided in Subsection [(3)] (5), an individual is guilty of a class A
+61 misdemeanor if the individual:
+62 (a) [who ] is not a federal firearms licensee; and
+63 (b) places or stamps a serial number or other mark of identification or distinguishing
+64 number on a [handgun except one assigned to the handgun by the department is
+- 2 -
+
+12-15 13:57 S.B. 83
+65 guilty of a class A misdemeanor] firearm.
+66 [(3)] (5) This section does not:
+67 (a) prohibit restoration of a firearm by the owner of the firearm of the name of the
+68 maker, model, or of the original manufacturer's number or other mark of
+69 identification when the restoration is authorized by the department;
+70 (b) prohibit a licensed manufacturer or licensed importer from placing, in the ordinary
+71 course of business, the name of the make, model, manufacturer's number, or other
+72 mark of identification upon a new [handgun] firearm; or
+73 (c) apply to a [handgun] firearm that is an antique firearm.
+74 Section 2. Section 76-11-201 is amended to read:
+75 76-11-201 . Definitions.
+76 As used in this part:
+77 (1) "Class D road" means the same as that term is defined in Section 72-3-105.
+78 (2) "Enter" means intrusion of the entire body.
+79 (3) "Federal firearms licensee" means the same as that term is defined in Section 53-5a-601.
+80 [(3)] (4) "Fully automatic weapon" means a firearm that fires, is designed to fire, or can be
+81 readily restored to fire, automatically more than one shot without manual reloading by a
+82 single function of the trigger.
+83 [(4)] (5) "Highway" means the same as that term is defined in Section 72-1-102.
+84 [(5)] (6) "House of worship" means a church, temple, synagogue, mosque, or other building
+85 set apart primarily for the purpose of worship in which religious services are held and
+86 the main body of which is kept for that use and not put to any other use inconsistent with
+87 the building's primary purpose.
+88 (7) "Licensed manufacturer" means the same as that term is defined in 18 U.S.C. Sec.
+89 921(a)(10).
+90 [(6)] (8) "Machinegun firearm attachment" means any part or combination of parts added to
+91 a semiautomatic firearm that allows the firearm to fire as a fully automatic weapon.
+92 [(7)] (9)(a) "Readily accessible for immediate use" means that a firearm or other
+93 dangerous weapon is carried on an individual's person or within such close proximity
+94 and in such a manner that it can be retrieved and used as readily as if carried on the
+95 individual's person.
+96 (b) "Readily accessible for immediate use" does not include a securely encased firearm.
+97 [(8)] (10)(a) "Securely encased firearm" means a firearm that is not readily accessible for
+98 immediate use.
+- 3 -
+
+S.B. 83 12-15 13:57
+99 (b) "Securely encased firearm" includes a loaded or unloaded firearm located in a gun
+100 rack, in a closed locked or unlocked case or container, or in a trunk or other storage
+101 area of a motor vehicle.
+102 (c) "Securely encased firearm" does not include a firearm in a glove box or console box
+103 unless the firearm is also in a holster or other case which covers the trigger
+104 mechanism.
+105 Section 3. Section 76-11-221, which is renumbered from Section 53-5a-106 is renumbered
+106 and amended to read:
+107 [53-5a-106] 76-11-221 . Alteration of a serial number or mark on a firearm.
+108 (1) Terms defined in Sections 76-1-101.5, 76-11-101, and 76-11-201 apply to this section.
+109 [(1)] (2) An [individual may not change, alter, remove, or obliterate] actor commits
+110 alteration of a serial number or mark on a firearm if the actor changes, alters, removes,
+111 or obliterates on the firearm:
+112 (a) [ ]the name of the [maker,] licensed manufacturer;
+113 (b) [ ]the model[,] designation; or
+114 (c) [ manufacturer's] the serial number[,] or other mark of identification[, including any
+115 distinguishing number or mark assigned by the department, on a handgun, without
+116 first having secured written permission from the department to make the change,
+117 alteration, removal,or obliteration.] placed on the firearm by:
+118 (i) the licensed manufacturer; or
+119 (ii) a federal firearms licensee under Subsection 53-5a-105(3).
+120 [(2)] (3) [Except as provided in Subsection (3), a] A violation of Subsection [(1)] (2) is a
+121 class A misdemeanor.
+122 [(3)] (4) This section does not apply to an actor:
+123 (a) [ a handgun] who performs an action described in Subsection (2) on a firearm that is
+124 an antique firearm[.] ; or
+125 (b) who changes, alters, removes, or obliterates a distinguishing number or mark
+126 assigned by the bureau under Section 53-5a-105 if the actor received written
+127 permission from the bureau to perform the change, alteration, removal, or obliteration.
+128 Section 4. Section 76-11-222 is enacted to read:
+129 76-11-222 . Selling a firearm without a lawful serial number or mark.
+130 (1)(a) As used in this section:
+131 (i) "Licensed importer" means the same as that term is defined in 18 U.S.C. Sec.
+132 921(a)(9).
+- 4 -
+
+12-15 13:57 S.B. 83
+133 (ii) "Licensed manufacturer" means the same as that term is defined in 18 U.S.C. Sec.
+134 921(a)(10).
+135 (iii) "Serial number" means a number engraved or cast on the receiver or frame of a
+136 firearm by:
+137 (A) a licensed importer or licensed manufacturer; or
+138 (B) a federal firearms licensee under Subsection 53-5a-105(3).
+139 (b) Terms defined in Sections 76-1-101.5, 76-11-101, and 76-11-201 apply to this
+140 section.
+141 (2) An actor commits selling a firearm without a lawful serial number or mark if the actor
+142 intentionally or knowingly sells a firearm that the actor knows:
+143 (a) does not have a serial number; or
+144 (b) has had a serial number changed, altered, removed, or obliterated.
+145 (3) A violation of Subsection (2) is a class A misdemeanor.
+146 Section 5. Section 76-17-401 is amended to read:
+147 76-17-401 . Definitions.
+148 As used in this part:
+149 (1)(a) "Enterprise" means an individual, sole proprietorship, partnership, corporation,
+150 business trust, association, or other legal entity, and a union or group of individuals
+151 associated in fact although not a legal entity.
+152 (b) "Enterprise" includes illicit as well as licit entities.
+153 (2) "Pattern of unlawful activity" means engaging in conduct that constitutes the
+154 commission of at least three episodes of unlawful activity, which episodes are not
+155 isolated, but have the same or similar purposes, results, participants, victims, or methods
+156 of commission, or otherwise are interrelated by distinguishing characteristics. Taken
+157 together, the episodes shall demonstrate continuing unlawful conduct and be related
+158 either to each other or to the enterprise. At least one of the episodes comprising a
+159 pattern of unlawful activity shall have occurred after July 31, 1981. The most recent act
+160 constituting part of a pattern of unlawful activity as defined by this part shall have
+161 occurred within five years of the commission of the next preceding act alleged as part of
+162 the pattern.
+163 (3) "Person" includes an individual or entity capable of holding a legal or beneficial interest
+164 in property, including state, county, and local governmental entities.
+165 (4) "Unlawful activity" means to directly engage in conduct or to solicit, request, command,
+166 encourage, or intentionally aid another person to engage in conduct that would constitute
+- 5 -
+
+S.B. 83 12-15 13:57
+167 an offense described by the following crimes or categories of crimes, or to attempt or
+168 conspire to engage in an act that would constitute any of those offenses, regardless of
+169 whether the act is in fact charged or indicted by an authority or is classified as a
+170 misdemeanor or a felony:
+171 (a) an act prohibited by the criminal provisions under Title 13, Chapter 10, Unauthorized
+172 Recording Practices Act;
+173 (b) an act prohibited by the criminal provisions under Title 19, Environmental Quality
+174 Code, Sections 19-1-102 through 19-7-109;
+175 (c) taking, destroying, or possessing wildlife or parts of wildlife for the primary purpose
+176 of sale, trade, or other pecuniary gain under Title 23A, Wildlife Resources Act, or
+177 Section 23A-5-311;
+178 (d) false claims for medical benefits, kickbacks, or other acts prohibited under Title 26B,
+179 Chapter 3, Part 11, Utah False Claims Act, Sections 26B-3-1101 through 26B-3-1112;
+180 (e) an act prohibited by the criminal provisions under Title 32B, Chapter 4, Criminal
+181 Offenses and Procedure Act;
+182 (f) unlawful marking of a handgun under Section 53-5a-105;
+183 [(g) alteration of number or mark on a handgun under Section 53-5a-106;]
+184 [(h)] (g) an act prohibited by the criminal provisions under Title 57, Chapter 11, Utah
+185 Uniform Land Sales Practices Act;
+186 [(i)] (h) an act prohibited by the criminal provisions under Chapter 18, Part 2, Offenses
+187 Concerning Controlled Substances, Part 4, Offenses Concerning Imitation Controlled
+188 Substances, Part 5, Clandestine Drug Labs, Title 58, Chapter 37, Controlled
+189 Substances, or Title 58, Chapter 37c, Controlled Substance Precursors;
+190 [(j)] (i) an act prohibited by the criminal provisions under Title 61, Chapter 1, Utah
+191 Uniform Securities Act;
+192 [(k)] (j) an act prohibited by the criminal provisions under Title 63G, Chapter 6a, Utah
+193 Procurement Code;
+194 [(l)] (k) assault under Section 76-5-102;
+195 [(m)] (l) aggravated assault under Section 76-5-103;
+196 [(n)] (m) terrorism under Section 76-5-107.3;
+197 [(o)] (n) a criminal homicide offense under Section 76-5-201;
+198 [(p)] (o) kidnapping under Section 76-5-301;
+199 [(q)] (p) aggravated kidnapping under Section 76-5-302;
+200 [(r)] (q) human trafficking for labor under Section 76-5-308;
+- 6 -
+
+12-15 13:57 S.B. 83
+201 [(s)] (r) human trafficking for commercial sexual exploitation under Section 76-5-308.1;
+202 [(t)] (s) human trafficking of a child for labor under Section 76-5-308.5;
+203 [(u)] (t) human trafficking of a child for commercial sexual exploitation under Section
+204 76-5-308.6;
+205 [(v)] (u) aggravated human trafficking for labor under Section 76-5-310;
+206 [(w)] (v) aggravated human trafficking for commercial sexual exploitation under Section
+207 76-5-310.2;
+208 [(x)] (w) human trafficking of a vulnerable adult for labor under Section 76-5-311;
+209 [(y)] (x) human trafficking of a vulnerable adult for commercial sexual exploitation
+210 under Section 76-5-312;
+211 [(z)] (y) human smuggling under Section 76-5-316;
+212 [(aa)] (z) aggravated human smuggling under Section 76-5-317;
+213 [(bb)] (aa) sexual exploitation of a minor under Section 76-5b-201;
+214 [(cc)] (bb) aggravated sexual exploitation of a minor under Section 76-5b-201.1;
+215 [(dd)] (cc) sexual extortion under Section 76-5b-204;
+216 [(ee)] (dd) aggravated sexual extortion under Section 76-5b-204.1;
+217 [(ff)] (ee) possession of apparent child sexual abuse material under Section 76-5b-207;
+218 [(gg)] (ff) distribution of apparent child sexual abuse material under Section 76-5b-208;
+219 [(hh)] (gg) unlawful activity regarding obscene material depicting the sexual abuse of a
+220 minor under Section 76-5b-209;
+221 [(ii)] (hh) arson under Section 76-6-102;
+222 [(jj)] (ii) aggravated arson under Section 76-6-103;
+223 [(kk)] (jj) causing a catastrophe under Section 76-6-105;
+224 [(ll)] (kk) burglary under Section 76-6-202;
+225 [(mm)] (ll) aggravated burglary under Section 76-6-203;
+226 [(nn)] (mm) burglary of a vehicle under Section 76-6-204;
+227 [(oo)] (nn) manufacture or possession of an instrument for burglary or theft under
+228 Section 76-6-205;
+229 [(pp)] (oo) robbery under Section 76-6-301;
+230 [(qq)] (pp) aggravated robbery under Section 76-6-302;
+231 [(rr)] (qq) theft under Section 76-6-404;
+232 [(ss)] (rr) theft by deception under Section 76-6-405;
+233 [(tt)] (ss) theft by extortion under Section 76-6-406;
+234 [(uu)] (tt) theft by receiving stolen property under Section 76-6-408;
+- 7 -
+
+S.B. 83 12-15 13:57
+235 [(vv)] (uu) theft of service under Section 76-6-409;
+236 [(ww)] (vv) forgery under Section 76-6-501;
+237 [(xx)] (ww) unlawful use of financial transaction card under Section 76-6-506.2;
+238 [(yy)] (xx) unlawful acquisition, possession, or transfer of financial transaction card
+239 under Section 76-6-506.3;
+240 [(zz)] (yy) financial transaction card offenses under Section 76-6-506.6;
+241 [(aaa)] (zz) deceptive business practices under Section 76-6-507;
+242 [(bbb)] (aaa) bribery or receiving bribe by person in the business of selection, appraisal,
+243 or criticism of goods or services under Section 76-6-508;
+244 [(ccc)] (bbb) bribery of a labor official under Section 76-6-509;
+245 [(ddd)] (ccc) defrauding of creditors under Section 76-6-511;
+246 [(eee)] (ddd) acceptance of deposit by insolvent financial institution under Section
+247 76-6-512;
+248 [(fff)] (eee) unlawful dealing of property by fiduciary under Section 76-6-513;
+249 [(ggg)] (fff) unlawful influence of a contest under Section 76-6-514;
+250 [(hhh)] (ggg) making a false credit report under Section 76-6-517;
+251 [(iii)] (hhh) criminal simulation under Section 76-6-518;
+252 [(jjj)] (iii) criminal usury under Section 76-6-520;
+253 [(kkk)] (jjj) insurance fraud under Section 76-6-521;
+254 [(lll)] (kkk) retail theft under Section 76-6-602;
+255 [(mmm)] (lll) unlawful computer technology access or action or denial of service attack
+256 under Section 76-6-703;
+257 [(nnn)] (mmm) identity fraud under Section 76-6-1102;
+258 [(ooo)] (nnn) mortgage fraud under Section 76-6-1203;
+259 [(ppp)] (ooo) sale of child under Section 76-7-203;
+260 [(qqq)] (ppp) bribery or offering a bribe under Section 76-8-103;
+261 [(rrr)] (qqq) threat to influence official or political action under Section 76-8-104;
+262 [(sss)] (rrr) receiving or soliciting bribe or bribery by public servant under Section
+263 76-8-105;
+264 [(ttt)] (sss) receiving bribe for endorsement of person as a public servant under Section
+265 76-8-106;
+266 [(uuu)] (ttt) bribery for endorsement of person as public servant under Section 76-8-106.1;
+267 [(vvv)] (uuu) official misconduct based on unauthorized acts or failure of duty under
+268 Section 76-8-201;
+- 8 -
+
+12-15 13:57 S.B. 83
+269 [(www)] (vvv) official misconduct concerning inside information under Section 76-8-202;
+270 [(xxx)] (www) obstruction of justice in a criminal investigation or proceeding under
+271 Section 76-8-306;
+272 [(yyy)] (xxx) acceptance of bribe or bribery to prevent criminal prosecution under
+273 Section 76-8-308;
+274 [(zzz)] (yyy) harboring or concealing an offender who has escaped from official custody
+275 under Section 76-8-309.2;
+276 [(aaaa)] (zzz) unlawfully advancing foreign organizations and governments under
+277 Section 76-8-321;
+278 [(bbbb)] (aaaa) making a false or inconsistent material statement under Section 76-8-502;
+279 [(cccc)] (bbbb) making a false or inconsistent statement under Section 76-8-503;
+280 [(dddd)] (cccc) making a written false statement under Section 76-8-504;
+281 [(eeee)] (dddd) tampering with a witness under Section 76-8-508;
+282 [(ffff)] (eeee) retaliation against a witness, victim, or informant under Section 76-8-508.3;
+283 [(gggg)] (ffff) receiving or soliciting a bribe as a witness under Section 76-8-508.7;
+284 [(hhhh)] (gggg) extortion or bribery to dismiss a criminal proceeding under Section
+285 76-8-509;
+286 [(iiii)] (hhhh) tampering with evidence under Section 76-8-510.5;
+287 [(jjjj)] (iiii) falsification or alteration of a government record under Section 76-8-511, if
+288 the record is a record described in Title 20A, Election Code, or Title 36, Chapter 11,
+289 Lobbyist Disclosure and Regulation Act;
+290 [(kkkk)] (jjjj) public assistance fraud by an applicant for public assistance under Section
+291 76-8-1203.1;
+292 [(llll)] (kkkk) public assistance fraud relating to obtaining or using public assistance
+293 under Section 76-8-1203.3;
+294 [(mmmm)] (llll) public assistance fraud by a provider under Section 76-8-1203.5;
+295 [(nnnn)] (mmmm) fraudulently misappropriating public assistance funds under Section
+296 76-8-1203.7;
+297 [(oooo)] (nnnn) public assistance fraud by a person facilitating an inaccurate public
+298 assistance application under Section 76-8-1203.9;
+299 [(pppp)] (oooo) false statement to obtain or increase unemployment compensation under
+300 Section 76-8-1301;
+301 [(qqqq)] (pppp) false statement to prevent or reduce unemployment compensation or
+302 liability under Section 76-8-1302;
+- 9 -
+
+S.B. 83 12-15 13:57
+303 [(rrrr)] (qqqq) unlawful failure to comply with the Employment Security Act requirement
+304 under Section 76-8-1303;
+305 [(ssss)] (rrrr) unlawful use or disclosure of employment information under Section
+306 76-8-1304;
+307 [(tttt)] (ssss) intentionally or knowingly causing one animal to fight with another under
+308 Subsection 76-13-202(2)(d) or (e), or Section 76-13-205 or 76-13-206 concerning
+309 dog fighting;
+310 [(uuuu)] (tttt) aggravated disorderly conduct on a street or highway under Section
+311 76-9-102.1;
+312 [(vvvv)] (uuuu) soliciting, recruiting, enticing, or intimidating a minor to join a criminal
+313 street gang under Section 76-9-803;
+314 [(wwww)] (vvvv) aggravated soliciting, recruiting, enticing, or intimidating a minor to
+315 join a criminal street gang under Section 76-9-803.1;
+316 [(xxxx)] (wwww) intimidating a minor to remain in a criminal street gang under Section
+317 76-9-803.2;
+318 [(yyyy)] (xxxx) aggravated intimidating a minor to remain in a criminal street gang under
+319 Section 76-9-803.3;
+320 (yyyy) alteration of number or mark on a handgun under Section 76-11-221;
+321 (zzzz) unlawful conduct involving an explosive, chemical, or incendiary device under
+322 Section 76-15-210;
+323 (aaaaa) unlawful conduct involving an explosive, chemical, or incendiary part under
+324 Section 76-15-211;
+325 (bbbbb) unlawful delivery or mailing of an explosive, chemical, or incendiary device
+326 under Section 76-15-209;
+327 (ccccc) forging or counterfeiting a trademark, trade name, or trade device under Section
+328 76-16-302;
+329 (ddddd) selling goods under a counterfeited trademark, trade name, or trade device
+330 under Section 76-16-303;
+331 (eeeee) sale in a container bearing a registered trademark of a substituted article under
+332 Section 76-16-304;
+333 (fffff) selling, trafficking, or withholding an article bearing a registered trademark or
+334 service mark with intent to defraud under Section 76-16-306;
+335 (ggggg) participating in gambling under Section 76-9-1402;
+336 (hhhhh) permitting gambling under Section 76-9-1403;
+- 10 -
+
+12-15 13:57 S.B. 83
+337 (iiiii) online gambling promotion under Section 76-9-1404;
+338 (jjjjj) general gambling promotion under Section 76-9-1405;
+339 (kkkkk) gambling fraud under Section 76-9-1406;
+340 (lllll) possessing a gambling device or record under Section 76-9-1407;
+341 (mmmmm) obtaining a benefit from a confidence game under Section 76-9-1410;
+342 (nnnnn) distributing pornographic material under Section 76-5c-202;
+343 (ooooo) aiding or abetting a minor in distributing pornographic material under Section
+344 76-5c-203;
+345 (ppppp) inducing acceptance of pornographic material under Section 76-5c-204;
+346 (qqqqq) distributing material harmful to minors under Section 76-5c-205;
+347 (rrrrr) aiding or abetting a minor in distributing material harmful to minors under
+348 Section 76-5c-206;
+349 (sssss) distributing obscene animal abuse material under Section 76-5c-215;
+350 (ttttt) distribution of a pornographic film for exhibition under Section 76-5c-305;
+351 (uuuuu) indecent public display in the presence of a minor under Section 76-5c-207;
+352 (vvvvv) engaging in prostitution under Section 76-5d-202;
+353 (wwwww) aiding prostitution under Section 76-5d-206;
+354 (xxxxx) exploitation of prostitution under Section 76-5d-207;
+355 (yyyyy) aggravated exploitation of prostitution under Section 76-5d-208;
+356 (zzzzz) communications fraud under Section 76-6-525;
+357 (aaaaaa) possession of a dangerous weapon with criminal intent under Section 76-11-208;
+358 (bbbbbb) an act prohibited by the criminal provisions of Chapter 9, Part 16, Money
+359 Laundering and Currency Transaction Reporting;
+360 (cccccc) vehicle compartment for contraband under Section 76-9-1902;
+361 (dddddd) unlawful creation, installation, or attachment of a contraband compartment
+362 under Section 76-9-1903;
+363 (eeeeee) an act prohibited by the criminal provisions of the laws governing taxation in
+364 this state; or
+365 (ffffff) an act illegal under the laws of the United States and enumerated in 18 U.S.C.
+366 Secs. 1961(1)(B), (C), and (D).
+367 Section 6. Effective Date.
+368 This bill takes effect on May 5, 2027.
+- 11 -

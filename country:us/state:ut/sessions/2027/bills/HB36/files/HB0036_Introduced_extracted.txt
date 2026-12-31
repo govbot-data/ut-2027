@@ -1,0 +1,756 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-04 15:20 H.B. 36
+1 Municipal Incorporation Revisions
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Ryan D. Wilcox
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Revenue and Taxation Interim Committee recommended this bill.
+6 Legislative Vote: 14 voting for 0 voting against 4 absent
+7 General Description:
+8 This bill modifies provisions related to municipal incorporation.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ defines terms;
+1 2 ▸ establishes timing requirements for newly incorporated municipalities to impose a
+13 property tax for the first time;
+1 4 ▸ requires the lieutenant governor to provide notice to the State Tax Commission regarding
+15 the feasibility consultant the lieutenant governor selects to conduct a feasibility study for
+16 a proposed municipal incorporation;
+1 7 ▸ facilitates information sharing regarding aggregated taxable sales between the State Tax
+18 Commission and the feasibility consultant, for purposes of determining revenue
+19 projections as part of a feasibility study; and
+2 0 ▸ makes technical corrections.
+21 Money Appropriated in this Bill:
+22 None
+23 Other Special Clauses:
+24 This bill provides retrospective operation.
+25 Utah Code Sections Affected:
+26 AMENDS:
+27 10-2a-205 (Effective 05/05/27) (Partially Repealed 07/01/28), as last amended by Laws
+28 of Utah 2025, Chapter 399
+29 10-2a-217 (Effective 05/05/27) (Applies beginning 01/01/27), as last amended by Laws
+30 of Utah 2019, Chapter 165
+H.B.
+36
+
+H.B. 36 12-04 15:20
+31 10-2a-510 (Effective 05/05/27) (Applies beginning 01/01/27) (Repealed 01/01/31), as
+32 enacted by Laws of Utah 2024, Chapter 534
+33 59-1-403 (Effective 05/05/27) (Partially Repealed 07/01/29), as last amended by Laws of
+34 Utah 2026, Chapter 482
+35
+36 Be it enacted by the Legislature of the state of Utah:
+37 Section 1. Section 10-2a-205 is amended to read:
+38 10-2a-205 (Effective 05/05/27) (Partially Repealed 07/01/28). Feasibility study --
+39 Feasibility study consultant -- Qualifications for proceeding with incorporation.
+40 (1)(a) The lieutenant governor shall, within 10 days after the day on which the lieutenant
+41 governor certifies a feasibility request under Subsection 10-2a-204(5)(a):
+42 (i) estimate the cost of a feasibility study under this section; and
+43 (ii) provide the estimated cost to the feasibility request sponsors.
+44 (b) The feasibility request sponsors shall pay to the lieutenant governor the amount of
+45 the estimated cost under Subsection (1)(a) of a feasibility study conducted on or after
+46 May 1, 2024.
+47 (c) Within 90 days after the feasibility request sponsors pay the estimated feasibility
+48 study cost under Subsection (1)(a), the lieutenant governor shall, in accordance with
+49 Subsection (2), engage a feasibility consultant to conduct a feasibility study.
+50 (2) The lieutenant governor shall:
+51 (a) select a feasibility consultant in accordance with Title 63G, Chapter 6a, Utah
+52 Procurement Code;
+53 (b) ensure that the feasibility consultant:
+54 (i) has expertise in the processes and economics of local government;
+55 (ii) is independent of and not affiliated with a sponsor of the feasibility request or the
+56 county in which the proposed municipality is located; and
+57 (iii) for a feasibility study for the proposed incorporation of a community council
+58 area, has expertise in the processes and economics of a municipal services district
+59 providing municipal services to an unincorporated island, as defined in Section
+60 10-2-814; [and]
+61 (c) require the feasibility consultant to:
+62 (i) submit a draft of the feasibility study to each applicable person with whom the
+63 feasibility consultant is required to consult under Subsection (3)(c) within 90 days
+64 after the day on which the lieutenant governor engages the feasibility consultant to
+- 2 -
+
+12-04 15:20 H.B. 36
+65 conduct the study;
+66 (ii) allow each person to whom the consultant provides a draft under Subsection
+67 (2)(c)(i) to review and provide comment on the draft;
+68 (iii) submit a completed feasibility study, including a one-page summary of the
+69 results, to the following within 120 days after the day on which the lieutenant
+70 governor engages the feasibility consultant to conduct the feasibility study:
+71 (A) the lieutenant governor;
+72 (B) the county legislative body of the county in which the incorporation is
+73 proposed;
+74 (C) the contact sponsor; and
+75 (D) each person to whom the consultant provided a draft under Subsection (2)(c)(i);
+76 and
+77 (iv) attend the public hearings described in Section 10-2a-207 to present the
+78 feasibility study results and respond to questions from the public[.] ; and
+79 (d) provide written notice of the feasibility consultant's name and contact information to
+80 the State Tax Commission.
+81 (3)(a) The feasibility study shall include:
+82 (i) an analysis of the population and population density within the area proposed for
+83 incorporation and the surrounding area;
+84 (ii) the current and projected five-year demographics and tax base within the
+85 boundaries of the proposed municipality and surrounding area, including
+86 household size and income, commercial and industrial development, and public
+87 facilities;
+88 (iii) subject to Subsection (3)(b), the current and five-year projected cost of providing
+89 municipal services to the proposed municipality, including administrative costs;
+90 (iv) assuming the same tax categories and tax rates as currently imposed by the
+91 county and all other current service providers, the present and five-year projected
+92 revenue for the proposed municipality;
+93 (v) an analysis of the risks and opportunities that might affect the actual costs
+94 described in Subsection (3)(a)(iii) or revenues described in Subsection (3)(a)(iv)
+95 of the newly incorporated municipality;
+96 (vi) an analysis of new revenue sources that may be available to the newly
+97 incorporated municipality that are not available before the area incorporates,
+98 including an analysis of the amount of revenues the municipality might obtain
+- 3 -
+
+H.B. 36 12-04 15:20
+99 from those revenue sources;
+100 (vii) the projected tax burden per household of any new taxes that may be levied
+101 within the proposed municipality within five years after incorporation;
+102 (viii) the fiscal impact of the municipality's incorporation on unincorporated areas,
+103 other municipalities, special districts, special service districts, and other
+104 governmental entities in the county; and
+105 (ix) if the county clerk excludes property from, or includes property in, the proposed
+106 municipality under Section 10-2a-204.5, an update to the map and legal
+107 description described in Subsection 10-2a-202(3)(c).
+108 (b)(i) In calculating the projected costs under Subsection (3)(a)(iii), the feasibility
+109 consultant shall assume the proposed municipality will provide a level and quality
+110 of municipal services that fairly and reasonably approximate the level and quality
+111 of municipal services that are provided to the area of the proposed municipality at
+112 the time the feasibility consultant conducts the feasibility study.
+113 (ii) In calculating the current cost of a municipal service under Subsection (3)(a)(iii),
+114 the feasibility consultant shall consider:
+115 (A) the amount it would cost the proposed municipality to provide the municipal
+116 service for the first five years after the municipality's incorporation; and
+117 (B) the current municipal service provider's present and five-year projected cost of
+118 providing the municipal service.
+119 (iii) In calculating costs under Subsection (3)(a)(iii), the feasibility consultant shall
+120 account for inflation and anticipated growth.
+121 (c) In conducting the feasibility study, the feasibility consultant shall consult with the
+122 following before submitting a draft of the feasibility study under Subsection (2)(c)(i):
+123 (i) if the proposed municipality will include lands owned by the United States federal
+124 government, the entity within the United States federal government that has
+125 jurisdiction over the land;
+126 (ii) if the proposed municipality will include lands owned by the state, the entity
+127 within state government that has jurisdiction over the land;
+128 (iii) each entity that provides a municipal service to a portion of the proposed
+129 municipality; and
+130 (iv) each other special service district that provides services to a portion of the
+131 proposed municipality.
+132 (d)(i) In conducting the feasibility study, the feasibility consultant may, in a form
+- 4 -
+
+12-04 15:20 H.B. 36
+133 prescribed by the State Tax Commission and subject to any information required
+134 by the State Tax Commission, request from the State Tax Commission available
+135 aggregated taxable sales information for the area proposed for incorporation.
+136 (ii) The feasibility consultant may use information received from the State Tax
+137 Commission under this Subsection (3)(d) only for purposes of calculating
+138 projected revenues for the proposed municipality under Subsection (3)(a)(iv).
+139 (4) If the five-year projected revenues calculated under Subsection (3)(a)(iv) exceed the
+140 five-year projected costs calculated under Subsection (3)(a)(iii) by more than 5%, the
+141 feasibility consultant shall project and report the expected annual revenue surplus to the
+142 contact sponsor and the lieutenant governor.
+143 (5)(a) Except as provided in Subsection (5)(b), if the results of the feasibility study, or a
+144 supplemental feasibility study described in Section 10-2a-206, show that the average
+145 annual amount of revenue calculated under Subsection (3)(a)(iv) does not exceed the
+146 average annual cost calculated under Subsection (3)(a)(iii) by more than 5%, the
+147 process to incorporate the area that is the subject of the feasibility study or
+148 supplemental feasibility study may not proceed.
+149 (b) The process to incorporate an area described in Subsection (5)(a) may proceed if a
+150 subsequent supplemental feasibility study conducted under Section 10-2a-206 for the
+151 proposed incorporation demonstrates compliance with Subsection (5)(a).
+152 (6) If the results of the feasibility study or revised feasibility study do not comply with
+153 Subsection (5), and if requested by the sponsors of the request, the feasibility consultant
+154 shall, as part of the feasibility study or revised feasibility study, make recommendations
+155 regarding how the boundaries of the proposed municipality may be altered to comply
+156 with Subsection (5).
+157 (7) The lieutenant governor shall post a copy of the feasibility study, and any supplemental
+158 feasibility study described in Section 10-2a-206, on the lieutenant governor's website
+159 and make a copy available for public review at the lieutenant governor's office.
+160 Section 2. Section 10-2a-217 is amended to read:
+161 10-2a-217 (Effective 05/05/27) (Applies beginning 01/01/27). Filing of notice and
+162 approved final local entity plat with lieutenant governor -- Effective date of
+163 incorporation -- Necessity of recording documents and effect of not recording.
+164 (1) The mayor of the future municipality shall:
+165 (a) within 30 days after the day of the canvass of the final election of municipal officers
+166 under Section 10-2a-215, file with the lieutenant governor:
+- 5 -
+
+H.B. 36 12-04 15:20
+167 (i) a copy of a notice of an impending boundary action, as defined in Section
+168 67-1a-6.5, that complies with Subsection 67-1a-6.5(3); and
+169 (ii) a copy of an approved final local entity plat, as defined in Section 67-1a-6.5; and
+170 (b) upon the lieutenant governor's issuance of a certificate of incorporation under
+171 Section 67-1a-6.5:
+172 (i) if the municipality is located within the boundary of a single county, submit to the
+173 recorder of that county the original:
+174 (A) notice of an impending boundary action;
+175 (B) certificate of incorporation; and
+176 (C) approved final local entity plat; or
+177 (ii) if the municipality is located within the boundaries of more than one county,
+178 submit the original of the documents described in Subsection (1)(b)(i) to one of
+179 those counties and a certified copy of those documents to each other county.
+180 (2)(a) The incorporation of a new municipality is effective upon the lieutenant
+181 governor's issuance of a certificate of incorporation under Section 67-1a-6.5.
+182 (b) Notwithstanding any other provision of law, a municipality is conclusively presumed
+183 to be lawfully incorporated and existing if, for two years following the municipality's
+184 incorporation:
+185 (i)(A) the municipality has levied and collected a property tax; or
+186 (B) for a municipality incorporated on or after July 1, 1998, the municipality has
+187 imposed a sales and use tax; and
+188 (ii) no challenge to the existence or incorporation of the municipality has been filed
+189 in the district court for the county in which the municipality is located.
+190 (3)[(a) The effective date of an incorporation for purposes of assessing property within
+191 the new municipality is governed by Section 59-2-305.5.]
+192 (a) A newly incorporated municipality may not levy or collect a property tax on property
+193 within the municipality until the first calendar year in which the municipality's
+194 incorporation is effective as of January 1.
+195 (b) [Until] Subject to Subsection (3)(a), until the documents listed in Subsection (1)(b)
+196 are recorded in the office of the recorder of each county in which the property is
+197 located, a newly incorporated municipality may not:
+198 (i) levy or collect a property tax on property within the municipality;
+199 (ii) levy or collect an assessment on property within the municipality; or
+200 (iii) charge or collect a fee for service provided to property within the municipality.
+- 6 -
+
+12-04 15:20 H.B. 36
+201 Section 3. Section 10-2a-510 is amended to read:
+202 10-2a-510 (Effective 05/05/27) (Applies beginning 01/01/27) (Repealed 01/01/31).
+203 Transitioning from a preliminary municipality to a town -- Petition -- Election of officers.
+204 (1) Within 30 days after the day on which the population of a preliminary municipality
+205 exceeds 99 people, a person who filed the application to incorporate as a preliminary
+206 municipality or a resident of the preliminary municipality shall file with the lieutenant
+207 governor a petition to transition the preliminary municipality into a town.
+208 (2) A petition to transition a preliminary municipality into a town shall include:
+209 (a) a request that the lieutenant governor certify the transition of the preliminary
+210 municipality to, and the incorporation of the preliminary municipality as, a town;
+211 (b) the name, address, and phone number of the person filing the request;
+212 (c) the map or plat of the preliminary municipality;
+213 (d) a legal description of the boundaries of the preliminary municipality;
+214 (e) information regarding the preliminary municipality, including:
+215 (i) the number of residences in the preliminary municipality;
+216 (ii) the population of the preliminary municipality;
+217 (iii) the number of adults and the number of children who reside in the preliminary
+218 municipality; and
+219 (iv) information regarding the providers of municipal services and emergency
+220 services to the preliminary municipality;
+221 (f) the proposed name for the town; and
+222 (g) a signature sheet containing the names, addresses, and signatures of a majority of the
+223 adult residents of the preliminary municipality, supporting the proposed name for the
+224 town.
+225 (3) Within 30 days after the day on which a person files a petition to transition a
+226 preliminary municipality into a town, the lieutenant governor shall:
+227 (a) determine whether the preliminary municipality has a population of more than 99
+228 people;
+229 (b) examine the petition to determine whether the petition complies with Subsection (2);
+230 (c) if the lieutenant governor determines that the preliminary municipality has a
+231 population of more than 99 people and that the petition complies with Subsection (2),
+232 proceed to transition the preliminary municipality as a town in accordance with
+233 Subsection (4);
+234 (d) if the lieutenant governor determines that the preliminary municipality has a
+- 7 -
+
+H.B. 36 12-04 15:20
+235 population of less than 100 people, deny the petition, inform the person who filed the
+236 petition of the determination, and request that the person refile the petition when the
+237 population exceeds 99 people; and
+238 (e) if the lieutenant governor determines that the petition fails to comply with Subsection
+239 (2), deny the petition, inform the person who filed the petition of the denial and the
+240 reason for the denial, and request that the person correct and refile the petition.
+241 (4) After making the determination described in Subsection (3)(c), the lieutenant governor
+242 shall:
+243 (a) inform the person who filed the petition of the determination;
+244 (b) inform the county in which the preliminary municipality is located of the
+245 determination; and
+246 (c) direct the county to conduct an election for mayor and city council of the future
+247 town, to be held on the date of the next regular general election described in Section
+248 20A-1-201, or the next municipal general election described in Section 20A-1-202,
+249 that is at least 65 days after the day on which the lieutenant governor directs the
+250 county to hold the election.
+251 (5) The county shall:
+252 (a) comply with the direction given by the lieutenant governor under Subsection (4)(c);
+253 (b) determine the initial terms of the mayor and municipal council members to ensure
+254 that:
+255 (i) the mayor and two of the municipal county members are elected in the next
+256 municipal general election;
+257 (ii) the remaining municipal council members are elected at elections that result in
+258 the staggering of council member terms; and
+259 (iii) the council members who receive the highest number of votes are assigned the
+260 longer initial terms; and
+261 (c) provide notice of the election for the preliminary municipality as a class B notice
+262 under Section 63G-30-102, for at least three weeks before the day of the election.
+263 (6) The notice described in Subsection (5)(c) shall include:
+264 (a) a statement of the contents of the petition to transition the preliminary municipality
+265 to a town;
+266 (b) a description of the area to be incorporated as a town;
+267 (c) the name of the town;
+268 (d) information about the deadline for an individual to file a declaration of candidacy to
+- 8 -
+
+12-04 15:20 H.B. 36
+269 become a candidate for mayor or municipal council;
+270 (e) information about the initial terms of office;
+271 (f) a statement of the date and time of the election and the location of polling places; and
+272 (g) a statement that the purpose of the election is to elect a mayor and a council to
+273 govern the town upon the town's incorporation.
+274 (7)(a) In addition to the notice described in Subsection (6), the county clerk shall publish
+275 and distribute, before the election is held, a voter information pamphlet:
+276 (i) in accordance with the procedures and requirements of Section 20A-7-402;
+277 (ii) in consultation with the lieutenant governor; and
+278 (iii) in a manner that the county clerk determines is adequate.
+279 (b) The voter information pamphlet described in Subsection (7)(a):
+280 (i) shall inform the public of the election and the purpose of the election; and
+281 (ii) may include additional information regarding the election of the elected officials
+282 and the incorporation of the town.
+283 (8) An individual may not vote in the election described in this section unless the individual
+284 is a registered voter who is a resident, as defined in Section 20A-1-102, within the
+285 boundaries of the preliminary municipality.
+286 (9) The town, incorporated under Subsection (10)(b), shall pay to the county the cost of
+287 running the election described in this section.
+288 (10) On the day after the day on which the canvass for the election is completed:
+289 (a) the elected mayor and council members shall take office and replace the board chair
+290 and board members of the preliminary municipality;
+291 (b) the lieutenant governor shall issue a certification that the preliminary municipality
+292 has transitioned to, and is incorporated as, a town; and
+293 (c) subject to Subsection (14), the town holds all authority and power of a town.
+294 (11) The former mayor and council members for the preliminary municipality shall assist
+295 the newly-elected mayor of the town and the newly-elected council members of the
+296 town with the transition to a town and the transfer of power to the elected government of
+297 the town.
+298 (12) The initial government of a town incorporated under this section is the five member
+299 council form of government described in Chapter 3b, Part 4, Five-Member Council
+300 Form of Municipal Government, with the mayor and counsel members elected at large.
+301 (13) Within 30 days after the day on which the mayor takes office under Subsection (10)(a),
+302 the mayor shall record the certification described in Subsection (10)(b), and a copy of
+- 9 -
+
+H.B. 36 12-04 15:20
+303 the plat for the municipality, with the county recorder.
+304 (14)(a) A town incorporated under this section may not levy or collect a property tax on
+305 property within the town until the first calendar year in which the town's
+306 incorporation is effective as of January 1.
+307 (b) [Until] Subject to Subsection (14)(a), until the mayor complies with Subsection (13),
+308 the municipality may not:
+309 [(a)] (i) levy or collect a property tax on property within the municipality;
+310 [(b)] (ii) levy or collect an assessment on property within the municipality; or
+311 [(c)] (iii) charge or collect a fee for a service provided to property within the
+312 municipality.
+313 (15) Section 10-2a-220 applies to a town incorporated under this section.
+314 Section 4. Section 59-1-403 is amended to read:
+315 59-1-403 (Effective 05/05/27) (Partially Repealed 07/01/29). Confidentiality --
+316 Exceptions -- Penalty -- Application to property tax.
+317 (1) As used in this section:
+318 (a) "Distributed tax, fee, or charge" means a tax, fee, or charge:
+319 (i) the commission administers under:
+320 (A) this title, other than a tax under Chapter 12, Part 2, Local Sales and Use Tax
+321 Act;
+322 (B) Title 10, Chapter 1, Part 3, Municipal Energy Sales and Use Tax Act;
+323 (C) Title 10, Chapter 1, Part 4, Municipal Telecommunications License Tax Act;
+324 (D) Section 19-6-805;
+325 (E) Section 63H-1-205; or
+326 (F) Title 69, Chapter 2, Part 4, Prepaid Wireless Telecommunications Service
+327 Charges; and
+328 (ii) with respect to which the commission distributes the revenue collected from the
+329 tax, fee, or charge to a qualifying jurisdiction.
+330 (b) "Feasibility consultant" means the person or firm selected by the lieutenant governor
+331 to conduct a feasibility study for a proposed incorporation of a municipality, as
+332 specified in the written notice required by Subsection 59-2a-205(2)(d).
+333 [(b)] (c) "GOED" means the Governor's Office of Economic Development created in
+334 Section 63N-1a-301.
+335 [(c)] (d) "Qualifying jurisdiction" means:
+336 (i) a county, city, or town;
+- 10 -
+
+12-04 15:20 H.B. 36
+337 (ii) the military installation development authority created in Section 63H-1-201;
+338 (iii) the Utah Inland Port Authority created in Section 11-58-201; or
+339 (iv) the Utah Fairpark Area Investment and Restoration District created in Section
+340 11-70-201.
+341 (2)(a) Any of the following may not divulge or make known in any manner any
+342 information gained by that person from any return filed with the commission:
+343 (i) a tax commissioner;
+344 (ii) an agent, clerk, or other officer or employee of the commission; or
+345 (iii) a representative, agent, clerk, or other officer or employee of any county, city, or
+346 town.
+347 (b) An official charged with the custody of a return filed with the commission is not
+348 required to produce the return or evidence of anything contained in the return in any
+349 action or proceeding in any court, except:
+350 (i) in accordance with judicial order;
+351 (ii) on behalf of the commission in any action or proceeding under:
+352 (A) this title; or
+353 (B) other law under which persons are required to file returns with the
+354 commission;
+355 (iii) on behalf of the commission in any action or proceeding to which the
+356 commission is a party; or
+357 (iv) on behalf of any party to any action or proceeding under this title if the report or
+358 facts shown by the return are directly involved in the action or proceeding.
+359 (c) Notwithstanding Subsection (2)(b), a court may require the production of, and may
+360 admit in evidence, any portion of a return or of the facts shown by the return, as are
+361 specifically pertinent to the action or proceeding.
+362 (d) Notwithstanding any other provision of state law, a person described in Subsection
+363 (2)(a) may not divulge or make known in any manner any information gained by that
+364 person from any return filed with the commission to the extent that the disclosure is
+365 prohibited under federal law.
+366 (3) This section does not prohibit:
+367 (a) a person or that person's authorized representative from receiving a copy of any
+368 return or report filed in connection with that person's own tax;
+369 (b) the publication of statistics as long as the statistics are classified to prevent the
+370 identification of particular reports or returns; and
+- 11 -
+
+H.B. 36 12-04 15:20
+371 (c) the inspection by the attorney general or other legal representative of the state of the
+372 report or return of any taxpayer:
+373 (i) who brings action to set aside or review a tax based on the report or return;
+374 (ii) against whom an action or proceeding is contemplated or has been instituted
+375 under this title; or
+376 (iii) against whom the state has an unsatisfied money judgment.
+377 (4)(a) Notwithstanding Subsection (2) and for purposes of administration, the
+378 commission may by rule, made in accordance with Title 63G, Chapter 3, Utah
+379 Administrative Rulemaking Act, provide for a reciprocal exchange of information
+380 with:
+381 (i) the United States Internal Revenue Service; or
+382 (ii) the revenue service of any other state.
+383 (b) Notwithstanding Subsection (2) and for all taxes except individual income tax and
+384 corporate franchise tax, the commission may by rule, made in accordance with Title
+385 63G, Chapter 3, Utah Administrative Rulemaking Act, share information gathered
+386 from returns and other written statements with the federal government, any other
+387 state, any of the political subdivisions of another state, or any political subdivision of
+388 this state, except as limited by Sections 59-12-209 and 59-12-210, if the political
+389 subdivision, other state, or the federal government grant substantially similar
+390 privileges to this state.
+391 (c) Notwithstanding Subsection (2) and for all taxes except individual income tax and
+392 corporate franchise tax, the commission may by rule, in accordance with Title 63G,
+393 Chapter 3, Utah Administrative Rulemaking Act, provide for the issuance of
+394 information concerning the identity and other information of taxpayers who have
+395 failed to file tax returns or to pay any tax due.
+396 (d) Notwithstanding Subsection (2), the commission shall provide to the director of the
+397 Division of Environmental Response and Remediation, as defined in Section
+398 19-6-402, as requested by the director of the Division of Environmental Response
+399 and Remediation, any records, returns, or other information filed with the
+400 commission under Chapter 13, Motor and Special Fuel Tax Act, or Section
+401 19-6-410.5 regarding the environmental assurance program participation fee.
+402 (e) Notwithstanding Subsection (2), at the request of any person the commission shall
+403 provide that person sales and purchase volume data reported to the commission on a
+404 report, return, or other information filed with the commission under:
+- 12 -
+
+12-04 15:20 H.B. 36
+405 (i) Chapter 13, Part 2, Motor Fuel; or
+406 (ii) Chapter 13, Part 4, Aviation Fuel.
+407 (f) Notwithstanding Subsection (2), upon request from a tobacco product manufacturer,
+408 as defined in Section 59-22-202, the commission shall report to the manufacturer:
+409 (i) the quantity of cigarettes, as defined in Section 59-22-202, produced by the
+410 manufacturer and reported to the commission for the previous calendar year under
+411 Section 59-14-407; and
+412 (ii) the quantity of cigarettes, as defined in Section 59-22-202, produced by the
+413 manufacturer for which a tax refund was granted during the previous calendar
+414 year under Section 59-14-401 and reported to the commission under Subsection
+415 59-14-401(1)(a)(v).
+416 (g) Notwithstanding Subsection (2), the commission shall notify manufacturers,
+417 distributors, wholesalers, and retail dealers of a tobacco product manufacturer that is
+418 prohibited from selling cigarettes to consumers within the state under Subsection
+419 59-14-210(2).
+420 (h) Notwithstanding Subsection (2), the commission may:
+421 (i) provide to the Division of Consumer Protection within the Department of
+422 Commerce and the attorney general data:
+423 (A) reported to the commission under Section 59-14-212; or
+424 (B) related to a violation under Section 59-14-211; and
+425 (ii) upon request, provide to any person data reported to the commission under
+426 Subsections 59-14-212(1)(a) through (c) and Subsection 59-14-212(1)(g).
+427 (i) Notwithstanding Subsection (2), the commission shall, at the request of a committee
+428 of the Legislature, the Office of the Legislative Fiscal Analyst, or the Governor's
+429 Office of Planning and Budget, provide to the committee or office the total amount of
+430 revenue collected by the commission under Chapter 24, Radioactive Waste Facility
+431 Tax Act, for the time period specified by the committee or office.
+432 (j) Notwithstanding Subsection (2), the commission shall make the directory required by
+433 Section 59-14-603 available for public inspection.
+434 (k) Notwithstanding Subsection (2), the commission may share information with federal,
+435 state, or local agencies as provided in Subsection 59-14-606(3).
+436 (l)(i) Notwithstanding Subsection (2), the commission shall provide the Office of
+437 Recovery Services within the Department of Health and Human Services any
+438 relevant information obtained from a return filed under Chapter 10, Individual
+- 13 -
+
+H.B. 36 12-04 15:20
+439 Income Tax Act, regarding a taxpayer who has become obligated to the Office of
+440 Recovery Services.
+441 (ii) The information described in Subsection (4)(l)(i) may be provided by the Office
+442 of Recovery Services to any other state's child support collection agency involved
+443 in enforcing that support obligation.
+444 (m)(i) Notwithstanding Subsection (2), upon request from the state court
+445 administrator, the commission shall provide to the state court administrator, the
+446 name, address, telephone number, county of residence, and social security number
+447 on resident returns filed under Chapter 10, Individual Income Tax Act.
+448 (ii) The state court administrator may use the information described in Subsection
+449 (4)(m)(i) only as a source list for the master jury list described in Section
+450 78B-1-106.
+451 (n)(i) As used in this Subsection (4)(n):
+452 [(A) "GOED" means the Governor's Office of Economic Development created in
+453 Section 63N-1a-301.]
+454 [(B)] (A) "Income tax information" means information gained by the commission
+455 that is required to be attached to or included in a return filed with the
+456 commission under Chapter 7, Corporate Franchise and Income Taxes, or
+457 Chapter 10, Individual Income Tax Act.
+458 [(C)] (B) "Other tax information" means information gained by the commission
+459 that is required to be attached to or included in a return filed with the
+460 commission except for a return filed under Chapter 7, Corporate Franchise and
+461 Income Taxes, or Chapter 10, Individual Income Tax Act.
+462 [(D)] (C) "Tax information" means income tax information or other tax
+463 information.
+464 (ii)(A) Notwithstanding Subsection (2) and except as provided in Subsection
+465 (4)(n)(ii)(B) or (C), the commission shall at the request of GOED provide to
+466 GOED all income tax information.
+467 (B) For purposes of a request for income tax information made under Subsection
+468 (4)(n)(ii)(A), GOED may not request and the commission may not provide to
+469 GOED a person's address, name, social security number, or taxpayer
+470 identification number.
+471 (C) In providing income tax information to GOED, the commission shall in all
+472 instances protect the privacy of a person as required by Subsection (4)(n)(ii)(B).
+- 14 -
+
+12-04 15:20 H.B. 36
+473 (iii)(A) Notwithstanding Subsection (2) and except as provided in Subsection
+474 (4)(n)(iii)(B), the commission shall, at the request of GOED, provide to GOED
+475 other tax information.
+476 (B) Before providing other tax information to GOED, the commission shall redact
+477 or remove any name, address, social security number, or taxpayer identification
+478 number.
+479 (iv) GOED may provide tax information received from the commission in accordance
+480 with this Subsection (4)(n) only:
+481 (A) as a fiscal estimate, fiscal note information, or statistical information; and
+482 (B) if the tax information is classified to prevent the identification of a particular
+483 return.
+484 (v)(A) A person may not request tax information from GOED under Title 63G,
+485 Chapter 2, Government Records Access and Management Act, or this section,
+486 if GOED received the tax information from the commission in accordance with
+487 this Subsection (4)(n).
+488 (B) GOED may not provide to a person that requests tax information in
+489 accordance with Subsection (4)(n)(v)(A) any tax information other than the tax
+490 information GOED provides in accordance with Subsection (4)(n)(iv).
+491 (o) Notwithstanding Subsection (2), the commission may provide to the governing board
+492 of the agreement or a taxing official of another state, the District of Columbia, the
+493 United States, or a territory of the United States:
+494 (i) the following relating to an agreement sales and use tax:
+495 (A) information contained in a return filed with the commission;
+496 (B) information contained in a report filed with the commission;
+497 (C) a schedule related to Subsection (4)(o)(i)(A) or (B); or
+498 (D) a document filed with the commission; or
+499 (ii) a report of an audit or investigation made with respect to an agreement sales and
+500 use tax.
+501 (p) Notwithstanding Subsection (2), the commission may provide information
+502 concerning a taxpayer's state income tax return or state income tax withholding
+503 information to the Driver License Division if the Driver License Division:
+504 (i) requests the information; and
+505 (ii) provides the commission with a signed release form from the taxpayer allowing
+506 the Driver License Division access to the information.
+- 15 -
+
+H.B. 36 12-04 15:20
+507 (q) Notwithstanding Subsection (2), the commission shall provide to the Utah
+508 Communications Authority, or a division of the Utah Communications Authority, the
+509 information requested by the authority under Sections 63H-7a-302, 63H-7a-402, and
+510 63H-7a-502.
+511 (r) Notwithstanding Subsection (2), the commission shall provide to the Utah
+512 Educational Savings Plan information related to a resident or nonresident individual's
+513 contribution to a Utah Educational Savings Plan account as designated on the
+514 resident or nonresident's individual income tax return as provided under Section
+515 59-10-1313.
+516 (s) Notwithstanding Subsection (2), for the purpose of verifying eligibility under
+517 Sections 26B-3-106 and 26B-3-903, the commission shall provide an eligibility
+518 worker with the Department of Health and Human Services or the department's
+519 designee with the adjusted gross income of an individual if:
+520 (i) an eligibility worker with the Department of Health and Human Services or the
+521 department's designee requests the information from the commission; and
+522 (ii) the eligibility worker has complied with the identity verification and consent
+523 provisions of Sections 26B-3-106 and 26B-3-903.
+524 (t) Notwithstanding Subsection (2), the commission may provide to a county, as
+525 determined by the commission, information declared on an individual income tax
+526 return in accordance with Section 59-10-103.1 that relates to eligibility to claim a
+527 residential exemption authorized under Section 59-2-103.
+528 (u) Notwithstanding Subsection (2), the commission shall provide a report regarding any
+529 access line provider that is over 90 days delinquent in payment to the commission of
+530 amounts the access line provider owes under Title 69, Chapter 2, Part 4, Prepaid
+531 Wireless Telecommunications Service Charges, to the board of the Utah
+532 Communications Authority created in Section 63H-7a-201.
+533 (v) Notwithstanding Subsection (2), the commission shall provide the Department of
+534 Environmental Quality a report on the amount of tax paid by a radioactive waste
+535 facility for the previous calendar year under Section 59-24-103.5.
+536 (w) Notwithstanding Subsection (2), the commission may, upon request, provide to the
+537 Department of Workforce Services any information received under Chapter 10, Part
+538 4, Withholding of Tax, that is relevant to the duties of the Department of Workforce
+539 Services.
+540 (x) Notwithstanding Subsection (2), the commission may provide the Public Service
+- 16 -
+
+12-04 15:20 H.B. 36
+541 Commission or the Division of Public Utilities information related to a seller that
+542 collects and remits to the commission a charge described in Subsection 69-2-405(2),
+543 including the seller's identity and the number of charges described in Subsection
+544 69-2-405(2) that the seller collects.
+545 (y)(i) Notwithstanding Subsection (2), the commission shall provide to each
+546 qualifying jurisdiction the collection data necessary to verify the revenue collected
+547 by the commission for a distributed tax, fee, or charge collected within the
+548 qualifying jurisdiction.
+549 (ii) In addition to the information provided under Subsection (4)(y)(i), the
+550 commission shall provide a qualifying jurisdiction with copies of returns and other
+551 information relating to a distributed tax, fee, or charge collected within the
+552 qualifying jurisdiction.
+553 (iii)(A) To obtain the information described in Subsection (4)(y)(ii), the chief
+554 executive officer or the chief executive officer's designee of the qualifying
+555 jurisdiction shall submit a written request to the commission that states the
+556 specific information sought and how the qualifying jurisdiction intends to use
+557 the information.
+558 (B) The information described in Subsection (4)(y)(ii) is available only in official
+559 matters of the qualifying jurisdiction.
+560 (iv) Information that a qualifying jurisdiction receives in response to a request under
+561 this subsection is:
+562 (A) classified as a private record under Title 63G, Chapter 2, Government Records
+563 Access and Management Act; and
+564 (B) subject to the confidentiality requirements of this section.
+565 (z) Notwithstanding Subsection (2), the commission shall provide the Alcoholic
+566 Beverage Services Commission, upon request, with taxpayer status information
+567 related to state tax obligations necessary to comply with the requirements described
+568 in Section 32B-1-203.
+569 (aa) Notwithstanding Subsection (2), the commission shall inform the Department of
+570 Workforce Services, as soon as practicable, whether an individual claimed and is
+571 entitled to claim a federal earned income tax credit for the year requested by the
+572 Department of Workforce Services if:
+573 (i) the Department of Workforce Services requests this information; and
+574 (ii) the commission has received the information release described in Section
+- 17 -
+
+H.B. 36 12-04 15:20
+575 35A-9-604.
+576 (bb)(i) As used in this Subsection (4)(bb), "unclaimed property administrator" means
+577 the administrator or the administrator's agent, as those terms are defined in Section
+578 67-4a-102.
+579 (ii)(A) Notwithstanding Subsection (2), upon request from the unclaimed property
+580 administrator, subject to the commission's availability of the information, and
+581 to the extent allowed under federal law, the commission shall provide the
+582 unclaimed property administrator the name, address, telephone number, email
+583 address, county of residence, and social security number or federal employer
+584 identification number on any return filed under Chapter 7, Corporate Franchise
+585 and Income Taxes, or Chapter 10, Individual Income Tax Act.
+586 (B) The unclaimed property administrator may use the information described in
+587 Subsection (4)(bb)(ii)(A) only for the purpose of returning unclaimed property
+588 to the property's owner in accordance with Title 67, Chapter 4a, Revised
+589 Uniform Unclaimed Property Act.
+590 (iii) The unclaimed property administrator is subject to the confidentiality provisions
+591 of this section with respect to any information the unclaimed property
+592 administrator receives under this Subsection (4)(bb).
+593 (iv) The commission is not liable for actions arising from the unclaimed property
+594 administrator's use of information that the commission provides to the unclaimed
+595 property administrator upon request under this Subsection (4)(bb).
+596 (cc) Notwithstanding Subsection (2), the commission may, upon request, disclose a
+597 taxpayer's state individual income tax information to a program manager of the Utah
+598 Fits All Scholarship Program under Section 53F-6-402 if:
+599 (i) the taxpayer consents in writing to the disclosure;
+600 (ii) the taxpayer's written consent includes the taxpayer's name, social security
+601 number, and any other information the commission requests that is necessary to
+602 verify the identity of the taxpayer; and
+603 (iii) the program manager provides the taxpayer's written consent to the commission.
+604 (dd) Notwithstanding Subsection (2), the commission may, upon request, disclose a
+605 taxpayer's state individual income tax information to a scholarship granting
+606 organization of the Carson Smith Opportunity Scholarship Program under Section
+607 53E-7-402 if:
+608 (i) the taxpayer consents in writing to the disclosure;
+- 18 -
+
+12-04 15:20 H.B. 36
+609 (ii) the taxpayer's written consent includes the taxpayer's name, social security
+610 number, and any other information the commission requests that is necessary to
+611 verify the identity of the taxpayer; and
+612 (iii) the program manager provides the taxpayer's written consent to the commission.
+613 (ee) Notwithstanding Subsection (2), the commission may provide to the Division of
+614 Finance within the Department of Government Operations any information necessary
+615 to facilitate a payment from the commission to a taxpayer, including:
+616 (i) the name of the taxpayer entitled to the payment or any other person legally
+617 authorized to receive the payment;
+618 (ii) the taxpayer identification number of the taxpayer entitled to the payment;
+619 (iii) the payment identification number and amount of the payment;
+620 (iv) the tax year to which the payment applies and date on which the payment is due;
+621 (v) a mailing address to which the payment may be directed; and
+622 (vi) information regarding an account at a depository institution to which the
+623 payment may be directed, including the name of the depository institution, the
+624 type of account, the account number, and the routing number for the account.
+625 (ff) Notwithstanding Subsection (2), the commission shall provide the total amount of
+626 revenue collected by the commission under Subsection 59-5-202(5):
+627 (i) at the request of a committee of the Legislature, the Office of the Legislative
+628 Fiscal Analyst, or the Governor's Office of Planning and Budget, to the committee
+629 or office for the time period specified by the committee or office; and
+630 (ii) to the Division of Finance for purposes of the Division of Finance administering
+631 Subsection 59-5-202(5).
+632 (gg) Notwithstanding Subsection (2), the commission may provide the Department of
+633 Agriculture and Food with information from a return filed in accordance with
+634 Chapter 31, Specialized Product Licensing and Tax Act.
+635 (hh) Notwithstanding Subsection (2), the commission shall provide the Department of
+636 Workforce Services with the information described in Section 35A-3-105.
+637 (ii) Notwithstanding Subsection (2), the commission may provide aggregated
+638 information to the Utah Population Committee, created in Section 63C-20-103, if the
+639 Utah Population Committee requests the information in accordance with Section
+640 63C-20-105.
+641 (jj) Notwithstanding Subsection (2), the commission shall provide the Division of
+642 Consumer Protection the name and identifying information of a covered entity, as
+- 19 -
+
+H.B. 36 12-04 15:20
+643 defined in Section 59-38-102, that collects and remits to the commission a tax
+644 described in Section 59-38-103.
+645 (kk) Notwithstanding Subsection (2), the commission shall provide the feasibility
+646 consultant with available aggregated taxable sales information for the area proposed
+647 for incorporation, if the feasibility consultant requests the information and provides
+648 to the commission any additional information required by the commission in
+649 accordance with Subsection 10-2a-205(3)(d).
+650 (5)(a) Each report and return shall be preserved for at least three years.
+651 (b) After the three-year period provided in Subsection (5)(a) the commission may
+652 destroy a report or return.
+653 (6)(a) Any individual who violates this section is guilty of a class A misdemeanor.
+654 (b) If the individual described in Subsection (6)(a) is an officer or employee of the state,
+655 the individual shall be dismissed from office and be disqualified from holding public
+656 office in this state for a period of five years thereafter.
+657 (c) Notwithstanding Subsection (6)(a) or (b), GOED, when requesting information in
+658 accordance with Subsection (4)(n)(iii), or an individual who requests information in
+659 accordance with Subsection (4)(n)(v):
+660 (i) is not guilty of a class A misdemeanor; and
+661 (ii) is not subject to:
+662 (A) dismissal from office in accordance with Subsection (6)(b); or
+663 (B) disqualification from holding public office in accordance with Subsection
+664 (6)(b).
+665 (d) Notwithstanding Subsection (6)(a) or (b), for a disclosure of information to the
+666 Office of the Legislative Auditor General in accordance with Title 36, Chapter 12,
+667 Legislative Organization, an individual described in Subsection (2):
+668 (i) is not guilty of a class A misdemeanor; and
+669 (ii) is not subject to:
+670 (A) dismissal from office in accordance with Subsection (6)(b); or
+671 (B) disqualification from holding public office in accordance with Subsection
+672 (6)(b).
+673 (7) Except as provided in Section 59-1-404, this part does not apply to the property tax.
+674 Section 5. Effective Date.
+675 This bill takes effect on May 5, 2027.
+676 Section 6. Retrospective operation.
+- 20 -
+
+12-04 15:20 H.B. 36
+677 The following sections have retrospective operation to January 1, 2027:
+678 (1) Section 10-2a-217 (Effective 05/05/27) (Applies beginning 01/01/27); and
+679 (2) Section 10-2a-510 (Effective 05/05/27) (Applies beginning 01/01/27) (Repealed 01/01/31).
+- 21 -

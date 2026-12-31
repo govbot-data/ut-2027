@@ -1,0 +1,560 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-14 12:31 H.B. 114
+1 Civil Penalty for Crimes Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Andrew Stoddard
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses provisions related to civil penalties resulting from criminal conduct.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ creates provisions addressing procedures for assessing civil penalties in Title 76, Criminal
+9 Offenses;
+1 0 ▸ applies the newly created procedures to a civil penalty assessed for a violation of Title 77,
+11 Chapter 23a, Interception of Communications Act;
+1 2 ▸ replaces the civil penalty in the offenses of tattooing of a minor and unlawful body
+13 piercing of a minor with a mandatory fine assessed at sentencing;
+1 4 ▸ clarifies the difference in certain provisions between civil penalties, fines, and damages
+15 and standardizes the use of these terms; and
+1 6 ▸ makes technical and conforming changes.
+17 Money Appropriated in this Bill:
+18 None
+19 Other Special Clauses:
+20 None
+21 Utah Code Sections Affected:
+22 AMENDS:
+23 76-3-201, as last amended by Laws of Utah 2026, Chapter 350
+24 76-5c-402, as last amended by Laws of Utah 2026, Chapter 95
+25 76-5c-403, as renumbered and amended by Laws of Utah 2025, Chapter 173
+26 76-9-2002, as renumbered and amended by Laws of Utah 2025, Chapter 173
+27 76-9-2003, as enacted by Laws of Utah 2025, Chapter 173
+28 77-23a-4, as last amended by Laws of Utah 2011, Chapter 340
+29 77-23a-4.5, as enacted by Laws of Utah 2011, Chapter 168
+30 78A-5-110, as last amended by Laws of Utah 2023, Chapter 34
+H.B.
+114
+
+H.B. 114 12-14 12:31
+31 78A-7-120, as last amended by Laws of Utah 2023, Chapter 34
+32 ENACTS:
+33 76-1-501.2, Utah Code Annotated 1953
+34
+35 Be it enacted by the Legislature of the state of Utah:
+36 Section 1. Section 76-1-501.2 is enacted to read:
+37 76-1-501.2 . Procedures for imposing a civil penalty.
+38 (1) This section applies to a civil penalty imposed under this title or a civil penalty
+39 provision in another title that references this section unless the provision in this title or
+40 in another title imposing the civil penalty provides otherwise.
+41 (2) A civil penalty under this title:
+42 (a) is a civil sanction; and
+43 (b) may be imposed independent from or in addition to any criminal penalty imposed for
+44 the same conduct.
+45 (3)(a) If a criminal offense additionally provides for the imposition of a civil penalty for
+46 the conduct underlying the criminal offense, the civil penalty:
+47 (i) if the defendant is convicted of the criminal offense, may only be assessed by the
+48 court at sentencing if the defendant was given notice on the charging document
+49 that a civil penalty could be assessed upon conviction of the criminal offense; or
+50 (ii) if the defendant is acquitted of the criminal offense, is not charged with the
+51 criminal offense, or had charges dropped for the criminal offense, may only be
+52 imposed against a defendant by a court if:
+53 (A) the attorney general or a county attorney brings a civil action against the
+54 defendant for the purpose of imposing the civil penalty; and
+55 (B) the court, or a jury if demanded by the defendant, finds that the defendant
+56 committed the criminal offense by a preponderance of the evidence.
+57 (b) If a prosecutor brings a civil action against a defendant under Subsection (3)(a)(ii),
+58 the Utah Rules of Civil Procedure apply to the action.
+59 (4) Funds collected from any imposed civil penalty shall be allocated by the court as
+60 described in Section 78A-5-110 or 78A-7-120.
+61 (5) This section does not create a right of action for a person injured by a criminal offense.
+62 Section 2. Section 76-3-201 is amended to read:
+63 76-3-201 . Sentences or combination of sentences allowed -- Restitution and other
+64 costs -- Civil penalties.
+- 2 -
+
+12-14 12:31 H.B. 114
+65 (1) As used in this section:
+66 (a)(i) "Convicted" means:
+67 (A) having entered a plea of guilty, a plea of no contest, or a plea of guilty with a
+68 mental condition; or
+69 (B) having received a judgment of guilty or a judgment of guilty with a mental
+70 condition.
+71 (ii) "Convicted" does not include an adjudication of an offense under Section
+72 80-6-701.
+73 (b) "Restitution" means the same as that term is defined in Section 77-38b-102.
+74 (2)(a) Within the limits provided by this chapter, a court may sentence an individual
+75 convicted of an offense to any one of the following sentences, or combination of the
+76 following sentences:
+77 (i) to pay a fine;
+78 (ii) to removal or disqualification from public or private office;
+79 (iii) except as otherwise provided by law, to probation in accordance with Section
+80 77-18-105;
+81 (iv) in accordance with Subsection 77-18-111(4), to imprisonment;
+82 (v) on or after April 27, 1992, to life in prison without parole; or
+83 (vi) to death.
+84 (b) In determining the appropriate sentence for an individual convicted of an offense, the
+85 court shall consider:
+86 (i) the nature and circumstances of the offense, including the nature and gravity of the
+87 harm caused by the individual's criminal conduct;
+88 (ii) the history and characteristics of the individual, including the acceptance or lack
+89 of acceptance of accountability by the individual;
+90 (iii) whether the sentence to be imposed:
+91 (A) reflects the seriousness of the offense, promotes respect for the law, and
+92 provides just punishment for the offense;
+93 (B) affords adequate deterrence of criminal conduct;
+94 (C) protects the public from future offenses by the individual; and
+95 (D) provides for the rehabilitative needs of the individual;
+96 (iv) the adult sentencing and supervision length guidelines as defined in Section
+97 75E-4-101;
+98 (v) the presentence investigation report described in Section 77-18-103 if a
+- 3 -
+
+H.B. 114 12-14 12:31
+99 presentence investigation report has been prepared for the individual;
+100 (vi) any aggravating factor that the court may, or is required to, consider by law for
+101 the offense;
+102 (vii) any aggravating or mitigating circumstances; and
+103 (viii) the desires and interests of any victim of the offense.
+104 (c) In determining the appropriate sentence for an individual convicted of a violent
+105 felony, as defined in Section 76-3-203.5, or a sexual offense, as defined in Section
+106 76-3-407, the sentencing court shall prioritize the factors described in Subsections
+107 (2)(b)(i), (2)(b)(iii)(A), (2)(b)(iii)(B), and (2)(b)(iii)(C) over any interest of the
+108 defendant.
+109 (3)(a) This chapter does not deprive a court of authority conferred by law:
+110 (i) to forfeit property;
+111 (ii) to dissolve a corporation;
+112 (iii) to suspend or cancel a license;
+113 (iv) to permit removal of an individual from office;
+114 (v) to cite for contempt; or
+115 (vi) to impose any other civil penalty.
+116 (b) A court may include a civil penalty in a sentence if the civil penalty is imposed in
+117 accordance with the requirements of Section 76-1-501.2.
+118 (4) In addition to any other sentence that a sentencing court may impose, the court shall
+119 order an individual to:
+120 (a) pay restitution in accordance with Title 77, Chapter 38b, Crime Victims Restitution
+121 Act;
+122 (b) subject to Section 77-32b-104, pay the cost expended by an appropriate
+123 governmental entity under Section 77-30-24 for the extradition of the individual if
+124 the individual:
+125 (i) was extradited to this state, under Title 77, Chapter 30, Extradition, to resolve
+126 pending criminal charges; and
+127 (ii) is convicted of an offense in the county for which the individual is returned;
+128 (c) subject to Subsection (5) and Subsections 77-32b-104(2), (3), and (4), pay the cost of
+129 medical care, treatment, hospitalization, and related transportation, as described in
+130 Section 17-63-706, that is provided by a county to the individual while the individual
+131 is in a county correctional facility before and after sentencing if:
+132 (i) the individual is convicted of an offense that results in incarceration in the county
+- 4 -
+
+12-14 12:31 H.B. 114
+133 correctional facility; and
+134 (ii)(A) the individual is not a state prisoner housed in the county correctional
+135 facility through a contract with the Department of Corrections; or
+136 (B) the reimbursement does not duplicate the reimbursement under Section
+137 64-13e-104 if the individual is a state probationary inmate or a state parole
+138 inmate; and
+139 (d) pay any other cost that the court determines is appropriate under Section 77-32b-104.
+140 (5) The cost of medical care under Subsection (4)(c) does not include expenses incurred by
+141 the county correctional facility in providing reasonable accommodation for an inmate
+142 qualifying as an individual with a disability as defined and covered by the Americans
+143 with Disabilities Act, 42 U.S.C. Secs. 12101 through 12213, including medical and
+144 mental health treatment for the inmate's disability.
+145 Section 3. Section 76-5c-402 is amended to read:
+146 76-5c-402 . Data service providers -- Internet content harmful to minors.
+147 (1)(a) Upon request by a consumer, a service provider shall filter content to prevent the
+148 transmission of material harmful to minors to the consumer.
+149 (b) A service provider complies with Subsection (1)(a) if the service provider makes a
+150 good faith effort to apply a generally accepted and commercially reasonable method
+151 of filtering.
+152 (c) At the time of a consumer's subscription to a service provider's service, the service
+153 provider shall notify the consumer in a conspicuous manner that the consumer may
+154 request to have material harmful to minors blocked under Subsection (1)(a).
+155 (2) A service provider shall, no later than July 1 of each even-numbered year, provide
+156 information to the division that describes how the service provider complies with
+157 Subsection (1)(a).
+158 (3) The division shall:
+159 (a) publish on the division's website a compilation of the information the division
+160 receives under Subsection (2); and
+161 (b) update the compilation described in Subsection (3)(a) by July 1 of each
+162 odd-numbered year.
+163 (4)(a) A service provider may comply with Subsection (1)(a) by providing in-network
+164 filtering to prevent the receipt of material harmful to minors, provided that the
+165 filtering does not affect or interfere with access to internet content for consumers who
+166 do not request filtering under Subsection (1)(a).
+- 5 -
+
+H.B. 114 12-14 12:31
+167 (b) A service provider may comply with Subsection (1)(a) by engaging a third party to
+168 provide or referring a consumer to a third party that provides a commercially
+169 reasonable method of filtering to block the receipt of material harmful to minors.
+170 (c) A service provider may charge a consumer a commercially reasonable fee for
+171 providing filtering under this Subsection (4).
+172 (5) If the attorney general determines that a service provider violates Subsection (1), the
+173 attorney general shall:
+174 (a) notify the service provider that the service provider is in violation of Subsection (1);
+175 and
+176 (b) notify the service provider that the service provider has 90 days to comply with the
+177 provision being violated or be subject to the civil penalties described in Subsection (6).
+178 (6)(a) A service provider that intentionally or knowingly violates Subsection (1)(a) is
+179 subject to a civil [fine] penalty of $2,500 for each separate violation of Subsection
+180 (1)(a), up to $15,000 per day.
+181 (b) A service provider that intentionally or knowingly violates Subsection (1)(c) is
+182 subject to a civil [fine] penalty up to $10,000.
+183 (7) Only the attorney general may bring an action to impose a civil [fine] penalty under
+184 Subsection (6).
+185 Section 4. Section 76-5c-403 is amended to read:
+186 76-5c-403 . Content providers -- Material harmful to minors.
+187 (1) A content provider that is domiciled in Utah, or generates or hosts content in Utah, shall
+188 restrict access to material harmful to minors.
+189 (2) If the attorney general determines that a content provider violates Subsection (1), the
+190 attorney general shall:
+191 (a) notify the content provider that the content provider is in violation of Subsection (1);
+192 and
+193 (b) notify the content provider that the content provider has 30 days to comply with
+194 Subsection (1) or be subject to the civil penalties described in Subsection (3).
+195 (3)(a) If a content provider intentionally or knowingly violates this section more than 30
+196 days after receiving the notice provided under Subsection (2), the content provider is
+197 subject to a civil [fine] penalty of $2,500 for each separate violation of Subsection (1),
+198 up to $10,000 per day.
+199 (b) A proceeding to impose the civil [fine] penalty under this section may be brought
+200 only by the attorney general.
+- 6 -
+
+12-14 12:31 H.B. 114
+201 (4) The Division of Consumer Protection shall make rules in accordance with Title 63G,
+202 Chapter 3, Utah Administrative Rulemaking Act, to establish acceptable rating methods
+203 to be implemented by a content provider under Subsection (1).
+204 Section 5. Section 76-9-2002 is amended to read:
+205 76-9-2002 . Unlawful tattooing of a minor.
+206 (1) Terms defined in Sections 76-1-101.5 and 76-9-2001 apply to this section.
+207 (2) Except as provided in Subsection (4), [(5), ]an actor commits unlawful tattooing of a
+208 minor if the actor performs or offers to perform a tattooing:
+209 (a) upon a minor;
+210 (b) without receiving the consent of the minor's parent or legal guardian; and
+211 (c) for remuneration or in the course of a business or profession.
+212 (3) A violation of Subsection (2) is a class B misdemeanor with a mandatory fine of not less
+213 than $1,000.
+214 [(4) The owner or operator of a business in which a violation of Subsection (2) occurs is
+215 subject to a civil penalty of $1,000 for each violation.]
+216 [(5)] (4) An actor is not guilty of violating Subsection (2) if the actor:
+217 (a) has no actual knowledge of the minor's age; and
+218 (b) reviews, photocopies, and retains the photocopy of an apparently valid driver license
+219 or other government-issued picture identification for the minor that expressly
+220 purports that the minor is 18 years old or older before the actor performs the tattooing.
+221 Section 6. Section 76-9-2003 is amended to read:
+222 76-9-2003 . Unlawful body piercing of a minor.
+223 (1) Terms defined in Sections 76-1-101.5 and 76-9-2001 apply to this section.
+224 (2) Except as provided in Subsection (4)[(5)], an actor commits unlawful body piercing of a
+225 minor if the actor performs or offers to perform a body piercing:
+226 (a) upon a minor;
+227 (b) without receiving the consent of the minor's parent or legal guardian; and
+228 (c) for renumeration or in the course of a business or profession.
+229 (3) A violation of Subsection (2) is a class B misdemeanor with a mandatory fine of not less
+230 than $1,000.
+231 [(4) The owner or operator of a business in which a violation of Subsection (2) occurs is
+232 subject to a civil penalty of $1,000 for each violation.]
+233 [(5)] (4) An actor is not guilty of violating Subsection (2) if the actor:
+234 (a) has no actual knowledge of the minor's age; and
+- 7 -
+
+H.B. 114 12-14 12:31
+235 (b) reviews, photocopies, and retains the photocopy of an apparently valid driver license
+236 or other government-issued picture identification for the minor that expressly
+237 purports that the minor is 18 years old or older before the actor performs the body
+238 piercing.
+239 Section 7. Section 77-23a-4 is amended to read:
+240 77-23a-4 . Offenses -- Criminal and civil -- Lawful interception.
+241 (1)(a) Except as otherwise specifically provided in this chapter, any person who violates
+242 Subsection (1)(b) is guilty of an offense and is subject to punishment under
+243 Subsection (10), or when applicable, the person is subject to civil action under
+244 Subsection (11).
+245 (b) A person commits a violation of this subsection who:
+246 (i) intentionally or knowingly intercepts, endeavors to intercept, or procures any other
+247 person to intercept or endeavor to intercept any wire, electronic, or oral
+248 communication;
+249 (ii) intentionally or knowingly uses, endeavors to use, or procures any other person to
+250 use or endeavor to use any electronic, mechanical, or other device to intercept any
+251 oral communication, when the device is affixed to, or otherwise transmits a signal
+252 through a wire, cable, or other like connection used in wire communication or
+253 when the device transmits communications by radio, or interferes with the
+254 transmission of the communication;
+255 (iii) intentionally or knowingly discloses or endeavors to disclose to any other person
+256 the contents of any wire, electronic, or oral communication, knowing or having
+257 reason to know that the information was obtained through the interception of a
+258 wire, electronic, or oral communication in violation of this section; or
+259 (iv) intentionally or knowingly uses or endeavors to use the contents of any wire,
+260 electronic, or oral communication, knowing or having reason to know that the
+261 information was obtained through the interception of a wire, electronic, or oral
+262 communication in violation of this section.
+263 (2) The operator of a switchboard, or an officer, employee, or agent of a provider of wire or
+264 electronic communication service whose facilities are used in the transmission of a wire
+265 communication may intercept, disclose, or use that communication in the normal course
+266 of his employment while engaged in any activity which is a necessary incident to the
+267 rendition of his service or to the protection of the rights or property of the provider of
+268 that service. However, a provider of wire communications service to the public may not
+- 8 -
+
+12-14 12:31 H.B. 114
+269 utilize service observing or random monitoring except for mechanical or service quality
+270 control checks.
+271 (3)(a) Providers of wire or electronic communications service, their officers, employees,
+272 or agents, and any landlords, custodians, or other persons may provide information,
+273 facilities, or technical assistance to persons authorized by law to intercept wire, oral,
+274 or electronic communications or to conduct electronic surveillance if the provider and
+275 its officers, employees, or agents, and any landlords, custodians, or other specified
+276 persons have been provided with:
+277 (i) a court order directing the assistance signed by the authorizing judge; or
+278 (ii) a certification in writing by a person specified in Subsection 77-23a-10(7), or by
+279 the attorney general or an assistant attorney general, or by a county attorney or
+280 district attorney or his deputy that no warrant or court order is required by law,
+281 that all statutory requirements have been met, and that the specified assistance is
+282 required.
+283 (b) The order or certification under this subsection shall set the period of time during
+284 which the provision of the information, facilities, or technical assistance is authorized
+285 and shall specify the information, facilities, or technical assistance required.
+286 (4)(a) The providers of wire or electronic communications service, their officers,
+287 employees, or agents, and any landlords, custodians, or other specified persons may
+288 not disclose the existence of any interception or surveillance or the device used to
+289 accomplish the interception or surveillance regarding which the person has been
+290 furnished an order or certification under this section except as is otherwise required
+291 by legal process, and then only after prior notification to the attorney general or to the
+292 county attorney or district attorney of the county in which the interception was
+293 conducted, as is appropriate.
+294 (b) Any disclosure in violation of this subsection renders the person liable for civil
+295 damages under Section 77-23a-11.
+296 (5) A cause of action does not lie in any court against any provider of wire or electronic
+297 communications service, its officers, employees, or agents, or any landlords, custodians,
+298 or other specified persons for providing information, facilities, or assistance in
+299 accordance with the terms of a court order or certification under this chapter.
+300 (6) Subsections (3), (4), and (5) supersede any law to the contrary.
+301 (7)(a) A person acting under color of law may intercept a wire, electronic, or oral
+302 communication if that person is a party to the communication or one of the parties to
+- 9 -
+
+H.B. 114 12-14 12:31
+303 the communication has given prior consent to the interception.
+304 (b) A person not acting under color of law may intercept a wire, electronic, or oral
+305 communication if that person is a party to the communication or one of the parties to
+306 the communication has given prior consent to the interception, unless the
+307 communication is intercepted for the purpose of committing any criminal or tortious
+308 act in violation of state or federal laws.
+309 (c) An employee of a telephone company may intercept a wire communication for the
+310 sole purpose of tracing the origin of the communication when the interception is
+311 requested by the recipient of the communication and the recipient alleges that the
+312 communication is obscene, harassing, or threatening in nature. The telephone
+313 company and its officers, employees, and agents shall release the results of the
+314 interception, made under this subsection, upon request of the local law enforcement
+315 authorities.
+316 (8) A person may:
+317 (a) intercept or access an electronic communication made through an electronic
+318 communications system that is configured so that the electronic communication is
+319 readily accessible to the general public;
+320 (b) intercept any radio communication transmitted by:
+321 (i) any station for the use of the general public, or that relates to ships, aircraft,
+322 vehicles, or persons in distress;
+323 (ii) any government, law enforcement, civil defense, private land mobile, or public
+324 safety communications system, including police and fire, readily accessible to the
+325 general public;
+326 (iii) a station operating on an authorized frequency within the bands allocated to the
+327 amateur, citizens' band, or general mobile radio services; or
+328 (iv) by a marine or aeronautics communications system;
+329 (c) intercept any wire or electronic communication, the transmission of which is causing
+330 harmful interference to any lawfully operating station or consumer electronic
+331 equipment, to the extent necessary to identify the source of the interference; or
+332 (d) as one of a group of users of the same frequency, intercept any radio communication
+333 made through a system that utilizes frequencies monitored by individuals engaged in
+334 the provision or the use of the system, if the communication is not scrambled or
+335 encrypted.
+336 (9)(a) Except under Subsection (9)(b), a person or entity providing an electronic
+- 10 -
+
+12-14 12:31 H.B. 114
+337 communications service to the public may not intentionally divulge the contents of
+338 any communication, while in transmission of that service, to any person or entity
+339 other than an addressee or intended recipient of the communication or his agent.
+340 (b) A person or entity providing electronic communications service to the public may
+341 divulge the contents of any communication:
+342 (i) as otherwise authorized under this section or Section 77-23a-9;
+343 (ii) with lawful consent of the originator or any addressee or intended recipient of the
+344 communication;
+345 (iii) to a person employed or authorized or whose facilities are used to forward the
+346 communication to its destination; or
+347 (iv) that is inadvertently obtained by the service provider and appears to pertain to the
+348 commission of a crime, if the divulgence is made to a law enforcement agency.
+349 (10)(a) Except under Subsection (10)(b) or (11), a violation of Subsection (1) is a third
+350 degree felony.
+351 (b) If the offense is a first offense under this section and is not for a tortious or illegal
+352 purpose or for purposes of direct or indirect commercial advantage or private
+353 commercial gain, and the wire or electronic communication regarding which the
+354 offense was committed is a radio communication that is not scrambled or encrypted:
+355 (i) if the communication is not the radio portion of a cellular telephone
+356 communication, a public land mobile radio service communication, or paging
+357 service communication, and the conduct is not under Subsection (11), the offense
+358 is a class A misdemeanor; and
+359 (ii) if the communication is the radio portion of a cellular telephone communication,
+360 a public land mobile radio service communication, or a paging service
+361 communication, the offense is a class B misdemeanor.
+362 (c) Conduct otherwise an offense under this section is not an offense if the conduct was
+363 not done for the purpose of direct or indirect commercial advantage or private
+364 financial gain, and consists of or relates to the interception of a satellite transmission
+365 that is not encrypted or scrambled, and is either transmitted:
+366 (i) to a broadcasting station for purposes of retransmission to the general public; or
+367 (ii) as an audio subcarrier intended for redistribution to facilities open to the public,
+368 but in any event not including data transmissions or telephone calls.
+369 (11)(a) A person is subject to civil suit initiated by the state in a court of competent
+370 jurisdiction when his conduct is prohibited under Subsection (1) and the conduct
+- 11 -
+
+H.B. 114 12-14 12:31
+371 involves a:
+372 (i) private satellite video communication that is not scrambled or encrypted, and the
+373 conduct in violation of this chapter is the private viewing of that communication
+374 and is not for a tortious or illegal purpose or for purposes of direct or indirect
+375 commercial advantage or private commercial gain; or
+376 (ii) radio communication that is transmitted on frequencies allocated under Subpart
+377 D, Part 74, Rules of the Federal Communication Commission, that is not
+378 scrambled or encrypted and the conduct in violation of this chapter is not for a
+379 tortious or illegal purpose or for purposes of direct or indirect commercial
+380 advantage or private commercial gain.
+381 (b) In an action under Subsection (11)(a):
+382 (i) if the violation of this chapter is a first offense under this section and the person is
+383 not found liable in a civil action under Section 77-23a-11, the state may seek
+384 appropriate injunctive relief; or
+385 (ii) if the violation of this chapter is a second or subsequent offense under this
+386 section, or the person has been found liable in any prior civil action under Section
+387 77-23a-11, the person is subject to a mandatory $500 civil penalty subject to the
+388 requirements of Section 76-1-501.2.
+389 (c) The court may use any means within its authority to enforce an injunction issued
+390 under Subsection (11)(b)(i), and shall impose a civil [fine] penalty of not less than
+391 $500 for each violation of the injunction.
+392 Section 8. Section 77-23a-4.5 is amended to read:
+393 77-23a-4.5 . Implanting an electronic identification device -- Penalties.
+394 (1) A person may not require, coerce, or compel any other individual to undergo or submit
+395 to the subcutaneous implanting of a radio frequency identification tag.
+396 (2) Any person who violates Subsection (1) is guilty of a class A misdemeanor.
+397 (3)(a) A person who is implanted with a subcutaneous identification device in violation
+398 of Subsection (1) may bring a civil action in any court of competent jurisdiction for
+399 actual damages, compensatory damages, punitive damages, injunctive relief, or any
+400 combination of these.
+401 (b) [The initial civil penalty] The initial award of damages, if any, awarded under
+402 Subsection (3)(a) may not be more than $10,000, and no more than $1,000 for each
+403 day the violation continues until the electronic identification device is removed or
+404 disabled.
+- 12 -
+
+12-14 12:31 H.B. 114
+405 Section 9. Section 78A-5-110 is amended to read:
+406 78A-5-110 . Allocation of district court fees and forfeitures.
+407 (1) Except as provided in this section, [district court ]fines, civil penalties, and forfeitures
+408 collected by a district court for violation of state statutes shall be paid to the state
+409 treasurer.
+410 (2) Fines and forfeitures collected by the court for violation of a state statute or county or
+411 municipal ordinance constituting a misdemeanor or an infraction shall be remitted 1/2 to
+412 the state treasurer and 1/2 to the treasurer of the state or local governmental entity which
+413 prosecutes or which would prosecute the violation.
+414 (3)(a) Fines and forfeitures collected for violations of Title 23A, Wildlife Resources Act,
+415 Title 41, Chapter 22, Off-highway Vehicles, or Title 73, Chapter 18, State Boating
+416 Act, shall be paid to the state treasurer.
+417 (b) For violations of Title 23A, Wildlife Resources Act, the state treasurer shall allocate
+418 85% to the Division of Wildlife Resources and 15% to the General Fund.
+419 (c) For violations of Title 41, Chapter 22, Off-highway Vehicles, or Title 73, Chapter
+420 18, State Boating Act, the state treasurer shall allocate 85% to the Division of
+421 Outdoor Recreation and 15% to the General Fund.
+422 (4)(a) The state treasurer shall allocate fines and forfeitures collected for a violation of
+423 Section 72-7-404 or 72-7-406, less fees established by the Judicial Council, to the
+424 Department of Transportation for use on class B and class C roads.
+425 (b) Fees established by the Judicial Council shall be deposited [in] into the [state ]
+426 General Fund.
+427 (c) Money allocated for class B and class C roads is supplemental to the money
+428 appropriated under Section 72-2-107 but shall be expended in the same manner as
+429 other class B and class C road funds.
+430 (5)(a) Fines and forfeitures collected by the court for a second or subsequent violation
+431 under Section 41-6a-1713 or Subsection 72-7-409(6)(c) shall be remitted:
+432 (i) 60% to the state treasurer to be deposited into the Transportation Fund; and
+433 (ii) 40% in accordance with Subsection (2).
+434 (b) Fines and forfeitures collected by the court for a second or subsequent violation
+435 under Subsection 72-7-409(6)(d) shall be remitted:
+436 (i) 50% to the state treasurer to be deposited into the Transportation Fund; and
+437 (ii) 50% in accordance with Subsection (2).
+438 (6) For fines and forfeitures collected by the court for a violation of Section 41-6a-1302 in
+- 13 -
+
+H.B. 114 12-14 12:31
+439 instances where evidence of the violation was obtained by an automated traffic
+440 enforcement safety device as described in Section 41-6a-1310, the court shall allocate
+441 20% to the school district or private school that owns or contracts for the use of the bus,
+442 and the state treasurer shall allocate 40% to the treasurer of the state or local
+443 governmental entity that prosecutes or that would prosecute the violation, and 40% to
+444 the General Fund.
+445 (7) Fines and forfeitures collected for any violations not specified in this chapter or
+446 otherwise provided for by law shall be paid to the state treasurer.
+447 (8) Fees collected in connection with civil actions filed in the district court shall be paid to
+448 the state treasurer.
+449 (9) The court shall remit money collected in accordance with Title 51, Chapter 7, State
+450 Money Management Act.
+451 Section 10. Section 78A-7-120 is amended to read:
+452 78A-7-120 . Disposition of fines.
+453 (1)(a) Except as otherwise specified by this section, fines, civil penalties, and forfeitures
+454 collected by a justice court shall be remitted as follows:
+455 (i) 50% to the treasurer of the local government responsible for the court; and
+456 (ii) 50% to the treasurer of the local government which prosecutes or which would
+457 prosecute the violation.
+458 (b) An interlocal agreement created [pursuant to] in accordance with Title 11, Chapter
+459 13, Interlocal Cooperation Act, and related to justice courts may alter the ratio
+460 described in Subsection (1)(a) if the parties agree.
+461 (2)(a) For violation of Title 23A, Wildlife Resources Act, the court shall allocate 85% to
+462 the Division of Wildlife Resources and 15% to the general fund of the local
+463 government responsible for the justice court.
+464 (b) For violation of Title 41, Chapter 22, Off-highway Vehicles, or Title 73, Chapter 18,
+465 State Boating Act, the court shall allocate 85% to the Division of Outdoor Recreation
+466 and 15% to the general fund of the local government responsible for the justice court.
+467 (c) Fines and forfeitures collected by the court for a violation of Section 41-6a-1302 in
+468 instances where evidence of the violation was obtained by an automated traffic
+469 enforcement safety device as described in Section 41-6a-1310 shall be remitted:
+470 (i) 20% to the school district or private school that owns or contracts for the use of
+471 the school bus; and
+472 (ii) 80% in accordance with Subsection (1).
+- 14 -
+
+12-14 12:31 H.B. 114
+473 (3) The surcharge established by Section 51-9-401 shall be paid to the state treasurer and
+474 deposited into the General Fund.
+475 (4) Fines, fees, court costs, and forfeitures collected by a municipal or county justice court
+476 for a violation of Section 72-7-404 or 72-7-406 regarding maximum weight limitations
+477 and overweight permits, minus court costs not to exceed the schedule adopted by the
+478 Judicial Council, shall be paid to the state treasurer and allocated to the Department of
+479 Transportation for class B and class C roads.
+480 (5) Revenue allocated for class B and class C roads [pursuant to] in accordance with
+481 Subsection (4) or Subsection (7) is supplemental to the money appropriated under
+482 Section 72-2-107 but shall be expended in the same manner as other class B and class C
+483 road funds.
+484 (6)(a) Fines and forfeitures collected by the court for a second or subsequent violation
+485 under Section 41-6a-1713 or Subsection 72-7-409(6)(c) shall be remitted:
+486 (i) 60% to the state treasurer to be deposited into the Transportation Fund; and
+487 (ii) 40% in accordance with Subsection (1).
+488 (b) Fines and forfeitures collected by the court for a second or subsequent violation
+489 under Subsection 72-7-409(6)(d) shall be remitted:
+490 (i) 50% to the state treasurer to be deposited into the Transportation Fund; and
+491 (ii) 50% in accordance with Subsection (1).
+492 (7)(a) Revenue from traffic fines may not exceed 25% of a local government's total
+493 general fund revenue for a fiscal year.
+494 (b) No later than 30 days after the day on which a local government's fiscal year ends, a
+495 local government that receives traffic fine revenue shall:
+496 (i) for the immediately preceding fiscal year, determine the amount of traffic fine
+497 revenue that exceeds the amount described in Subsection (7)(a); and
+498 (ii) transfer the amount calculated under Subsection (7)(b)(i) to the state treasurer to
+499 be allocated to the Department of Transportation for class B and class C roads.
+500 Section 11. Effective Date.
+501 This bill takes effect on May 5, 2027.
+- 15 -

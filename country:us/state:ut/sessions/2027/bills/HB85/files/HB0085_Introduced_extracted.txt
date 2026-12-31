@@ -1,0 +1,301 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-10 15:44 H.B. 85
+1 Parent Taught Driver Education Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Nicholeen P. Peck
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill allows a parent to provide driver education instruction to satisfy driver education
+6 requirements as the instructor for the parent's child.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ directs a local education agency to provide a parent with materials necessary to complete
+10 driver education classroom requirements for the parent's child;
+1 1 ▸ allows a parent to complete all education requirements and behind-the-wheel driving
+12 hours for driver education; and
+1 3 ▸ makes technical changes.
+14 Money Appropriated in this Bill:
+15 None
+16 Other Special Clauses:
+17 None
+18 Utah Code Sections Affected:
+19 AMENDS:
+20 53-3-210.5, as last amended by Laws of Utah 2026, Chapter 28
+21 53-3-211, as last amended by Laws of Utah 2008, Chapter 314
+22 53-3-505.5, as last amended by Laws of Utah 2018, Chapter 415
+23 53G-10-508, as last amended by Laws of Utah 2021, Chapter 247
+24 ENACTS:
+25 53G-10-509, Utah Code Annotated 1953
+26
+27 Be it enacted by the Legislature of the state of Utah:
+28 Section 1. Section 53-3-210.5 is amended to read:
+29 53-3-210.5 . Learner permit.
+30 (1) As used in this section, "parent" means an individual's parent, stepparent, or foster
+H.B.
+85
+
+H.B. 85 12-10 15:44
+31 parent.
+32 (2) The division, upon receiving an application for a learner permit, may issue a learner
+33 permit effective for 18 months to an applicant who is at least 15 years old.
+34 (3)(a) [The ] A learner permit entitles an applicant [that] who is 18 years old or older to
+35 operate a class D motor vehicle only if an individual 21 years old or older who is a
+36 licensed driver is occupying a seat beside the applicant.
+37 (b) [The] A learner permit entitles an applicant [that] who is younger than 18 years old to
+38 operate a class D motor vehicle only if:
+39 (i) an approved driving instructor is occupying a seat beside the applicant;
+40 (ii) the applicant's parent or legal guardian, who is a licensed driver, is occupying a
+41 seat beside the applicant;
+42 (iii) a responsible adult who has signed for the applicant under Section 53-3-211 and
+43 who is a licensed driver, is occupying a seat beside the applicant; or
+44 (iv)(A) a responsible individual 21 years old or older who is not the parent or legal
+45 guardian is occupying a seat beside the applicant;
+46 (B) the applicant's parent or legal guardian is not a licensed driver; and
+47 (C) the individual described in Subsection (3)(b)(iv)(A) is a licensed driver and
+48 has in the individual's immediate possession evidence that the individual is
+49 authorized by the applicant's parent or legal guardian to accompany the
+50 applicant while operating the motor vehicle.
+51 (c) The applicant shall have the learner permit in the applicant's immediate possession
+52 while operating the motor vehicle.
+53 (4) The division shall issue a learner permit to an applicant who:
+54 (a) is at least 15 years old;
+55 (b) has passed the knowledge test required by the division;
+56 (c) has passed the physical and mental fitness tests; and
+57 (d) has submitted a nonrefundable fee for a learner permit described in Section 53-3-105.
+58 (5)(a) The division shall supply the learner permit form.
+59 (b) The form described in Subsection (5)(a) shall include:
+60 (i) the applicant's full name, date of birth, sex, Utah residence address, height, weight,
+61 and eye color;
+62 (ii) the date of issuance and expiration of the permit; and
+63 (iii) the conditions and restrictions described in this section for operating a class D
+64 motor vehicle.
+- 2 -
+
+12-10 15:44 H.B. 85
+65 (6) An application and fee for a learner permit entitle the applicant to:
+66 (a) not more than three attempts to pass the knowledge test for a class D license within
+67 one year; and
+68 (b) a learner permit after passing the knowledge test.
+69 (7)(a) If an applicant has been issued a learner permit under this section or an equivalent
+70 by another state or branch of the United States Armed Forces, the applicant may be
+71 issued an original or provisional class D license from the division upon:
+72 (i) except as provided in Subsection (7)(c), completing a driver education course[ in]:
+73 (A) in a commercial driver training school licensed under Part 5, Commercial
+74 Driver Training Schools Act;[ or]
+75 (B) in a driver education program approved by the State Board of Education or the
+76 division; or
+77 (C) with the applicant's parent as described in Section 53G-10-509;
+78 (ii) passing a knowledge test approved by the division that complies with Subsection
+79 (7)(d);
+80 (iii) passing the skills test approved by the division;
+81 (iv) reaching 16 years old; and
+82 (v) paying the nonrefundable fee for an original or provisional class D license
+83 application described in Section 53-3-105.
+84 (b) In addition to the requirements described in Subsection (7)(a), an applicant who is 17
+85 years old or younger shall hold a learner permit for six months before applying for a
+86 provisional class D license.
+87 (c) An applicant is exempt from the requirement described in Subsection (7)(a)(i) if the
+88 applicant:
+89 (i) is 19 years old or older;
+90 (ii) holds a learner permit for three months before applying for an original class D
+91 license; and
+92 (iii) certifies that the applicant, under the authority of a permit issued under this
+93 chapter, has completed at least 40 hours of driving a motor vehicle, of which at
+94 least 10 hours were completed during night hours after sunset.
+95 (d) Fifty percent of the test questions included in the knowledge test required under
+96 Subsection (7)(a)(ii) shall cover the topic of major causes of traffic related deaths as
+97 identified in statistics published by the Highway Safety Office.
+98 Section 2. Section 53-3-211 is amended to read:
+- 3 -
+
+H.B. 85 12-10 15:44
+99 53-3-211 . Application of minors -- Liability of individual signing application --
+100 Cancellation of cosigning adult's liability -- Behind-the-wheel driving certification.
+101 (1) As used in this section, "minor" means any [person] individual younger than 18 years [of
+102 age] old who is not married or has not been emancipated by adjudication.
+103 (2)(a) The application of a minor for a learner permit or provisional license shall be
+104 signed by the parent or guardian of the applicant.
+105 (b) If the minor applicant does not have a parent or guardian or is in the legal custody of
+106 the Division of Child and Family Services, then a [parent or ]responsible adult who is
+107 willing to assume the obligation imposed under this chapter may sign the application.
+108 (3)(a) Except as provided in Subsection (4), the liability of a minor for civil
+109 compensatory damages caused when operating a motor vehicle upon a highway is
+110 imputed to the [person] individual who has signed the application of the minor under
+111 Subsection (2).
+112 (b) The [person] individual who has signed the application under Subsection (2) is jointly
+113 and severally liable with the minor as provided in Subsections (3)(a) and (c).
+114 (c) The liability imposed under Subsections (3)(a) and (b) is limited to the policy
+115 minimum limits established in Section 31A-22-304.
+116 (d) The liability provisions in this Subsection (3) are in addition to the liability
+117 provisions in Section 53-3-212.
+118 (4)(a) If owner's or operator's security covering the minor's operation of the motor
+119 vehicle is in effect in amounts as required under Section 31A-22-304, the [person]
+120 individual who signed the minor's application under Subsection (2) is not subject to
+121 the liability imposed under Subsection (3).
+122 (b) Notwithstanding the requirement under Subsection (3), if a foster parent signs an
+123 application under Subsection (2) for a minor who is in the legal custody of the
+124 Division of Child and Family Services and who resides with the foster parent, the
+125 foster parent's liability may not exceed the greater of:
+126 (i) minimum liability insurance policy limits established under Section 31A-22-304;
+127 or
+128 (ii) the policy limits of the foster parent's liability insurance policy issued in
+129 accordance with Section 31A-22-302 that were in effect at the time damages were
+130 caused by the minor's operation of a motor vehicle.
+131 (5)(a) [A person ] An individual who has signed the application of a minor under
+132 Subsection (2) may file a verified written request with the division [a verified written
+- 4 -
+
+12-10 15:44 H.B. 85
+133 request ]that the permit or license of the minor be canceled.
+134 (b) The division shall then cancel the permit or license of the minor, and the [person]
+135 individual who signed the application of the minor under Subsection (2) is relieved
+136 from the liability imposed under Subsection (3) or the minor operating a motor
+137 vehicle [subsequent to] after the cancellation.
+138 (6)(a) The division upon receipt of satisfactory evidence of the death of the [person]
+139 individual who signed the application of a minor under Subsection (2) shall cancel
+140 the permit or license and may not issue a new permit or license until a new
+141 application, signed and verified, is made under this chapter.
+142 (b) This Subsection (6) does not apply to an application of [a person] an individual who
+143 is no longer a minor.
+144 (7)(a) In addition to the liability assumed under this section, the [person] individual who
+145 signs the application of a minor for a provisional license [must] shall certify that,
+146 under the authority of a permit issued under this chapter, the minor applicant[, under
+147 the authority of a permit issued under this chapter, has completed at least 40 hours of
+148 driving a motor vehicle, of which at least 10 hours shall be during night hours after
+149 sunset.] :
+150 (i) completed at least 40 hours of driving a motor vehicle, of which at least 10 hours
+151 were during night hours after sunset; and
+152 (ii) if the minor applicant completed driver education requirements with a parent as
+153 described in Section 53G-10-509, attended a Zero Fatalities Parent-Teen Night
+154 provided by the Department of Transportation with a parent, either virtually or in
+155 person.
+156 (b) The hours of driving a motor vehicle required under Subsection (7)(a) may include:
+157 (i) hours completed in a driver education course as required under Subsection
+158 53-3-505.5(1); and
+159 (ii) up to five hours completed by driving simulation practice on a fully interactive
+160 driving simulation device at the substitution rate provided under Subsection
+161 53-3-505.5(2)(b).
+162 (8)(a) The individual signing the application form described in Subsection (7)(a) shall
+163 indicate if the minor applicant intends to complete the driver education course
+164 requirement with the minor applicant's parent as described in Section 53G-10-509.
+165 (b) If a minor applicant's parent signs the form described in Subsection (7)(a) to indicate
+166 that the minor applicant will complete the driver education course requirement with
+- 5 -
+
+H.B. 85 12-10 15:44
+167 the parent, the division shall inform the parent of the availability of parent-taught
+168 driver education resources from a local education agency as described in Subsection
+169 53G-10-508(2).
+170 (9) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+171 division may make rules creating and managing:
+172 (a) a form allowing a parent instructing a minor in driver education as described in
+173 Section 53G-10-509 to track the minor's driving hours as described in Subsections
+174 53G-10-509(3)(a), (b), and (c);
+175 (b) a process of scanning and recording the driving hours form described in Subsection
+176 (9)(a); and
+177 (c) other processes or forms necessary to implement parent-taught driver education as
+178 described in Section 53G-10-509.
+179 Section 3. Section 53-3-505.5 is amended to read:
+180 53-3-505.5 . Behind-the-wheel training requirements.
+181 (1) Except as provided [under] in Subsection (2) and Section 53G-10-509, a driver
+182 education course under this part or Title 53G, Chapter 10, Part 5, Driver Education
+183 Classes, that is used to satisfy the driver training requirement under Section 53-3-204
+184 shall require each student to complete at least six hours of behind-the-wheel driving a
+185 dual-control motor vehicle with a certified instructor seated in the front seat next to the
+186 student driver.
+187 (2) [Up ] A student may substitute up to three hours of the behind-the-wheel driving [may
+188 be substituted ]as follows:
+189 (a) two hours of range driving on an approved driving range under Section 53G-10-502
+190 equals one hour of the behind-the-wheel driving required under Subsection (1);
+191 (b) two hours of driving simulation practice on a driving simulation device that is fully
+192 interactive as set forth in rules made under Section 53-3-505, equals one hour of the
+193 behind-the-wheel driving required under Subsection (1); and
+194 (c) four hours of driving simulation practice on a driving simulation device that is not
+195 fully interactive as set forth in rules made under Section 53-3-505, equals one hour of
+196 the behind-the-wheel driving required under Subsection (1), with a maximum of one
+197 hour of the behind-the-wheel driving required under Subsection (1) that may be
+198 substituted under this Subsection (2)(c).
+199 (3) The behind-the-wheel driving required under Subsection (1) shall include, if feasible,
+200 driving on interstate and other multilane highways.
+- 6 -
+
+12-10 15:44 H.B. 85
+201 Section 4. Section 53G-10-508 is amended to read:
+202 53G-10-508 . Programs authorized -- Minimum standards.
+203 (1) A local education agency may:
+204 [(a) allow a student to complete the classroom training portion of driver education
+205 through home study;]
+206 [(b) provide each parent with driver education instructional materials to assist in parent
+207 involvement with driver education including behind-the-wheel driving materials;]
+208 [(c)] (a) offer driver education outside of school hours in order to reduce the cost of
+209 providing driver education;
+210 [(d)] (b) offer driver education through community education programs;
+211 [(e)] (c) offer the classroom portion of driver education in the public schools and allow
+212 the student to complete the behind-the-wheel portion with a private provider:
+213 (i) licensed under Section 53-3-504; and
+214 (ii) not associated with the school or under contract with the school under Subsection
+215 53G-10-503(3); or
+216 [(f)] (d) offer any combination of Subsections (1)(a) through [(e).] (1)(c).
+217 (2) The state board shall allow a student to complete the classroom training portion of
+218 driver education through home study.
+219 [(2)] (3) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+220 state board shall establish in rule minimum standards for the school-related programs
+221 under [Subsection (1)] Subsections (1) and (2).
+222 Section 5. Section 53G-10-509 is enacted to read:
+223 53G-10-509 . Parents as driver education instructors.
+224 (1) As used in this section:
+225 (a) "Driver education requirement" means the requirement for driver training described
+226 in Subsection 53-3-204(1)(a)(ii).
+227 (b) "Observation time" means a student observing another individual's operation of a
+228 motor vehicle while the operator:
+229 (i) follows all traffic laws;
+230 (ii) comments out loud about driving behaviors and decisions made to safely operate
+231 a motor vehicle; and
+232 (iii) answers the observing student's questions about the safe operation of a motor
+233 vehicle.
+234 (c) "Parent" means a student's parent, stepparent, grandparent, foster parent, or legal
+- 7 -
+
+H.B. 85 12-10 15:44
+235 guardian.
+236 (2) The Driver License Division shall inform a parent how to access material provided by
+237 the state board as described in Subsection 53G-10-508(2) to allow the parent's own child
+238 or grandchild to complete the classroom training portion of driver education through
+239 home study.
+240 (3) In addition to the 40 hours of required driving as described in Subsection 53-3-211(7), a
+241 parent who provides instruction for a driver education requirement for a student shall:
+242 (a) sit beside the student during all driving hours completed by the student to fulfill
+243 behind-the-wheel driving hours requirements as described in Section 53-3-505.5;
+244 (b) complete six hours of observation time with the student; and
+245 (c) complete the classroom instruction time requirements as described in Section
+246 53G-10-502.
+247 (4) A student completing a driver education requirement by parent instruction:
+248 (a) is not required to use a dual-control motor vehicle as described in Section 53-3-505.5
+249 to complete the driving hours requirement as described in Subsection (3)(a);
+250 (b) may complete six hours of behind-the-wheel driving as described in Section
+251 53-3-505.5 with a parent; and
+252 (c) shall complete the driving hours and observation hours requirements described in
+253 Subsection (3).
+254 (5) A student's parent may provide instruction for a driver education requirement for the
+255 student if the student's parent:
+256 (a) has a valid class D driver license;
+257 (b) states on the form described in Subsection 53-3-211(8) that the driver education
+258 requirement was fulfilled by parent instruction;
+259 (c) attends, with the student, in-person or virtually, a Zero Fatalities Parent-Teen Night
+260 provided by the Department of Transportation; and
+261 (d) completes and retains driving logs equivalent to those required by the state board.
+262 Section 6. Effective Date.
+263 This bill takes effect on May 5, 2027.
+- 8 -

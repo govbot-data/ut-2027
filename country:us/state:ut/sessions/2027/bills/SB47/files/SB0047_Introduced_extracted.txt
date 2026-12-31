@@ -1,0 +1,138 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-09 12:12 S.B. 47
+1 Criminal Electronic Harassment Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Jen Plumb
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses criminal electronic harassment.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ clarifies that certain communication harassment offenses that qualify for an enhancement
+9 under Section 76-3-203.3 are not limited only to harassment by telephone;
+1 0 ▸ adds the offense of disclosure of personal information with intent to cause electronic
+11 communication harassment to the enhancement under Section 76-3-203.3;
+1 2 ▸ amends the penalty of the offense of electronic communication harassment to make it a
+13 class A misdemeanor on a first offense if, at the time the offense occurred:
+14 ● the actor is 18 years old or older and not an 18 year old who is enrolled in high school;
+15 ● the victim was under 18 years old;
+16 ● the actor knew the victim was under 18 years old; and
+17 ● the actor was four or more years older than the victim; and
+1 8 ▸ makes technical and conforming changes.
+19 Money Appropriated in this Bill:
+20 None
+21 Other Special Clauses:
+22 None
+23 Utah Code Sections Affected:
+24 AMENDS:
+25 76-3-203.3, as last amended by Laws of Utah 2026, Chapter 246
+26 76-12-202, as renumbered and amended by Laws of Utah 2025, Chapter 173
+27
+28 Be it enacted by the Legislature of the state of Utah:
+29 Section 1. Section 76-3-203.3 is amended to read:
+30 76-3-203.3 . Penalty for civil rights violation.
+S.B.
+47
+
+S.B. 47 12-09 12:12
+31 As used in this section:
+32 (1) "Primary offense" means those offenses [provided] described in Subsection (4).
+33 (2)(a) [A person] An actor who commits [any] a primary offense with the intent to
+34 intimidate or terrorize another person or with reason to believe that [his] the actor's
+35 action would intimidate or terrorize that person is subject to Subsection (2)(b).
+36 (b)(i) A class C misdemeanor primary offense is a class B misdemeanor; and
+37 (ii) a class B misdemeanor primary offense is a class A misdemeanor.
+38 (3)(a) "Intimidate or terrorize" means an act [which] that:
+39 (i) [ ]causes the person to fear for [his] the person's physical safety; or
+40 (ii) [ ]damages the property of that person or another[.] person.
+41 (b) [ ]The act described in Subsection (3)(a) must be accompanied with the intent to
+42 cause or has the effect of causing a person to reasonably fear to freely exercise or
+43 enjoy any right secured by the Constitution or laws of the state or by the Constitution
+44 or laws of the United States.
+45 (4) Primary offenses referred to in Subsection (1) are the misdemeanor offenses for:
+46 (a) assault and related offenses under Sections 76-5-102, 76-5-102.4, 76-5-102.10,
+47 76-5-106, 76-5-107, and 76-5-108;
+48 (b) any misdemeanor property destruction offense under Sections 76-6-102 and 76-6-104[,]
+49 and Subsection 76-6-106(2)(a);
+50 (c) any criminal trespass offense under Sections 76-6-204 and 76-6-206;
+51 (d) any misdemeanor theft offense under Chapter 6, Offenses Against Property;
+52 (e) any offense of obstructing government operations under Sections 76-8-301,
+53 76-8-301.2, 76-8-302, 76-8-305, 76-8-306, 76-8-307, 76-8-308, 76-8-309.2, and
+54 76-8-313;
+55 (f) any offense of interfering or intending to interfere with activities of colleges and
+56 universities under Chapter 8, Part 7, Colleges and Universities;
+57 (g) any misdemeanor offense against public order and decency as defined in Chapter 9,
+58 Part 1, Breaches of the Peace and Related Offenses, other than Section 76-9-105.5,
+59 76-9-105.6, 76-9-110, 76-9-111, 76-9-112, 76-9-113, or 76-9-114;
+60 (h) any [telephone abuse ]offense under Sections 76-12-202, 76-12-203, 76-12-204,
+61 76-12-205, and 76-12-206;
+62 (i) any cruelty to animals offense under Sections 76-13-202, 76-13-203, and 76-13-204;
+63 (j) any weapons offense under Section 76-11-207; or
+64 (k) a violation of Section 76-9-102, if the violation occurs at an official meeting.
+- 2 -
+
+12-09 12:12 S.B. 47
+65 (5) This section does not affect or limit any individual's constitutional right to the lawful
+66 expression of free speech or other recognized rights secured by the Constitution or laws
+67 of the state or by the Constitution or laws of the United States.
+68 Section 2. Section 76-12-202 is amended to read:
+69 76-12-202 . Electronic communication harassment.
+70 (1) Terms defined in Sections 76-1-101.5, 76-12-101, and 76-12-201 apply to this section.
+71 (2) Except to the extent an actor's conduct constitutes an offense under Section 76-12-206,
+72 an actor commits electronic communication harassment if, with intent to intimidate,
+73 abuse, threaten, harass, frighten, or disrupt the electronic communications of another
+74 person, the actor:
+75 (a)(i) makes repeated contact by means of electronic communications, regardless of
+76 whether a conversation ensues; or
+77 (ii) after the recipient has requested or informed the actor not to contact the recipient,
+78 and the actor repeatedly or continuously:
+79 (A) contacts the electronic communication device of the recipient; or
+80 (B) causes an electronic communication device of the recipient to ring or to
+81 receive other notification of attempted contact by means of electronic
+82 communication;
+83 (b) makes contact by means of electronic communication and insults, taunts, or
+84 challenges the recipient of the communication or any person at the receiving location
+85 in a manner likely to provoke a violent or disorderly response;
+86 (c) makes contact by means of electronic communication and threatens to inflict injury,
+87 physical harm, or damage to any person or the property of any person; or
+88 (d) causes disruption, jamming, or overload of an electronic communication system
+89 through excessive message traffic or other means utilizing an electronic
+90 communication device.
+91 (3)(a) Except as provided in Subsection (3)(b), a violation of Subsection (2) is a class B
+92 misdemeanor.
+93 (b) A [second or subsequent ]violation of Subsection (2) is a class A misdemeanor[.] if:
+94 (i) the violation is the actor's second or subsequent violation of Subsection (2); or
+95 (ii) except as provided in Subsection (3)(c), at the time of the violation:
+96 (A) the actor is 18 years old or older;
+97 (B) the actor is four or more years older than the person described in Subsection
+98 (2);
+- 3 -
+
+S.B. 47 12-09 12:12
+99 (C) the person described in Subsection (2) is younger than 18 years old; and
+100 (D) the actor knew that the person described in Subsection (2) was younger than
+101 18 years old.
+102 (c) Subsection (3)(b)(ii) does not apply to an actor who was 18 years old and enrolled in
+103 high school at the time of the offense.
+104 (4)(a) Except as provided in Subsection (4)(b), a criminal prosecution under this section
+105 does not affect an individual's right to bring a civil action for damages suffered as a
+106 result of the commission of an offense under this section.
+107 (b) This section does not create a civil cause of action based on electronic
+108 communications made for a legitimate business purpose.
+109 (5) A violation of this section is subject to prosecution in the jurisdiction in which the
+110 electronic communication originated or was received.
+111 Section 3. Effective Date.
+112 This bill takes effect on May 5, 2027.
+- 4 -

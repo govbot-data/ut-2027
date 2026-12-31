@@ -1,0 +1,287 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-14 15:16 H.B. 123
+1 Public Health Hazard Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Lisa Shepherd
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions related to public health hazards.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ amends provisions related to when law enforcement must inform a local health
+9 department of a potentially contaminated property;
+1 0 ▸ requires a local health department to determine if a property is contaminated after
+11 receiving a report from law enforcement under certain circumstances; and
+1 2 ▸ makes technical and conforming changes.
+13 Money Appropriated in this Bill:
+14 None
+15 Other Special Clauses:
+16 None
+17 Utah Code Sections Affected:
+18 AMENDS:
+19 19-6-902, as last amended by Laws of Utah 2026, Chapter 362
+20 19-6-903, as enacted by Laws of Utah 2004, Chapter 249
+21 19-6-904, as enacted by Laws of Utah 2004, Chapter 249
+22 19-6-905, as enacted by Laws of Utah 2004, Chapter 249
+23 19-6-906, as last amended by Laws of Utah 2026, Chapter 145
+24 26B-7-409, as renumbered and amended by Laws of Utah 2023, Chapter 308
+25 ENACTS:
+26 19-6-903.1, Utah Code Annotated 1953
+27 REPEALS:
+28 19-6-901, as repealed by Laws of Utah 2026, Chapter 492 and enacted by Laws of Utah
+29 2004, Chapter 249
+30
+H.B.
+123
+
+H.B. 123 12-14 15:16
+31 Be it enacted by the Legislature of the state of Utah:
+32 Section 1. Section 19-6-902 is amended to read:
+33 19-6-902 . Definitions.
+34 As used in this part:
+35 (1) "Board" means the Waste Management and Radiation Control Board, [as defined]
+36 created in Section 19-1-106, within the Department of Environmental Quality.
+37 (2) "Certified decontamination specialist" means an individual who has met the standards
+38 for certification as a decontamination specialist and has been certified by the board
+39 under Subsection 19-6-906(2).
+40 (3) "Contaminated" or "contamination" means:
+41 (a) polluted by hazardous materials that cause property to be unfit for human habitation
+42 or use due to immediate or long-term health hazards; or
+43 (b) that a property is polluted by hazardous materials as a result of the use, production,
+44 or presence of methamphetamine in excess of decontamination standards adopted by
+45 the Department of Health and Human Services under Section 26B-7-409.
+46 (4) "Contaminating drug" means methamphetamine or fentanyl.
+47 [(4)] (5) "Contamination list" means a list maintained by the local health department of
+48 properties:
+49 (a) reported to the local health department under Section 19-6-903; and
+50 (b) determined by the local health department to be contaminated.
+51 [(5)] (6)(a) "Decontaminated" means property that at one time was contaminated, but the
+52 contaminants have been removed.
+53 (b) "Decontaminated" for a property that was contaminated by the use, production, or
+54 presence of methamphetamine means that the property satisfies decontamination
+55 standards adopted by the Department of Health and Human Services under Section
+56 26B-7-409.
+57 [(6)] (7) "Hazardous materials":
+58 (a) has the same meaning as "hazardous or dangerous material" as defined in Section
+59 76-18-501; and
+60 (b) includes any illegally manufactured controlled substances.
+61 [(7) "Health department" means a local health department under Title 26A, Local Health
+62 Authorities.]
+63 (8) "Local health department" means a local health department created under Title 26A,
+64 Local Health Authorities.
+- 2 -
+
+12-14 15:16 H.B. 123
+65 (9) "Lodging establishment" means the same as that term is defined in Section 29-2-102.
+66 (10) "Owner of record":
+67 (a) means the owner of real property as shown on the records of the county recorder in
+68 the county where the property is located; and
+69 (b) may include an individual, financial institution, company, corporation, or other entity.
+70 [(9)] (11)(a) "Property"[:]
+71 [(a)] means any real property, site, structure, part of a structure, or the grounds
+72 surrounding a structure[; and] .
+73 (b) "Property" includes single-family residences, outbuildings, garages, units of
+74 multiplexes, condominiums, apartment buildings, warehouses, hotels, motels, boats,
+75 motor vehicles, trailers, manufactured housing, shops, or booths.
+76 [(10)] (12) "Reported property" means property that is the subject of a law enforcement
+77 report under Section 19-6-903.
+78 Section 2. Section 19-6-903 is amended to read:
+79 19-6-903 . Law enforcement reporting and records.
+80 (1)[(a) When any state or local law enforcement agency in the course of its official
+81 duties observes any paraphernalia of a clandestine drug laboratory operation,
+82 including chemicals or equipment used in the manufacture of unlawful drugs, the
+83 agency shall report the location where the items were observed to the local health
+84 department.] A state or local law enforcement agency shall report to a local health
+85 department:
+86 (a) the location of a clandestine drug laboratory operation if the agency observes any
+87 paraphernalia of a clandestine drug laboratory operation, including chemicals or
+88 equipment used in the manufacture of unlawful drugs; or
+89 (b) a lodging establishment not described in Subsection (1)(a) if the agency has:
+90 (i) reason to believe that a portion of the property is contaminated;
+91 (ii)(A) observed a contaminating drug or paraphernalia related to the use of a
+92 contaminating drug in the potentially contaminated portion of the property; or
+93 (B) obtained, from an individual with connections to the property, an admission
+94 regarding the use of a contaminating drug in the potentially contaminated
+95 portion of the property; and
+96 (iii) obtained a test result for a contaminating drug taken from the surface of the
+97 property indicating the portion of the property is potentially contaminated.
+98 [(b)(i)]
+- 3 -
+
+H.B. 123 12-14 15:16
+99 (2)(a) The law enforcement officer shall make the report under Subsection [(1)(a)] (1) at
+100 the location where the observation occurred, if making the report at that time will not
+101 compromise an ongoing investigation.
+102 [(ii)] (b) If the report cannot be made at the location, the report shall be made as soon
+103 afterward as is practical.
+104 (c) The report under Subsection [(1)(a)] (1) shall include:
+105 (i) the date of the observation;
+106 (ii) the name of the reporting agency and the case number of the case that involves
+107 the location of the observation;
+108 (iii) the contact information of the officer involved, including name and telephone
+109 number;
+110 (iv) the address of the location and descriptions of the property that may be
+111 contaminated; and
+112 (v) a brief description of the evidence at the location that led to the belief the property
+113 at the location may be contaminated.
+114 [(2)] (3) The law enforcement agency shall forward to the local health department copies of
+115 the reports made under Subsection (1).
+116 [(3)(a) Upon receipt of a complaint or a report from law enforcement regarding
+117 possibly contaminated property, the local health officer or his designee shall
+118 determine if reasonable evidence exists that the property is contaminated.]
+119 [(b) The local health department shall place property considered to be contaminated on a
+120 contamination list.]
+121 [(4) The local health departments shall maintain searchable records of the properties on
+122 their contamination lists and shall:]
+123 [(a) make the records reasonably available to the public;]
+124 [(b) provide written notification to persons requesting access to the records that the
+125 records are only advisory in determining if specific property has been contaminated
+126 by clandestine drug lab activity; and]
+127 [(c) remove the contaminated property from the list when the following conditions have
+128 been met:]
+129 [(i) the local health department has monitored the decontamination process and, after
+130 documenting that the test results meet decontamination standards, has authorized
+131 the removal of or purging of the contamination information from the department's
+132 records; or]
+- 4 -
+
+12-14 15:16 H.B. 123
+133 [(ii) a certified decontamination specialist submits a report to the local health
+134 department stating that the property is decontaminated.]
+135 Section 3. Section 19-6-903.1 is enacted to read:
+136 19-6-903.1 . Local health department duties.
+137 (1)(a) A local health department shall determine if reasonable evidence exists that a
+138 property described in Subsection 19-6-903(1)(a) or (b) is contaminated upon
+139 receiving a report from law enforcement under Section 19-6-903.
+140 (b) A local health department shall place the property described in Subsection
+141 19-6-903(1)(a) or (b) that is considered to be contaminated on a contamination list if
+142 a local health department determines the property or a portion of the property is
+143 contaminated.
+144 (2) A local health department shall:
+145 (a) maintain searchable records of the properties on the local health department's
+146 contamination list;
+147 (b) make the records reasonably available to the public;
+148 (c) provide written notification to persons requesting access to the records that the
+149 records are only advisory in determining if specific property has been contaminated;
+150 and
+151 (d) remove the contaminated property from the list when the following conditions have
+152 been met:
+153 (i) the local health department has monitored the decontamination process and, after
+154 documenting that the test results meet decontamination standards, has authorized
+155 the removal of or purging of the contamination information from the local health
+156 department's records; or
+157 (ii) a certified decontamination specialist submits a report to the local health
+158 department stating that the property is decontaminated.
+159 Section 4. Section 19-6-904 is amended to read:
+160 19-6-904 . Decontamination specialist reporting to local health departments.
+161 (1)(a) A certified decontamination specialist is required to report to the local health
+162 department the location of any property that is the subject of decontamination work
+163 by that decontamination specialist.
+164 (b) The report shall be submitted prior to commencement of the decontamination work.
+165 (2) The report under Subsection (1) shall include:
+166 (a) sufficient information to allow the local health department to investigate and verify
+- 5 -
+
+H.B. 123 12-14 15:16
+167 the location of the property, including the address and description of the property; and
+168 (b) a proposed work plan for decontaminating the property.
+169 (3) Upon completion of the decontamination process, a report certifying that the property is
+170 decontaminated shall be submitted to the local health department within 30 days.
+171 Section 5. Section 19-6-905 is amended to read:
+172 19-6-905 . Notification of property owner -- Notification of municipality or
+173 county.
+174 (1)(a) If the local health department determines a property is contaminated, [it] the local
+175 health department shall:
+176 (i) notify the owner of record that the property has been placed on the contamination
+177 list[ and shall] ; and
+178 (ii) provide to the owner information regarding:
+179 (A) remediation options; and
+180 (B) the requirements necessary to clean up the property, obtain certification that
+181 the property is decontaminated, and remove the property from the
+182 contamination list.
+183 (b) The notification shall include a deadline for the owner to provide to the local health
+184 department information on how the owner plans to address the contamination.
+185 (c) This part does not require that decontamination be conducted by a certified
+186 decontamination specialist.
+187 (d) [However, upon completion of the decontamination, the property must be
+188 determined to be decontaminated in accordance with Subsection 19-6-903(4)(c) in
+189 order to be removed from the contamination list] A property previously listed on the
+190 contamination list may not be removed from the list unless the property meets the
+191 conditions described in Subsection 19-6-903.1(2)(d).
+192 (2) If the local health department does not receive a response from the owner of record
+193 within the time period specified in the notice, or the owner of record advises the local
+194 health department that the owner does not intend to take action or that the reported
+195 property will be abandoned, the local health department shall notify the municipality in
+196 which the reported property is located, or the county, if the location is in an
+197 unincorporated area, of the owner of record's response or lack of response.
+198 Section 6. Section 19-6-906 is amended to read:
+199 19-6-906 . Decontamination standards -- Specialist certification standards --
+200 Rulemaking.
+- 6 -
+
+12-14 15:16 H.B. 123
+201 [(1) The Department of Health and Human Services shall make rules under Title 63G,
+202 Chapter 3, Utah Administrative Rulemaking Act, in consultation with the local health
+203 departments and the Department of Environmental Quality, to establish:]
+204 [(a) decontamination and sampling standards and best management practices for the
+205 inspection and decontamination of property and the disposal of contaminated debris
+206 under this part;]
+207 [(b) appropriate methods for the testing of buildings and interior surfaces, and
+208 furnishings, soil, and septic tanks for contamination; and]
+209 [(c) when testing for contamination may be required.]
+210 [(2)] (1) The [Department of Environmental Quality Waste Management and Radiation
+211 Control Board] board shall make rules under Title 63G, Chapter 3, Utah Administrative
+212 Rulemaking Act, in consultation with the Department of Health and Human Services
+213 and local health departments, to establish within the Department of Environmental
+214 Quality Division of Environmental Response and Remediation:
+215 (a) certification standards for any private person, firm, or entity involved in the
+216 decontamination of contaminated property; and
+217 (b) a process for revoking the certification of a decontamination specialist who fails to
+218 maintain the certification standards.
+219 [(3)] (2) All rules made under this part shall be consistent with other state and federal
+220 requirements.
+221 [(4)] (3) The board has authority to enforce the provisions under Subsection [(2)] (1).
+222 Section 7. Section 26B-7-409 is amended to read:
+223 26B-7-409 . Scientific standards for decontamination -- Public education
+224 concerning methamphetamine contamination.
+225 [(1) The department shall make rules adopting scientifically-based standards for
+226 methamphetamine decontamination.]
+227 (1) The definitions in Section 19-6-902 apply to this section.
+228 (2) The department shall make rules under Title 63G, Chapter 3, Utah Administrative
+229 Rulemaking Act, in consultation with the local health departments and the Department
+230 of Environmental Quality, to establish:
+231 (a) decontamination standards, sampling standards, and best management practices for
+232 the inspection and decontamination of property, including property contaminated by
+233 methamphetamine and fentanyl;
+234 (b) standards and practices for the disposal of contaminated debris;
+- 7 -
+
+H.B. 123 12-14 15:16
+235 (c) appropriate methods for the testing of buildings, interior surfaces, furnishings, soil,
+236 and septic tanks for contamination; and
+237 (d) when testing for contamination may be required.
+238 [(2)] (3) A local health department, as defined in Title 26A, Local Health Authorities, shall
+239 follow rules made by the department under Subsection [(1)] (2) in administering Title 19,
+240 Chapter 6, Part 9, Illegal Drug Operations Site Reporting and Decontamination Act.
+241 [(3)] (4) The department shall conduct a public education campaign to inform the public
+242 about potential health risks of methamphetamine contamination.
+243 (5) All rules made under this section shall be consistent with other state and federal
+244 requirements.
+245 Section 8. Repealer.
+246 This bill repeals:
+247 Section 19-6-901, Title.
+248 Section 9. Effective Date.
+249 This bill takes effect on May 5, 2027.
+- 8 -

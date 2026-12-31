@@ -1,0 +1,236 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-07 14:11 H.B. 42
+1 Tribal Flag Display
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Angela Romero
+Senate Sponsor: Luz Escamilla
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Native American Legislative Liaison Committee recommended this bill.
+6 Legislative Vote: 9 voting for 0 voting against 2 absent
+7 General Description:
+8 This bill requires a permanent display of tribal flags in the Utah State Capitol.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ requires the State Capitol Preservation Board (board) to establish and maintain a
+12 permanent display of the official flags of Utah's federally recognized Indian tribes in the
+13 Hall of Governors;
+1 4 ▸ requires the board to consult with the Division of Indian Affairs regarding each tribe's
+15 official flag and the manner in which the flag is displayed; and
+1 6 ▸ makes technical and conforming changes.
+17 Money Appropriated in this Bill:
+18 None
+19 Other Special Clauses:
+20 This bill provides a special effective date.
+21 Utah Code Sections Affected:
+22 AMENDS:
+23 63O-2-301, as last amended by Laws of Utah 2026, Chapter 291
+24
+25 Be it enacted by the Legislature of the state of Utah:
+26 Section 1. Section 63O-2-301 is amended to read:
+27 63O-2-301 . Board powers -- Subcommittees.
+28 (1) The board shall:
+29 (a) except as otherwise provided in Chapter 1, Control and Maintenance of Capitol Hill,
+30 exercise complete jurisdiction and stewardship over capitol hill facilities, capitol hill
+H.B.
+42
+
+H.B. 42 12-07 14:11
+31 grounds, and the capitol hill complex;
+32 (b) preserve, maintain, and restore the capitol hill complex, capitol hill facilities, capitol
+33 hill grounds, and their contents;
+34 (c) before October 1 of each year, review and approve the executive director's annual
+35 budget request for submittal to the governor and Legislature;
+36 (d) on or before October 1 of each year, prepare and submit a recommended budget
+37 request for the upcoming fiscal year for the capitol hill complex to:
+38 (i) the governor, through the Governor's Office of Planning and Budget; and
+39 (ii) the Legislature's appropriations subcommittee responsible for capitol hill
+40 facilities, through the Office of the Legislative Fiscal Analyst;
+41 (e) review and approve the executive director's:
+42 (i) annual work plan;
+43 (ii) long-range master plan for the capitol hill complex, capitol hill facilities, and
+44 capitol hill grounds; and
+45 (iii) furnishings plan for placement and care of objects under the care of the board;
+46 (f) approve all changes to the buildings and their grounds, including:
+47 (i) restoration, remodeling, and rehabilitation projects;
+48 (ii) usual maintenance program; and
+49 (iii) any transfers or loans of objects under the board's care;
+50 (g) define and identify all significant aspects of capitol hill, after consultation with the:
+51 (i) Division of Facilities Construction and Management;
+52 (ii) State Library Division;
+53 (iii) Division of Archives and Records Service;
+54 (iv) Utah Historical Society;
+55 (v) Office of Museum Services; and
+56 (vi) Arts Council;
+57 (h) inventory, define, and identify all significant contents of the buildings and all
+58 state-owned items of historical significance that were at one time in the buildings,
+59 after consultation with the:
+60 (i) Division of Facilities Construction and Management;
+61 (ii) State Library Division;
+62 (iii) Division of Archives and Records Service;
+63 (iv) Utah Historical Society;
+64 (v) Office of Museum Services; and
+- 2 -
+
+12-07 14:11 H.B. 42
+65 (vi) Arts Council;
+66 (i) maintain archives relating to the construction and development of the buildings, the
+67 contents of the buildings and the grounds, including plans, specifications,
+68 photographs, purchase orders, and other related documents, the original copies of
+69 which shall be maintained by the Division of Archives and Records Service;
+70 (j) comply with federal and state laws related to program and facility accessibility; [and]
+71 (k) establish procedures for receiving, hearing, and deciding complaints or other issues
+72 raised about capitol hill and the use of capitol hill[.] ; and
+73 (l) establish and maintain, in the public area described in Subsection 63O-1-201(2)(c)(v)
+74 and commonly known as the Hall of Governors, a permanent display of the official
+75 flag of each of the following federally recognized Indian tribes:
+76 (i) the Northwestern Band of Shoshone Nation;
+77 (ii) the Confederated Tribes of the Goshute Reservation;
+78 (iii) the Skull Valley Band of Goshute;
+79 (iv) the Paiute Indian Tribe of Utah;
+80 (v) the San Juan Southern Paiute Tribe;
+81 (vi) the Ute Indian Tribe of the Uintah and Ouray Reservation;
+82 (vii) the Ute Mountain Ute Tribe; and
+83 (viii) the Navajo Nation.
+84 (2) In establishing and maintaining the display described in Subsection (1)(l), the board
+85 shall consult with the Division of Indian Affairs created in Section 9-9-102 regarding
+86 each tribe's official flag and the manner in which the flag is displayed.
+87 [(2)] (3)(a) The board shall make rules to govern, administer, and regulate capitol hill, in
+88 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act,
+89 including rules:
+90 (i) establishing reasonable time, place, and manner regulations relating to free speech
+91 activities on capitol hill; and
+92 (ii) imposing limitations on commercial solicitation activities on capitol hill.
+93 (b) A violation of a rule relating to the use of capitol hill made by the board under the
+94 authority of this Subsection [(2)] (3) is an infraction.
+95 (c) If an act violating a rule under Subsection [(2)(b)] (3)(b) also amounts to an offense
+96 subject to a greater penalty under this title, Title 32B, Alcoholic Beverage Control
+97 Act, Title 41, Motor Vehicles, Title 76, Criminal Offenses, or other provision of state
+98 law, Subsection [(2)(b)] (3)(b) does not prohibit prosecution and sentencing for the
+- 3 -
+
+H.B. 42 12-07 14:11
+99 more serious offense.
+100 (d) In addition to any punishment allowed under Subsections [(2)(b)] (3)(b) and (c), a
+101 person who violates a rule made by the board under the authority of this Subsection [
+102 (2)] (3) is subject to a civil penalty not to exceed $2,500 for each violation, plus the
+103 amount of any actual damages, expenses, and costs related to the violation of the rule
+104 that are incurred by the state.
+105 (e) The board may take any other legal action allowed by law.
+106 (f)(i) The board may not apply this section or rules made under the authority of this
+107 section in a manner that violates a person's rights under the Utah Constitution or
+108 the First Amendment to the United States Constitution, including the right of
+109 persons to peaceably assemble.
+110 (ii) Upon receiving an appeal of the denial of a requested free speech activity in the
+111 legislative area, the executive director of the board shall immediately:
+112 (A) notify the president of the Senate and the speaker of the House of
+113 Representatives of the appeal; and
+114 (B) consult with the president of the Senate and the speaker of the House of
+115 Representatives concerning the proper disposition of the appeal.
+116 (g) The board shall send proposed rules under this section to the legislative general
+117 counsel and the governor's general counsel for review and comment before the board
+118 makes the rules.
+119 (h)(i) Nothing in Subsection [(2)(a)] (3)(a) restricts the Legislative Management
+120 Committee from adopting policies on behalf of the Legislature to govern,
+121 administer, or regulate the legislative area.
+122 (ii) If there is a conflict between a rule adopted by the board under Subsection [(2)(a)]
+123 (3)(a) and a policy adopted by the Legislative Management Committee governing
+124 the legislative area, the policy adopted by the Legislative Management Committee
+125 prevails.
+126 (i) Upon denial of an application the board shall notify applicant of the right to appeal.
+127 [(3)] (4) The board is exempt from the requirements of Title 63G, Chapter 6a, Utah
+128 Procurement Code, but shall make procurement rules substantially similar to the
+129 requirements of that chapter.
+130 [(4)] (5) The board shall name:
+131 (a) the House Building the "Rebecca D. Lockhart House Building"; and
+132 (b) committee room 210 in the Senate Building the "Allyson W. Gamble Committee
+- 4 -
+
+12-07 14:11 H.B. 42
+133 Room."
+134 [(5)] (6)(a) The board may:
+135 (i) establish subcommittees made up of board members and members of the public to
+136 assist and support the executive director in accomplishing the executive director's
+137 duties;
+138 (ii) establish fees for the use of capitol hill facilities and grounds;
+139 (iii) assign and allocate specific duties and responsibilities to any other state agency,
+140 if the other agency agrees to perform the duty or accept the responsibility;
+141 (iv) contract with another state agency to provide services;
+142 (v) delegate by specific motion of the board any authority granted to the board under
+143 this section to the executive director;
+144 (vi) in conjunction with Salt Lake City, expend money to improve or maintain public
+145 property contiguous to East Capitol Boulevard and capitol hill;
+146 (vii) provide wireless internet service to the public without a fee in any capitol hill
+147 facility; and
+148 (viii) when necessary, consult with the:
+149 (A) Division of Facilities Construction and Management;
+150 (B) State Library Division;
+151 (C) Division of Archives and Records Service;
+152 (D) Utah Historical Society;
+153 (E) Office of Museum Services; and
+154 (F) Arts Council.
+155 (b) The board's provision of wireless internet service under Subsection [(5)(a)(vii)]
+156 (6)(a)(vii) shall be discontinued in the legislative area if the president of the Senate
+157 and the speaker of the House of Representatives each submit a signed letter to the
+158 board indicating that the service is disruptive to the legislative process and is to be
+159 discontinued.
+160 (c) If a budget subcommittee is established by the board, the following shall serve as ex
+161 officio, nonvoting members of the budget subcommittee:
+162 (i) the legislative fiscal analyst, or the analyst's designee, who shall be from the
+163 Office of the Legislative Fiscal Analyst; and
+164 (ii) the executive director of the Governor's Office of Planning and Budget, or the
+165 executive director's designee, who shall be from the Governor's Office of Planning
+166 and Budget.
+- 5 -
+
+H.B. 42 12-07 14:11
+167 (d) If a preservation and maintenance subcommittee is established by the board, the
+168 board may, by majority vote, appoint one or each of the following to serve on the
+169 subcommittee as voting members of the subcommittee:
+170 (i) an architect, who shall be selected from a list of three architects submitted by the
+171 American Institute of Architects; or
+172 (ii) an engineer, who shall be selected from a list of three engineers submitted by the
+173 American Civil Engineers Council.
+174 (e) If the board establishes any subcommittees, the board may, by majority vote, appoint
+175 up to two people who are not members of the board to serve, at the will of the board,
+176 as nonvoting members of a subcommittee.
+177 (f) Members of each subcommittee shall, at the first meeting of each calendar year,
+178 select one individual to act as chair of the subcommittee for a one-year term.
+179 [(6)] (7)(a) The board, and the employees of the board, may not move the office of the
+180 governor, lieutenant governor, president of the Senate, speaker of the House of
+181 Representatives, or a member of the Legislature from the State Capitol unless the
+182 removal is approved by:
+183 (i) the governor, in the case of the governor's office;
+184 (ii) the lieutenant governor, in the case of the lieutenant governor's office;
+185 (iii) the president of the Senate, in the case of the president's office or the office of a
+186 member of the Senate; or
+187 (iv) the speaker of the House of Representatives, in the case of the speaker's office or
+188 the office of a member of the House.
+189 (b) The board and the employees of the board have no control over the furniture,
+190 furnishings, and decorative objects in the offices of the governor, lieutenant
+191 governor, or the members of the Legislature except as necessary to inventory or
+192 conserve items of historical significance owned by the state.
+193 (c) The board and the employees of the board have no control over records and
+194 documents produced by or in the custody of a state agency, official, or employee
+195 having an office in a building on capitol hill.
+196 (d) Except for items identified by the board as having historical significance, and except
+197 as provided in Subsection [(6)(b)] (7)(b), the board and the employees of the board
+198 have no control over moveable furnishings and equipment in the custody of a state
+199 agency, official, or employee having an office in a building on capitol hill.
+200 Section 2. Effective Date.
+- 6 -
+
+12-07 14:11 H.B. 42
+201 This bill takes effect on July 1, 2027.
+- 7 -

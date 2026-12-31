@@ -1,0 +1,75 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-21 14:07 H.B. 143
+1 Interstate Agreement for Medical Cannabis
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Jennifer Dailey-Provost
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions related to medical cannabis.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ allows the Specialized Product Licensing Board to enter into an agreement with another
+9 state to allow for the transfer of medical cannabis products between Utah and the other
+10 state.
+11 Money Appropriated in this Bill:
+12 None
+13 Other Special Clauses:
+14 None
+15 Utah Code Sections Affected:
+16 ENACTS:
+17 4-41a-113, Utah Code Annotated 1953
+18
+19 Be it enacted by the Legislature of the state of Utah:
+20 Section 1. Section 4-41a-113 is enacted to read:
+21 4-41a-113 . Interstate medical cannabis agreement.
+22 (1) As used in this section, "medical cannabis state" means a state or territory of the United
+23 States that:
+24 (a) authorizes and regulates the production or sale of cannabis for medical use; and
+25 (b) does not authorize the production or sale of cannabis for nonmedical use.
+26 (2) The licensing board may enter into an agreement with a medical cannabis state for the
+27 purpose of:
+28 (a) coordinating the regulation and enforcement of cannabis businesses authorized to
+29 operate in this state or the medical cannabis state; and
+30 (b) authorizing the interstate transfer of cannabis or a cannabis product between:
+H.B.
+143
+
+H.B. 143 12-21 14:07
+31 (i) a person licensed under this chapter; and
+32 (ii) a person authorized under the laws of the medical cannabis state to produce,
+33 process, distribute, or sell medical cannabis.
+34 (3) An agreement described in Subsection (2) shall:
+35 (a) establish enforceable public health and safety standards for the interstate transfer of
+36 cannabis and cannabis products;
+37 (b) establish a system for tracking cannabis or a cannabis product transferred between
+38 this state and the medical cannabis state;
+39 (c) require cannabis or a cannabis product transferred into this state to comply with the
+40 requirements of this chapter and rules made under this chapter before the cannabis or
+41 cannabis product is sold or otherwise distributed in this state; and
+42 (d) establish procedures for coordinating regulatory and enforcement activities between
+43 this state and the medical cannabis state.
+44 (4) In accordance with an agreement entered into under this section and notwithstanding
+45 any other provision of this chapter:
+46 (a) a person licensed under this chapter may transfer cannabis or a cannabis product to a
+47 person located in, and authorized under the laws of, the medical cannabis state to
+48 receive the cannabis or cannabis product; and
+49 (b) a person licensed under this chapter may receive cannabis or a cannabis product from
+50 a person located in, and authorized under the laws of, the medical cannabis state to
+51 transfer the cannabis or cannabis product.
+52 (5) The department may make rules in accordance with Title 63G, Chapter 3, Utah
+53 Administrative Rulemaking Act, to administer this section.
+54 Section 2. Effective Date.
+55 This bill takes effect on May 5, 2027.
+- 2 -

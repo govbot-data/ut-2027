@@ -1,0 +1,1320 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-07 13:16 H.B. 39
+1 School Threat Assessment Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Ryan D. Wilcox
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Law Enforcement and Criminal Justice Interim Committee recommended this bill.
+6 Legislative Vote: 10 voting for 0 voting against 4 absent
+7 General Description:
+8 This bill amends provisions related to school safety.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ amends school guardian training requirements;
+1 2 ▸ defines a student's discipline file;
+1 3 ▸ amends parent portal requirements;
+1 4 ▸ amends reintegration plan requirements, including notice to a victim's parent;
+1 5 ▸ amends the definition of a school resource officer;
+1 6 ▸ amends school guardian stipend provisions;
+1 7 ▸ amends School Safety Center duties related to threat assessment and training;
+1 8 ▸ amends universal access key box requirements;
+1 9 ▸ requires a victim safety and support plan for a student who is the victim of a serious
+20 offense;
+2 1 ▸ requires training on action plans and victim safety and support plans;
+2 2 ▸ amends notifications from the juvenile court to schools; and
+2 3 ▸ makes technical and conforming changes.
+24 Money Appropriated in this Bill:
+25 None
+26 Other Special Clauses:
+27 This bill provides a special effective date.
+28 Utah Code Sections Affected:
+29 AMENDS:
+30 53-22-105, as last amended by Laws of Utah 2026, Chapter 170
+H.B.
+39
+
+H.B. 39 12-07 13:16
+31 53-22-106, as last amended by Laws of Utah 2026, Chapter 324
+32 53-22-109, as enacted by Laws of Utah 2025, Chapter 388
+33 53G-6-604, as last amended by Laws of Utah 2026, Chapter 226
+34 53G-6-806, as last amended by Laws of Utah 2026, Chapter 291
+35 53G-8-213, as last amended by Laws of Utah 2026, Chapters 213, 226
+36 53G-8-701, as last amended by Laws of Utah 2026, Chapter 170
+37 53G-8-701.5, as last amended by Laws of Utah 2026, Chapter 215
+38 53G-8-802, as last amended by Laws of Utah 2026, Chapter 215
+39 53G-8-805, as last amended by Laws of Utah 2026, Chapter 170
+40 53G-8-807, as enacted by Laws of Utah 2026, Chapter 215
+41 53G-9-605.5, as enacted by Laws of Utah 2024, Chapter 21
+42 53G-9-607, as last amended by Laws of Utah 2024, Chapter 21
+43 80-6-103, as last amended by Laws of Utah 2026, Chapter 226
+44 ENACTS:
+45 53G-8-214, Utah Code Annotated 1953
+46
+47 Be it enacted by the Legislature of the state of Utah:
+48 Section 1. Section 53-22-105 is amended to read:
+49 53-22-105 . School guardian program.
+50 (1) As used in this section:
+51 (a) "Annual training" means an annual four-hour training that:
+52 (i) a county security chief or a designee administers in coordination with personnel
+53 from local law enforcement of relevant jurisdiction as described in Subsection
+54 53-25-701(2)(b);
+55 (ii) the state security chief approves;
+56 (iii) can be tailored to local needs;
+57 (iv) allows an individual to practice and demonstrate firearms proficiency at a
+58 firearms range using the firearm the individual carries for self defense and defense
+59 of others;
+60 (v) includes the following components:
+61 (A) firearm safety, including safe storage of a firearm;
+62 (B) de-escalation tactics;
+63 (C) the role of mental health in incidents; and
+64 (D) disability awareness and interactions; and
+- 2 -
+
+12-07 13:16 H.B. 39
+65 (vi) contains other training needs as determined by the state security chief.
+66 (b) "Biannual training" means a twice-yearly training that:
+67 (i) is at least four hours, unless otherwise approved by the state security chief;
+68 (ii) a county security chief or a designee administers in coordination with personnel
+69 from local law enforcement of relevant jurisdiction as described in Subsection
+70 53-25-701(2)(b);
+71 (iii) the state security chief approves;
+72 (iv) can be tailored to local needs;
+73 (v) [through which ]a school guardian at a school or simulated school environment:
+74 (A) receives training on the specifics of the building or buildings of the school,
+75 including the location of emergency supplies and security infrastructure; and
+76 (B) participates in a live-action [practice plan with school administrators ] exercise
+77 in responding to active threats at the school; and
+78 (vi) shall be taken with at least three months in between the two trainings.
+79 (c) "Deadly force" means the same as that term is defined in Section 76-2-408.
+80 (d) "Firearm" means the same as that term is defined in Section 76-11-101.
+81 (e) "Initial training" means an in-person training that:
+82 (i) a county security chief or a designee administers in coordination with personnel
+83 from local law enforcement of relevant jurisdiction as described in Subsection
+84 53-25-701(2)(b);
+85 (ii) the state security chief approves;
+86 (iii) can be tailored to local needs; and
+87 (iv) provides:
+88 (A) training on general familiarity with the types of firearms that can be concealed
+89 for self-defense and defense of others;
+90 (B) training on the safe loading, unloading, storage, and carrying of firearms in a
+91 school setting;
+92 (C) training at a firearms range with instruction regarding firearms fundamentals,
+93 marksmanship, the demonstration and explanation of the difference between
+94 sight picture, sight alignment, and trigger control, and a recognized pistol
+95 course;
+96 (D) current laws dealing with the lawful use of a firearm by a private citizen,
+97 including laws on self-defense, defense of others, transportation of firearms,
+98 and concealment of firearms;
+- 3 -
+
+H.B. 39 12-07 13:16
+99 (E) coordination with law enforcement officers in the event of an active threat;
+100 (F) basic trauma first aid;
+101 (G) the appropriate use of force, emphasizing the de-escalation of force and
+102 alternatives to using force; and
+103 (H) situational response evaluations, including:
+104 (I) protecting and securing a crime or accident scene;
+105 (II) notifying law enforcement;
+106 (III) controlling information; and
+107 (IV) other training that the county sheriff, designee, or department deems
+108 appropriate.
+109 (f) "Program" means the school guardian program created in this section.
+110 (g)(i) "School employee" means an employee of a school or law enforcement agency
+111 whose duties and responsibilities require the employee to be physically present at
+112 a school's campus while school is in session.
+113 (ii) "School employee" does not include a teacher or individual whose primary
+114 responsibilities require the employee to be primarily present in a classroom to
+115 teach, care for, or interact with students, unless:
+116 (A) the teacher or individual is employed at a school with 350 or fewer students;
+117 (B) the teacher or individual is employed at a school with adjacent campuses as
+118 determined by the state security chief; or
+119 (C) as provided in Subsection 53G-8-701.5(3).
+120 (h) "School guardian" means a school employee who meets the requirements of
+121 Subsection (3).
+122 (2)(a)(i) There is created within the department the school guardian program.
+123 (ii) The state security chief shall oversee the school guardian program.
+124 (iii) The applicable county security chief shall administer the school guardian
+125 program in each county.
+126 (b) The state security chief shall ensure that the school guardian program includes:
+127 (i) initial training;
+128 (ii) biannual training; and
+129 (iii) annual training.
+130 (c) A county sheriff may partner or contract with:
+131 (i) another county sheriff to support the respective county security chiefs in jointly
+132 administering the school guardian program in the relevant counties; and
+- 4 -
+
+12-07 13:16 H.B. 39
+133 (ii) a local law enforcement agency of relevant jurisdiction to provide the:
+134 (A) initial training;
+135 (B) biannual training; and
+136 (C) annual training.
+137 (3)(a) A school employee that volunteers to participate is eligible to join the program as
+138 a school guardian if:
+139 (i) the school administrator approves the volunteer school employee to be designated
+140 as a school guardian;
+141 (ii) the school employee satisfactorily completes initial training within six months
+142 before the day on which the school employee joins the program;
+143 (iii) the school employee holds a valid concealed carry permit issued under Chapter
+144 5a, Part 3, Concealed Firearm Permits;
+145 (iv) the school employee certifies to the sheriff of the county where the school is
+146 located that the school employee has undergone the training in accordance with
+147 Subsection (3)(a)(ii) and intends to serve as a school guardian; and
+148 (v) the school employee:
+149 (A) completes an initial "fit to carry" assessment the Department of Health and
+150 Human Services approves and a provider administers; and
+151 (B) maintains compliance with mental health screening requirements consistent
+152 with law enforcement standards.
+153 (b) After joining the program a school guardian shall complete annual training and
+154 biannual training to retain the designation of a school guardian in the program.
+155 (4) The state security chief shall:
+156 (a) for each school that participates in the program, track each school guardian at the
+157 school by collecting the photograph and the name and contact information for each
+158 guardian;
+159 (b) make the information described in Subsection (4)(a) readily available to each law
+160 enforcement agency in the state categorized by school; and
+161 (c) in accordance with Section 53G-8-701.5, and subject to legislative appropriations,
+162 consult with the State Board of Education to provide each school guardian with a
+163 one-time stipend.
+164 (5) A school guardian:
+165 (a) shall carry the school guardian's firearm on the school guardian's person in a
+166 concealed manner at all times while on duty during school hours;
+- 5 -
+
+H.B. 39 12-07 13:16
+167 (b) may temporarily store the school guardian's firearm in a biometric gun safe located
+168 in the school guardian's office only:
+169 (i) for brief personal needs such as restroom use;
+170 (ii) during required activities where carrying is physically impractical and approved
+171 by the school administrator; or
+172 (iii) at the end of the school guardian's shift;
+173 (c) shall ensure that any temporary storage under Subsection (5)(b):
+174 (i) does not exceed 15 minutes per occasion, except as approved by the school
+175 administrator for documented necessity;
+176 (ii) occurs only when the school guardian is physically present on school grounds; and
+177 (iii) is immediately retrievable by the school guardian;
+178 (d) may not, unless during an active threat, display or open carry a firearm while on
+179 school grounds; and
+180 (e) shall ensure the firearm is immediately accessible to respond to active threats during
+181 the school guardian's assigned duty hours.
+182 (6) Except as provided in Subsection (5)(d), this section does not prohibit an individual who
+183 has a valid concealed carry permit but is not participating in the program from carrying a
+184 firearm on the grounds of a public school or charter school under Subsection
+185 76-11-205(4).
+186 (7) A school guardian:
+187 (a) does not have authority to act in a law enforcement capacity; and
+188 (b) may, at the school where the school guardian is employed:
+189 (i) take actions necessary to prevent or abate an active threat; and
+190 (ii) temporarily detain an individual when the school guardian has reasonable cause
+191 to believe the individual has committed or is about to commit a forcible felony, as
+192 that term is defined in Section 76-2-402.
+193 (8) A school may designate a single volunteer or multiple volunteers to participate in the
+194 school guardian program to satisfy the school safety personnel requirements of Section
+195 53G-8-701.5.
+196 (9) The department may [adopt] make, according to Title 63G, Chapter 3, Utah
+197 Administrative Rulemaking Act, rules to administer this section.
+198 (10) A school guardian who has active status in the guardian program is not liable for any
+199 civil damages or penalties if the school guardian:
+200 (a) when carrying or storing a firearm:
+- 6 -
+
+12-07 13:16 H.B. 39
+201 (i) is acting in good faith; and
+202 (ii) is not grossly negligent; or
+203 (b) threatens, draws, or otherwise uses a firearm reasonably believing the action to be[
+204 ]necessary in compliance with Section 76-2-402.
+205 (11) A school guardian shall file a report described in Subsection (12) if, during the
+206 performance of the school guardian's duties, the school guardian points a firearm at an
+207 individual.
+208 (12)(a) A report described in Subsection (11) shall include:
+209 (i) a description of the incident;
+210 (ii) the identification of the individuals involved in the incident; and
+211 (iii) any other information required by the state security chief.
+212 (b) A school guardian shall submit a report required under Subsection (11) to the school
+213 administrator, school safety and security director, and the state security chief within
+214 48 hours after the incident.
+215 (c) The school administrator, school safety and security director, and the state security
+216 chief shall consult and review the report submitted under Subsection (12)(b).
+217 (13) The requirements of Subsections (11) and (12) do not apply to a training exercise.
+218 (14) If a school guardian uses deadly force, the guardian:
+219 (a) shall be placed on administrative leave pending investigation;
+220 (b) may not be required to provide a written report described in Subsections (11) and (12);
+221 (c)(i) may not be required to participate in a voluntary interview; and
+222 (ii) if the guardian chooses to participate in an interview, the interview may not be
+223 sooner than two sleep cycles after the incident; and
+224 (d) shall be subject to investigation by the law enforcement agency with primary
+225 jurisdiction over the school's location.
+226 (15) A school guardian may have the designation of school guardian revoked at any time by
+227 the school principal, county sheriff, or state security chief.
+228 (16)(a) Any information or record created detailing a school guardian's participation in
+229 the program is:
+230 (i) a private, controlled, or protected record under Title 63G, Chapter 2, Government
+231 Records Access and Management Act; and
+232 (ii) available only to:
+233 (A) the state security chief;
+234 (B) administrators at the school guardian's school;
+- 7 -
+
+H.B. 39 12-07 13:16
+235 (C) if applicable, other school safety personnel described in Section 53G-8-701.5;
+236 (D) school employees participating in the Educator-Protector Program under
+237 Section 53-22-107 at the same school;
+238 (E) a local law enforcement agency that would respond to the school in case of an
+239 emergency; and
+240 (F) the individual designated by the county sheriff in accordance with Section
+241 53-22-103 of the county of the school where the school guardian in the
+242 program is located.
+243 (b) The information or record described in Subsection (16)(a) includes information
+244 related to the school guardian's identity and activity within the program as described
+245 in this section and any personal identifying information of a school guardian
+246 participating in the program collected or obtained during initial training, annual
+247 training, and biannual training.
+248 (c) An individual who intentionally or knowingly provides the information described in
+249 Subsection (16)(a) to an individual or entity not listed in Subsection (16)(a)(ii) is
+250 guilty of a class B misdemeanor.
+251 Section 2. Section 53-22-106 is amended to read:
+252 53-22-106 . Substantial threats reporting requirements -- Exceptions.
+253 (1) As used in this section, "substantial threat" means a threat made with serious intent to
+254 cause harm.
+255 (2) Except as provided in Subsection (3), if a state employee or person in a position of
+256 special trust as defined in Section 76-5-404.1, including an individual licensed under
+257 Title 58, Chapter 31b, Nurse Practice Act, or Title 58, Chapter 67, Utah Medical
+258 Practice Act, has reason to believe a substantial threat against a school, school
+259 employee, or student attending a school or is aware of circumstances that would
+260 reasonably result in a substantial threat against a school, school employee, or student
+261 attending a school, the state employee or person in a position of special trust shall
+262 immediately report the suspected substantial threat to:
+263 (a) the local education agency that the substantial threat would impact;
+264 (b) the nearest peace officer or law enforcement agency; and
+265 (c) the state security chief.
+266 (3)(a)(i) If the state security chief, a peace officer, or law enforcement agency
+267 receives a report under Subsection (2), the state security chief, peace officer, or
+268 law enforcement agency shall immediately notify the local education agency that
+- 8 -
+
+12-07 13:16 H.B. 39
+269 the substantial threat would impact.
+270 (ii) If the local education agency that the substantial threat would impact receives a
+271 report under Subsection (2), the local education agency that the substantial threat
+272 would impact shall immediately notify the appropriate local law enforcement
+273 agency and the state security chief.
+274 (b)(i) A local education agency that the substantial threat would impact shall
+275 coordinate with the law enforcement agency on the law enforcement agency's
+276 investigation of the report described in Subsection (2).
+277 (ii) If a law enforcement agency undertakes an investigation of a report under
+278 Subsection (2), the law enforcement agency shall provide a final investigatory
+279 report to the local education agency that the substantial threat would impact upon
+280 request.
+281 (iii) If a report described in Subsection (2) identifies a student as the individual who
+282 made the suspected substantial threat, the local education agency shall promptly
+283 refer the report to the local education agency's threat assessment team for
+284 evaluation in accordance with Section 53G-8-807.
+285 (iv) If a report described in Subsection (2) identifies a minor who is not enrolled in a
+286 local education agency as the individual who made the suspected substantial threat:
+287 (A) the entity that receives the report shall ensure that the report is provided to the
+288 law enforcement agency with jurisdiction over the minor's residence; and
+289 (B) the law enforcement agency with jurisdiction over the minor's residence shall
+290 maintain information regarding the reported threat in accordance with Section
+291 53G-8-807.
+292 (v) If a law enforcement agency that maintains threat information regarding a minor
+293 under this section becomes aware that the minor has established a residence
+294 outside the law enforcement agency's jurisdiction, the law enforcement agency
+295 shall provide the threat information to the law enforcement agency with
+296 jurisdiction over the minor's new residence.
+297 (4) Subject to Subsection (5), the reporting requirement described in Subsection (2) does
+298 not apply to:
+299 (a) a member of the clergy with regard to any confession an individual makes to the
+300 member of the clergy while functioning in the ministerial capacity of the member of
+301 the clergy if:
+302 (i) the individual made the confession directly to the member of the clergy;
+- 9 -
+
+H.B. 39 12-07 13:16
+303 (ii) the member of the clergy is, under canon law or church doctrine or practice,
+304 bound to maintain the confidentiality of the confession; and
+305 (iii) the member of the clergy does not have the consent of the individual making the
+306 confession to disclose the content of the confession; or
+307 (b) an attorney, or an individual whom the attorney employs, if:
+308 (i) the knowledge or belief of the substantial threat arises from the representation of a
+309 client; and
+310 (ii) if disclosure of the substantial threat would not reveal the substantial threat to
+311 prevent reasonably certain death or substantial bodily harm in accordance with
+312 Utah Rules of Professional Conduct, Rule 1.6.
+313 (5)(a) When a member of the clergy receives information about the substantial threat
+314 from any source other than a confession, the member of the clergy shall report the
+315 information even if the member of the clergy also received information about the
+316 substantial threat from the confession of the perpetrator.
+317 (b) Exemption of the reporting requirement for an individual described in Subsection (4)
+318 does not exempt the individual from any other actions required by law to prevent
+319 further substantial threats or actual harm related to the substantial threat.
+320 (6) The physician-patient privilege does not:
+321 (a) excuse an individual who is licensed under Title 58, Chapter 67, Utah Medical
+322 Practice Act, or Title 58, Chapter 68, Utah Osteopathic Medical Practice Act, from
+323 reporting under this section; or
+324 (b) constitute grounds for excluding evidence in a judicial or administrative proceeding
+325 resulting from a report under this section.
+326 (7) A local education agency shall establish procedures to ensure compliance with the
+327 reporting, notification, coordination, and referral requirements of this section.
+328 Section 3. Section 53-22-109 is amended to read:
+329 53-22-109 . School safety -- Compliance.
+330 (1) As used in this section:
+331 (a) "Compliance issue" means a violation of a school safety requirement under:
+332 (i) this chapter; or
+333 (ii) rules established in accordance with this chapter.
+334 (b) "Tiered system of support" means an escalating system of:
+335 (i) technical assistance;
+336 (ii) intervention; and
+- 10 -
+
+12-07 13:16 H.B. 39
+337 (iii) corrective action.
+338 (2) The state security chief shall, in collaboration with the School Safety Center:
+339 (a) establish a tiered system of support for a compliance issue;
+340 (b) develop implementation procedures for the system; and
+341 (c) define criteria for:
+342 (i) evaluating a compliance issue;
+343 (ii) assigning an appropriate tier; and
+344 (iii) monitoring progress.
+345 (3) In establishing the system under Subsection (2), the state security chief and School
+346 Safety Center shall consider:
+347 (a) severity of the compliance issue;
+348 (b) risk to student and staff safety;
+349 (c) available technical assistance resources;
+350 (d) local education agency capacity; and
+351 (e) required corrective action timelines.
+352 (4) The state security chief may:
+353 (a) review a local education agency's compliance with Section 53-22-106;
+354 (b) in coordination with the state board, require a local education agency to take
+355 corrective action to address a failure to comply with Section 53-22-106; and
+356 (c) make rules in accordance with Title 63G, Chapter 3, Utah Administrative
+357 Rulemaking Act, to administer this section.
+358 Section 4. Section 53G-6-604 is amended to read:
+359 53G-6-604 . Requirement of school record for transfer of student -- Procedures.
+360 (1) As used in this section, "discipline file" means a record of:
+361 (a) a suspension or expulsion;
+362 (b) a safe school violation;
+363 (c) a reintegration plan under Section 53G-8-213;
+364 (d) a notification the LEA receives under Section 80-6-103;
+365 (e) an incident action plan under Section 53G-9-605.5 that relates to the student as the
+366 student who caused the incident; and
+367 (f) a threat assessment under Section 53G-8-807, in accordance with rules the state
+368 board makes.
+369 [(1)] (2) Except as provided in Section 53E-3-905, a school shall request a certified copy of
+370 a transfer student's record, directly from the transfer student's previous school.
+- 11 -
+
+H.B. 39 12-07 13:16
+371 [(2)] (3)(a)(i) Except as provided in Subsection [(2)(b)] (3)(b) and Section 53E-3-905,
+372 a school requested to forward a certified copy of a transferring student's record to
+373 the new school shall comply within five school days of the request.
+374 (ii) The student record shall include the student's discipline file[ including any
+375 safe-school violation, reintegration, or threat assessment].
+376 (b) If the record has been flagged in accordance with Section 53G-6-602, a school may
+377 not forward the record to the new school and the requested school shall notify the
+378 division of the request.
+379 (c) A school may not enroll a student unless the student record from the previous school
+380 is received or the school administrator or designee reviews the data gateway for any
+381 safe-school violation, reintegration, or threat assessment.
+382 Section 5. Section 53G-6-806 is amended to read:
+383 53G-6-806 . Parent portal.
+384 (1) As used in this section:
+385 (a) "Parent portal" means the posting the state board is required to provide under this
+386 section.
+387 (b) "School" means a public elementary or secondary school, including a charter school.
+388 (2)(a) The state board shall post information that allows a parent of a student enrolled in
+389 a school to:
+390 (i) access an LEA's policies required by Sections 53G-6-213, 53G-8-214, 53G-9-203,
+391 and 53G-9-605;
+392 (ii) be informed of resources and steps to follow when a student has been the subject,
+393 perpetrator, or bystander of bullying, cyber-bullying, hazing, retaliation, or
+394 abusive conduct such as:
+395 (A) resources for the student, including short-term mental health services;
+396 (B) options for the student to make changes to the student's educational
+397 environment;
+398 (C) options for alternative school enrollment;
+399 (D) options for differentiated start or stop times;
+400 (E) options for differentiated exit and entrance locations; and
+401 (F) the designated employee for an LEA who addresses incidents of bullying,
+402 cyber-bullying, hazing, retaliation, and abusive conduct;
+403 (iii) be informed of the steps and resources for filing a grievance with a school or
+404 LEA regarding bullying, cyber-bullying, hazing, or retaliation;
+- 12 -
+
+12-07 13:16 H.B. 39
+405 (iv) be informed of the steps and resources for seeking accommodations under the
+406 Americans with Disabilities Act of 1990, 42 U.S.C. Sec. 12101 et seq.;
+407 (v) be informed of the steps and resources for seeking accommodations under state or
+408 federal law regarding religious accommodations;
+409 (vi) be informed of the steps and resources for filing a grievance for an alleged
+410 violation of state or federal law, including:
+411 (A) Title VI of the Civil Rights Act of 1964, 42 U.S.C. Sec. 2000d-2000d-4;
+412 (B) Title IX of the Education Amendments of 1972, 20 U.S.C. Sec. 1681-1688;
+413 (C) Section 504 of the Rehabilitation Act of 1973, 29 U.S.C. Sec. 794; and
+414 (D) Title II of the Americans with Disabilities Act of 1990, 42 U.S.C. Sec.
+415 12131-12165;
+416 (vii) receive information about constitutional rights and freedoms afforded to families
+417 in public education;
+418 (viii) be informed of how to access an internal audit hotline if established by the state
+419 board; and
+420 (ix) be informed of services for military families.
+421 (b) In addition to the information required under Subsection (2)(a), the state board:
+422 (i) shall include in the parent portal:
+423 (A) the comparison tool created under Section 53G-6-805;
+424 (B) beginning July 1, 2028, school level safety data, including data points
+425 described in Section 53E-3-516; and
+426 (C) a link to the public safety portal described in Section 75E-2-210; and
+427 (ii) may include in the parent portal other information that the state board determines
+428 is helpful to parents.
+429 (3)(a) The state board shall post the parent portal at a location that is easily located by a
+430 parent.
+431 (b) The state board shall update the parent portal at least annually.
+432 (c) In accordance with state and federal law, the state board may collaborate with a
+433 third-party to provide safety data visualization in comparison to other states' data.
+434 (4) An LEA shall annually notify each of the following of how to access the parent portal:
+435 (a) a parent of a student; and
+436 (b) a teacher, principal, or other professional staff within the LEA.
+437 Section 6. Section 53G-8-213 is amended to read:
+438 53G-8-213 . Reintegration plan for student alleged to have committed a serious
+- 13 -
+
+H.B. 39 12-07 13:16
+439 offense.
+440 (1) As used in this section[,] :
+441 (a) ["multidisciplinary] Multidisciplinary team" means:
+442 [(a)] (i) the local education agency or designee;
+443 [(b)] (ii) the juvenile court or designee;
+444 [(c)] (iii) the Division of Juvenile Justice and Youth Services or designee;
+445 [(d)] (iv) a school safety and security specialist designated under Section 53G-8-701.6
+446 or designee if applicable;
+447 [(e)] (v) school safety and security director designated under Section 53G-8-701.8 or
+448 designee if applicable;
+449 [(f)] (vi) a school resource officer if applicable; or
+450 [(g)] (vii) any other relevant party that should be involved in a reintegration plan.
+451 (b) "Serious offense" means the same as that term is defined in Section 80-6-103.
+452 (2)(a) If an LEA receives a notification from the juvenile court or a law enforcement
+453 agency that a student was arrested for, charged with, or adjudicated in the juvenile
+454 court for a serious offense, the LEA and the relevant school shall develop a
+455 reintegration plan for the student with a multidisciplinary team, the student, and the
+456 student's parent or guardian, within seven school days after the day on which the
+457 LEA receives a notification while school is in session.
+458 (b) If [ ]an LEA receives a notification when school is not in session from the juvenile
+459 court or a law enforcement agency that a student was arrested for, charged with, or
+460 adjudicated in the juvenile court for a serious offense, the school shall develop a
+461 reintegration plan for the student with a multidisciplinary team, the student, and the
+462 student's parent within seven days of school being back in session from summer
+463 break.
+464 (3) The relevant school described in Subsection (2) may deny admission to the student until
+465 the school completes the reintegration plan under Subsection (2).
+466 (4)(a) The reintegration plan under Subsection (2) shall include:
+467 (i) a behavioral intervention for the student;
+468 (ii) a short-term mental health or counseling service for the student;
+469 (iii) an academic intervention for the student; [or]
+470 (iv) any other interventions that the multidisciplinary team, the student, and the
+471 student's parent or guardian determine are necessary[.] ; or
+472 (v) any treatment plan, treatment program, or condition of supervision that the
+- 14 -
+
+12-07 13:16 H.B. 39
+473 juvenile court orders and provides to the LEA under Section 80-6-103.
+474 (b) If the serious offense was directed at a school employee or another student within the
+475 school, the LEA shall provide notification of the reintegration plan to that school
+476 employee or student and the student's parent.
+477 (5) An LEA may not reintegrate a student into a school where:
+478 (a) a student or staff member has a protective order against the student being
+479 reintegrated; or
+480 (b) a student or staff member is the victim of an offense listed in Section 76-3-203.5
+481 where the student is seeking reintegration or continued enrollment.
+482 (6) A reintegration plan under this section will remain in effect for an entire school year or
+483 180 days from the plan's implementation, or as long as the multidisciplinary team deems
+484 the reintegration plan necessary.
+485 (7)(a) If a student who is the victim of the serious offense described in Subsection (2) is
+486 enrolled in a public school, the LEA described in Subsection (2) shall notify the
+487 parent of the victim that the student who committed the serious offense is being
+488 reintegrated into a school.
+489 (b) A notification under Subsection (7)(a) may not identify the school or LEA into
+490 which the student is being reintegrated.
+491 (c) An LEA shall provide a notification under Subsection (7)(a) before the day on which
+492 the student begins attending the school.
+493 [(7)] (8)(a) Notwithstanding Subsection (2), an LEA may elect to not integrate a student
+494 into a school if the student has committed, or allegedly committed, a forcible felony.
+495 (b) If an LEA elects to not integrate a student under Subsection [(7)(a)] (8)(a), the LEA
+496 shall provide alternative education options for the student.
+497 [(8)] (9) A reintegration plan under this section is classified as a protected record under
+498 Section 63G-2-305.
+499 [(9)] (10) All other records of disclosures under this section are governed by Title 63G,
+500 Chapter 2, Government Records Access and Management Act, and the Family
+501 Educational Rights and Privacy Act, 20 U.S.C. Sec. 1232g.
+502 (11) An LEA shall maintain and disclose information the LEA receives under this section
+503 in accordance with Section 80-6-103, Section 78A-6-209, and Title 53E, Chapter 9,
+504 Student Privacy and Data Protection.
+505 Section 7. Section 53G-8-214 is enacted to read:
+506 53G-8-214 . Victim safety and support plan.
+- 15 -
+
+H.B. 39 12-07 13:16
+507 (1) As used in this section, "serious offense" means the same as that term is defined in
+508 Section 80-6-103.
+509 (2) If a school or LEA receives notice under Section 80-6-103 or otherwise has knowledge
+510 that a student enrolled in the school or LEA is the victim of a serious offense committed
+511 by another student, the school or LEA shall create a victim safety and support plan for
+512 the student.
+513 (3) In direct coordination with the student and the student's parent, a school or LEA shall
+514 ensure a victim safety and support plan includes:
+515 (a) a communication plan designed to keep the student's parent updated on the
+516 implementation of the victim safety and support plan;
+517 (b) a tailored response that addresses the student's needs;
+518 (c) a mechanism to consider accommodations the student may need to decrease exposure
+519 to or interactions with the student who committed the serious offense;
+520 (d) supportive measures designed to preserve the student's access to educational services
+521 and opportunities;
+522 (e) to the extent available, access to other resources the parent requests for the student,
+523 including:
+524 (i) a school counselor, school psychologist, or school social worker;
+525 (ii) a short-term mental health or counseling service;
+526 (iii) a referral to a community-based mental health provider or victim advocate; and
+527 (iv) academic support to address any missed instruction or assignments;
+528 (f) a safety plan that addresses the student's physical safety at school, on school
+529 transportation, and at school-sponsored activities;
+530 (g) a process to implement and monitor compliance with a protective order, no-contact
+531 order, or other court order that applies to the student;
+532 (h) the designation of a school employee who serves as the primary point of contact for
+533 the student and the student's parent; and
+534 (i) a schedule for the school or LEA to review and update the plan with the student and
+535 the student's parent.
+536 (4) A school or LEA may not include in a victim safety and support plan a requirement that
+537 the victim change the victim's:
+538 (a) educational schedule or placement; or
+539 (b) participation in a school-sponsored sport, club, or activity.
+540 (5) If, after a school or LEA attempts to involve a parent in the development and
+- 16 -
+
+12-07 13:16 H.B. 39
+541 implementation of a victim safety and support plan, the parent chooses not to participate
+542 in the process, the school or LEA may develop and implement the victim safety and
+543 support plan without the parent's involvement.
+544 Section 8. Section 53G-8-701 is amended to read:
+545 53G-8-701 . Definitions.
+546 As used in this part:
+547 (1) "Armed school security guard" means the same as that term is defined in Section
+548 53G-8-704.
+549 (2) "County security chief" means the same as that term is defined in Section 53-22-101.
+550 (3) "Law enforcement agency" means the same as that term is defined in Section 53-1-102.
+551 (4) "Public school" means the same as that term is defined in Section 53G-9-205.1.
+552 (5) "School guardian" means the same as that term is defined in Section 53-22-105.
+553 (6) "School is in session" means the same as that term is defined in Section 53E-3-516.
+554 (7) "School resource officer" means a law enforcement officer, as defined in Section
+555 53-13-103, who:
+556 (a) contracts with or whose law enforcement agency contracts with an LEA to provide
+557 law enforcement services for the LEA[.] ; and
+558 (b) completes a minimum of 24 hours of training from a nationally recognized
+559 organization that provides resources and training for school resource officers.
+560 (8) "School safety and security director" means an individual whom an LEA designates in
+561 accordance with Section 53G-8-701.8.
+562 (9) "School safety and security specialist" means a school employee designated under
+563 Section 53G-8-701.6 who is responsible for supporting school safety initiatives.
+564 (10) "School Safety Center" means the same as that term is defined in Section 53G-8-801.
+565 (11) "State security chief" means the same as that term is defined in Section 53-22-101.
+566 Section 9. Section 53G-8-701.5 is amended to read:
+567 53G-8-701.5 . School safety needs assessment -- School safety personnel --
+568 Alternative requirements.
+569 (1)(a) In accordance with Subsections (1)(c) through (e), no later than October 15 of an
+570 applicable year, an LEA shall:
+571 (i) ensure a school safety needs assessment the state security chief selects in
+572 collaboration with the [school safety center] School Safety Center is conducted in
+573 accordance with Subsection (1)(b) for each school or K-12 campus within the
+574 LEA to determine the needs and deficiencies regarding:
+- 17 -
+
+H.B. 39 12-07 13:16
+575 (A) appropriate school safety personnel, including necessary supports, training,
+576 and policy creation for the personnel;
+577 (B) physical building security and safety, including required upgrades to facilities
+578 and safety technology;
+579 (C) a school's current threat and emergency response protocols, including any
+580 emergency response agreements with local law enforcement;
+581 (D) student threat assessment information described in Section 53G-8-807;
+582 (E) if applicable, a school's current visitor management protocols, including
+583 alignment with recommended best practices as described in Section 53G-8-806;
+584 (F) cardiac emergency preparedness, including an inventory of whether automated
+585 external defibrillators are present and accessible, maintenance status, and
+586 current staff training offerings; and
+587 (G) compliance with universal access key box requirements under Section
+588 53G-8-805; and
+589 (ii) report the results of the school safety needs assessment for each school within the
+590 LEA to the state security chief and the School Safety Center.
+591 (b)(i) The school safety specialist described in Section 53G-8-701.6, in collaboration
+592 with the county security chief or, regarding the Utah Schools for the Deaf and the
+593 Blind, the state security chief, and with the local law enforcement of relevant
+594 jurisdiction over the school as described in Section 53-25-701, shall conduct the
+595 school safety needs assessment for each school.
+596 (ii) A school safety and security director may fulfill the role of a school safety and
+597 security specialist in conducting the school safety needs assessment.
+598 (c) The school safety needs assessment required under Subsection (1)(a)(i) shall be
+599 conducted at least once every three years for each school or K-12 campus.
+600 (d) An LEA may implement a rotating or staggered schedule for conducting school
+601 safety needs assessments among the buildings within the LEA, [provided that] if:
+602 (i) each school within a K-12 campus is assessed at least once every three years; and
+603 (ii) the LEA documents the rotating or staggered assessment schedule and shares this
+604 schedule with the state security chief, the School Safety Center, the county
+605 security chief regarding a school other than the Utah Schools for the Deaf and the
+606 Blind, and the local law enforcement of relevant jurisdiction as described in
+607 Section 53-25-701.
+608 (e) The LEA shall update the assessment schedule as necessary to ensure compliance
+- 18 -
+
+12-07 13:16 H.B. 39
+609 with the three-year assessment requirement under Subsection (1)(c).
+610 (f) The state board shall use the results of the school safety needs assessment for each
+611 school within an LEA to award a grant to an LEA in accordance with Section
+612 53F-5-220.
+613 (g) Any information or record detailing a school's needs assessment results is:
+614 (i) a private, controlled, or protected record under Title 63G, Chapter 2, Government
+615 Records Access and Management Act; and
+616 (ii) available only to:
+617 (A) the state security chief;
+618 (B) the School Safety Center;
+619 (C) members of an LEA governing board;
+620 (D) administrators of the LEA and school the needs assessment concerns;
+621 (E) only to the extent necessary to award a grant under Section 53F-5-220, the
+622 state board;
+623 (F) the applicable school safety personnel described in Subsection (2);
+624 (G) a local law enforcement agency that would respond to the school in case of an
+625 emergency; and
+626 (H) the county security chief regarding a school other than the Utah Schools for
+627 the Deaf and the Blind.
+628 (h) An individual who intentionally or knowingly provides the information described in
+629 Subsection (1)(g) to an individual or entity not listed in Subsection (1)(g)(ii) is guilty
+630 of a class B misdemeanor.
+631 (2)(a) An LEA shall ensure each school within the LEA has the following school safety
+632 personnel:
+633 (i) a school safety and security specialist described in Section 53G-8-701.6; and
+634 (ii) based on the results of the needs assessment described in Subsection (1), at least
+635 one of the following:
+636 (A) a school resource officer;
+637 (B) a school guardian; or
+638 (C) an armed school security guard.
+639 (b) In addition to the school safety personnel described in Subsection (2)(a), an LEA
+640 shall designate a school safety and security director described in Section 53G-8-701.8.
+641 (c) The same individual may serve in more than one of the roles listed in Subsections
+642 (2)(a) and (b) if the school notifies the School Safety Center and the state security
+- 19 -
+
+H.B. 39 12-07 13:16
+643 chief of the decision to have the same individual serve in multiple roles as described
+644 in this Subsection (2).
+645 (d) An LEA that designates a school guardian under Subsection (2)(a)(ii)(B) shall ensure
+646 that:
+647 (i) the school guardian carries the firearm on the guardian's person during assigned
+648 duty hours as required in Section 53-22-105; and
+649 (ii) the LEA does not adopt policies that require or encourage school guardians to
+650 store firearms in a manner that prevents immediate access during school hours.
+651 (e) An LEA may implement the requirements of Subsection (2)(a)(ii) before the LEA
+652 has completed the school safety needs assessment described in Subsection (1).
+653 (f) The state security chief in consultation with the School Safety Center shall establish a
+654 timeline for an LEA to comply with the school safety personnel requirements of this
+655 Subsection (2).
+656 (3)(a) An LEA, school administrator, or private school may apply to the state security
+657 chief for an approved alternative to the requirements described in:
+658 (i) Section 53-22-105;
+659 (ii) this section;
+660 (iii) Section 53G-8-701.6;
+661 (iv) Section 53G-8-701.8; and
+662 (v) Section 53G-8-704.
+663 (b) In approving or denying an application described in Subsection (3)(a), the state
+664 security chief may consider factors that impact a school or LEA's ability to adhere to
+665 the requirements of this section, including the school or LEA's:
+666 (i) population size;
+667 (ii) staffing needs or capacity;
+668 (iii) geographic location;
+669 (iv) available funding; or
+670 (v) general demonstration of need for an alternative to the requirements of this
+671 section.
+672 (4) A private school shall identify an individual at the private school to serve as the safety
+673 liaison with the local law enforcement of relevant jurisdiction and the state security chief.
+674 (5)(a) Subject to legislative appropriations, the state board shall administer funding for
+675 school guardian stipends in coordination with the state security chief.
+676 (b) At the end of each fiscal year, the state security chief shall verify and provide to the
+- 20 -
+
+12-07 13:16 H.B. 39
+677 state board:
+678 (i) the total number of school guardians who, during the fiscal year, completed the
+679 training required under Section 53-22-105 and are eligible for a stipend; and
+680 (ii) the number of school guardians described in Subsection (5)(b)(i) employed by
+681 each local education agency.
+682 (c) Based on the information described in Subsection (5)(b), the state board shall
+683 determine an equal per-guardian distribution amount by dividing the amount
+684 appropriated for school guardian stipends for the fiscal year by the total number of
+685 eligible school guardians described in Subsection (5)(b)(i).
+686 (d) The state board shall distribute to each local education agency an amount equal to
+687 the per-guardian distribution amount determined under Subsection (5)(c) multiplied
+688 by the number of eligible school guardians employed by the local education agency.
+689 (e) A local education agency that receives money under Subsection (5)(d) shall
+690 distribute the money as a stipend in equal amounts to each eligible school guardian
+691 for whom the local education agency received money.
+692 (f) A local education agency may use local funds to supplement a stipend provided
+693 under this Subsection (5).
+694 (g) The state board may make rules in accordance with Title 63G, Chapter 3, Utah
+695 Administrative Rulemaking Act, to administer this Subsection (5).
+696 [(5)(a) Notwithstanding Subsections (5)(b) and (c), an LEA may:]
+697 [(i) pay guardian stipends using local funds when state funding is exhausted; or]
+698 [(ii) supplement state funding with local funds.]
+699 [(b) In accordance with Subsection (5)(c), the state board shall be responsible for
+700 administering guardian stipend funding in coordination with the state security chief.]
+701 [(c)(i) The state security chief shall:]
+702 [(A) verify that a school guardian has met all requirements to be eligible for a
+703 stipend; and]
+704 [(B) certify each eligible school guardian to the state board through completion of
+705 required training and active status in the program.]
+706 [(ii) Upon certification by the state security chief, and subject to legislative
+707 appropriations, the state board shall provide each eligible school guardian with a
+708 one-time stipend.]
+709 [(iii) The state board shall determine the amount of the stipend for each fiscal year
+710 based on:]
+- 21 -
+
+H.B. 39 12-07 13:16
+711 [(A) the amount appropriated by the Legislature for school guardian stipends;]
+712 [(B) the projected number of school guardians statewide based on historical data
+713 and current program enrollment trends;]
+714 [(C) a reserve allocation of up to 10% of the total appropriation to account for
+715 school guardians who join the program after the beginning of the school year;
+716 and]
+717 [(D) any other factors the state board determines necessary to ensure equal
+718 distribution of the funds.]
+719 [(iv) All school guardians certified as eligible during the same fiscal year shall
+720 receive the same stipend amount, regardless of:]
+721 [(A) when during the fiscal year the school guardian completed training and
+722 became eligible; or]
+723 [(B) the size, location, or type of school where the guardian serves.]
+724 [(v) The state board shall:]
+725 [(A) announce the stipend amount for each fiscal year no later than August 1, or
+726 within 30 days of legislative appropriations if appropriated after July 1;]
+727 [(B) distribute stipends within 60 days of certification by the state security chief;]
+728 [(C) maintain a reserve for school guardians who become eligible later in the
+729 fiscal year;]
+730 [(D) if funds remain unallocated at the end of the fiscal year due to fewer school
+731 guardians than projected, carry forward the remaining funds to supplement the
+732 next fiscal year's stipend amount; and]
+733 [(E) if eligible school guardians exceed projections and available funding, pro-rate
+734 the stipend amount equally among all eligible school guardians for that fiscal
+735 year and report the shortfall to the Legislature.]
+736 [(vi) A school guardian is eligible to receive only one stipend regardless of:]
+737 [(A) serving at multiple schools; or]
+738 [(B) leaving and rejoining the program within the same fiscal year.]
+739 [(vii) If a school guardian leaves the program for any reason after receiving a stipend,
+740 the school guardian is not required to return the stipend unless the state security
+741 chief determines the school guardian:]
+742 [(A) obtained the stipend through fraud or misrepresentation; or]
+743 [(B) failed to actually meet the eligibility requirements under Section 53-22-105.]
+744 Section 10. Section 53G-8-802 is amended to read:
+- 22 -
+
+12-07 13:16 H.B. 39
+745 53G-8-802 . State Safety and Support Program -- State board duties -- LEA
+746 duties.
+747 (1) There is created the School Safety Center.
+748 (2) The School Safety Center shall:
+749 (a) develop in conjunction with the Office of Substance Use and Mental Health and the
+750 state security chief or designee model student safety and support policies for an LEA,
+751 including:
+752 (i) requiring an evidence-based behavior threat assessment that includes
+753 recommended interventions with an individual whose behavior poses a threat to
+754 school safety;
+755 (ii) procedures for referrals to law enforcement; and
+756 (iii) procedures for referrals to a community services entity, a family support
+757 organization, or a health care provider for evaluation or treatment;
+758 (b) provide training in consultation with the state security chief or designee:
+759 (i) in school safety;
+760 (ii) in evidence-based approaches to improve school climate and address and correct
+761 bullying behavior;
+762 (iii) in evidence-based approaches in identifying an individual who may pose a threat
+763 to the school community;
+764 (iv) in evidence-based approaches in identifying an individual who may be showing
+765 signs or symptoms of mental illness;
+766 (v) on permitted disclosures of student data to law enforcement and other support
+767 services under the Family Education Rights and Privacy Act, 20 U.S.C. Sec.
+768 1232g;
+769 (vi) on permitted collection of student data under 20 U.S.C. Sec. 1232h and Sections
+770 53E-9-203 and 53E-9-305; [and]
+771 (vii) for administrators on rights and prohibited acts under:
+772 (A) Chapter 9, Part 6, Bullying and Hazing;
+773 (B) Title VI of the Civil Rights Act of 1964, 42 U.S.C. Sec. 2000d et seq.;
+774 (C) Title IX of Education Amendments of 1972, 20 U.S.C. Sec. 1681 et seq.;
+775 (D) Section 504 of the Rehabilitation Act of 1973, 29 U.S.C. Sec. 701 et seq.; and
+776 (E) the Individuals with Disabilities Education Act, 20 U.S.C. Sec. 1400 et seq.;
+777 (viii) on action plans described in Section 53G-9-605.5;
+778 (ix) on victim safety and support plans described in Section 53G-8-214;
+- 23 -
+
+H.B. 39 12-07 13:16
+779 (x) on reintegration plans described in Section 53G-8-213; and
+780 (xi) on the proper use of notifications described in Section 80-6-103;
+781 (c) conduct and disseminate evidence-based research on school safety concerns;
+782 (d) disseminate information on effective school safety initiatives;
+783 (e) encourage partnerships between public and private sectors to promote school safety;
+784 (f) provide technical assistance to an LEA in the development and implementation of
+785 school safety initiatives;
+786 (g) in conjunction with the state security chief or designee, make available to an LEA
+787 the model critical incident response training program a school and law enforcement
+788 agency shall use during a threat;
+789 (h) provide space for the public safety liaison described in Section 53-1-106 and the
+790 school-based mental health specialist described in Section 26B-5-102;
+791 (i) collaborate with the state security chief or designee to determine appropriate
+792 application of school safety requirements in Utah Code to an online school;
+793 (j) create a model school climate survey that may be used by an LEA to assess
+794 stakeholder perception of a school environment;
+795 (k) in accordance with Section 53G-5-202, establish a charter school liaison including
+796 defined responsibilities for charter school communication and coordination with the
+797 School Safety Center;
+798 (l) assist a foundation described in Section 53-22-108 in distributing school safety
+799 products if a foundation seeks assistance;
+800 (m) [establishes] establish defined roles for a multidisciplinary team and school safety
+801 personnel described in Chapter 8, Part 7, School Safety Personnel;
+802 (n) assist LEAs in implementing and maintaining universal access key box requirements
+803 under Section 53G-8-805;
+804 (o) in consultation with the state security chief or designee, select a system to track
+805 relevant data, including the tracking required in Sections 53-22-105, 53G-8-701.5,
+806 53G-8-701.8, and 53G-8-704;
+807 (p) collect aggregate data and school climate survey results from an LEA that
+808 administers the model school climate survey described in Subsection (2)(j);
+809 (q) provide training to LEAs on threat assessment protocols; [and]
+810 (r) establish best practices for threat assessment teams and information sharing[.] ; and
+811 (s) through the threat assessment specialist described in Subsection (6), assist an LEA in
+812 complying with rules made under Subsection (5).
+- 24 -
+
+12-07 13:16 H.B. 39
+813 (3) Nothing in this section requires:
+814 (a) an individual to respond to a school climate survey; or
+815 (b) an LEA to use the model school climate survey or any specified questions in the
+816 model school climate survey described in Subsection (2)(j).
+817 (4) The state board shall require an LEA to:
+818 (a)(i) if an LEA administers a school climate survey, review school climate data for
+819 each school within the LEA; and
+820 (ii) based on the review described in Subsection (4)(a)(i):
+821 (A) revise practices, policies, and training to eliminate harassment and
+822 discrimination in each school within the LEA;
+823 (B) adopt a plan for harassment- and discrimination-free learning; and
+824 (C) host outreach events or assemblies to inform students and parents of the plan
+825 adopted under Subsection (4)(a)(ii)(B);
+826 (b) no later than September 1 of each school year, send a notice to each student, parent,
+827 and LEA staff member stating the LEA's commitment to maintaining a school
+828 climate that is free of harassment and discrimination; and
+829 (c) report to the state board annually on the LEA's implementation of the plan under
+830 Subsection (4)(a)(ii)(B) and progress.
+831 (5) The state board shall make rules in accordance with Title 63G, Chapter 3, Utah
+832 Administrative Rulemaking Act, that require an LEA to:
+833 (a) establish at each school a multidisciplinary team that shall serve as the school's threat
+834 assessment team under Section 53G-8-807 and shall implement a behavior threat
+835 assessment with fidelity;
+836 (b) report to the school safety and security specialist the number of multidisciplinary
+837 team members trained and certified in the behavior threat assessment described in
+838 Subsection (2)(a)(i);
+839 (c) adopt a policy that establishes procedures for behavior threat management at each
+840 school;
+841 (d) report threat prevention outcomes to the state board, aligned with Section 53G-8-807;
+842 and
+843 (e) ensure that the policies and practices described in this Subsection (5) comply with
+844 applicable federal and state law governing student privacy, student records, and the
+845 rights of students with disabilities.
+846 (6)(a) Subject to legislative appropriation, the state board shall employ one full-time
+- 25 -
+
+H.B. 39 12-07 13:16
+847 equivalent threat assessment specialist in the School Safety Center.
+848 (b) The threat assessment specialist shall:
+849 (i) assist an LEA in meeting the training and fidelity requirements of rules made
+850 under Subsection (5);
+851 (ii) monitor an LEA's fidelity with rules made under Subsection (5) and provide
+852 technical assistance to an LEA to correct an identified deficiency;
+853 (iii) assist the state board in carrying out the training and audit duties described in
+854 Section 53G-8-807;
+855 (iv) collect LEA training and compliance information and annually report the
+856 information to the state board in a manner that complies with applicable student
+857 privacy laws;
+858 (v) collect aggregate data regarding:
+859 (A) threat prevention outcomes including the number of threat cases reported;
+860 (B) students evaluated, including demographic characteristics and the existence of
+861 an IEP, Section 504 plan, or behavior intervention plan;
+862 (C) cases closed as not a threat, referred for self-harm assessment, or handled as a
+863 low-level concern without full team review;
+864 (D) cases referred to the full multidisciplinary team;
+865 (E) cases categorized by threat level;
+866 (F) student safety plans implemented; and
+867 (G) case outcomes, including no attack or violence, attack with no serious injury,
+868 attack with serious injury, fatalities, or shootings, in alignment with Section
+869 53G-8-807;
+870 (vi) stay current on trends and best practices for threat assessments; and
+871 (vii) upon request, compile threat assessment reports for the state board or a
+872 requesting legislative interim committee.
+873 Section 11. Section 53G-8-805 is amended to read:
+874 53G-8-805 . Panic alert device -- Security cameras -- Key box.
+875 (1) As used in this section:
+876 [(a) "Universal access key box" means a UL Standard 1037 compliant secure container
+877 designed to store and protect emergency access keys and devices.]
+878 [(b)] (a) "Emergency responder" means law enforcement, fire service, or emergency
+879 medical personnel authorized by local authorities to respond to school emergencies.
+880 (b) "Universal access key box" means a high-security rapid-entry enclosure designed to
+- 26 -
+
+12-07 13:16 H.B. 39
+881 securely store and protect emergency access keys and devices for access by
+882 authorized emergency responders.
+883 (2) In accordance with the results of the school safety needs assessment described in
+884 Section 53G-8-701.5, an LEA shall provide the following with a wearable panic alert
+885 device that shall communicate directly with public safety answering points:
+886 (a) the lead teacher in each classroom; and
+887 (b) beginning July 1, 2027, the appropriate school safety personnel described in
+888 Subsection 53G-8-701.5(2).
+889 (3) An LEA shall ensure, before the school year begins, all school building personnel
+890 receive training on the protocol and appropriate use of the panic alert device described in
+891 Subsection (2).
+892 (4) An LEA shall:
+893 (a) ensure all security cameras within a school building are accessible by:
+894 (i) a local law enforcement agency; and
+895 (ii) public safety answering points;
+896 (b) coordinate with a local law enforcement agency to establish appropriate access
+897 protocols; and
+898 (c) physically mark all hallways and doorways consistent with the incident response
+899 method or system the state security chief creates.
+900 (5) A school building shall include universal access key boxes that:
+901 (a) are installed at main entry points;
+902 (b) operate via a mechanical or digital alphanumeric interface with a programmable
+903 combination code, eliminating the need for a physical master key or mechanical
+904 override cylinders;
+905 (c) allow site administrators to update or reset the combination code on-site or remotely
+906 without changing internal hardware;
+907 (d) contain master keys and access devices providing complete access to all areas of the
+908 school;
+909 (e) are accessible only to authorized emergency responders;
+910 (f) are electronically monitored for tampering, featuring an internal low-voltage
+911 dry-contact micro-sensor circuit monitored by a commercial alarm system; and
+912 (g) are weather-resistant and vandal-resistant.
+913 [(b) contain master keys and access devices providing complete access to all areas of the
+914 school;]
+- 27 -
+
+H.B. 39 12-07 13:16
+915 [(c) are accessible only to authorized emergency responders;]
+916 [(d) are electronically monitored for tampering; and]
+917 [(e) are weather-resistant and vandal-resistant.]
+918 (6) An LEA shall:
+919 (a) maintain universal access key boxes by:
+920 (i) conducting quarterly inspections;
+921 (ii) updating contents within 24 hours of any lock or access control changes;
+922 (iii) maintaining current key and access device inventories;
+923 (iv) documenting all inspections and updates; and
+924 (v) immediately replacing any damaged or malfunctioning boxes;
+925 (b) coordinate with local emergency responders to:
+926 (i) determine optimal box placement;
+927 (ii) establish access protocols;
+928 (iii) maintain current emergency contact information; and
+929 (iv) conduct annual reviews of box usage and effectiveness; and
+930 (c) include universal access key box locations and protocols in:
+931 (i) school emergency response plans;
+932 (ii) building schematic diagrams provided to emergency responders; and
+933 (iii) school safety and security training materials.
+934 (7) The state board shall:
+935 (a) establish standards for:
+936 (i) box installation and placement;
+937 (ii) access control and monitoring;
+938 (iii) maintenance schedules; and
+939 (iv) compliance verification;
+940 (b) in direct coordination with the state security chief, ensure new construction or major
+941 remodeling of a school building shall include the installation of automated external
+942 defibrillators in appropriate locations as the state board determines; and
+943 (c) provide technical assistance to LEAs implementing this section.
+944 (8) Nothing in this section:
+945 (a) affects requirements for fire department key boxes under applicable building or fire
+946 codes; or
+947 (b) restricts additional security measures implemented by LEAs that exceed these
+948 requirements.
+- 28 -
+
+12-07 13:16 H.B. 39
+949 (9) This section is not subject to the restrictions in Section 41-6a-2003.
+950 Section 12. Section 53G-8-807 is amended to read:
+951 53G-8-807 . Student threat information sharing -- Definitions -- Requirements --
+952 Procedures.
+953 (1) As used in this section:
+954 (a) "Credible threat" means a threat that has been evaluated by a threat assessment team
+955 and determined to pose a potential risk of physical violence, serious bodily injury, or
+956 significant property damage to students, school personnel, or school property, based
+957 on:
+958 (i) the specificity and plausibility of the threat;
+959 (ii) the student's access to means to carry out the threat;
+960 (iii) the student's history of concerning behaviors; and
+961 (iv) other relevant factors identified through evidence-based threat assessment
+962 protocols.
+963 (b) "Threat assessment information" means:
+964 (i) the nature and content of a credible threat;
+965 (ii) the name of the student who made the threat, including known aliases;
+966 (iii) the target or targets of the threat;
+967 (iv) the threat assessment team's evaluation and risk determination;
+968 (v) any safety interventions or support services provided; and
+969 (vi) other information relevant to preventing violence and ensuring school safety.
+970 (c) "Threat assessment team" means a multidisciplinary team established by an LEA that
+971 includes:
+972 (i) a school administrator;
+973 (ii) [school safety personnel, including:]
+974 [(A)] a school safety and security specialist described in Section [53G-7-701]
+975 53G-8-701.6, if applicable; [or]
+976 [(B)] (iii) a school resource officer, if applicable;
+977 [(iii)] (iv) if available, a mental health professional; and
+978 [(iv)] (v) other individuals as determined appropriate by the LEA.
+979 (2) The state board shall:
+980 (a) require LEAs to report when a student has presented a credible threat;
+981 (b) enables authorized personnel from other LEAs to access threat flag; and
+982 (c) maintains appropriate security and access controls.
+- 29 -
+
+H.B. 39 12-07 13:16
+983 (3) An LEA shall place a flag on a student record when:
+984 (a) a threat assessment team determines that a student has made a credible threat;
+985 (b) the threat involves potential harm to:
+986 (i) a student;
+987 (ii) school personnel; or
+988 (iii) school property; [or]
+989 (c) the threat involves weapons or explosive devices; or
+990 (d) the threat assessment team determines that sharing the information is necessary to
+991 protect student and school safety.
+992 (4) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+993 state board may establish rules and procedures for the sharing of student threat
+994 information.
+995 (5) The state board shall:
+996 (a) provide training to LEAs on the sharing of the student threat information;
+997 (b) conduct regular audits of student threat information sharing;
+998 (c) ensure compliance with all privacy and security requirements; and
+999 (d) report annually by October 1 to the Education Interim Committee on the operation
+1000 and effectiveness of the student threat information, including:
+1001 (i) training completion rates for LEA personnel; and
+1002 (ii) aggregate data on threat prevention outcomes, appropriately anonymized to
+1003 protect student privacy.
+1004 (6) An LEA, the state board, or any employee of an LEA or the state board acting within
+1005 the scope of employment in reporting, accessing, or using threat assessment information
+1006 under this section in compliance with the procedures established in this section:
+1007 (a) is entitled to the protections provided under Title 63G, Chapter 7, Governmental
+1008 Immunity Act of Utah; and
+1009 (b) is presumed to be acting in good faith unless clear and convincing evidence
+1010 demonstrates otherwise.
+1011 (7) When a student enrolls in an LEA and was not enrolled in an LEA immediately before
+1012 the enrollment, the LEA shall determine whether the law enforcement agency with
+1013 jurisdiction over the student's current or immediately preceding residence maintains
+1014 threat information regarding the student under this section.
+1015 (8) If a minor who is the subject of threat information under Section 53-22-106 is not
+1016 enrolled in an LEA:
+- 30 -
+
+12-07 13:16 H.B. 39
+1017 (a) the law enforcement agency with jurisdiction over the minor's residence shall
+1018 maintain the threat information;
+1019 (b) the law enforcement agency shall maintain the threat information in a manner that
+1020 allows the information to be identified if the minor subsequently enrolls in a local
+1021 education agency; and
+1022 (c) upon receiving notice that the minor has enrolled in an LEA, the law enforcement
+1023 agency shall provide the threat information to the local education agency.
+1024 (9) If an LEA receives threat information from a law enforcement agency under this
+1025 section, the LEA shall:
+1026 (a) promptly provide the threat information to the LEA's threat assessment team for
+1027 review; and
+1028 (b) maintain any threat assessment information or threat flag required under this section.
+1029 [(7)] (10) Nothing in this section:
+1030 (a) requires an LEA to establish an additional threat assessment team if one already
+1031 exists;
+1032 (b) supersedes any more stringent privacy protections under state or federal law;
+1033 (c) authorizes the collection or sharing of information beyond what is necessary for
+1034 school safety; or
+1035 (d) creates a private right of action.
+1036 Section 13. Section 53G-9-605.5 is amended to read:
+1037 53G-9-605.5 . Incident action plans.
+1038 (1) A school or LEA shall create an action plan for an incident.
+1039 (2) In an action plan, the school or LEA shall include:
+1040 (a) a communication plan designed to keep each parent updated on the implementation
+1041 of the action plan;
+1042 (b) with respect to the student to whom the incident was directed and in direct
+1043 coordination with the student's parent:
+1044 (i) a tailored response to the incident that addresses the student's needs;
+1045 (ii) a mechanism to consider consequences or accommodations the student may need
+1046 regarding decreased exposure or interactions with the student who caused the
+1047 incident;
+1048 (iii) notification of the consequences and plan to address the behavior of the student
+1049 who caused the incident;
+1050 (iv) supportive measures designed to preserve the student's access to educational
+- 31 -
+
+H.B. 39 12-07 13:16
+1051 services and opportunities; and
+1052 (v) to the extent available, access to other resources the parent requests for the student[
+1053 ; and] , including:
+1054 (A) a school counselor, school psychologist, or school social worker;
+1055 (B) a short-term mental health or counseling service;
+1056 (C) a referral to a community-based mental health provider or victim advocate; and
+1057 (D) academic support to address any missed instruction or assignments; and
+1058 (c) with respect to the student who caused the incident and in direct coordination with
+1059 the student's parent:
+1060 (i) a range of tailored and appropriate consequences, making reasonable effort to
+1061 preserve the student's access to educational services and activities;
+1062 (ii) a process to determine and provide any needed resources related to the underlying
+1063 cause of the incident;
+1064 (iii) supportive measures designed to preserve the student's access to educational
+1065 services and opportunities while protecting the safety and well-being of other
+1066 students; and
+1067 (iv) a process to remove the student from school in an emergency situation, including
+1068 a description of what constitutes an emergency.
+1069 (3) A school or LEA may not include in an action plan a requirement that the student to
+1070 whom the incident was directed change the student's:
+1071 (a) educational schedule or placement; or
+1072 (b) participation in a school sponsored sport, club, or activity.
+1073 (4) A school or LEA shall establish an appeals process for a student who causes an incident
+1074 or the student's parent to appeal one or more of the consequences included in an action
+1075 plan.
+1076 (5) If, after a school or LEA attempts to involve a parent in the development and
+1077 implementation of an action plan, the parent chooses not to participate in the process, the
+1078 school or LEA may develop and implement an action plan without the parent's
+1079 involvement.
+1080 Section 14. Section 53G-9-607 is amended to read:
+1081 53G-9-607 . Training, education, and prevention -- Standards.
+1082 (1) An LEA shall designate at least one individual at the LEA level who:
+1083 (a) provides training to an individual described in Subsection (2);
+1084 (b) oversees the implementation of an action plan;
+- 32 -
+
+12-07 13:16 H.B. 39
+1085 (c) for each incident, monitors implementation of the LEA's policy regarding a
+1086 communication process with a parent described in Section 53G-9-605;
+1087 (d) acts as the LEA liaison to the state board regarding bullying, cyber-bullying, hazing,
+1088 abusive conduct, and retaliation; and
+1089 (e) assists a school with case-specific needs when the school is addressing an incident.
+1090 (2)(a) An LEA governing board shall include in the training of a school employee
+1091 training regarding:
+1092 (i) bullying, cyber-bullying, hazing, abusive conduct, and retaliation; and
+1093 (ii) applicable civil rights laws.
+1094 (b) An LEA governing board shall ensure the training described in Subsection (2)(a)
+1095 meets the standards described in Subsection [(5)] (6).
+1096 (c) An LEA governing board may offer voluntary training to parents and students
+1097 regarding bullying, cyber-bullying, hazing, abusive conduct, or retaliation.
+1098 (3) To the extent that state or federal funding is available for this purpose, LEA governing
+1099 boards are encouraged to implement programs or initiatives, in addition to the training
+1100 described in Subsection (2), to provide for training and education regarding, and the
+1101 prevention of, bullying, cyber-bullying, hazing, abusive conduct, and retaliation.
+1102 (4) The programs or initiatives described in Subsection (3) may involve:
+1103 (a) the establishment of a bullying task force; or
+1104 (b) the involvement of school employees, students, or law enforcement.
+1105 (5) An LEA shall ensure that the individual designated under Subsection (1) receives
+1106 annual training, provided or approved by the School Safety Center described in Section
+1107 53G-8-802, on:
+1108 (a) creating and implementing an action plan under Section 53G-9-605.5; and
+1109 (b) creating and implementing a victim safety and support plan under Section 53G-8-214.
+1110 [(5)] (6) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+1111 state board shall make rules that establish standards for high quality training related to[ ]:
+1112 (a) bullying, cyber-bullying, hazing, abusive conduct, and retaliation; and
+1113 (b) applicable civil rights laws.
+1114 Section 15. Section 80-6-103 is amended to read:
+1115 80-6-103 . Notification to a school -- Civil and criminal liability.
+1116 (1) As used in this section:
+1117 (a) "School" means a school in a local education agency.
+1118 (b) "Local education agency" means a school district, a charter school, or the Utah
+- 33 -
+
+H.B. 39 12-07 13:16
+1119 Schools for the Deaf and the Blind.
+1120 (c) "School official" means the superintendent of a school district or the director of a
+1121 charter school or designee in which the minor resides or attends school.
+1122 (d) "Serious offense" means:
+1123 (i) a violent felony as defined in Section 76-3-203.5;
+1124 (ii) an offense that is a violation of an offense under Title 76, Chapter 6, Part 4, Theft,
+1125 and the property stolen is a firearm; or
+1126 (iii) an offense that is a violation of an offense under Title 76, Chapter 11, Weapons.
+1127 (e) "Transferee school official" means the superintendent of a school district or the
+1128 director of a charter school or designee in which the minor resides or attends school if
+1129 the minor is admitted to home detention.
+1130 (2) A notification under this section is provided for a minor's supervision and student safety.
+1131 (3)(a) If a minor is taken into temporary custody under Section 80-6-201 for a serious
+1132 offense, the peace officer, or other person who has taken the minor into temporary
+1133 custody, shall notify a school official within five days after the day on which the
+1134 minor is taken into temporary custody.
+1135 (b) A notification under this Subsection (3) shall only disclose:
+1136 (i) the name of the minor;
+1137 (ii) the offense for which the minor was taken into temporary custody or admitted to
+1138 detention; and
+1139 (iii) if available, the name of the victim if the victim resides in the same school
+1140 district as the minor or attends the same school as the minor.
+1141 (4)(a) [After a detention hearing for a minor who is alleged to have committed a serious
+1142 offense, the juvenile court shall order a juvenile probation officer to notify a school
+1143 official, or a transferee school official, and the appropriate local law enforcement
+1144 agency of the juvenile court's decision, including any disposition, order, or no-contact
+1145 order, and the issuance of any order for the minors release from temporary custody.]
+1146 After a detention hearing for a minor who is alleged to have committed a serious
+1147 offense, the juvenile court shall order a juvenile probation officer to notify a school
+1148 official, or a transferee school official, and the appropriate local law enforcement
+1149 agency of the juvenile court's decision, including any disposition, order, or no-contact
+1150 order.
+1151 (b) A notification under Subsection (4)(a) shall include a description of any remedy
+1152 available to a victim of the serious offense, including a protective order or a
+- 34 -
+
+12-07 13:16 H.B. 39
+1153 no-contact order.
+1154 (c) A school official who receives a notification under Subsection (4)(a) shall provide
+1155 the information described in Subsection (4)(b) to the parent of a victim who is
+1156 enrolled in the school official's LEA.
+1157 (5) If a designated staff member of a detention facility admits a minor to home detention
+1158 under Section 80-6-205 and notifies the juvenile court of that admission, the juvenile
+1159 court shall order a juvenile probation officer to notify a school official, or a transferee
+1160 school official, and the appropriate local law enforcement agency that the minor has
+1161 been admitted to home detention.
+1162 (6)(a) If the juvenile court adjudicates a minor for a serious offense, the juvenile court
+1163 shall order a juvenile probation officer to notify a school official, or a transferee
+1164 school official, of the adjudication.
+1165 (b) A notification under this Subsection (6) shall be given to a school official, or a
+1166 transferee school official, within three days after the day on which the minor is
+1167 adjudicated.
+1168 (c) A notification under this section shall include:
+1169 (i) the name of the minor;
+1170 (ii) the offense for which the minor was adjudicated; and
+1171 (iii) if available, the name of the victim if the victim:
+1172 (A) resides in the same school district as the minor; or
+1173 (B) attends the same school as the minor.
+1174 (7) If the juvenile court orders a minor adjudicated for a serious offense to participate in a
+1175 treatment program, the juvenile court shall order a juvenile probation officer to notify a
+1176 school official, or a transferee school official, when the minor:
+1177 (a) enters the treatment program; and
+1178 (b) completes the treatment program or another requirement the juvenile court orders.
+1179 [(7)] (8) If the juvenile court orders formal probation under Section 80-6-702, the juvenile
+1180 court shall order a juvenile probation officer to notify the appropriate local law
+1181 enforcement agency and the school official of the juvenile court's order for formal
+1182 probation.
+1183 [(8)] (9)(a) An employee of the local law enforcement agency, or the school the minor
+1184 attends, who discloses a notification under this section is not:
+1185 (i) civilly liable except when the disclosure constitutes fraud or willful misconduct as
+1186 provided in Section 63G-7-202; and
+- 35 -
+
+H.B. 39 12-07 13:16
+1187 (ii) civilly or criminally liable except when the disclosure constitutes a knowing
+1188 violation of Section 63G-2-801.
+1189 (b) An employee of a governmental agency is immune from any criminal liability for
+1190 failing to provide the information required by this section, unless the employee fails
+1191 to act due to malice, gross negligence, or deliberate indifference to the consequences.
+1192 [(9)] (10)(a) A notification under this section shall be classified as a protected record
+1193 under Section 63G-2-305.
+1194 (b) All other records of disclosures under this section are governed by Title 63G,
+1195 Chapter 2, Government Records Access and Management Act, and the Family
+1196 Educational Rights and Privacy Act, 20 U.S.C. Sec. 1232g.
+1197 Section 16. Effective Date.
+1198 This bill takes effect on July 1, 2027.
+- 36 -

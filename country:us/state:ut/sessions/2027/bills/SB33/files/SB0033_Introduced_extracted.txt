@@ -1,0 +1,1243 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-22 11:13 S.B. 33
+1 Property Tax Levy Modifications
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Wayne A. Harper
+House Sponsor: A. Cory Maloy
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Political Subdivisions Interim Committee recommended this bill.
+6 Legislative Vote: 12 voting for 1 voting against 2 absent
+7 General Description:
+8 This bill standardizes how property tax rates are described throughout Utah Code.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ standardizes how property tax rates are described throughout Utah Code; and
+1 2 ▸ makes technical and conforming changes.
+13 Money Appropriated in this Bill:
+14 None
+15 Other Special Clauses:
+16 None
+17 Utah Code Sections Affected:
+18 AMENDS:
+19 9-7-501, as last amended by Laws of Utah 2014, Chapter 189
+20 9-7-510, as last amended by Laws of Utah 1995, Chapter 305
+21 10-5-112, as last amended by Laws of Utah 2026, Chapter 324
+22 10-5-112.5, as enacted by Laws of Utah 2019, Chapter 301
+23 10-6-133, as last amended by Laws of Utah 2021, Chapter 434
+24 10-6-133.5, as enacted by Laws of Utah 2019, Chapter 301
+25 10-7-14.3, as last amended by Laws of Utah 1989, Chapter 22
+26 10-8-94, as last amended by Laws of Utah 1988, Chapter 3
+27 11-42-701, as enacted by Laws of Utah 2007, Chapter 329
+28 11-42-705, as enacted by Laws of Utah 2007, Chapter 329
+29 11-46-104, as last amended by Laws of Utah 2025, First Special Session, Chapter 16
+30 17-63-806, as renumbered and amended by Laws of Utah 2025, First Special Session,
+S.B.
+33
+
+S.B. 33 12-22 11:13
+31 Chapter 13
+32 17-78-801, as renumbered and amended by Laws of Utah 2025, First Special Session,
+33 Chapter 14
+34 17-78-901, as renumbered and amended by Laws of Utah 2025, First Special Session,
+35 Chapter 14
+36 17B-1-1002, as last amended by Laws of Utah 2024, Chapter 388
+37 17B-2a-1006, as last amended by Laws of Utah 2010, Chapter 159
+38 17D-4-202.1, as last amended by Laws of Utah 2026, Chapter 373
+39 17D-4-303, as last amended by Laws of Utah 2026, Chapter 373
+40 26A-1-117, as last amended by Laws of Utah 2025, First Special Session, Chapter 16
+41 53F-2-601, as last amended by Laws of Utah 2026, Chapter 186
+42 53F-2-704, as last amended by Laws of Utah 2024, Chapter 460
+43 53F-8-301, as renumbered and amended by Laws of Utah 2018, Chapter 2
+44 53F-8-302, as last amended by Laws of Utah 2018, Chapter 456 and renumbered and
+45 amended by Laws of Utah 2018, Chapter 2
+46 53F-8-303, as last amended by Laws of Utah 2020, Fifth Special Session, Chapter 2
+47 53F-8-403, as last amended by Laws of Utah 2019, Chapter 186
+48 53G-4-1002, as renumbered and amended by Laws of Utah 2018, Chapter 3
+49 53G-7-1304, as last amended by Laws of Utah 2026, Chapter 154
+50 59-2-901, as last amended by Laws of Utah 1988, Chapter 3
+51 59-2-908, as last amended by Laws of Utah 2008, Chapters 61, 231 and 236
+52 63G-7-704, as last amended by Laws of Utah 2025, First Special Session, Chapter 17
+53 73-2-23, as last amended by Laws of Utah 1993, Chapter 227
+54 75E-10-303, as renumbered and amended by Laws of Utah 2026, Chapter 291
+55
+56 Be it enacted by the Legislature of the state of Utah:
+57 Section 1. Section 9-7-501 is amended to read:
+58 9-7-501 . Tax for establishment and maintenance of public library -- Library
+59 fund.
+60 (1) A county legislative body may establish and maintain a public library.
+61 (2) For this purpose, counties may levy annually a tax [not to exceed] at a rate that may not
+62 exceed .001[ of taxable value of taxable property in the county], outside of cities which
+63 maintain their own city libraries as authorized by Part 4, City Libraries. The tax is in
+64 addition to all taxes levied by counties and is not limited by the levy limitation imposed
+- 2 -
+
+12-22 11:13 S.B. 33
+65 on counties by law. However, if bonds are issued for purchasing a site, or constructing
+66 or furnishing a building, then taxes sufficient for the payment of the bonds and any
+67 interest may be levied.
+68 (3) The taxes shall be levied and collected in the same manner as other general taxes of the
+69 county and shall constitute a fund to be known as the county library fund.
+70 Section 2. Section 9-7-510 is amended to read:
+71 9-7-510 . Estimate of money.
+72 (1) The library board of directors shall furnish to the county executive and county
+73 legislative body, in writing, and prior to the time required by law to levy county taxes,
+74 an estimate of the amount of money necessary to establish, equip, and maintain the
+75 library, and to provide library services during the next ensuing fiscal year and shall
+76 certify the amount.
+77 (2) The county legislative body may, at the time and in the manner of levying other taxes,
+78 impose the levy, but the levy may not exceed in any one year a rate of .001[ per dollar of
+79 taxable value of taxable property in the county].
+80 Section 3. Section 10-5-112 is amended to read:
+81 10-5-112 . Property tax levy set by ordinance -- Maximum -- Certification.
+82 (1)(a) Before June 22 of each year, or September 1 in the case of a property tax rate
+83 increase under Sections 59-2-919 through 59-2-923, the council, at a regular meeting
+84 or special meeting called for that purpose, shall by ordinance or resolution set the real
+85 and personal property tax levy for town purposes.
+86 (b) Notwithstanding Subsection (1)(a), the council may set the levy at an appropriate
+87 later date with the approval of the State Tax Commission.
+88 (2) The combined levies for each town, for all purposes in any year, excluding the
+89 retirement of general obligation bonds and the payment of any interest, and taxes
+90 expressly authorized by law to be levied in addition, may not exceed a rate of .007[ per
+91 dollar of taxable value of taxable property].
+92 (3) The town clerk shall certify the ordinance or resolution setting the levy to the county
+93 auditor, or auditors, if the town is located in more than one county, not later than June 22
+94 of each year.
+95 (4) For the first fiscal year after the year in which a county imposes a levy under Section
+96 11-46-104, a town shall reduce the levy imposed under this section for general tax
+97 purposes by the amount necessary to offset the revenue described in Subsection
+98 11-46-104(5)(c)(iii).
+- 3 -
+
+S.B. 33 12-22 11:13
+99 Section 4. Section 10-5-112.5 is amended to read:
+100 10-5-112.5 . Property tax levy for culinary water, wastewater treatment,
+101 hospitals, and recreational facilities.
+102 (1) A town may levy a property tax for a purpose described in this section.
+103 (2)(a) A town that is not in an improvement district created to establish and maintain a
+104 wastewater collection, treatment, or disposal system or a system for the supply,
+105 treatment, or distribution of water under Title 17B, Chapter 2a, Part 4, Improvement
+106 District Act, may levy a tax annually [not to exceed] at a rate that may not exceed
+107 .0008[ per dollar of taxable value of taxable property in the town].
+108 (b) The town shall place revenue raised by the levy described in Subsection (2)(a) in a
+109 special fund and may only use the revenue to:
+110 (i) finance the construction of facilities to purify the town's drinking water; or
+111 (ii) construct facilities to treat and dispose of the town's wastewater.
+112 (c) The town may accumulate from year to year and reserve in the special fund described
+113 in Subsection (2)(b) the revenue collected through the levy described in this
+114 Subsection (2).
+115 (d) The town shall make and collect the levy described in this Subsection (2) in the same
+116 manner as the town levies and collects other property taxes.
+117 (3) A town may levy a tax [ not exceeding] at a rate that may not exceed .001[ per dollar of
+118 taxable value of taxable property] to own or operate a hospital under Section 10-8-90.
+119 (4) The governing body of a town may, under Section 11-2-7, annually appropriate and
+120 cause to be raised by taxation, money to cover an expense described in Section 11-2-7
+121 for the provision of recreational facilities or other services described in Title 11, Chapter
+122 2, Playgrounds.
+123 Section 5. Section 10-6-133 is amended to read:
+124 10-6-133 . Property tax levy -- Time for setting -- Computation of total levy --
+125 Apportionment of proceeds -- Maximum levy.
+126 (1)(a) Before June 22 of each year, or September 1 in the case of a property tax rate
+127 increase under Sections 59-2-919 through 59-2-923, the governing body of each city,
+128 including charter cities, at a regular meeting or special meeting called for that
+129 purpose, shall by ordinance or resolution set the real and personal property tax levy
+130 for various municipal purposes.
+131 (b) Notwithstanding Subsection (1)(a), the governing body may set the levy at an
+132 appropriate later date with the approval of the State Tax Commission.
+- 4 -
+
+12-22 11:13 S.B. 33
+133 (2) In the governing body's computation of the total levy, the governing body shall
+134 determine the requirements of each fund for which property taxes are to be levied and
+135 shall specify in the governing body's ordinance or resolution adopting the levy the
+136 amount apportioned to each fund.
+137 (3) The proceeds of the levy apportioned for city general fund purposes shall be credited as
+138 revenue in the city general fund.
+139 (4) The proceeds of the levy apportioned for special fund purposes shall be credited to the
+140 appropriate accounts in the applicable special funds.
+141 (5) For the first fiscal year after the year in which a county imposes a levy under Section
+142 11-46-104, a city shall reduce the levy imposed under this section for general tax
+143 purposes by the amount necessary to offset the revenue described in Subsection
+144 11-46-104(5)(c)(iii).
+145 (6) The combined levies for each city, including charter cities, for all purposes in any year,
+146 excluding the retirement of general obligation bonds and the payment of any interest,
+147 and taxes expressly authorized by law to be levied in addition, may not exceed a rate of
+148 .007[ per dollar of taxable value of taxable property].
+149 Section 6. Section 10-6-133.5 is amended to read:
+150 10-6-133.5 . Property tax levy for culinary water, wastewater treatment,
+151 hospitals, recreational facilities, and libraries.
+152 (1) A city may levy a property tax for a purpose described in this section in accordance with
+153 this section.
+154 (2)(a) A city that is not in an improvement district created to establish and maintain a
+155 wastewater collection, treatment, or disposal system or a system for the supply,
+156 treatment, or distribution of water under Title 17B, Chapter 2a, Part 4, Improvement
+157 District Act, may levy a tax annually [not to exceed] at a rate that may not exceed
+158 .0008[ per dollar of taxable value of taxable property in the city].
+159 (b) The city shall place revenue raised by the levy described in Subsection (2)(a) in a
+160 special fund and may only use the revenue to:
+161 (i) finance the construction of facilities to purify the city's drinking water; or
+162 (ii) construct facilities to treat and dispose of the city's wastewater.
+163 (c) The city may accumulate from year to year and reserve in the special fund described
+164 in Subsection (2)(b) the revenue collected through the levy described in Subsection
+165 (1).
+166 (d) The city shall make and collect the levy described in this Subsection (2) in the same
+- 5 -
+
+S.B. 33 12-22 11:13
+167 manner as the city levies and collects other property taxes.
+168 (3) A city of the third, fourth, or fifth class may levy a tax [not exceeding] at a rate that may
+169 not exceed .001[ per dollar of taxable value of taxable property] to own or operate a
+170 hospital under Section 10-8-90.
+171 (4) The governing body of a city may, under Section 11-2-7, annually appropriate and
+172 cause to be raised by taxation, money to cover an expense described in Section 11-2-7
+173 for the provision of recreational facilities or other services described in Title 11, Chapter
+174 2, Playgrounds.
+175 (5)(a) A city that establishes or maintains a public library under Title 9, Chapter 7, Part
+176 4, City Libraries, may levy annually a tax [not to exceed] at a rate that may not exceed
+177 .001[ of taxable value of taxable property in the city].
+178 (b) If bonds are issued for a library described in Subsection (5)(a) to purchase a site, or
+179 construct or furnish a building, the city may levy taxes sufficient for the payment of
+180 the bonds and any interest on the bonds.
+181 (c) The city shall, for the taxes described in Subsection (5)(a) or (b):
+182 (i) levy and collect the taxes in the same manner as other general taxes of the city; and
+183 (ii) deposit revenues from the tax into a city library fund.
+184 (d) The city library fund described in Subsection (5)(c) shall receive a portion of:
+185 (i) the statewide uniform fee described in Section 59-2-405, in accordance with the
+186 procedures established in Section 59-2-405;
+187 (ii) the statewide uniform fee described in Section 59-2-405.1, in accordance with the
+188 procedures established in Section 59-2-405.1;
+189 (iii) the uniform statewide fee described in Section 59-2-405.2, in accordance with
+190 the procedures established in Section 59-2-405.2;
+191 (iv) the uniform statewide fee described in Section 59-2-405.3, in accordance with
+192 the procedures established in Section 59-2-405.3; and
+193 (v) the uniform fee described in Section 72-10-110.5, in accordance with the
+194 procedures established in Section 72-10-110.5.
+195 Section 7. Section 10-7-14.3 is amended to read:
+196 10-7-14.3 . Time limit for cities of first class.
+197 In cities of the first class the authority to levy an additional tax at a rate of .0008[ per
+198 dollar of taxable value of taxable property] above the overall limitation provided by Section
+199 10-6-133 shall be limited to a period of 10 years from the date of the first levy.
+200 Section 8. Section 10-8-94 is amended to read:
+- 6 -
+
+12-22 11:13 S.B. 33
+201 10-8-94 . Towns with same authority as cities.
+202 Towns have the same powers and authority granted to cities under this chapter, in
+203 addition to other powers conferred by law, but subject to the following:
+204 (1) The town council may enact ordinances providing for the public safety, health, morals,
+205 and welfare of the town which are not prohibited, preempted by, or inconsistent with,
+206 the policy of state or federal law or the constitution of Utah or the United States, or
+207 attempt to regulate an area which by the nature of the subject requires uniform state
+208 regulation.
+209 (2) The town council:
+210 (a) may lay out, construct, open, and keep in repair canals, water ditches, or water pipes
+211 to conduct water for artificial light and power purposes, and construct, own, and
+212 operate artificial light and power plants;
+213 (b) may construct, own, and operate water pipes for irrigation, domestic, or other use for
+214 the inhabitants of the town; and
+215 (c) may annually assess and collect a special tax [of not to] at a rate that may not exceed
+216 .0008[ per dollar of taxable value of] on taxable property in the town for [those
+217 purposes] the purposes described in Subsection (2)(a) or (b).
+218 Section 9. Section 11-42-701 is amended to read:
+219 11-42-701 . Guaranty fund.
+220 (1) Except as provided in Section 11-42-702, each local entity that issues assessment bonds
+221 shall:
+222 (a) create a guaranty fund, as provided in this section, to secure bonds, to the extent of
+223 the money in the fund; and
+224 (b) fund the guaranty fund by:
+225 (i) appropriations from the local entity's general fund;
+226 (ii) a property tax levy [of not to exceed] at a rate that may not exceed .0002[ per
+227 dollar of taxable value of taxable property within the local entity's jurisdictional
+228 boundaries];
+229 (iii) issuing general obligation bonds; or
+230 (iv) appropriations from other sources as determined by the local entity's governing
+231 body.
+232 (2) A tax levied by a local entity under Subsection (1)(b)(ii) to fund a guaranty fund is not
+233 included for purposes of calculating the maximum levy limitation applicable to the local
+234 entity.
+- 7 -
+
+S.B. 33 12-22 11:13
+235 (3) A local entity may covenant for the benefit of bond holders that, as long as the bonds
+236 are outstanding and unpaid, the local entity will:
+237 (a) create a guaranty fund as provided in this section;
+238 (b)(i) to the extent legally permissible and by any of the methods described in
+239 Subsection (1)(b), transfer each year to the guaranty fund an amount of money up
+240 to the amount the local entity would collect by levying a tax at a rate of .0002[ per
+241 dollar of taxable value of taxable property within the local entity] until the balance
+242 in the guaranty fund equals 10% of the amount of all outstanding bonds; and
+243 (ii) in subsequent years transfer to the guaranty fund the amount necessary to
+244 replenish or maintain the guaranty fund at 10% of the amount of all outstanding
+245 bonds; and
+246 (c) invest the funds on deposit in the guaranty fund as provided in Title 51, Chapter 7,
+247 State Money Management Act.
+248 (4) A local entity may create subaccounts within a guaranty fund for each issue of
+249 outstanding assessment bonds and refunding assessment bonds in a manner that the local
+250 entity's governing body considers appropriate to allocate among the bond issues the
+251 securities held in and interest earnings on the guaranty fund for purposes of complying
+252 with federal law.
+253 (5) A local entity may transfer to its general fund any money in its guaranty fund that
+254 exceeds 10% of the amount of all of the local entity's outstanding assessment bonds and
+255 refunding assessment bonds that are secured by the guaranty fund.
+256 (6) For purposes of Subsections (3)(b) and (5), refunding assessment bonds may not be
+257 considered outstanding until the principal of and interest and any redemption premiums
+258 on the prior bonds that are refunded by the refunding assessment bonds are fully paid or
+259 legally considered to be paid.
+260 Section 10. Section 11-42-705 is amended to read:
+261 11-42-705 . Warrants to meet guaranty fund and reserve fund liabilities -- Levy
+262 to pay warrants authorized -- Limit on the levy.
+263 (1) A local entity may issue warrants, bearing interest at a rate determined by the governing
+264 body, against a guaranty fund or reserve fund to meet any financial liabilities accruing
+265 against the fund.
+266 (2)(a) If a local entity issues warrants under Subsection (1), the local entity shall, subject
+267 to Subsection (2)(b), include in its next annual tax levy an amount sufficient, with
+268 other guaranty fund or reserve fund resources, to pay all issued and outstanding
+- 8 -
+
+12-22 11:13 S.B. 33
+269 warrants under Subsection (1) for all assessment areas within the local entity.
+270 (b) A levy under Subsection (2)(a):
+271 (i) may not exceed a rate of .0002[ per dollar of taxable value of taxable property in
+272 the local entity]; and
+273 (ii) is exempt from the statutory limit applicable to the local entity's property tax levy.
+274 Section 11. Section 11-46-104 is amended to read:
+275 11-46-104 . County tax for provision of animal welfare services.
+276 (1) As used in this section:
+277 (a) "County" means a county:
+278 (i) of the second, third, fourth, fifth, or sixth class; and
+279 (ii) in which the county is the sole provider of animal welfare services under this part.
+280 (b) "Municipality" means a city or a town that receives animal welfare services from the
+281 county.
+282 (2) Subject to Subsections (5) and (6), a legislative body in a county may levy annually a
+283 tax [not to exceed] at a rate that may not exceed .0002[ of taxable value of taxable
+284 property in the county] to provide the services described in this chapter.
+285 (3)(a) Except as provided in Section 17-63-704, the levy described in this section is in
+286 addition to other taxes that the county is authorized to levy.
+287 (b) The levy described in this section is not subject to the aggregate maximum levy
+288 limitation described in Section 59-2-908.
+289 (4)(a) The county shall levy and collect the tax described in this section in the same
+290 manner as other general taxes of the county.
+291 (b) The county shall deposit revenue collected from the levy described in this section
+292 into a fund known as the county animal welfare fund.
+293 (5) Before a county that provides animal welfare services on behalf of one or more
+294 municipalities may impose a tax under this section for the first time:
+295 (a) the county shall notify each municipality of:
+296 (i) the total cost to the county for providing animal welfare services; and
+297 (ii) the total amount of revenue the county will generate by imposing a levy under
+298 this section;
+299 (b) the county and the municipalities shall determine the county's and each
+300 municipality's percentage share of the county's cost for providing animal welfare
+301 services; and
+302 (c) the county shall notify the State Tax Commission of:
+- 9 -
+
+S.B. 33 12-22 11:13
+303 (i) the names of the municipalities;
+304 (ii) the revenue calculated by multiplying the county's percentage share of the cost for
+305 providing animal welfare services by the total amount of revenue the county will
+306 generate by imposing a levy under this section; and
+307 (iii) for each municipality described in Subsection (5)(c)(i), the revenue calculated by
+308 multiplying the municipality's percentage share of the cost for providing animal
+309 welfare services by the total amount of revenue the county will generate by
+310 imposing a levy under this section.
+311 (6) A county, as a condition of providing animal welfare services, may not prohibit a
+312 municipality from imposing a local animal control ordinance within the municipality
+313 that is different than a county animal control ordinance.
+314 Section 12. Section 17-63-806 is amended to read:
+315 17-63-806 . Establishment of tax stability and trust fund -- Increase in tax levy --
+316 Deposit or investment of funds -- Use of interest or other income.
+317 (1)(a) Notwithstanding anything to the contrary contained in statute, the legislative body
+318 of any county may by ordinance establish and maintain a tax stability and trust fund,
+319 for the purpose of preserving funds during years with favorable tax revenues for use
+320 during years with less favorable tax revenues.
+321 (b) Each fund under Subsection (1)(a) shall be subject to all of the limitations and
+322 restrictions imposed by this section and Section 17-63-807.
+323 (c) The principal of the fund shall consist of all sums transferred to it in accordance with
+324 Subsection (2) and interest or other income retained in the fund under Subsection
+325 (4)(a).
+326 (2)(a) After establishing a tax stability and trust fund as provided in Subsection (1), the
+327 legislative body, in establishing the levy for the property tax levied by the county
+328 under Section 59-2-908, may establish the levy at a [level not to exceed] rate that may
+329 not exceed .0001[ per dollar of taxable value of taxable property] increase per year
+330 that will permit the county to receive during that fiscal year sums in excess of what
+331 may be required to provide for the purposes of the county.
+332 (b) Any excess sums so received are to be transferred from the county general fund into
+333 the tax stability and trust fund.
+334 (3)(a) All amounts in the tax stability and trust fund established by a county under this
+335 section may be deposited or invested as provided in Section 51-7-11.
+336 (b) The amounts described in Subsection (3)(a) may also be transferred by the county
+- 10 -
+
+12-22 11:13 S.B. 33
+337 treasurer to the Public Treasurers' Investment Fund, as defined in Section 51-7-3, for
+338 the treasurer's management and control under Title 51, Chapter 7, State Money
+339 Management Act.
+340 (4)(a) The interest or other income realized from amounts in the tax stability and trust
+341 fund shall be returned to the county general fund during the fiscal year in which the
+342 income or interest is paid to the extent the interest or income is required by the
+343 county to provide for county purposes during that fiscal year.
+344 (b) An amount returned in accordance with Subsection (4)(a) may be used for all
+345 purposes as other amounts in the county general fund.
+346 (c) Any interest or income that is not returned to the county general fund in accordance
+347 with Subsection (4)(a) shall be added to the principal of that county's tax stability and
+348 trust fund.
+349 Section 13. Section 17-78-801 is amended to read:
+350 17-78-801 . County tax for public planetarium.
+351 (1) A county may annually levy a tax[, not to exceed 0] at a rate that may not exceed .00004
+352 per dollar of taxable value of taxable property in the county, for:
+353 (a) the acquisition, construction, establishment, maintenance, and operation of a public
+354 planetarium;
+355 (b) funding a contract or a lease agreement for the operation and management of a
+356 county planetarium;
+357 (c) the provision of planetarium facilities and equipment; and
+358 (d) other planetarium services.
+359 (2) The tax described in Subsection (1) is in addition to all taxes levied by counties and is
+360 not limited by the levy limitation imposed on counties by law.
+361 (3) The taxes described in this section shall be levied and collected in the same manner as
+362 other general taxes of the county and the revenue generated by the tax shall be deposited
+363 to a fund to be known as the County Planetarium Fund.
+364 Section 14. Section 17-78-901 is amended to read:
+365 17-78-901 . Tax levy for establishment of zoo.
+366 (1) A county may levy annually a tax [not exceeding] at a rate that may not exceed .0002[ of
+367 taxable value of taxable property in the county] for the establishment and maintenance
+368 of a public zoo.
+369 (2) The tax described in Subsection (1) is in addition to all taxes levied by counties and is
+370 not limited by the levy limitation imposed on counties by law.
+- 11 -
+
+S.B. 33 12-22 11:13
+371 (3) The taxes described in this section shall be levied and collected in the same manner as
+372 other general taxes of the county and shall be deposited in a fund to be known as a
+373 County Zoo Fund.
+374 Section 15. Section 17B-1-1002 is amended to read:
+375 17B-1-1002 . Limit on special district property tax levy -- Exclusions.
+376 (1) The rate at which a special district levies a property tax for district operation and
+377 maintenance expenses[ on the taxable value of taxable property within the district] may
+378 not exceed:
+379 (a) .0008, for a basic special district;
+380 (b) .0004, for a cemetery maintenance district;
+381 (c) .0004, for a drainage district;
+382 (d) .0008, for a fire protection district;
+383 (e) .0008, for an improvement district;
+384 (f) .0005, for a metropolitan water district;
+385 (g) .0004, for a mosquito abatement district;
+386 (h) .0004, for a public transit district;
+387 (i)(i) .0023, for a service area that:
+388 (A) is located in a county of the first or second class; and
+389 (B)(I) provides fire protection, paramedic, and emergency services; or
+390 (II) subject to Subsection (3), provides law enforcement services; or
+391 (ii) .0014, for each other service area;
+392 (j) the rates provided in Section 17B-2a-1006, for a water conservancy district;
+393 (k) .0008, for a municipal services district; or
+394 (l) .0004, for an infrastructure financing district.
+395 (2) Property taxes levied by a special district are excluded from the limit applicable to that
+396 district under Subsection (1) if the taxes are:
+397 (a) levied under Section 17B-1-1103 by a special district, other than a water conservancy
+398 district, to pay principal of and interest on general obligation bonds issued by the
+399 district;
+400 (b) levied to pay debt and interest owed to the United States; or
+401 (c) levied to pay assessments or other amounts due to a water users association or other
+402 public cooperative or private entity from which the district procures water.
+403 (3) A service area described in Subsection (1)(i)(i)(B)(II) may not collect a tax described in
+404 Subsection (1)(i)(i) if a municipality or a county having a right to appoint a member to
+- 12 -
+
+12-22 11:13 S.B. 33
+405 the board of trustees of the service area under Subsection 17B-2a-905(2) assesses on or
+406 after November 30 in the year in which the tax is first collected and each subsequent
+407 year that the tax is collected:
+408 (a) a generally assessed fee imposed under Section 17B-1-643 for law enforcement
+409 services; or
+410 (b) any other generally assessed fee for law enforcement services.
+411 Section 16. Section 17B-2a-1006 is amended to read:
+412 17B-2a-1006 . Limits on water conservancy district property tax levy --
+413 Additional levy.
+414 (1) Except as provided in Subsection (2), and subject to Subsection (3) and Section
+415 17B-2a-1009, the property tax levy of a water conservancy district for all purposes may
+416 not exceed a rate of:
+417 (a) .0001[ per dollar of taxable value of taxable property in the district], before the
+418 earliest of:
+419 (i) the planning or design of works;
+420 (ii) the acquisition of the site or right-of-way on which the works will be constructed;
+421 or
+422 (iii) the commencement of construction of the works; and
+423 (b) .0002[ per dollar of taxable value of taxable property in the district], after the earliest
+424 of the events listed in Subsection (1)(a).
+425 (2) Subject to Subsection (3) and Section 17B-2a-1009:
+426 (a) in a district that contains land located within the Lower Colorado River Basin, the
+427 levy after the earliest of the events listed in Subsection (1)(a) may be increased to a
+428 maximum rate of .001[ per dollar of taxable value of taxable property in the district];
+429 and
+430 (b) in a district to be served under a contract, water appropriation, water allotment, or
+431 otherwise by water apportioned by the Colorado River Compact to the Upper Basin,
+432 the levy after the earliest of the events listed in Subsection (1)(a) may be increased to
+433 a maximum rate of .0004[ per dollar of taxable value of taxable property].
+434 (3) A water conservancy district may impose an additional property tax levy, [not to exceed]
+435 at a rate that may not exceed .0001[ per dollar of taxable value of taxable property in the
+436 district], if the additional levy is necessary to provide adequate funds to pay maturing
+437 bonds or other debts of the district.
+438 Section 17. Section 17D-4-202.1 is amended to read:
+- 13 -
+
+S.B. 33 12-22 11:13
+439 17D-4-202.1 . Convention center public infrastructure -- District board --
+440 Petition and process requirements -- Governing document.
+441 (1) As used is this section:
+442 (a) "City" means a municipality of the first class located in a county of the first class in
+443 which a convention center is located.
+444 (b) "County" means a county in which a convention center is located.
+445 (c) "Lessee" means a lessee of property within the proposed convention center public
+446 infrastructure district that leases the property from the city or county for a term of at
+447 least 10 years.
+448 (d)(i) "Petitioner" means:
+449 (A) a surface property owner, a property owner, or lessee of property within a
+450 proposed convention center public infrastructure district's boundaries that
+451 initiates the formation of a convention center public infrastructure district; or
+452 (B) a surface property owner under this chapter, and Title 17B, Chapter 1,
+453 Provisions Applicable to All Special Districts, in relation to a convention
+454 center public infrastructure district.
+455 (ii) "Petitioner" does not include a city, county, or other public entity.
+456 (2) A convention center public infrastructure district shall be created in a city upon the
+457 submission of a petition in accordance with this part and shall have all the powers of a
+458 public infrastructure district under this chapter.
+459 (3) A convention center public infrastructure district may only be created within a city in
+460 which a convention center is located.
+461 (4) The petition described in Subsection (2) shall:
+462 (a) include the governing document; and
+463 (b) for a petition to a city which has previously authorized revitalization taxes described
+464 in Section 63N-23-803, include as part of the governing document approval and
+465 authorization of an interlocal agreement pledging and securing the revitalization
+466 taxes for debt of the proposed convention center public infrastructure district.
+467 (5)(a) The process for creating a convention center public infrastructure district or a
+468 convention center public infrastructure district in a capital city shall be initiated by
+469 the submission of a petition and a governing document to the city, except that:
+470 (i) the city recorder shall certify the petition within 14 days from the day the
+471 petitioner submits the petition to the city recorder;
+472 (ii) if the city recorder fails to certify the petition within the time described in
+- 14 -
+
+12-22 11:13 S.B. 33
+473 Subsection (5)(a)(i), the petition shall be considered certified; and
+474 (iii) within 30 days from the day that the petitioner submits the petition to the city
+475 recorder, or if the city and the petitioner have come to an agreement as described
+476 in Subsection (5)(b), the city shall adopt a resolution to approve:
+477 (A) the governing document the petitioner submitted with the petition; and
+478 (B) the creation of a convention center public infrastructure district or a
+479 convention center public infrastructure district in a capital city.
+480 (b) Notwithstanding Subsection (5)(a), the city and petitioner may negotiate the finalized
+481 terms of the petition, including the terms of an interlocal agreement, within a time
+482 period agreed upon by the city and petitioner.
+483 (6)(a) The boundaries of a convention center public infrastructure district shall be
+484 limited to an area within a one-half-mile radius of a convention center.
+485 (b) If a parcel is intersected by the radius described in Subsection (6)(a), the entire parcel
+486 may be included in the district.
+487 (7) A convention center public infrastructure district shall be subject to the following
+488 provisions regarding taxation and financing:
+489 (a) a convention center public infrastructure district may levy an administrative tax [of
+490 up to 0] at a rate that may not exceed .0005 per dollar of taxable value on taxable
+491 property within the district; and
+492 (b) the administrative tax shall be used exclusively for administrative expenses and may
+493 not be used for capital costs or debt payment.
+494 (8) A convention center public infrastructure district shall be governed by the governing
+495 document submitted and approved as described in this section.
+496 (9) The convention center public infrastructure board shall consist of five members to be
+497 appointed by the board in accordance with the governing document as follows:
+498 (a) three members shall be representatives of the petitioner and selected by the petitioner;
+499 (b) one member may be a representative of the city and selected by the mayor of the
+500 city; and
+501 (c) one member may be a representative of the county and selected by the mayor of the
+502 county.
+503 (10)(a) Except as provided in Subsection (10)(b), upon a vacancy or expiration of a term
+504 of a board member for a convention center public infrastructure district, the board
+505 shall appoint the replacement in the same manner as described in Subsection (9) for
+506 the unexpired period of the board member's term.
+- 15 -
+
+S.B. 33 12-22 11:13
+507 (b) If a city or county mayor chooses not to select a member of the board as described in
+508 Subsection (9)(b) or (c), elects in writing to permanently abdicate the board seat, or
+509 chooses to vacate a member at any time, the petitioner shall select a member for the
+510 replacement who shall not be a representative of the city or county in which the
+511 convention center is located.
+512 (11)(a) A convention center public infrastructure district shall enter into an interlocal
+513 agreement with the relevant county that provides that, for any revenue that is
+514 transferred to the convention center public infrastructure district from a convention
+515 center reinvestment zone created in accordance with Title 63N, Chapter 23, Part 3,
+516 Convention Center Reinvestment Zone or Title 63N, Chapter 23, Part 4, Convention
+517 Center Reinvestment Zone [in a] In A Capital City, the mayor of the county shall have
+518 approval authority for the expenditure of any revenue related to a convention center
+519 revitalization project, as that term is defined in Section 63N-23-101.
+520 (b) The approval authority described in Subsection (11)(a) does not include approval
+521 authority over:
+522 (i) any bonds or debt or related terms issued by the convention center public
+523 infrastructure district; or
+524 (ii) revenue subject to a participation agreement entered into in accordance with Title
+525 63N, Chapter 23, Part 8, Capital City Revitalization Zone.
+526 Section 18. Section 17D-4-303 is amended to read:
+527 17D-4-303 . Limits on public infrastructure district property tax levy -- Notice
+528 requirements.
+529 (1) Except as provided in Subsections 17D-4-203(2)(e) and 63H-1-202(10), the property
+530 tax levy of a public infrastructure district, for all purposes, including payment of debt
+531 service on limited tax bonds, may not exceed a rate of .015[ per dollar of taxable value
+532 of taxable property in the district].
+533 (2) The limitation described in Subsection (1) does not apply to the levy by the public
+534 infrastructure district to pay principal of and interest on a general obligation bond that
+535 the public infrastructure district issues.
+536 (3)(a) Within 30 days after the day on which the lieutenant governor issues a certificate
+537 of incorporation for the public infrastructure district under Section 67-1a-6.5, the
+538 board shall record a notice with the recorder of the county in which property within
+539 the public infrastructure district is located.
+540 (b) The notice described in Subsection (3)(a) shall:
+- 16 -
+
+12-22 11:13 S.B. 33
+541 (i) contain a description of the boundaries of the public infrastructure district;
+542 (ii) state that a copy of the governing document is on file at the office of the creating
+543 entity;
+544 (iii) state that the public infrastructure district may finance and repay infrastructure
+545 and other improvements through the levy of a property tax; and
+546 (iv) state the maximum rate that the public infrastructure district may levy.
+547 (c) The effective date of the public infrastructure district for purposes of assessing
+548 property tax is the day on which the notice is recorded in the office of the recorder of
+549 each county in which the public infrastructure district is located, as described in
+550 Section 59-2-305.5.
+551 (4) If the board fails to record a notice as described in Subsection (3):
+552 (a) the public infrastructure district is still created as of the day the lieutenant governor
+553 issues a certificate of incorporation for the public infrastructure district;
+554 (b) any bonds issued by the public infrastructure district are still valid; and
+555 (c) the public infrastructure district may not levy a tax or levy or collect a fee until the
+556 board records the notice described in Subsection (3).
+557 Section 19. Section 26A-1-117 is amended to read:
+558 26A-1-117 . Funding of departments -- Tax levies.
+559 (1) Counties involved in the establishment and operation of local health departments shall
+560 fund the local health departments with appropriations from the General Fund, from the
+561 levy of a tax, or in part by an appropriation and in part by a levy under Subsection
+562 17-63-701(2).
+563 (2) A local health department may be funded as provided by law from:
+564 (a) local, state, and federal funds within local levy ceilings;
+565 (b) a separate ceiling exempt tax under Section 59-2-911, which may not exceed a rate of
+566 .0004[ per dollar of taxable value of taxable property]; or
+567 (c) [in part by each] a combination of the funding sources described in Subsections (2)(a)
+568 and (b).
+569 (3) Local funds from either tax source shall be appropriated by the local governing
+570 authorities of the counties participating in the local health department.
+571 Section 20. Section 53F-2-601 is amended to read:
+572 53F-2-601 . State guaranteed local levy increments -- Appropriation to increase
+573 number of guaranteed local levy increments -- No effect of change of minimum basic tax
+574 rate -- Voted and board local levy funding balance -- Use of guaranteed local levy
+- 17 -
+
+S.B. 33 12-22 11:13
+575 increment funds.
+576 (1) As used in this section:
+577 (a) "Board local levy" means a local levy described in Section 53F-8-302.
+578 (b) "Excess funds" means the difference between:
+579 (i) the amount of state guarantee money a school district received in the 2025 fiscal
+580 year; and
+581 (ii) the amount of state guarantee money a school district would receive based solely
+582 on the certified tax rate in effect for the 2025 fiscal year.
+583 (c) "Capital local levy" means a local levy described in Section 53F-8-303.
+584 (d) "Guaranteed local levy increment" means a local levy increment guaranteed by the
+585 state as described in Subsection (2).
+586 (e) "Local levy increment" means a rate of .0001[ per dollar of taxable value].
+587 (f) "Voted local levy" means a local levy described in Section 53F-8-301.
+588 (2)(a)(i) In accordance with Subsection 53F-2-205(6) and in addition to the revenue
+589 collected from the imposition of a voted local levy or a board local levy, the state
+590 shall guarantee that a school district receives, subject to Subsections (2)(b)(ii)(B)
+591 and (3)(a), for each guaranteed local levy increment, an amount sufficient to
+592 guarantee for a fiscal year beginning on or after July 1, 2018, $43.10 per weighted
+593 pupil unit.
+594 (ii) The number of guaranteed local levy increments under this Subsection (2) for a
+595 school district may not exceed 20 guaranteed local levy increments, regardless of
+596 whether the guaranteed local levy increments are from the imposition of a voted
+597 local levy, a board local levy, or a combination of the two.
+598 (b)(i) Subject to future budget constraints, the Legislature shall annually appropriate
+599 money from the Local Levy Growth Account established in Section 53F-9-305 for
+600 purposes described in Subsection (2)(b)(ii).
+601 (ii) The state board shall, for a fiscal year beginning on or after July 1, 2018, allocate
+602 funds appropriated under Subsection (2)(b)(i) and the amount described in
+603 Subsection (3)(c) in the following order of priority by increasing:
+604 (A) by the amount described in Subsection (2)(a)(ii); and
+605 (B) the guaranteed amount described in Subsection (2)(a)(i).
+606 (3)(a) The guarantee described in Subsection (2)(a)(i) is indexed each year to the value
+607 of the weighted pupil unit by making the value of the guarantee equal to .011962
+608 times the value of the prior year's weighted pupil unit.
+- 18 -
+
+12-22 11:13 S.B. 33
+609 (b) The guarantee shall increase by .0005 times the value of the prior year's weighted
+610 pupil unit for each year subject to the Legislature appropriating funds for an increase
+611 in the guarantee.
+612 (c) If the indexing and growth described in Subsections (3)(a) and (b) result in a cost to
+613 the state in a given fiscal year that is less than the amount the Legislature
+614 appropriated, the state board shall dedicate the difference to the allocation described
+615 in Subsection (2)(b)(ii).
+616 (4)(a) The amount of state guarantee money that a school district would otherwise be
+617 entitled to receive under this section may not be reduced for the sole reason that the
+618 school district's board local levy or voted local levy is reduced as a consequence of
+619 changes in the certified tax rate under Section 59-2-924 in accordance with changes
+620 in property valuation, if the school district applies the certified rate reduction
+621 proportionally to the district's voted local levy, board local levy, and capital local
+622 levy.
+623 (b) Subsection (4)(a) applies for a period of two years following a change in the certified
+624 tax rate as described in Subsection (4)(a).
+625 (c) Subsection (4)(a) does not apply if a school district:
+626 (i) does not apply the certified rate reduction proportionally to the district's local
+627 levies in accordance with Subsection (4)(a); or
+628 (ii) otherwise moves tax rate capacity from the board local levy or voted local levy to
+629 the capital local levy.
+630 (5) The guarantee provided under this section does not apply to the portion of a voted local
+631 levy rate that exceeds the voted local levy rate that was in effect for the previous fiscal
+632 year, unless an increase in the voted local levy rate was authorized in an election
+633 conducted on or after July 1 of the previous fiscal year and before December 2 of the
+634 previous fiscal year.
+635 (6) A local school board of a school district that receives funds described in this section
+636 shall budget and expend the funds for public education purposes.
+637 (7)(a) Beginning with the 2026 fiscal year, the amount of state guarantee money that a
+638 school district receives under this section may reduce as a result of changes in the
+639 certified tax rate under Section 59-2-924 due to changes in property valuation.
+640 (b) For a school district receiving state guarantee money in excess of the amount the
+641 school district would receive based solely on the current certified tax rate, the excess
+642 funds:
+- 19 -
+
+S.B. 33 12-22 11:13
+643 (i) may not cause the amount the school district receives to exceed the total amount
+644 of state guarantee the school district received in the 2025 fiscal year; and
+645 (ii) shall diminish over a three-year period as follows:
+646 (A) in the 2026 fiscal year, the school district shall receive 100% of the excess
+647 funds received in the 2025 fiscal year;
+648 (B) in the 2027 fiscal year, the school district shall receive 66% of the excess
+649 funds received in the 2025 fiscal year;
+650 (C) in the 2028 fiscal year, the school district shall receive 33% of the excess
+651 funds received in the 2025 fiscal year; and
+652 (D) in the 2029 fiscal year, the school district may not receive excess funds.
+653 (c) The state board shall:
+654 (i) calculate the amount of excess funds for each affected school district;
+655 (ii) notify each affected school district of the phase-out schedule for the excess funds
+656 described in Subsection (7)(b); and
+657 (iii) oversee the phase-out process described in this Subsection (7).
+658 Section 21. Section 53F-2-704 is amended to read:
+659 53F-2-704 . Charter school levy state guarantee.
+660 (1) As used in this section:
+661 (a) "Charter school levy per pupil revenues" means the same as that term is defined in
+662 Section 53F-2-703.
+663 (b) "Charter school students' average local revenues" means the amount determined as
+664 follows:
+665 (i) for each student enrolled in a charter school on the previous October 1, calculate
+666 the district per pupil local revenues of the school district in which the student
+667 resides;
+668 (ii) sum the district per pupil local revenues for each student enrolled in a charter
+669 school on the previous October 1; and
+670 (iii) divide the sum calculated under Subsection (1)(b)(ii) by the number of students
+671 enrolled in charter schools on the previous October 1.
+672 (c) "District local property tax revenues" means the sum of a school district's revenue
+673 received from the following:
+674 (i) a voted local levy imposed under Section 53F-8-301;
+675 (ii) a board local levy imposed under Section 53F-8-302, excluding revenues
+676 expended for pupil transportation, [up to the amount of revenue generated by a] at
+- 20 -
+
+12-22 11:13 S.B. 33
+677 a rate that may not exceed .0003[ per dollar of taxable value of the school district's
+678 board local levy];
+679 (iii) a capital local levy imposed under Section 53F-8-303; and
+680 (iv) a guarantee described in Section 53F-2-601, 53F-3-202, or 53F-3-203.
+681 (d) "District per pupil local revenues" means, using data from the most recently
+682 published school district annual financial reports and state superintendent's annual
+683 report, an amount equal to district local property tax revenues divided by the sum of:
+684 (i) a school district's average daily membership; and
+685 (ii) the average daily membership of a school district's resident students who attend
+686 charter schools.
+687 (e) "Resident student" means a student who is considered a resident of the school district
+688 under Title 53G, Chapter 6, Part 3, School District Residency.
+689 (f) "Statewide average debt service revenues" means the amount determined as follows,
+690 using data from the most recently published state superintendent's annual report:
+691 (i) sum the revenues of each school district from the debt service levy imposed under
+692 Section 11-14-310; and
+693 (ii) divide the sum calculated under Subsection (1)(f)(i) by statewide school district
+694 average daily membership.
+695 (2)(a) Subject to future budget constraints, the Legislature shall provide an appropriation
+696 for charter schools for each charter school student enrolled on October 1 to
+697 supplement the allocation of charter school levy per pupil revenues described in
+698 Subsection 53F-2-702(2)(a).
+699 (b) Except as provided in Subsection (2)(c), the amount of money provided by the state
+700 for a charter school student shall be the sum of:
+701 (i) charter school students' average local revenues minus the charter school levy per
+702 pupil revenues; and
+703 (ii) statewide average debt service revenues.
+704 (c) If the total of charter school levy per pupil revenues distributed by the state board
+705 and the amount provided by the state under Subsection (2)(b) is less than $1,427, the
+706 state shall provide an additional supplement so that a charter school receives at least
+707 $1,427 per student under Subsection 53F-2-702(2).
+708 (d)(i) If the legislative appropriation described in Subsection (2)(a) is insufficient to
+709 provide an amount described in Subsection (2)(b) for each charter school student,
+710 the state board shall make an adjustment to Minimum School Program allocations
+- 21 -
+
+S.B. 33 12-22 11:13
+711 as described in Section 53F-2-205.
+712 (ii) Following an adjustment described in Subsection (2)(d)(i), if legislative
+713 appropriations remain insufficient to provide an amount described in Subsection
+714 (2)(b) for each student enrolled in a charter school, the state board shall:
+715 (A) distribute to a charter school an amount described in Subsection (2)(b) for
+716 each student enrolled in the charter school under or equal to the maximum
+717 number of students the charter school serves, as described in the charter
+718 school's charter school agreement described in Section 53G-5-303; and
+719 (B) distribute money remaining after the distributions described in Subsection
+720 (2)(d)(ii)(A) to a charter school based on the charter school's share of all
+721 students enrolled in charter schools who exceed the number of maximum
+722 students served by charter schools, as described in charter school agreements
+723 entered into under Section 53G-5-303.
+724 (3)(a) Except as provided in Subsection (3)(b), of the money provided to a charter
+725 school under Subsection 53F-2-702(2), 10% shall be expended for funding school
+726 facilities only.
+727 (b) Subsection (3)(a) does not apply to an online charter school.
+728 Section 22. Section 53F-8-301 is amended to read:
+729 53F-8-301 . State-supported voted local levy authorized -- Election requirements
+730 -- Reconsideration of the program.
+731 (1) The terms defined in Section 53F-2-102 apply to this section.
+732 (2) An election to consider adoption or modification of a voted local levy is required if
+733 initiative petitions signed by 10% of the number of electors who voted at the last
+734 preceding general election are presented to the local school board or by action of the
+735 local school board.
+736 (3)(a)(i) To impose a voted local levy, a majority of the electors of a school district
+737 voting at an election in the manner set forth in Subsections (8) and (9) must vote
+738 in favor of a special tax.
+739 (ii) The tax rate may not exceed .002[ per dollar of taxable value].
+740 (b) Except as provided in Subsection (3)(c), in order to receive state support in
+741 accordance with Section 53F-2-601 the first year, a school district shall receive voter
+742 approval no later than December 1 of the year prior to implementation.
+743 (c) Beginning on or after January 1, 2012, a school district may receive state support in
+744 accordance with Section 53F-2-601 without complying with the requirements of
+- 22 -
+
+12-22 11:13 S.B. 33
+745 Subsection (3)(b) if the local school board imposed a tax in accordance with this
+746 section during the taxable year beginning on January 1, 2011 and ending on
+747 December 31, 2011.
+748 (4)(a) An election to modify an existing voted local levy is not a reconsideration of the
+749 existing authority unless the proposition submitted to the electors expressly so states.
+750 (b) A majority vote opposing a modification does not deprive the local school board of
+751 authority to continue the levy.
+752 (c) If adoption of a voted local levy is contingent upon an offset reducing other local
+753 school board levies, the local school board shall allow the electors, in an election, to
+754 consider modifying or discontinuing the imposition of the levy prior to a subsequent
+755 increase in other levies that would increase the total local school board levy.
+756 (d) Nothing contained in this section terminates, without an election, the authority of a
+757 local school board to continue imposing an existing voted local levy previously
+758 authorized by the voters as a voted leeway program.
+759 (5) Notwithstanding Section 59-2-919, a local school board may budget an increased
+760 amount of ad valorem property tax revenue derived from a voted local levy imposed
+761 under this section in addition to revenue from eligible new growth as defined in Section
+762 59-2-924, without having to comply with the notice requirements of Section 59-2-919, if:
+763 (a) the voted local levy is approved:
+764 (i) in accordance with Subsections (8) and (9) on or after January 1, 2003; and
+765 (ii) within the four-year period immediately preceding the year in which the local
+766 school board seeks to budget an increased amount of ad valorem property tax
+767 revenue derived from the voted local levy; and
+768 (b) for a voted local levy approved or modified in accordance with this section on or
+769 after January 1, 2009, the local school board complies with the requirements of
+770 Subsection (7).
+771 (6) Notwithstanding Section 59-2-919, a local school board may levy a tax rate under this
+772 section that exceeds the certified tax rate without having to comply with the notice
+773 requirements of Section 59-2-919 if:
+774 (a) the levy exceeds the certified tax rate as the result of a local school board budgeting
+775 an increased amount of ad valorem property tax revenue derived from a voted local
+776 levy imposed under this section;
+777 (b) the voted local levy was approved:
+778 (i) in accordance with Subsections (8) and (9) on or after January 1, 2003; and
+- 23 -
+
+S.B. 33 12-22 11:13
+779 (ii) within the four-year period immediately preceding the year in which the local
+780 school board seeks to budget an increased amount of ad valorem property tax
+781 revenue derived from the voted local levy; and
+782 (c) for a voted local levy approved or modified in accordance with this section on or
+783 after January 1, 2009, the local school board complies with requirements of
+784 Subsection (7).
+785 (7) For purposes of Subsection (5)(b) or (6)(c), the proposition submitted to the electors
+786 regarding the adoption or modification of a voted local levy shall contain the following
+787 statement:
+788 "A vote in favor of this tax means that the local school board of [name of the school
+789 district] may increase revenue from this property tax without advertising the increase for the
+790 next five years."
+791 (8)(a) Before a local school board may impose a property tax levy pursuant to this
+792 section, a local school board shall submit an opinion question to the school district's
+793 registered voters voting on the imposition of the tax rate so that each registered voter
+794 has the opportunity to express the registered voter's opinion on whether the tax rate
+795 should be imposed.
+796 (b) The election required by this Subsection (8) shall be held:
+797 (i) at a regular general election conducted in accordance with the procedures and
+798 requirements of Title 20A, Election Code, governing regular elections;
+799 (ii) at a municipal general election conducted in accordance with the procedures and
+800 requirements of Section 20A-1-202; or
+801 (iii) at a local special election conducted in accordance with the procedures and
+802 requirements of Section 20A-1-203.
+803 (c) Notwithstanding the requirements of Subsections (8)(a) and (b), beginning on or
+804 after January 1, 2012, a local school board may levy a tax rate in accordance with this
+805 section without complying with the requirements of Subsections (8)(a) and (b) if the
+806 local school board imposed a tax in accordance with this section at any time during
+807 the taxable year beginning on January 1, 2011, and ending on December 31, 2011.
+808 (9) If a local school board determines that a majority of the school district's registered
+809 voters voting on the imposition of the tax rate have voted in favor of the imposition of
+810 the tax rate in accordance with Subsection (8), the local school board may impose the
+811 tax rate.
+812 Section 23. Section 53F-8-302 is amended to read:
+- 24 -
+
+12-22 11:13 S.B. 33
+813 53F-8-302 . Board local levy.
+814 (1) The terms defined in Section 53F-2-102 apply to this section.
+815 (2) Subject to the other requirements of this section, a local school board may levy a tax to
+816 fund the school district's general fund.
+817 (3)(a) For purposes of this Subsection (3), "combined rate" means the sum of:
+818 (i) the rate imposed by a local school board under Subsection (2); and
+819 (ii) the charter school levy rate, described in Section 53F-2-703, for the local school
+820 board's school district.
+821 (b) Beginning on January 1, 2018, a school district's combined rate [ ]may not exceed
+822 .0025[ per dollar of taxable value in any calendar year].
+823 (4) In addition to the revenue a school district collects from the imposition of a levy
+824 pursuant to this section, the state shall contribute an amount as described in Section
+825 53F-2-601.
+826 (5)(a) For a calendar year beginning on or after January 1, 2017, the State Tax
+827 Commission shall adjust a board local levy rate imposed by a local school board
+828 under this section by the amount necessary to offset the change in revenues from the
+829 charter school levy imposed under Section 53F-2-703.
+830 (b) A local school board is not required to comply with the notice and public hearing
+831 requirements of Section 59-2-919 for an offset described in Subsection (5)(a) to the
+832 change in revenues from the charter school levy imposed under Section 53F-2-703.
+833 (c) So long as the charter school levy rate does not exceed 25% of the charter school
+834 levy per district revenues, a local school board may not increase a board local levy
+835 rate under this section if the purpose of increasing the board local levy rate is to
+836 capture the revenues assigned to the charter school levy through the adjustment in a
+837 board local levy rate under Subsection (5)(a).
+838 (d) Before a local school board takes action to increase a board local levy rate under this
+839 section, the local school board shall:
+840 (i) prepare a written statement that attests that the local school board is in compliance
+841 with Subsection (5)(c);
+842 (ii) read the statement described in Subsection (5)(d)(i) during a local school board
+843 public meeting where the local school board discusses increasing the board local
+844 levy rate; and
+845 (iii) send a copy of the statement described in Subsection (5)(d)(i) to the State Tax
+846 Commission.
+- 25 -
+
+S.B. 33 12-22 11:13
+847 Section 24. Section 53F-8-303 is amended to read:
+848 53F-8-303 . Capital local levy.
+849 (1) As used in this section:
+850 (a) "Cost of the basic program" means the cost of the programs described in Title 53F,
+851 Chapter 2, Part 3, Basic Program (Weighted Pupil Units) in a school district.
+852 (b) "Low-revenue year" means a fiscal year for which the Legislature appropriates
+853 ongoing funding from the Public Education Economic Stabilization Restricted
+854 Account under Subsection 53F-9-204(3)(b).
+855 (2) Subject to the other requirements of this section, a local school board may levy a tax to
+856 fund the school district's:
+857 (a) capital projects;
+858 (b) technology programs or projects; or
+859 (c) subject to Subsection (4), operational expenses for a low-revenue year.
+860 (3) A tax rate imposed by a school district pursuant to this section may not exceed .0030[
+861 per dollar of taxable value in any calendar year].
+862 (4) Except as provided in Subsection (6), for a low-revenue year, a local school board may
+863 transfer an amount of revenue from the school district's capital project fund to the school
+864 district's general fund for the local school board's school district for operational expenses
+865 in an amount equal to:
+866 (a) for a local school board in a county of the first, second, or third class, [revenue
+867 generated by up to] a rate that may not exceed .0002[ per dollar of taxable value] of
+868 the capital local levy; or
+869 (b) for a local school board in a county of the fourth, fifth, or sixth class, up to the lesser
+870 of:
+871 (i) 10% of the cost of the basic program; or
+872 (ii) 25% of the revenue that the school district's capital local levy generates.
+873 (5) The state board shall notify local school boards, school district superintendents, and
+874 business administrators in the event of a low-revenue year.
+875 (6)(a) For the fiscal years beginning on July 1, 2020, and July 1, 2021, a local school
+876 board may transfer revenue derived from a levy under this section from the school
+877 district's capital project fund to the school district's general fund for the local school
+878 board's school district for operational expenses.
+879 (b) If a local school board transfers revenue for operational expenses under Subsection
+880 (6)(a), the local school board shall, in a public meeting:
+- 26 -
+
+12-22 11:13 S.B. 33
+881 (i) notify the public of the local school board's transfer of the funds for operational
+882 expenses, including describing how the local school board proposes to use the
+883 funds;
+884 (ii) for the fiscal year beginning July 1, 2021, allow an opportunity for public
+885 comment during the board's budget hearing in accordance with the notice and
+886 hearing requirements described in Section 53G-7-303; and
+887 (iii) approve the proposed use of the funds by majority vote of the local school board.
+888 Section 25. Section 53F-8-403 is amended to read:
+889 53F-8-403 . School transportation levy.
+890 (1) Except as provided in Subsection (5), a local school board may provide for the
+891 transportation of students regardless of the distance from school, from a tax rate [not to]
+892 that may not exceed .0003[ per dollar of taxable value] levied by the local school board.
+893 (2) A local school board may use revenue from the tax described in Subsection (1) to pay
+894 for transporting students and for the replacement of school buses.
+895 (3)(a) If a local school board levies a tax under Subsection (1) [of] at a rate that is at least
+896 .0002, the state may contribute an amount not to exceed 85% of the state average cost
+897 per mile, contingent upon the Legislature appropriating funds for a state contribution.
+898 (b) The state board's employees shall distribute the state contribution according to rules
+899 enacted by the state board.
+900 (4)(a) The amount of state guarantee money that a school district would otherwise be
+901 entitled to receive under Subsection (3) may not be reduced for the sole reason that
+902 the school district's levy is reduced as a consequence of changes in the certified tax
+903 rate under Section 59-2-924 due to changes in property valuation.
+904 (b) Subsection (4)(a) applies for a period of two years following the change in the
+905 certified tax rate.
+906 (5) Beginning January 1, 2012, a local school board may not impose a tax in accordance
+907 with this section.
+908 (6) The terms defined in Section 53F-2-102 apply to this section.
+909 Section 26. Section 53G-4-1002 is amended to read:
+910 53G-4-1002 . New industrial plants in school district -- Duty of school district.
+911 A school district confronted with actual or anticipated large increases in enrollment
+912 because of the construction of a new industrial plant or plants to a degree that new buildings or
+913 additions to existing buildings are required shall make the following efforts to raise funds to
+914 meet those building needs:
+- 27 -
+
+S.B. 33 12-22 11:13
+915 (1) bond to its maximum capacity and maintain maximum bonding by rebonding at least
+916 once every other year until building needs are met;
+917 (2) maintain an annual property tax levy for capital outlay and debt service combined [of
+918 not less than] at a rate that may not be less than .0036[ per dollar of taxable value]; and
+919 (3) initiate any action necessary to qualify for any state, federal, or other funds for capital
+920 outlay for which the district may be eligible.
+921 Section 27. Section 53G-7-1304 is amended to read:
+922 53G-7-1304 . Program requirements -- LEA governing board student success
+923 framework -- LEA distribution -- School allocation -- Reporting.
+924 (1)(a) To receive an LEA distribution, an LEA governing board shall:
+925 (i) adopt an LEA governing board student success framework to provide guidelines
+926 and processes for a school within the LEA governing board's LEA to follow in
+927 developing a teacher and student success plan; and
+928 (ii) submit the adopted LEA governing board student success framework to the state
+929 board.
+930 (b) An LEA governing board may include in the LEA governing board's student success
+931 framework any means reasonably designed to improve school performance or student
+932 academic achievement, including:
+933 (i) school personnel stipends for taking on additional responsibility outside of a
+934 typical work assignment;
+935 (ii) professional learning;
+936 (iii) additional school employees, including counselors, social workers, mental health
+937 workers, tutors, media specialists, information technology specialists, or other
+938 specialists;
+939 (iv) technology;
+940 (v) before- or after-school programs;
+941 (vi) summer school programs;
+942 (vii) community support programs or partnerships;
+943 (viii) early childhood education;
+944 (ix) class size reduction strategies;
+945 (x) augmentation of existing programs;
+946 (xi) the pilot program described in Section 53G-7-1307; or
+947 (xii) other means.
+948 (c) An LEA governing board student success framework may not support the use of
+- 28 -
+
+12-22 11:13 S.B. 33
+949 program money:
+950 (i) to supplant funding for existing public education programs;
+951 (ii) for district administration costs; or
+952 (iii) for capital expenditures.
+953 (2)(a) Subject to Subsection (2)(e), an LEA governing board shall use an LEA
+954 distribution as follows:
+955 (i) for increases to base salary and salary driven benefits for school personnel that,
+956 except as provided in Subsection (2)(c)(i), total 25% or less of the LEA
+957 distribution; and
+958 (ii) except as provided in Subsection (2)(b)(ii) and in accordance with Subsection (3),
+959 for each school within the LEA governing board's LEA, an allocation that is equal
+960 to the product of:
+961 (A) the percentage of the school's prior year average daily membership compared
+962 to the total prior year average daily membership for all schools in the LEA; and
+963 (B) the remaining amount of the LEA governing board's LEA distribution after
+964 subtracting the amounts described in Subsections (2)(a)(i) and (2)(b)(ii).
+965 (b)(i) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act,
+966 the state board shall make rules for an LEA governing board to calculate and
+967 distribute a school allocation for a school in the school's first year of operation.
+968 (ii) In accordance with Subsection (3) and the rules described in Subsection (2)(b)(i),
+969 an LEA governing board shall distribute a school allocation for a school in the
+970 school's first year of operation.
+971 (c) Except as provided in Subsection (2)(d) or (2)(e), the LEA governing board of a
+972 school district may use up to 40% of an LEA distribution for the purposes described
+973 in Subsection (2)(a)(i), if:
+974 (i) the LEA governing board has:
+975 (A) approved a board local levy for the maximum amount allowed under Section
+976 53F-8-302; or
+977 (B) after the LEA governing board has submitted an LEA governing board student
+978 success framework to the state board, increased the board local levy described
+979 in Section 53F-8-302 [by at least] at a rate that is at least .0001[ per dollar of
+980 taxable value]; and
+981 (ii) the school district's average teacher salary is below the state average teacher
+982 salary described in Subsection (2)(g).
+- 29 -
+
+S.B. 33 12-22 11:13
+983 (d) The LEA governing board of a school district in a county of the fourth, fifth, or sixth
+984 class or the LEA governing board of a charter school may use up to 40% of an LEA
+985 distribution for the purposes described in Subsection (2)(a)(i), if the LEA's average
+986 teacher salary is below the state average teacher salary described in Subsection (2)(g).
+987 (e) The LEA governing board of an LEA with a school performing below the statewide
+988 goal described in Section 53E-3-1001 for third-grade reading shall ensure that the
+989 school's teacher and student success plan that the LEA governing board approves in
+990 accordance with Section 53G-7-1305 allocates at least 50% of the school's total
+991 distribution for:
+992 (i) evidence-based strategies and practices for addressing low literacy rates in
+993 alignment with the science of reading; and
+994 (ii) reading interventions in accordance with Chapter 10, Part 8, Literacy
+995 Interventions.
+996 (f) An LEA governing board shall annually report information as requested by the state
+997 board for the state board to calculate a state average teacher salary.
+998 (g) The state board shall use the information described in Subsection (2)(c)(ii) to
+999 calculate a state average teacher salary amount and a state average teacher benefit
+1000 amount.
+1001 (3) An LEA governing board shall allocate a school allocation to a school with a teacher
+1002 and student success plan that is approved as described in Section 53G-7-1305.
+1003 (4)(a) Except as provided in Subsection (4)(b), a school shall use a school allocation to
+1004 implement the school's success plan.
+1005 (b) A school may use up to 5% of the school's school allocation to fund school personnel
+1006 retention at the principal's discretion, not including uniform salary increases.
+1007 (c) A school may not use a school allocation for:
+1008 (i) capital expenditures; or
+1009 (ii) a purpose that is not supported by the LEA governing board student success
+1010 framework for the school's LEA.
+1011 (5) A school that receives a school allocation shall annually:
+1012 (a) submit to the school's LEA governing board a description of:
+1013 (i) the budgeted and actual expenditures of the school's school allocation;
+1014 (ii) how the expenditures relate to the school's success plan; and
+1015 (iii) how the school measures the success of the school's participation in the program;
+1016 and
+- 30 -
+
+12-22 11:13 S.B. 33
+1017 (b) post on the school's website:
+1018 (i) the school's approved success plan;
+1019 (ii) a description of the school's school allocation budgeted and actual expenditures
+1020 and how the expenditures help the school accomplish the school's success plan;
+1021 and
+1022 (iii) the school's current level of performance, as described in Section 53G-7-1306,
+1023 according to the indicators described in Section 53E-5-205 or 53E-5-206.
+1024 Section 28. Section 59-2-901 is amended to read:
+1025 59-2-901 . Determination of rate by commission -- Transmittal to county and
+1026 state auditors.
+1028 (1) Before June 22 of each year the commission shall determine the rate of state tax to
+1029 be levied and collected upon the taxable value of all property in the state sufficient to
+1030 raise the amount of revenue specified by the Legislature for general state purposes.
+1031 (2) [That] The rate of the tax described in Subsection (1) may not exceed .00048[ per dollar
+1032 of taxable value of taxable property in the state].
+1033 (3) The commission shall transmit to the county auditor of each county, and to the state
+1034 auditor, a statement of [that] the rate described in Subsection (2).
+1035 (4) The county auditor shall, upon receipt of a statement described in Subsection (3), give
+1036 the commission written acknowledgment [of receipt] that the county auditor received the
+1037 statement.
+1038 Section 29. Section 59-2-908 is amended to read:
+1039 59-2-908 . Single aggregate limitation -- Maximum levy.
+1040 (1) Except as provided in [Subsection (2)] Subsection (3), each county shall have a single
+1041 aggregate limitation on the property tax levied for all purposes by the county.
+1042 (2) Except as provided in Section 59-2-911, [this] the limitation described in Subsection (1)
+1043 may not exceed [the maximum set forth in this section. The maximum is] a rate of:
+1044 (a) .0032[ per dollar of taxable value] in all counties with a total taxable value of more
+1045 than $100,000,000; and
+1046 (b) .0036[ per dollar of taxable value] in all counties with a total taxable value of less
+1047 than $100,000,000.
+1048 [(2)] (3)(a) [Beginning January 1, 1995, a] A county may impose a tax rate in excess of
+1049 the limitation provided in Subsection (1) if the rate established under [Subsection
+1050 (1)(a)] Subsection (2)(a) or (b) generates revenues for the county in an amount that is
+1051 less than the revenues that would be generated by the county under the certified tax
+- 31 -
+
+S.B. 33 12-22 11:13
+1052 rate established in Section 59-2-924.
+1053 (b) A county meeting the requirements of [Subsection (2)(a)] Subsection (3)(a) may
+1054 impose a tax rate that does not exceed the certified tax rate established in Section
+1055 59-2-924.
+1056 Section 30. Section 63G-7-704 is amended to read:
+1057 63G-7-704 . Tax levy by political subdivisions for payment of claims, judgments,
+1058 or insurance premiums.
+1059 (1) Notwithstanding any provision of law to the contrary, a political subdivision may levy
+1060 an annual property tax sufficient to pay:
+1061 (a) any claim, settlement, or judgment, including interest payments and issuance costs
+1062 for bonds issued under Subsection 11-14-103(1)(d) to pay the portion of any claim,
+1063 settlement, or judgment that exceeds $3,000,000;
+1064 (b) the costs to defend against any claim, settlement, or judgment; or
+1065 (c) for the establishment and maintenance of a reserve fund for the payment of claims,
+1066 settlements, or judgments that may be reasonably anticipated.
+1067 (2)(a) The payments authorized to pay for punitive damages or to pay the premium for
+1068 authorized insurance is money spent for a public purpose within the meaning of this
+1069 section and Utah Constitution, Article XIII, Sec. 5, even though, as a result of the
+1070 levy, the maximum levy as otherwise restricted by law is exceeded.
+1071 (b)(i) Except as provided in Subsection (2)(b)(ii), a levy under this section may not
+1072 exceed a rate of .0001[ per dollar of taxable value of taxable property].
+1073 (ii) A levy under Subsection (1)(a) to pay the portion of any claim, settlement, or
+1074 judgment that exceeds $3,000,000 may not exceed a rate of .001[ per dollar of
+1075 taxable value of taxable property].
+1076 (c) Except as provided in Subsection 17-63-808(2), the revenues derived from this levy
+1077 may not be used for any purpose other than those specified in this section.
+1078 (3) Beginning January 1, 2012, a local school board may not levy a tax in accordance with
+1079 this section.
+1080 (4) A political subdivision that levies an annual property tax under Subsection (1)(a) to pay
+1081 the portion of any claim, settlement, or judgment that exceeds $3,000,000:
+1082 (a) shall comply with the notice and public hearing requirements under Section 59-2-919;
+1083 and
+1084 (b) may levy the annual property tax until the bonds' maturity dates expire.
+1085 Section 31. Section 73-2-23 is amended to read:
+- 32 -
+
+12-22 11:13 S.B. 33
+1086 73-2-23 . Emergency powers of state engineer -- Multi-county flood mitigation
+1087 activities -- Termination of assistance.
+1088 (1) In addition to the emergency powers under Section 73-2-22, the state engineer shall
+1089 assist counties in emergency flood mitigation on intercounty waterways when all the
+1090 following conditions exist:
+1091 (a) two or more counties are involved;
+1092 (b) the flood mitigation activity has or may have adverse effect on the county;
+1093 (c) the county executive of that adversely impacted county requests the state engineer's
+1094 involvement;
+1095 (d) the requesting county is providing an ongoing flood control program with
+1096 jurisdiction-wide funding equivalent to a rate of .0004[ per dollar of taxable value
+1097 of taxable property]; and
+1098 (e) the requesting county has established a flood control program through zoning.
+1099 (2) Multi-county flood mitigation activities by the state engineer shall include:
+1100 (a) assisting the counties in emergency flood mitigation planning;
+1101 (b) furnishing engineering or other technical services;
+1102 (c) making recommendations in emergency situations, and, if requested, participating in
+1103 making emergency flood control decisions; and
+1104 (d) in the event a decision is not reached, the final decision-making authority.
+1105 (3) The assistance or involvement will cease when in the state engineer's judgment the
+1106 flood conditions or potential for flooding subsides or when the county governing bodies
+1107 of all affected counties request that the jurisdiction cease.
+1108 Section 32. Section 75E-10-303 is amended to read:
+1109 75E-10-303 . Funding for indigent defense services.
+1110 (1) The office shall pay for indigent defense services for indigent inmates from the fund.
+1111 (2) A contract under this chapter shall ensure that indigent defense services are provided in
+1112 a manner consistent with the core principles described in Section 75E-9-104.
+1113 (3) The county attorney or district attorney of a county of the third, fourth, fifth, or sixth
+1114 class shall function as the prosecuting entity.
+1115 (4)(a) A county of the third, fourth, fifth, or sixth class where a state prison is located
+1116 may impose an additional property tax levy by ordinance at a rate of .0001[ per
+1117 dollar of taxable value in the county].
+1118 (b) If the county governing body imposes the additional property tax levy by ordinance,
+1119 the revenue shall be deposited into the fund as provided in Section 75E-10-302 to
+- 33 -
+
+S.B. 33 12-22 11:13
+1120 fund the purposes of this chapter.
+1121 (c) Upon notification that the fund has reached the amount specified in Subsection
+1122 75E-10-302(6), a county shall deposit revenue derived from the property tax levy
+1123 after the county receives the notice into a county account used exclusively to provide
+1124 indigent defense services.
+1125 (d) A county that chooses not to impose the additional levy by ordinance may not
+1126 receive any benefit from the fund.
+1127 Section 33. Effective Date.
+1128 This bill takes effect on May 5, 2027.
+- 34 -

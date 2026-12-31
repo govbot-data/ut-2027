@@ -1,0 +1,407 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-07 14:16 S.B. 34
+1 Law Enforcement Technology Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Calvin R. Musselman
+House Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Law Enforcement and Criminal Justice Interim Committee recommended this bill.
+6 Legislative Vote: 11 voting for 0 voting against 3 absent
+7 General Description:
+8 This bill concerns law enforcement agency use of technology.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ defines terms;
+1 2 ▸ places restrictions on, and requires specific actions regarding, a law enforcement agency's
+13 ability to use of certain types of surveillance or investigatory technologies;
+1 4 ▸ requires a law enforcement agency to:
+15 ● create, update, and publicly post a policy concerning the law enforcement agency's
+16 employees' use of certain types of surveillance or investigatory technologies;
+17 ● conduct a quarterly internal audit on each surveillance or investigatory technology
+18 used by the law enforcement agency; and
+19 ● investigate and, if appropriate, discipline an employee who improperly uses or
+20 accesses a surveillance or investigatory technology;
+2 1 ▸ requires the Department of Criminal Justice:
+22 ● to determine whether a law enforcement agency is publicly posting the law
+23 enforcement agency's policy on surveillance or investigatory technologies and
+24 annually report any noncompliance to the Law Enforcement and Criminal Justice
+25 Interim Committee; and
+26 ● to receive, compile, and submit to the Law Enforcement and Criminal Justice Interim
+27 Committee a report of submitted alleged violations of a law enforcement agency's
+28 compliance with statutory requirements concerning the use of surveillance or
+29 investigatory technologies;
+3 0 ▸ creates a sunset review for the Department of Criminal Justice's duties concerning the
+S.B.
+34
+
+S.B. 34 12-07 14:16
+31 public posting of law enforcement agency policies on surveillance or investigatory
+32 technologies; and
+3 3 ▸ makes technical and conforming changes.
+34 Money Appropriated in this Bill:
+35 None
+36 Other Special Clauses:
+37 None
+38 Utah Code Sections Affected:
+39 AMENDS:
+40 63I-1-275, as last amended by Laws of Utah 2026, Chapter 291
+41 75E-2-202, as enacted by Laws of Utah 2026, Chapter 291
+42 ENACTS:
+43 53-25-903, Utah Code Annotated 1953
+44
+45 Be it enacted by the Legislature of the state of Utah:
+46 Section 1. Section 53-25-903 is enacted to read:
+47 CHAPTER 25. Law Enforcement Requirements
+48 Part 9. Law Enforcement Agency Policy and Procedure Requirements
+49 53-25-903 . Law enforcement agency use of surveillance or investigatory
+50 technology -- Requirements -- Policy -- Investigations.
+51 (1) As used in this section:
+52 (a) "Automatic license plate reader system" means the same as that term is defined in
+53 Section 41-6a-2002.
+54 (b) "Biometric surveillance information" means the same as that term is defined in
+55 Section 77-23d-102.
+56 (c) "Facial recognition system" means the same as that term is defined in Section
+57 77-23e-102.
+58 (d) "Imaging surveillance device" means the same as that term is defined in Section
+59 77-23d-102.
+60 (e) "Location tracking" means information concerning the location of an individual or an
+61 electronic device.
+62 (f) "Open-source data gathering" means the collection or analysis of information from
+63 social media platforms, websites, or other digital actions or communications.
+- 2 -
+
+12-07 14:16 S.B. 34
+64 (g) "Peace officer" means the same as that term is defined in Section 53-1-102.
+65 (h) "Restricted foreign entity" means the same as that term is defined in Section
+66 63L-13-101.
+67 (i) "Reverse-keyword information" means the same as that term is defined in Section
+68 77-23f-101.
+69 (j) "Reverse-location information" means the same as that term is defined in Section
+70 77-23f-101.
+71 (k)(i) "Surveillance or investigatory technology" means a computer system, device,
+72 application, software, hardware, algorithm, program, or a similar product that can
+73 be used to:
+74 (A) analyze information for an investigation into alleged criminal activity; or
+75 (B) observe, collect, monitor, or record an individual's digital or physical activities
+76 or communications.
+77 (ii) "Surveillance or investigatory technology" includes a computer system, device,
+78 application, software, hardware, algorithm, program, or a similar product that uses:
+79 (A) an automatic license plate reader system;
+80 (B) biometric surveillance information;
+81 (C) a facial recognition system;
+82 (D) an imaging surveillance device;
+83 (E) location tracking;
+84 (F) open-source data gathering;
+85 (G) reverse-keyword information; or
+86 (H) reverse-location data.
+87 (iii) "Surveillance or investigatory technology" does not include a computer system,
+88 device, application, software, hardware, algorithm, program, or a similar product
+89 that is used for regular law enforcement operations or record management, such as:
+90 (A) a record management system;
+91 (B) a body camera; or
+92 (C) a dispatch services or management system.
+93 (2)(a) On or after July 1, 2027, a law enforcement agency may not use a surveillance or
+94 investigatory technology unless the surveillance or investigatory technology:
+95 (i) complies with:
+96 (A) any applicable privacy and security standards made by the Division of
+97 Technology Services created in Section 63A-16-103 and the Utah Data Privacy
+- 3 -
+
+S.B. 34 12-07 14:16
+98 Commission created in Section 63A-19-203;
+99 (B) applicable Utah Criminal Justice Information System security protocols; and
+100 (C) applicable requirements under Title 63G, Chapter 2, Government Records
+101 Access and Management Act;
+102 (ii) ensures that:
+103 (A) the law enforcement agency retains ownership and control over all data and
+104 information obtained or produced by the surveillance or investigatory
+105 technology;
+106 (B) no data or information obtained or produced by the surveillance or
+107 investigatory technology can be sold, leased, or otherwise used by any other
+108 person that is not part of a law enforcement agency or a law enforcement
+109 investigation or prosecution;
+110 (C) the surveillance or investigatory technology does not violate federal or state
+111 constitutional protections or laws, including for discrimination based on
+112 protected characteristics; and
+113 (D) the surveillance or investigatory technology is compliant with, and used in
+114 compliance with, any applicable federal or state laws or regulations that govern
+115 the use of the specific surveillance or investigatory technology;
+116 (iii) allows for each user to be assigned an individual access code or login so that
+117 specific access and queries can be traced to specific employees;
+118 (iv) contains an auditing function that allows the law enforcement agency to conduct
+119 internal audits, including:
+120 (A) a requirement that the law enforcement agency, not the vendor or any other
+121 person connected with the surveillance or investigatory technology, controls
+122 the information produced by an audit; and
+123 (B) a mechanism that can produce an audit report that displays anonymized data;
+124 and
+125 (v) is not sold, leased, or accessible by:
+126 (A) a restricted foreign entity; or
+127 (B) an entity on the list of restricted foreign entities maintained by the department
+128 under Section 63L-13-201.
+129 (b) A law enforcement agency is required to comply with the requirements of this
+130 section regardless of whether:
+131 (i) the law enforcement agency's use of the surveillance or investigatory technology
+- 4 -
+
+12-07 14:16 S.B. 34
+132 is based on a purchase, contract, subscription, trial, pilot program, or
+133 demonstration; or
+134 (ii) the law enforcement agency obtains information from the use of the surveillance
+135 or investigatory technology by requesting or directing another person to use the
+136 surveillance or investigatory technology on the law enforcement agency's behalf.
+137 (3) For each surveillance or investigatory technology used by a law enforcement agency,
+138 the law enforcement agency shall:
+139 (a) ensure:
+140 (i) that the law enforcement agency's employees' use of the surveillance or
+141 investigatory technology acts to supplement, and not replace, an employee's
+142 investigation and decision making; and
+143 (ii) that before taking an enforcement action that is based on information obtained
+144 from the surveillance or investigatory technology, an employee of the law
+145 enforcement agency conducts, or makes a reasonable attempt to conduct, a
+146 verification of the information produced by the surveillance or investigatory
+147 technology;
+148 (b)(i) conduct an internal audit on at least a quarterly basis, which shall include
+149 auditing for improper use or access;
+150 (ii) classify an audit described in Subsection (3)(b)(i) that contains anonymized data
+151 as a public record under Title 63G, Chapter 2, Government Records Access and
+152 Management Act;
+153 (iii) retain all audits for a period of 10 years; and
+154 (iv) follow the procedures described in Subsection (6) for each instance of improper
+155 use or access that is identified in an audit;
+156 (c) create minimum training standards and competencies for each surveillance or
+157 investigatory technology before an employee of the law enforcement agency may use
+158 the surveillance or investigatory technology;
+159 (d) place any necessary restrictions on special functions or specific uses for each
+160 surveillance or investigatory technology by employees of the law enforcement
+161 agency; and
+162 (e) provide employee training on each surveillance or investigatory technology,
+163 including:
+164 (i) individual user training specific to each surveillance or investigatory technology;
+165 (ii) training for the law enforcement agency's employee administrators of each
+- 5 -
+
+S.B. 34 12-07 14:16
+166 surveillance or investigatory technology;
+167 (iii) a verification that an employee of the law enforcement agency has received
+168 required training before allowing the employee access to the surveillance or
+169 investigatory technology; and
+170 (iv) a regular audit as to whether employees of the law enforcement agency have
+171 received required training.
+172 (4)(a) Subject to Subsection (4)(b), a law enforcement agency shall have a policy
+173 concerning the use of surveillance or investigatory technology by employees of the
+174 law enforcement agency in the course and scope of the law enforcement agency's
+175 duties.
+176 (b) The policy described in Subsection (4)(a) shall include:
+177 (i) a requirement that the law enforcement agency's employee's use of a surveillance
+178 or investigatory technology:
+179 (A) shall comply with all federal and state requirements, including constitutional
+180 requirements;
+181 (B) shall be used only for a legitimate and articulable law enforcement purpose or
+182 function;
+183 (C) where applicable, shall only be used if the applicable legal standard for a
+184 criminal investigation is met; and
+185 (D) when required, shall include the employee's assigned login or access code;
+186 (ii) an acknowledgment that a violation of the policy described in Subsection (4)(a)
+187 may result in administrative disciplinary action by the head of the law
+188 enforcement agency, as well as any other applicable discipline or criminal referral;
+189 and
+190 (iii) a requirement that every employee of the law enforcement agency who is a
+191 potential user of a surveillance or investigatory technology shall acknowledge
+192 receipt of the policy described in Subsection (4)(a).
+193 (c)(i) A law enforcement agency shall:
+194 (A) update the policy described in Subsection (4)(a) at least once a year; and
+195 (B) publicly post on the law enforcement agency's website the law enforcement
+196 agency's policy described in Subsection (4)(a).
+197 (ii) If a law enforcement agency does not have a public website, the law enforcement
+198 agency shall post the information described in Subsection (4)(c)(i)(B) on the Utah
+199 Public Notice Website created in Section 63A-16-601.
+- 6 -
+
+12-07 14:16 S.B. 34
+200 (iii) A law enforcement agency shall update a public posting required under this
+201 Subsection (4)(c) no later than 30 days after the day on which any posted
+202 information has changed or is otherwise no longer current.
+203 (5) A person may report an alleged violation of this section to the Department of Criminal
+204 Justice in accordance with Subsection 75E-2-202(22).
+205 (6)(a) If a law enforcement agency identifies, through an audit or through other means,
+206 that an employee may have violated state law, federal law, or the law enforcement
+207 agency's policy regarding the use or access of a surveillance or investigatory
+208 technology, the law enforcement agency shall conduct an investigation of the
+209 employee's alleged violation to substantiate:
+210 (i) whether the employee used or accessed a surveillance or investigatory technology
+211 unlawfully or in violation of the law enforcement agency's policy; and
+212 (ii) if the employee did use or access the surveillance or investigatory technology
+213 unlawfully or in violation of the law enforcement agency's policy, whether the
+214 employee knew that the employee's use or access was unlawful or in violation of
+215 the law enforcement agency's policy.
+216 (b) After conducting the investigation described in Subsection (6)(a):
+217 (i) if the law enforcement agency substantiates that an employee used or accessed a
+218 surveillance or investigatory technology unlawfully or in violation of the law
+219 enforcement agency's policy, but the law enforcement agency concludes that the
+220 employee's use or access was not done knowingly, the law enforcement agency
+221 shall:
+222 (A) proceed with training for the employee as well as any applicable discipline or
+223 criminal referral that the law enforcement agency determines is appropriate; and
+224 (B) prohibit the employee from accessing the surveillance or investigatory
+225 technology that was the subject of the violation until all training and
+226 disciplinary proceedings have concluded; or
+227 (ii) if the law enforcement agency substantiates that an employee knowingly used or
+228 accessed a surveillance or investigatory technology unlawfully or in violation of
+229 the law enforcement agency's policy, the law enforcement agency shall:
+230 (A) proceed with administrative disciplinary action against the employee as well
+231 as any other applicable discipline or criminal referral;
+232 (B) refer the employee to the Peace Officer Standards and Training Division for
+233 potential discipline under Section 53-6-211 if the employee is a peace officer
+- 7 -
+
+S.B. 34 12-07 14:16
+234 and the law enforcement agency concludes the employee's violation included
+235 conduct that was dishonest or deceptive; and
+236 (C) if the employee remains employed by the law enforcement agency, prohibit
+237 the employee from accessing the surveillance or investigatory technology that
+238 was the subject of the violation until all disciplinary proceedings, including any
+239 conducted by the Peace Officer Standards and Training Division, have
+240 concluded.
+241 Section 2. Section 63I-1-275 is amended to read:
+242 63I-1-275 . Repeal dates: Titles 75 through 75E.
+243 (1) Title 75E, Chapter 7, Domestic Violence Offender Treatment Board, is repealed July 1,
+244 2027.
+245 (2) Subsection 75E-2-202(23), concerning public posting of law enforcement agency
+246 policies, is repealed July 1, 2032.
+247 (3) Section 75E-6-102, Creation -- Membership -- Terms -- Vacancies -- Expenses, is
+248 repealed July 1, 2029.
+249 [(3)] (4) Section 75E-10-505, Interdisciplinary Parental Representation Pilot Program, is
+250 repealed December 31, 2031.
+251 Section 3. Section 75E-2-202 is amended to read:
+252 75E-2-202 . Department responsibilities.
+253 The department shall:
+254 (1) promote the communication and coordination of all criminal and juvenile justice
+255 agencies;
+256 (2) study, evaluate, and report on:
+257 (a) the status of crime in the state;
+258 (b) the effectiveness of criminal justice policies, procedures, and programs that are
+259 directed toward the reduction of crime in the state;
+260 (c) programs initiated by state and local agencies to address reducing recidivism,
+261 including:
+262 (i) changes in penalties and sentencing guidelines intended to reduce recidivism;
+263 (ii) cost savings associated with the reduction in the number of inmates; and
+264 (iii) evaluation of expenses and resources needed to meet goals regarding the use of
+265 treatment as an alternative to incarceration, as resources allow; and
+266 (d) policies, procedures, and programs of other jurisdictions that have effectively
+267 reduced crime;
+- 8 -
+
+12-07 14:16 S.B. 34
+268 (3) identify and promote the implementation of specific policies and programs the
+269 department determines will significantly reduce crime in the state;
+270 (4) provide analysis, accountability, and supervision for state and federal criminal justice
+271 grant money;
+272 (5) make recommendations to the commission regarding state and federal criminal justice
+273 grant money;
+274 (6) provide public information on the criminal and juvenile justice system and give
+275 technical assistance to agencies or local units of government on methods to promote
+276 public awareness;
+277 (7) promote research and program evaluation as an integral part of the criminal and juvenile
+278 justice system;
+279 (8) annually provide the commission with a comprehensive criminal justice plan for review;
+280 (9) review and make recommendations to the commission on agency forecasts regarding
+281 future demands on the criminal and juvenile justice system, including specific
+282 projections for secure bed space;
+283 (10) promote the development of criminal and juvenile justice information systems that are
+284 consistent with common standards for data storage and are capable of appropriately
+285 sharing information with other criminal justice information systems by:
+286 (a) developing and maintaining common data standards for use by all state criminal
+287 justice agencies;
+288 (b) annually performing audits of criminal history record information maintained by
+289 state criminal justice agencies to assess accuracy, completeness, and adherence to
+290 standards;
+291 (c) defining and developing state and local programs and projects associated with the
+292 improvement of information management for law enforcement and the administration
+293 of justice; and
+294 (d) establishing general policies concerning criminal and juvenile justice information
+295 systems and making rules as necessary to carry out the duties under Subsection (8)
+296 and this Subsection (10);
+297 (11) allocate and administer grants:
+298 (a) for approved education programs to help prevent the sexual exploitation of children;
+299 (b) for law enforcement operations and programs related to reducing illegal drug activity
+300 and related criminal activity; and
+301 (c) for pilot qualifying education programs;
+- 9 -
+
+S.B. 34 12-07 14:16
+302 (12) request, receive, and evaluate:
+303 (a) data and recommendations collected and reported by:
+304 (i) agencies and contractors related to policies recommended by the commission
+305 regarding recidivism reduction, including the data described in Section 13-53-111
+306 and Subsection 26B-5-102(2)(jj); and
+307 (ii) state agencies under Section 67-28-102; and
+308 (b) the aggregate data collected from prosecutorial agencies and the Administrative
+309 Office of the Courts, in accordance with Sections 75E-2-205, 75E-2-206, and
+310 78A-2-109.5;
+311 (13) establish and administer a performance incentive grant program that allocates funds
+312 appropriated by the Legislature to programs and practices implemented by counties that
+313 reduce recidivism and reduce the number of offenders per capita who are incarcerated;
+314 (14) oversee or designate an entity to oversee the implementation of juvenile justice
+315 reforms;
+316 (15) make rules and administer the juvenile holding room standards and juvenile jail
+317 standards to align with the Juvenile Justice and Delinquency Prevention Act
+318 requirements in accordance with 42 U.S.C. Sec. 5633;
+319 (16) provide staff to the Victim Services Commission and to any subcommittee of the
+320 Victim Services Commission;
+321 (17) contract with a third party to assist the Victim Services Commission with reviewing
+322 and providing recommendations on:
+323 (a) the best practices and policies for crime victim services;
+324 (b) the structure and membership of the commission;
+325 (c) the purpose and duties of the commission, including any overlapping duties that the
+326 commission has with another state office, board, or commission;
+327 (d) the funding for crime victim services in this state, including the need for funding, the
+328 management of state funds for crime victim services, and the implementation of
+329 accountability and performance measures; and
+330 (e) any other issue related to the duties of the commission with which the third party
+331 may provide assistance;
+332 (18) compile a report of findings based on the data and recommendations provided under
+333 Section 13-53-111 that separates the data provided under Section 13-53-111 by each
+334 residential vocational or life skills program;
+335 (19) publish the report described in Subsection (18) on the department's website and
+- 10 -
+
+12-07 14:16 S.B. 34
+336 annually provide the report to the Judiciary Interim Committee, the Health and Human
+337 Services Interim Committee, the Law Enforcement and Criminal Justice Interim
+338 Committee, and the related appropriations subcommittees;
+339 (20) publish on the department's website:
+340 (a) the reports on genetic genealogy database utilization described in Section 53-25-401;
+341 and
+342 (b) the data and reports described in Subsection 75E-2-210(5); [and]
+343 (21) assist the governor with responsibilities related to extradition as directed by the
+344 governor under Section 77-30-2.5[.] ;
+345 (22) receive, compile, and annually submit a report by July 1 of each year to the Law
+346 Enforcement and Criminal Justice Interim Committee of alleged violations of a law
+347 enforcement agency's compliance with the requirements under Section 53-25-903
+348 concerning surveillance and investigatory technology; and
+349 (23)(a) determine, on an annual basis, whether each law enforcement agency has
+350 publicly posted a policy in accordance with Subsection 53-25-903(4);
+351 (b) for each law enforcement agency that has not publicly posted a policy described in
+352 Subsection (23)(a):
+353 (i) notify the law enforcement agency of the requirement; and
+354 (ii) request that the law enforcement agency come into compliance before April 1 of
+355 that year; and
+356 (c) compile and submit an annual report to the Law Enforcement and Criminal Justice
+357 Interim Committee, on or before June 1 of each year, listing each law enforcement
+358 agency that is not in compliance with the requirement as of April 1 of that year.
+359 Section 4. Effective Date.
+360 This bill takes effect on May 5, 2027.
+- 11 -

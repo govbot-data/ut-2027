@@ -1,0 +1,424 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-11 10:32 H.B. 97
+1 Criminal Fee and Surcharge Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Grant Amjad Miller
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses fees and surcharges for a criminal case.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ provides that a court may require a surcharge to be paid on all criminal fines, penalties,
+9 and forfeitures for the conviction of an offense;
+1 0 ▸ amends the surcharge amount that a court may order for certain offenses;
+1 1 ▸ increases the monthly supervision fee for the Division of Adult Probation and Parole;
+1 2 ▸ provides that the failure to pay the monthly supervision fee to the Division of Adult
+13 Probation and Parole does not constitute a violation of a defendant's probation; and
+1 4 ▸ makes technical and conforming changes.
+15 Money Appropriated in this Bill:
+16 None
+17 Other Special Clauses:
+18 None
+19 Utah Code Sections Affected:
+20 AMENDS:
+21 51-9-401, as last amended by Laws of Utah 2021, Chapter 262
+22 64-14-204, as last amended by Laws of Utah 2026, Chapter 291
+23 77-18-108, as last amended by Laws of Utah 2026, Chapter 291
+24
+25 Be it enacted by the Legislature of the state of Utah:
+26 Section 1. Section 51-9-401 is amended to read:
+27 51-9-401 . Surcharge -- Application.
+28 (1)[(a) A surcharge shall be paid on all criminal fines, penalties, and forfeitures imposed
+29 by the courts.]
+30 [(b) The surcharge shall be:]
+H.B.
+97
+
+H.B. 97 12-11 10:32
+31 [(i) 90% upon conviction of a:]
+32 [(A) felony;]
+33 [(B) class A misdemeanor;]
+34 [(C) violation of Title 41, Chapter 6a, Part 5, Driving Under the Influence and
+35 Reckless Driving; or]
+36 [(D) class B misdemeanor not classified within Title 41, Motor Vehicles,
+37 including violation of comparable county or municipal ordinances; or]
+38 [(ii) 35% upon conviction of any other offense, including violation of county or
+39 municipal ordinances not subject to the 90% surcharge.]
+40 (a) Except as provided in Subsection (1)(c), a court may require a defendant to pay a
+41 surcharge on all criminal fines, penalties, and forfeitures imposed by the court for a
+42 conviction of an offense.
+43 (b) The surcharge shall be:
+44 (i) up to 90% upon a conviction of:
+45 (A) a felony offense;
+46 (B) a class A misdemeanor offense;
+47 (C) an offense described in Title 41, Chapter 6a, Part 5, Driving Under the
+48 Influence and Reckless Driving; or
+49 (D) a class B misdemeanor offense not described in Title 41, Motor Vehicles,
+50 including an offense described in a comparable county or municipal ordinance;
+51 or
+52 (ii) up to 35% upon conviction of any other offense not described in Subsection
+53 (1)(b)(i), including an offense described in a comparable county or municipal
+54 ordinance that is not subject to the surcharge described in Subsection (1)(b)(i).
+55 (c) Notwithstanding Subsection (1)(a), a court may not require the surcharge:
+56 (i) for a nonmoving traffic violation;
+57 (ii) when the defendant is ordered to perform compensatory service work in lieu of
+58 paying a fine; or
+59 (iii) for a penalty assessed by the juvenile court as a part of a nonjudicial adjustment
+60 of a case under Section 80-6-304.
+61 [(c)] (2) The Division of Finance shall deposit into the General Fund an amount equal to the
+62 amount that the state retains under Section 80-6-304.
+63 [(2) The surcharge may not be imposed:]
+64 [(a) upon nonmoving traffic violations;]
+- 2 -
+
+12-11 10:32 H.B. 97
+65 [(b) upon court orders when the offender is ordered to perform compensatory service
+66 work in lieu of paying a fine; and]
+67 [(c) upon penalties assessed by the juvenile court as part of the nonjudicial adjustment of
+68 a case under Section 80-6-304.]
+69 (3)(a) [The surcharge and the exceptions under Subsections (1) and (2) apply] Subsection
+70 (1) applies to all fines, penalties, and forfeitures imposed on juveniles for conduct
+71 that would be criminal if committed by an adult.
+72 (b) Notwithstanding Subsection (3)(a), the surcharge does not include amounts assessed
+73 or collected separately by juvenile courts for the Juvenile Restitution Account, which
+74 is independent of this part and does not affect the imposition or collection of the
+75 surcharge.
+76 [(4) The surcharge under this section shall be imposed in addition to the fine charged for a
+77 civil or criminal offense, and no reduction may be made in the fine charged due to the
+78 surcharge imposition.]
+79 (4)(a) A court may not reduce a fine for an offense due to the imposition of the
+80 surcharge described in this section.
+81 (b) A surcharge imposed under this section is in addition to the fine ordered for an
+82 offense.
+83 (5) Fees, assessments, and surcharges related to criminal or traffic offenses shall be
+84 authorized and managed by this part rather than attached to particular offenses.
+85 Section 2. Section 64-14-204 is amended to read:
+86 64-14-204 . Supervision of sentenced offenders placed in community --
+87 Rulemaking -- POST certified parole or probation officers and peace officers -- Duties --
+88 Supervision fee -- Coordination with local mental health authority.
+89 (1)(a) The division, except as otherwise provided by law, shall supervise a sentenced
+90 offender placed in the community if the offender:
+91 (i)(A) is placed on probation by a court;
+92 (B) is released on parole by the Board of Pardons and Parole; or
+93 (C) is accepted for supervision under the terms of the Interstate Compact for the
+94 Supervision of Parolees and Probationers; and
+95 (ii) has been convicted of:
+96 (A) a felony;
+97 (B) a class A misdemeanor when an element of the offense is the use or attempted
+98 use of physical force against an individual or property;
+- 3 -
+
+H.B. 97 12-11 10:32
+99 (C) notwithstanding Subsection (1)(a)(ii)(B), a class A misdemeanor if the
+100 division is ordered by a court to supervise the offender under Section 77-18-105;
+101 or
+102 (D) a class B misdemeanor if the division is ordered by a court to supervise the
+103 offender under Subsection 77-18-105(5)(b)(iii).
+104 (b) If a sentenced offender participates in substance use treatment or a residential
+105 vocational or life skills program, as defined in Section 13-53-102, while under
+106 supervision on probation or parole, the division shall monitor the offender's
+107 compliance with and completion of the treatment or program.
+108 (c) The department shall establish standards for:
+109 (i) the supervision of offenders in accordance with the adult sentencing and
+110 supervision length guidelines, as defined in Section 75E-4-101, giving priority,
+111 based on available resources, to felony offenders and offenders sentenced under
+112 Subsection 76-18-207(3)(b)(i) or (3)(c)(i), or sentenced under an offense
+113 described in a statute previously in effect in this state that is the same or
+114 substantially similar to a violation of an offense described in Subsection
+115 76-18-207(3)(b)(i) or (3)(c)(i); and
+116 (ii) the monitoring described in Subsection (1)(b).
+117 (2) The division shall apply the graduated and evidence-based responses established in the
+118 adult sentencing and supervision length guidelines, as defined in Section 75E-4-101, to
+119 facilitate a prompt and appropriate response to an individual's violation of the terms of
+120 probation or parole, including:
+121 (a) sanctions to be used in response to a violation of the terms of probation or parole; and
+122 (b) requesting approval from the court or Board of Pardons and Parole to impose a
+123 sanction for an individual's violation of the terms of probation or parole, for a period
+124 of incarceration of not more than three consecutive days and not more than a total of
+125 six days within a period of 30 days.
+126 (3) The division shall implement a program of graduated incentives as established in the
+127 adult sentencing and supervision length guidelines, as defined in Section 75E-4-101 to
+128 facilitate the department's prompt and appropriate response to an offender's:
+129 (a) compliance with the terms of probation or parole; or
+130 (b) positive conduct that exceeds those terms.
+131 (4)(a) The department shall, in collaboration with the Department of Criminal Justice
+132 and the Office of Substance Use and Mental Health, create standards and procedures
+- 4 -
+
+12-11 10:32 H.B. 97
+133 for the collection of information, including cost savings related to recidivism
+134 reduction and the reduction in the number of inmates, related to the use of the
+135 graduated and evidence-based responses and graduated incentives, and offenders'
+136 outcomes.
+137 (b) The collected information shall be provided to the Department of Criminal Justice
+138 not less frequently than annually on or before August 31.
+139 (5) Employees of the division who are POST certified as law enforcement officers or
+140 correctional officers and who are designated as parole and probation officers by the
+141 executive director have the following duties:
+142 (a) monitoring, investigating, and supervising a parolee's or probationer's compliance
+143 with the conditions of the parole or probation agreement;
+144 (b) investigating or apprehending any offender who has escaped from the custody of the
+145 department or absconded from supervision by the division;
+146 (c) supervising any offender during transportation; or
+147 (d) collecting DNA specimens when the specimens are required under Section 53-10-404.
+148 (6)(a)(i) A monthly supervision fee of [$30] $35 shall be collected from each offender
+149 on probation or parole.
+150 (ii) The fee described in Subsection (6)(a)(i) may be suspended or waived by the
+151 division upon a showing by the offender that imposition would create a substantial
+152 hardship or if the offender owes restitution to a victim.
+153 (b)(i) The department shall make rules in accordance with Title 63G, Chapter 3, Utah
+154 Administrative Rulemaking Act, specifying the criteria for suspension or waiver
+155 of the supervision fee and the circumstances under which an offender may request
+156 a hearing.
+157 (ii) In determining whether the imposition of the supervision fee would constitute a
+158 substantial hardship, the division shall consider the financial resources of the
+159 offender and the burden that the fee would impose, with regard to the offender's
+160 other obligations.
+161 (c) The division shall deposit money received from the monthly supervision fee
+162 established in this Subsection (6) into the General Fund as a parole and probation
+163 dedicated credit to be used to cover costs incurred in the collection of the fee and in
+164 the development of offender supervision programs.
+165 (d) Upon the termination or expiration of an offender's sentence who is on probation or
+166 parole and has unpaid supervision fees, the department shall turn over the unpaid
+- 5 -
+
+H.B. 97 12-11 10:32
+167 supervision fees to the Office of State Debt Collection.
+168 (7)(a) For offenders placed on probation under Section 77-18-105 or parole under
+169 Subsection 76-3-202(2)(a) on or after October 1, 2015, but before January 1, 2019,
+170 the division shall establish a program allowing an offender to earn a reduction credit
+171 of 30 days from the offender's period of probation or parole for each month the
+172 offender complies with the terms of the offender's probation or parole agreement,
+173 including the case action plan.
+174 (b)(i) For offenders placed on probation under Section 77-18-105 or parole under
+175 Section 76-3-202 on or after July 1, 2026, the division shall establish a program,
+176 consistent with the adult sentencing and supervision length guidelines, as defined
+177 in Section 75E-4-101, to provide incentives for an offender that maintains eligible
+178 employment, as defined in Section 64-14-301.
+179 (ii) The program under Subsection (7)(b)(i) may include a credit towards the
+180 reduction of the length of supervision for an offender at a rate of up to 30 days for
+181 each month that the offender maintains eligible employment, as defined in Section
+182 64-14-301.
+183 (iii) A court, or the Board of Pardons and Parole, is not required to grant a request for
+184 termination of supervision under the program described in this Subsection (7)(b) if
+185 the court, or the Board of Pardons and Parole, finds that:
+186 (A) the offender presents a substantial risk to public safety;
+187 (B) termination would prevent the offender from completing risk reduction
+188 programming or treatment; or
+189 (C) the eligibility criteria for termination of supervision, as established in the adult
+190 sentencing and supervision length guidelines, as defined in Section 75E-4-101,
+191 have not been met.
+192 (iv) This Subsection (7)(b) does not prohibit the division, or another supervision
+193 services provider, from requesting termination of supervision based on the
+194 eligibility criteria in the adult sentencing and supervision length guidelines, as
+195 defined in Section 75E-4-101.
+196 (c) The division shall:
+197 (i) maintain a record of credits earned by an offender under this Subsection (7); and
+198 (ii) request from the court or the Board of Pardons and Parole the termination of
+199 probation or parole not fewer than 30 days before the termination date that reflects
+200 the credits earned under this Subsection (7).
+- 6 -
+
+12-11 10:32 H.B. 97
+201 (d) This Subsection (7) does not prohibit the division from requesting a termination date
+202 earlier than the termination date established by earned credits under Subsection (7)(c).
+203 (e) The court or the Board of Pardons and Parole shall terminate an offender's probation
+204 or parole upon completion of the period of probation or parole accrued by time
+205 served and credits earned under this Subsection (7) unless the court or the Board of
+206 Pardons and Parole finds that termination would interrupt the completion of a
+207 necessary treatment program, in which case the termination of probation or parole
+208 shall occur when the treatment program is completed.
+209 (f) The department shall report annually to the Department of Criminal Justice on or
+210 before August 31:
+211 (i) the number of offenders who have earned probation or parole credits under this
+212 Subsection (7) in one or more months of the preceding fiscal year and the
+213 percentage of the offenders on probation or parole during that time that this
+214 number represents;
+215 (ii) the average number of credits earned by those offenders who earned credits;
+216 (iii) the number of offenders who earned credits by county of residence while on
+217 probation or parole;
+218 (iv) the cost savings associated with sentencing reform programs and practices; and
+219 (v) a description of how the savings will be invested in treatment and
+220 early-intervention programs and practices at the county and state levels.
+221 (8)(a) The department shall coordinate with a local mental health authority to complete
+222 the requirements of this Subsection (8) for an offender who:
+223 (i) is a habitual offender as that term is defined in Section 77-18-102;
+224 (ii) has a mental illness as that term is defined in Section 26B-5-301; and
+225 (iii) based on a risk and needs assessment:
+226 (A) is at a high risk of reoffending; and
+227 (B) has risk factors that may be addressed by available community-based services.
+228 (b) For an offender described in Subsection (8)(a), at any time clinically appropriate or
+229 at least three months before termination of an offender's parole or expiration of an
+230 offender's sentence, the department shall coordinate with the Department of Health
+231 and Human Services and the relevant local mental health authority to provide
+232 applicable clinical assessments and transitional treatment planning and services for
+233 the offender so that the offender may receive appropriate treatment and support
+234 services after the termination of parole or expiration of sentence.
+- 7 -
+
+H.B. 97 12-11 10:32
+235 (c) The local mental health authority may determine whether the offender:
+236 (i) meets the criteria for civil commitment;
+237 (ii) meets the criteria for assisted outpatient treatment; or
+238 (iii) would benefit from assignment to an assertive community treatment team or
+239 available community-based services.
+240 (d) Based on the local mental health authority's determination under Subsection (8)(c),
+241 the local mental health authority shall, as appropriate:
+242 (i) initiate an involuntary commitment court proceeding;
+243 (ii) file a written application for assisted outpatient treatment; or
+244 (iii) seek to have the offender assigned to an assertive community treatment team or
+245 available community-based services.
+246 Section 3. Section 77-18-108 is amended to read:
+247 77-18-108 . Termination, revocation, modification, or extension of probation --
+248 Violation of probation -- Hearing on violation.
+249 (1)(a) The division shall send a written notice to the court:
+250 (i) when the division is recommending termination of supervision for a defendant; or
+251 (ii) before a defendant's supervision will be terminated by law.
+252 (b) The written notice under this Subsection (1) shall include:
+253 (i) a probation progress report; and
+254 (ii) if the department is responsible for the collection of the defendant's criminal
+255 accounts receivable, a summary of the criminal accounts receivable, including the
+256 amount of restitution ordered and the amount of restitution that has been paid.
+257 (c)(i) Upon receipt of the written notice under Subsection (1)(a), the court shall:
+258 (A) file the written notice on the docket; and
+259 (B) provide notice to all parties in the criminal case.
+260 (ii) A party shall have a reasonable opportunity to respond to the written notice under
+261 Subsection (1)(a).
+262 (d) If a defendant's probation is being terminated, and the defendant's criminal accounts
+263 receivable has an unpaid balance or there is any outstanding debt with the
+264 department, the department shall send a written notice to the Office of State Debt
+265 Collection with a summary of the defendant's criminal accounts receivable, including
+266 the amount of restitution ordered and the amount of restitution that has been paid.
+267 (2)(a) The court may modify the defendant's probation in accordance with the adult
+268 sentencing and supervision length guidelines, as defined in Section 75E-4-101.
+- 8 -
+
+12-11 10:32 H.B. 97
+269 (b) The court may not:
+270 (i) extend the length of a defendant's probation, except upon:
+271 (A) waiver of a hearing by the defendant; or
+272 (B) a hearing and a finding by the court that the defendant has violated the terms
+273 of probation;
+274 (ii) revoke a defendant's probation, except upon a hearing and a finding by the court
+275 that the terms of probation have been violated; or
+276 (iii) terminate a defendant's probation before expiration of the probation period until
+277 the court:
+278 (A) reviews the docket to determine whether the defendant owes a balance on the
+279 defendant's criminal accounts receivable; and
+280 (B) enters a finding of whether the defendant owes restitution under Section
+281 77-38b-205.
+282 (c) The court may find under Subsection (2)(b)(iii)(B) that the defendant does not owe
+283 restitution if no request for restitution has been filed with the court.
+284 (3)(a) Upon the filing of an affidavit, or an unsworn written declaration executed in
+285 substantial compliance with Title 78B, Chapter 18a, Uniform Unsworn Declarations
+286 Act, alleging with particularity facts asserted to constitute violation of the terms of a
+287 defendant's probation, the court shall determine if the affidavit or unsworn written
+288 declaration establishes probable cause to believe that revocation, modification, or
+289 extension of the defendant's probation is justified.
+290 (b)(i) If the court determines there is probable cause, the court shall order that the
+291 defendant be served with:
+292 (A) a warrant for the defendant's arrest or a copy of the affidavit or unsworn
+293 written declaration; and
+294 (B) an order to show cause as to why the defendant's probation should not be
+295 revoked, modified, or extended.
+296 (ii) The order under Subsection (3)(b)(i)(B) shall:
+297 (A) be served upon the defendant at least five days before the day on which the
+298 hearing is held;
+299 (B) specify the time and place of the hearing; and
+300 (C) inform the defendant of the right to be represented by counsel at the hearing,
+301 the right to have counsel appointed if the defendant is indigent, and the right to
+302 present evidence at the hearing.
+- 9 -
+
+H.B. 97 12-11 10:32
+303 (iii) The defendant shall show good cause for a continuance of the hearing.
+304 (c) At the hearing, the defendant shall admit or deny the allegations of the affidavit or
+305 unsworn written declaration.
+306 (d)(i) If the defendant denies the allegations of the affidavit or unsworn written
+307 declaration, the prosecuting attorney shall present evidence on the allegations.
+308 (ii) If the affidavit, or unsworn written declaration, alleges that a defendant is
+309 delinquent, or in default, on a criminal accounts receivable, the prosecuting
+310 attorney shall present evidence to establish, by a preponderance of the evidence,
+311 that the defendant:
+312 (A) was aware of the defendant's obligation to pay the balance of the criminal
+313 accounts receivable;
+314 (B) failed to pay on the balance of the criminal accounts receivable as ordered by
+315 the court; and
+316 (C) had the ability to make a payment on the balance of the criminal accounts
+317 receivable if the defendant opposes an order to show cause, in writing, and
+318 presents evidence that the defendant was unable to make a payment on the
+319 balance of the criminal accounts receivable.
+320 (e) The individuals who have given adverse information on which the allegations are
+321 based shall be presented as witnesses subject to questioning by the defendant, unless
+322 the court for good cause otherwise orders.
+323 (f) At the hearing, the defendant may:
+324 (i) call witnesses;
+325 (ii) appear and speak on the defendant's own behalf; and
+326 (iii) present evidence.
+327 (g)(i) After the hearing, the court shall make findings of fact.
+328 (ii) Upon a finding that the defendant violated the terms of the defendant's probation,
+329 the court may order the defendant's probation terminated, revoked, modified,
+330 continued, or reinstated for all or a portion of the original term of probation.
+331 (h) A defendant's failure to pay the monthly supervision fee described in Subsection
+332 64-14-204(6) does not constitute a violation of probation under this Subsection (3).
+333 (4)(a)(i) Except as provided in Subsection 77-18-105(7), the court may not require a
+334 defendant to remain on probation for a period of time that exceeds the length of
+335 the defendant's maximum sentence.
+336 (ii) Except as provided in Subsection 77-18-105(7), if a defendant's probation is
+- 10 -
+
+12-11 10:32 H.B. 97
+337 revoked and later reinstated, the total time of all periods of probation that the
+338 defendant serves, in relation to the same sentence, may not exceed the defendant's
+339 maximum sentence.
+340 (b) If the court orders a sanction for a defendant who violated terms of probation, the
+341 court may:
+342 (i) order a period of incarceration that is consistent with the adult sentencing and
+343 supervision length guidelines, as defined in Section 75E-4-101;
+344 (ii) order a period of incarceration that deviates from the guidelines with an
+345 explanation for the deviation on the record;
+346 (iii) order treatment services that are immediately available in the community for a
+347 defendant that needs substance abuse or mental health treatment, as determined by
+348 a screening and assessment;
+349 (iv) execute the sentence previously imposed; or
+350 (v) order any other appropriate sanction.
+351 (c) If the defendant had, before the imposition of a term of incarceration or the execution
+352 of the previously imposed sentence under this section, served time in jail as a term of
+353 probation or due to a violation of probation, the time that the defendant served in jail
+354 constitutes service of time toward the sentence previously imposed.
+355 (5)(a) Any time served by a defendant:
+356 (i) outside of confinement after having been charged with a probation violation, and
+357 before a hearing to revoke probation, does not constitute service of time toward
+358 the total probation term, unless the defendant is exonerated at a hearing to revoke
+359 the defendant's probation;
+360 (ii) in confinement awaiting a hearing or a decision concerning revocation of the
+361 defendant's probation does not constitute service of time toward the total
+362 probation term, unless the defendant is exonerated at the hearing to revoke
+363 probation; or
+364 (iii) in confinement awaiting a hearing or a decision concerning revocation of the
+365 defendant's probation constitutes service of time toward a term of incarceration
+366 imposed as a result of the revocation of probation or a graduated and
+367 evidence-based response imposed under the adult sentencing and supervision
+368 length guidelines, as defined in Section 75E-4-101.
+369 (b) The running of the probation period is tolled upon:
+370 (i) the filing of a report with the court alleging a violation of the terms of the
+- 11 -
+
+H.B. 97 12-11 10:32
+371 defendant's probation; or
+372 (ii) the issuance of an order or a warrant under Subsection (3).
+373 Section 4. Effective Date.
+374 This bill takes effect on May 5, 2027.
+- 12 -

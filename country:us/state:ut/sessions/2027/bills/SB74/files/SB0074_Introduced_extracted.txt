@@ -1,0 +1,609 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-14 15:27 S.B. 74
+1 Early Mathematics Education
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Lincoln Fillmore
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends and enacts provisions to improve student math proficiency in kindergarten
+6 through grade 8.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ defines terms;
+1 0 ▸ establishes a statewide goal for student math proficiency and requires the State Board of
+11 Education (state board) to develop and implement a strategy to achieve the goal;
+1 2 ▸ creates the Math Coordinating Council;
+1 3 ▸ requires a local education agency (LEA) to administer a math benchmark assessment to a
+14 student in kindergarten through grade 8;
+1 5 ▸ requires an LEA to provide math intervention to a student who needs it;
+1 6 ▸ requires an LEA to provide math professional learning and coaching to an educator;
+1 7 ▸ requires an educator preparation program to prepare a license applicant to teach math;
+1 8 ▸ requires an LEA to develop an advanced math pathway and provide pathway information
+19 to a qualifying student and the student's parent;
+2 0 ▸ requires the state board to report to the Education Interim Committee on math proficiency
+21 and intervention;
+2 2 ▸ grants rulemaking authority; and
+2 3 ▸ makes technical and conforming changes.
+24 Money Appropriated in this Bill:
+25 None
+26 Other Special Clauses:
+27 None
+28 Utah Code Sections Affected:
+29 AMENDS:
+30 53E-1-201 (Effective 05/05/27) (Partially Repealed 07/01/27), as last amended by Laws
+S.B.
+74
+
+S.B. 74 12-14 15:27
+31 of Utah 2026, Chapter 169
+32 53E-4-307.5 (Effective 05/05/27), as last amended by Laws of Utah 2020, Fifth Special
+33 Session, Chapter 14
+34 53E-6-302 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 154
+35 ENACTS:
+36 53E-3-1401 (Effective 05/05/27), Utah Code Annotated 1953
+37 53E-3-1402 (Effective 05/05/27), Utah Code Annotated 1953
+38 53E-3-1403 (Effective 05/05/27), Utah Code Annotated 1953
+39 53E-3-1404 (Effective 05/05/27), Utah Code Annotated 1953
+40 53G-10-901 (Effective 05/05/27), Utah Code Annotated 1953
+41 53G-10-902 (Effective 05/05/27), Utah Code Annotated 1953
+42 53G-10-903 (Effective 05/05/27), Utah Code Annotated 1953
+43 53G-10-904 (Effective 05/05/27), Utah Code Annotated 1953
+44
+45 Be it enacted by the Legislature of the state of Utah:
+46 Section 1. Section 53E-1-201 is amended to read:
+47 53E-1-201 (Effective 05/05/27) (Partially Repealed 07/01/27). Reports to and
+48 action required of the Education Interim Committee.
+49 (1) In accordance with applicable provisions and Section 68-3-14, the following recurring
+50 reports are due to the Education Interim Committee:
+51 (a) the report described in Section 9-22-109 by the STEM Action Center Board,
+52 including the information described in Section 9-22-113 on the status of the computer
+53 science initiative and Section 9-22-114 on the Computing Partnerships Grants [
+54 Program] program;
+55 (b) the prioritized list of data research described in Section 53H-15-303 and the report
+56 on research and activities described in Section 53H-15-305 by the Utah Data
+57 Research Center;
+58 (c) the report described in Section 53H-1-203 by the Utah Board of Higher Education on
+59 career and technical education issues and addressing workforce needs;
+60 (d) the annual report of the Utah Board of Higher Education described in Section
+61 53H-1-203;
+62 (e) the reports described in Section 53H-7-603 by the Utah Board of Higher Education
+63 regarding activities related to campus safety;
+64 (f) the State Superintendent's Annual Report by the state board described in Section
+- 2 -
+
+12-14 15:27 S.B. 74
+65 53E-1-203;
+66 (g) the annual report described in Section 53E-2-202 by the state board on the strategic
+67 plan to improve student outcomes;
+68 (h) the report described in Section 53E-3-501 by the state board on students in an LEA
+69 who receive academic credit through the packet method;
+70 (i) the report described in Section 53E-8-204 by the state board on the Utah Schools for
+71 the Deaf and the Blind;
+72 (j) the report described in Section 53E-10-703 by the Utah Leading through Effective,
+73 Actionable, and Dynamic Education director on research and other activities;
+74 (k) the report described in Section 53E-3-1101 by the state board regarding prohibited
+75 discriminatory practices, submissions, and training;
+76 (l) the report described in Section 53F-2-522 regarding mental health screening
+77 programs;
+78 (m) the report described in Section 53F-4-203 by the state board and the independent
+79 evaluator on an evaluation of early interactive reading software;
+80 (n) the reports described in Section 53F-5-226 by the state board and a district and
+81 charter school regarding the Dyslexia Screening Pilot Program;
+82 (o) the report described in Section 53F-6-412 by the program manager of the Utah Fits
+83 All Scholarship Program;
+84 (p) the report described in Section 63N-20-107 by the Governor's Office of Economic
+85 Development on UPSTART;
+86 (q) the report described in Section 53F-5-215 by the state board related to a grant for an
+87 elementary teacher preparation assessment;
+88 (r) upon request, the report described in Section 53F-5-219 by the state board on the
+89 Local Innovations Civics Education Pilot Program;
+90 (s) the report described in Section 53F-5-405 by the state board regarding an evaluation
+91 of a partnership that receives a grant to improve educational outcomes for students
+92 who are low-income;
+93 (t) the report described in Section 53H-1-502 by the Utah Board of Higher Education
+94 regarding prohibited discriminatory practices, submissions, and training;
+95 (u) the report described in Section 53H-1-604 regarding the Higher Education and
+96 Corrections Council;
+97 (v) the report described in Section 53G-7-221 by the state board regarding innovation
+98 plans;
+- 3 -
+
+S.B. 74 12-14 15:27
+99 (w) the reports described in Section 53F-6-412 regarding the Utah Fits All Scholarship
+100 Program; and
+101 (x) the report described in Subsection 53G-8-806(7)(e) regarding operation and
+102 effectiveness of the student threat information.
+103 (2) In accordance with applicable provisions and Section 68-3-14, the following occasional
+104 reports are due to the Education Interim Committee:
+105 (a) in 2027, 2030, 2033, and 2035, the reports described in Sections 53H-1-502,
+106 53H-1-503, and 53H-1-504 regarding campus expression climate surveys;
+107 (b) in 2025, the report described in Section 53H-6-203 by a degree-granting institution
+108 regarding policies on abusive coaching practices;
+109 (c) upon request, the report described in Section 53E-3-527 by the state board regarding
+110 the study on software in a public school;
+111 (d) upon request, the report described in Section 53E-3-1403 by the state board on math
+112 proficiency and intervention;
+113 [(d)] (e) if required, the report described in Section 53E-4-309 by the state board
+114 explaining the reasons for changing the grade level specification for the
+115 administration of specific assessments;
+116 [(e)] (f) if required, the report described in Section 53E-5-210 by the state board of an
+117 adjustment to the minimum level that demonstrates proficiency for each statewide
+118 assessment;
+119 [(f)] (g) the report described in Section 53E-10-702 by Utah Leading through Effective,
+120 Actionable, and Dynamic Education;
+121 [(g)] (h) if required, the report described in Section 53F-2-513 by the state board
+122 evaluating the effects of salary bonuses on the recruitment and retention of effective
+123 teachers in high-poverty schools;
+124 [(h)] (i) upon request, the report described in Section 53F-5-225 by the state board
+125 regarding implementation, progress, and health outcomes of the Gold Medal Schools
+126 Pilot Program;
+127 [(i)] (j) upon request, the report described in Section 53F-10-303 by the state board
+128 regarding the Rural School Sports Facilities Grant Program;
+129 [(j)] (k) upon request, a report described in Section 53G-7-222 by an LEA regarding
+130 expenditure of a percentage of state restricted funds to support an innovative
+131 education program;
+132 [(k)] (l) the reports described in Section 53G-11-304 by the state board regarding
+- 4 -
+
+12-14 15:27 S.B. 74
+133 proposed rules and results related to educator exit surveys; and
+134 [(l)] (m) the report described in Section 26B-5-113 by the Office of Substance Use and
+135 Mental Health, the state board, and the Department of Health and Human Services
+136 regarding recommendations related to Medicaid reimbursement for school-based
+137 health services.
+138 (3) In accordance with applicable provisions and Section 68-3-14, every five years the
+139 Education Interim Committee shall review the programs described in the following
+140 sections of code:
+141 (a) beginning July 1, 2027, Chapter 10, Part 3, Concurrent Enrollment;
+142 (b) beginning July 1, 2027, Section 53F-2-408, Enhancement for Accelerated Students
+143 Program;
+144 (c) beginning July 1, 2027, Section 53F-2-409, Concurrent enrollment funding;
+145 (d) beginning July 1, 2027, Section 53F-2-415, Student health and counseling support --
+146 Qualifying personnel -- Distribution formula -- Rulemaking;
+147 (e) beginning July 1, 2028, Section 53F-2-416, Appropriation and distribution for the
+148 Teacher and Student Success Program;
+149 (f) beginning July 1, 2028, Section 53F-9-306, Teacher and Student Success Account;
+150 (g) beginning July 1, 2028, Title 53G, Chapter 7, Part 13, Teacher and Student Success
+151 Program; and
+152 (h) beginning July 1, 2029, Section 53F-2-502, Dual language immersion.
+153 Section 2. Section 53E-3-1401 is enacted to read:
+154 Part 14. Math Education --State Administration
+155 53E-3-1401 (Effective 05/05/27). General provisions -- Definitions.
+156 As used in this section:
+157 (1) "Advanced math pathway" means a sequence of courses that accelerates or combines
+158 math content from grade 6 through grade 11 and that culminates in a student:
+159 (a) taking secondary math I at the middle level; and
+160 (b) taking multiple college-credit-bearing math courses in high school, including an
+161 Advanced Placement course, an International Baccalaureate course, or a concurrent
+162 enrollment course.
+163 (2) "Benchmark assessment" means the same as that term is defined in Section 53E-4-307.5.
+164 (3) "Diagnostic assessment" means an assessment that measures a student's math
+165 knowledge and skill to identify the student's specific area of strength and specific area of
+166 weakness.
+- 5 -
+
+S.B. 74 12-14 15:27
+167 (4) "Elementary level" means kindergarten through grade 5.
+168 (5) "End-of-year math assessment" means the statewide assessment of math that the state
+169 board administers.
+170 (6) "Evidence-based approach to teaching math" means a teaching practice that:
+171 (a) aligns with the math core standards;
+172 (b) is supported by research grounded in empirical evidence; and
+173 (c) is shown to positively affect a student's math learning outcome.
+174 (7) "Four strands of mathematical proficiency" means the combination of:
+175 (a) real-world problem-solving skill;
+176 (b) procedural fluency;
+177 (c) conceptual understanding; and
+178 (d) a productive disposition toward mathematics.
+179 (8) "Grade-level essential competency" means a competency that the math core standards
+180 identify as essential for a student to master at a specific grade level.
+181 (9) "Highly proficient" means a score on the end-of-year math assessment that is at or
+182 above the level that the state board designates under Section 53E-5-210 as the highest
+183 level of performance.
+184 (10) "Individual math improvement plan" means the plan described in Section 53G-10-902.
+185 (11) Intervention" means a program, activity, or set of steps used to help a student improve
+186 in an area of need, including additional instructional time, evidence-based tutoring, or
+187 small group instruction.
+188 (12) "Math-at-Home plan" means the plan described in Section 53G-10-902.
+189 (13) "Math core standards" means the core standards for mathematics that the state board
+190 adopts under Section 53E-4-202.
+191 (14) "Middle level" means grade 6 through grade 8.
+192 (15) "Proficient" means a score on the end-of-year math assessment that is at or above the
+193 minimum level that demonstrates proficiency, as the state board establishes under
+194 Section 53E-5-210.
+195 (16) "Progress monitoring" means a systematic process of regularly assessing a student's
+196 performance to evaluate the student's learning growth and inform an instructional
+197 decision.
+198 (17) "Secondary math I" means a standards-aligned, credit-bearing high school math course
+199 that:
+200 (a) is equivalent to Algebra I in an integrated math pathway; and
+- 6 -
+
+12-14 15:27 S.B. 74
+201 (b) introduces a student to foundational mathematical concepts across algebra, geometry,
+202 statistics, and data through a cohesive approach.
+203 (18) "Student who needs intervention" means a student whose score on a benchmark
+204 assessment is below the score that the state board designates under Section 53E-4-307.5.
+205 Section 3. Section 53E-3-1402 is enacted to read:
+206 53E-3-1402 (Effective 05/05/27). Statewide goal for math proficiency.
+207 (1) The statewide goal for math proficiency is that at least 70% of students score proficient
+208 on the grade 8 state-administered mathematics assessment within seven years after the
+209 state board implements the first revision of the core standards for mathematics that the
+210 state board adopts under Section 53E-4-202 on or after July 1, 2027, but not later than
+211 July 1, 2036.
+212 (2) To achieve the goal described in Subsection (1), the state board shall:
+213 (a) monitor the state's progress toward the goal using the benchmark assessment data
+214 that an LEA reports under Section 53G-10-902 and the results of the statewide
+215 end-of-year math assessment;
+216 (b) make rules, in accordance with Title 63G, Chapter 3, Utah Administrative
+217 Rulemaking Act, that establish the measure the state board uses to determine whether
+218 the students of an LEA, as a group, are on trend to meet the goal;
+219 (c) provide technical assistance to an LEA whose students, as a group, are not on trend
+220 to meet the goal; and
+221 (d) develop and implement a statewide strategy to move the state toward achieving the
+222 goal described in Subsection (1).
+223 Section 4. Section 53E-3-1403 is enacted to read:
+224 53E-3-1403 (Effective 05/05/27). Math proficiency and intervention.
+225 (1) Upon request, the state board shall report to the Education Interim Committee,
+226 separately for the elementary level and the middle level, regarding:
+227 (a) the number and percentage of students who score proficient or higher on the
+228 statewide end-of-year math assessment, by grade, school, LEA, and state, for each
+229 student group the state board identifies;
+230 (b) the number and percentage of students whom a benchmark assessment identifies as
+231 students who need intervention, by grade; and
+232 (c) of the students described in Subsection (2), the number and percentage who:
+233 (i) receive an individual math improvement plan; and
+234 (ii) no longer need intervention at the end of the school year.
+- 7 -
+
+S.B. 74 12-14 15:27
+235 (2) The state board shall annually report to the Education Interim Committee regarding:
+236 (a) the number and percentage of students in grade 5 through grade 11 who score
+237 proficient or higher on the end-of-year math assessment, by grade, school, LEA, and
+238 state, for each student group the state board identifies;
+239 (b) of the students whom an LEA identifies under Subsection 53G-10-904(2), the
+240 number and percentage who enroll:
+241 (i) at the middle level, in an advanced math course, including secondary math I, in
+242 the following school year; and
+243 (ii) in an advanced math course in high school;
+244 (c) the number and percentage of students whom an LEA does not identify under
+245 Subsection 53G-10-904(2) and whose parent enrolls the student in an advanced math
+246 pathway;
+247 (d) for each group of students described in Subsections (2)(b) and (c), the students'
+248 scores on the end-of-year math assessment in grade 5 through grade 11;
+249 (e) by school and LEA, a description of each advanced math pathway that an LEA offers
+250 at the middle level and in high school; and
+251 (f) by school and LEA, the support that an LEA provides under Subsection
+252 53G-10-904(5) and the number and percentage of students who participate in each
+253 type of support.
+254 Section 5. Section 53E-3-1404 is enacted to read:
+255 53E-3-1404 (Effective 05/05/27). Math Coordinating Council -- Membership --
+256 Duties.
+257 (1) As used in this section, "council" means the Math Coordinating Council created in
+258 Subsection (2).
+259 (2) There is created within the state board the Math Coordinating Council.
+260 (3) The council consists of:
+261 (a) two employees of the state board whom the state superintendent designates; and
+262 (b) the following members, whom the state board appoints:
+263 (i) two superintendents of school districts;
+264 (ii) two school principals;
+265 (iii) two teachers who teach math, including at least one teacher who teaches at the
+266 elementary level and at least one teacher who teaches at the middle level; and
+267 (iv) two individuals who provide the job-embedded coaching described in Section
+268 53G-10-903.
+- 8 -
+
+12-14 15:27 S.B. 74
+269 (4)(a) Except as provided in Subsection (4)(b), a member described in Subsection (3)(b)
+270 serves a four-year term.
+271 (b) The state board shall, at the time of appointment or reappointment, adjust the length
+272 of terms to ensure that the terms of council members are staggered so that
+273 approximately half of the members described in Subsection (3)(b) are appointed
+274 every two years.
+275 (c) If a vacancy occurs in the membership of the council for any reason, the state board
+276 shall appoint a replacement for the unexpired term.
+277 (5) The council shall annually select a chair from among the council's members.
+278 (6) A majority of the members of the council constitutes a quorum, and the action of a
+279 majority of a quorum constitutes an action of the council.
+280 (7) A member may not receive compensation or benefits for the member's service, but may
+281 receive per diem and travel expenses in accordance with:
+282 (a) Section 63A-3-106;
+283 (b) Section 63A-3-107; and
+284 (c) rules made by the Division of Finance in accordance with Sections 63A-3-106 and
+285 63A-3-107.
+286 (8) The state board shall provide staff support to the council.
+287 (9) The council shall:
+288 (a) recommend to the state board timelines for an LEA to implement Title 53G, Chapter
+289 10, Part 9, Math Education - Local Administration;
+290 (b) select materials to support an LEA's implementation of Title 53G, Chapter 10, Part 9,
+291 Math Education -- Local Administration;
+292 (c) recommend to the state board materials to support an LEA's implementation of Title
+293 53G, Chapter 10, Part 9, Math Education -- Local Administration; and
+294 (d) review the data that this part and Title 53G, Chapter 10, Part 9, Math Education -
+295 Local Administration, require the state board or an LEA to collect, and recommend
+296 any changes to the state board.
+297 Section 6. Section 53E-4-307.5 is amended to read:
+298 53E-4-307.5 (Effective 05/05/27). Mathematics benchmark assessment.
+299 (1) As used in this section:[, "early mathematics benchmark assessment" or "benchmark
+300 assessment" means a standardized assessment to measure the acquisition of mathematics
+301 skills in kindergarten and grades 1 through 3 that includes predictive indicators of
+302 academic achievement based on measures of early mathematics, computation, and
+- 9 -
+
+S.B. 74 12-14 15:27
+303 problem solving.]
+304 (a) "Benchmark assessment" means a standardized assessment to measure the
+305 acquisition of mathematics skills in kindergarten through grade 8 that:
+306 (i) screens a student to identify whether the student is at risk for not being proficient
+307 in mathematics; and
+308 (ii) includes predictive indicators of academic achievement based on measures of
+309 mathematics knowledge, computation, and problem solving.
+310 (b) "Elementary level" means the same as that term is defined in Section 53E-3-1401.
+311 (c) "Middle level" means the same as that term is defined in Section 53E-3-1401.
+312 (2) The state board [may] shall approve [a] at least one benchmark assessment for each of the
+313 elementary level and the middle level for use statewide by [LEAs] an LEA to assess the
+314 mathematics competency of [students in kindergarten and grades 1 through 3] a student
+315 at each level.
+316 (3) For each benchmark assessment that the state board approves under Subsection (2), the
+317 state board shall designate the score below which an LEA shall identify a student as a
+318 student who needs intervention under Section 53G-10-902.
+319 [(3) If the state board approves a benchmark assessment for statewide use under Subsection
+320 (2), an LEA shall:]
+321 [(a) administer benchmark assessments to students at the beginning, middle, and end of
+322 the school year using the mathematics benchmark assessment in:]
+323 [(i) kindergarten, as an optional assessment; and]
+324 [(ii) grades 1 through 3, as a required assessment; and]
+325 [(b) after administering a benchmark assessment described in Subsection (3)(a) to a
+326 student, report the results to the student's parent.]
+327 (4) In making the approval described in Subsection (2), the state board shall:
+328 (a) prioritize the assessment's reliability, validity, speed, and efficiency;[ and]
+329 (b) ensure the [mathematics ]benchmark assessment's ability to:
+330 (i) identify [students] a student who may be at risk for not being proficient in
+331 mathematics[ difficulties]; and
+332 (ii) measure [students'] a student's progress through data[.] ; and
+333 (c) consider:
+334 (i) the time required to administer the assessment and the assessment's effect on
+335 instructional time; and
+336 (ii) the timeliness of reporting a result to a teacher and a parent.
+- 10 -
+
+12-14 15:27 S.B. 74
+337 Section 7. Section 53E-6-302 is amended to read:
+338 53E-6-302 (Effective 05/05/27). Educator preparation programs.
+339 (1) As used in this section:
+340 (a) "Center" means the Center for the School of the Future at Utah State University
+341 established in Section 53H-4-304.
+342 (b) "Educator preparation program" means:
+343 (i) a university teacher education program; or
+344 (ii) a program that prepares individuals using an alternative pathway to licensure, as
+345 the state board provides, that does not include content or time requirements that
+346 conflict with the content or time requirements described in rule made by the state
+347 board in accordance with Subsection (2).
+348 (c) "Required literacy preparation assessment" means the same as that term is defined in
+349 Section 53E-6-301.
+350 (d) "Science of reading" means the same as that term is defined in Section 53G-10-801.
+351 (e) "University teacher preparation program" means a program that an institution of
+352 higher education offers to prepare educators for licensure.
+353 (2) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+354 state board shall make rules that establish standards for approval of an educator
+355 preparation program.
+356 (3) The state board shall ensure that standards adopted under Subsection (2):
+357 (a) meet or exceed generally recognized national standards for preparation of educators;[
+358 and]
+359 (b) include requirements for educator preparation programs to:
+360 (i) provide instruction in the science of reading; and
+361 (ii) prepare license applicants to pass the required literacy preparation assessment at
+362 no cost to the applicants for the preparation, including providing ongoing
+363 preparation for up to three total attempts of the required literacy preparation
+364 assessment[.] ; and
+365 (c) include requirements for educator preparation programs to prepare a license applicant
+366 who seeks to teach math at the elementary level or middle level, as those terms are
+367 defined in Section 53E-3-1401, to:
+368 (i) teach the math knowledge and skills described in the math core standards, as
+369 defined in Section 53E-3-1401;
+370 (ii) use an evidence-based approach to teaching math, as defined in Section
+- 11 -
+
+S.B. 74 12-14 15:27
+371 53E-3-1401;
+372 (iii) provide effective instruction and intervention to a student who needs
+373 intervention, as defined in Section 53E-3-1401; and
+374 (iv) use student data, including benchmark assessment data, to make an instructional
+375 decision.
+376 (4) The Utah Board of Higher Education and the state board shall each designate an
+377 employee of each board's staff to jointly:
+378 (a) work with education deans of state institutions of higher education to coordinate
+379 university teacher preparation programs that may include:
+380 (i) monitoring courses for university teacher preparation programs; and
+381 (ii) working with course instructors for university teacher preparation programs;
+382 (b) act as a liaison between:
+383 (i) the Utah Board of Higher Education;
+384 (ii) the state board;
+385 (iii) local school boards or charter school governing boards; and
+386 (iv) representatives of university teacher preparation programs; and
+387 (c) report the employee's findings and recommendations for the improvement of teacher
+388 preparation programs to:
+389 (i) the state board; and
+390 (ii) education deans of state institutions of higher education.
+391 (5) The state board, in consultation with the Utah Board of Higher Education, shall:
+392 (a) in good faith, consider the findings and recommendations described in Subsection
+393 (4)(c); and
+394 (b) in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act,
+395 make rules, as the state board determines is necessary, to implement
+396 recommendations described in Subsection (4)(c).
+397 (6) The center shall develop a plan, in collaboration with the Utah Board of Higher
+398 Education and the state board, to improve, for elementary teacher graduates and
+399 elementary administrator preparation graduates from a state institution of higher
+400 education:
+401 (a) the knowledge of the science of reading; and
+402 (b) the ability to apply the science of reading instruction with a focus on how the
+403 instruction leads to third-grade proficiency in reading and writing.
+404 (7) The Utah Board of Higher Education and the state board shall jointly:
+- 12 -
+
+12-14 15:27 S.B. 74
+405 (a) monitor accreditation of university programs regarding the science of reading
+406 preparation described in Subsection (3)(b); and
+407 (b)(i) develop strategies to provide support for preparation programs with low rates
+408 of passage on the required literacy preparation assessment; and
+409 (ii) provide increasing levels of support to a preparation program with low rates of
+410 passage on the required literacy preparation assessment for two consecutive years.
+411 Section 8. Section 53G-10-901 is enacted to read:
+412 Part 9. Math Education -- Local Administration
+413 53G-10-901 (Effective 05/05/27). General provisions -- Definitions.
+414 As used in this part, terms defined in Section 53E-3-1401 apply to this part.
+415 Section 9. Section 53G-10-902 is enacted to read:
+416 53G-10-902 (Effective 05/05/27). Math benchmark assessment and intervention.
+417 (1) At the elementary level, an LEA shall:
+418 (a) administer the benchmark assessment that the state board approves for the
+419 elementary level to each student in kindergarten through grade 5 at the beginning,
+420 middle, and end of the school year; and
+421 (b) provide math intervention to a student who needs intervention, in addition to the core
+422 math instruction that the student receives in the general education classroom.
+423 (2) At the middle level, an LEA shall:
+424 (a) administer the benchmark assessment that the state board approves for the middle
+425 level to each student in grade 6 through grade 8 at the beginning, middle, and end of
+426 the school year; and
+427 (b) provide math intervention to a student who needs intervention, through a scheduled
+428 intervention period or class, in addition to the student's grade-level math course.
+429 (3) At each level, after an LEA administers a benchmark assessment to a student, the LEA
+430 shall:
+431 (a) report the results to the student's parent in a reasonable amount of time after the LEA
+432 administers the assessment;
+433 (b) report the results to the state board in the manner that the state board specifies; and
+434 (c) use the results to:
+435 (i) identify whether the student is a student who needs intervention; and
+436 (ii) if the student receives math intervention under this section, determine whether the
+437 student continues to need intervention.
+438 (4) At each level, the LEA shall notify the student's parent, in writing and in a language the
+- 13 -
+
+S.B. 74 12-14 15:27
+439 parent understands, that:
+440 (a) the LEA has identified the student as a student who needs intervention;
+441 (b) the LEA will provide math intervention to the student in accordance with this
+442 section; and
+443 (c) the student's teacher, the school principal, and other pertinent school personnel will
+444 develop an individual math improvement plan in collaboration with the parent.
+445 (5) At each level, no later than 45 calendar days after an LEA identifies a student as a
+446 student who needs intervention, the LEA shall:
+447 (a) administer a diagnostic assessment to the student; and
+448 (b) using the results of the diagnostic assessment, create an individual math
+449 improvement plan for the student.
+450 (6) An LEA shall ensure that an individual math improvement plan:
+451 (a) is created by a team that consists of:
+452 (i) the student's parent;
+453 (ii) the student, if the student's parent chooses to include the student;
+454 (iii) the student's math teacher and, if the student receives special education services,
+455 the student's special education teacher; and
+456 (iv) a representative of the LEA, who may be an individual described in Subsection
+457 (6)(a)(iii), who:
+458 (A) is knowledgeable about the LEA's math resources; and
+459 (B) has authority to commit the LEA's math resources;
+460 (b) identifies the math knowledge and skill that is underdeveloped;
+461 (c) describes the math intervention that the student will receive; and
+462 (d) remains in effect until the LEA ends the student's math intervention under
+463 Subsection (11).
+464 (7) At each level, an LEA shall ensure that the math intervention described in Subsection
+465 (1)(b) or (2)(b):
+466 (a) aligns with an evidence-based approach to teaching math;
+467 (b) includes targeted individual or small group math intervention based on student need;
+468 (c) is delivered by a math teacher whom the LEA determines to be highly effective, as
+469 demonstrated by student math performance data and teacher performance evaluation;
+470 and
+471 (d) takes place during regular school hours and, as needed, before or after school.
+472 (8) At each level, an LEA shall use progress monitoring to measure the math progress of a
+- 14 -
+
+12-14 15:27 S.B. 74
+473 student who receives math intervention throughout the school year and shall provide the
+474 student's data to the student's teacher to adjust instruction according to the student's need.
+475 (9) Except as provided in Subsection (10), at each level, an LEA shall provide a parent of a
+476 student who needs intervention with a Math-at-Home plan that includes:
+477 (a) a copy of the student's individual math improvement plan;
+478 (b) notice that the LEA will inform the parent, in writing, of the student's progress
+479 toward grade-level math at the beginning, middle, and end of the school year; and
+480 (c) a strategy or resource for the parent to use at home to help the student succeed in
+481 math.
+482 (10) An LEA is not required to provide the Math-at-Home plan described in Subsection (9)
+483 to a parent who declines, in writing, to implement the Math-at-Home plan.
+484 (11) If a benchmark assessment shows that a student who receives math intervention no
+485 longer needs intervention, the LEA shall:
+486 (a) end the student's math intervention and individual math improvement plan; and
+487 (b) notify the student's parent in writing.
+488 Section 10. Section 53G-10-903 is enacted to read:
+489 53G-10-903 (Effective 05/05/27). Professional learning Job-embedded coaching
+490 for math educators.
+491 (1) At each level, an LEA shall provide professional learning to an educator who leads,
+492 coaches, or teaches math in kindergarten through grade 8 that:
+493 (a) develops the educator's math knowledge and skill in teaching the math core standards;
+494 (b) trains the educator in an evidence-based approach to teaching math; and
+495 (c) trains the educator to use benchmark assessment data to inform instruction and
+496 intervention based on student need.
+497 (2) At the elementary level, an LEA shall provide to an educator who teaches math
+498 job-embedded coaching that includes one or more of the following:
+499 (a) on-site training on an evidence-based approach to teaching math and data-based
+500 decision making;
+501 (b) a demonstrated lesson;
+502 (c) co-teaching or observation with immediate feedback for improving instruction;
+503 (d) professional learning that the educator leads; or
+504 (e) another job-embedded coaching activity that the LEA develops.
+505 (3) At the middle level, an LEA shall provide to an educator who teaches math
+506 job-embedded coaching one or more of the following:
+- 15 -
+
+S.B. 74 12-14 15:27
+507 (a) observation with immediate feedback for improving instruction;
+508 (b) collaborative time with another educator who teaches math at the middle level;
+509 (c) regular review of benchmark assessment data with a coach to adjust instruction and
+510 intervention; or
+511 (d) another job-embedded coaching activity that the LEA develops.
+512 (4) The state board shall make rules, in accordance with Title 63G, Chapter 3, Utah
+513 Administrative Rulemaking Act, to establish a minimum requirement, for the elementary
+514 level and the middle level, for the professional learning and job-embedded coaching
+515 described in this section.
+516 Section 11. Section 53G-10-904 is enacted to read:
+517 53G-10-904 (Effective 05/05/27). Advanced math pathway.
+518 (1) An LEA shall develop an advanced math pathway designed to prepare a student to
+519 enroll in secondary math I at the middle level and a college-credit-bearing math course
+520 in high school.
+521 (2) An LEA shall identify each student who scores highly proficient on the end-of-year
+522 math assessment in:
+523 (a) the last grade that the student attends in an elementary school; or
+524 (b) grade 8.
+525 (3) An LEA shall provide a student whom the LEA identifies under Subsection (2), and the
+526 student's parent, with information regarding:
+527 (a) how enrollment in an advanced math pathway affects the student's progression
+528 through a math pathway;
+529 (b) the purpose and goal of an advanced math pathway;
+530 (c) each math pathway that the LEA offers, including a high school math pathway;
+531 (d) how each math pathway supports the student's preparation for a postsecondary
+532 education or career opportunity; and
+533 (e) how the parent may enroll the student in an advanced math pathway.
+534 (4) A parent of a student may enroll the student in an advanced math pathway that the LEA
+535 offers.
+536 (5) An LEA shall provide support to a student who is enrolled in an advanced math
+537 pathway and needs additional support to succeed in the pathway, beginning when the
+538 LEA identifies the student's need for support and continuing while the student remains
+539 enrolled in the pathway.
+540 (6) An LEA shall report to the state board, in the manner that the state board specifies, the
+- 16 -
+
+12-14 15:27 S.B. 74
+541 information the state board needs to prepare the report described in Subsection
+542 53E-3-1403(2).
+543 Section 12. Effective Date.
+544 This bill takes effect on May 5, 2027.
+- 17 -

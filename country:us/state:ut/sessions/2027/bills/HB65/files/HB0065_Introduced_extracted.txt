@@ -1,0 +1,1889 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-09 10:17 H.B. 65
+1 Guest Worker and Sponsored Resident Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Lisa Shepherd
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions relating to the guest worker and sponsored resident programs.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ repeals:
+9 ● the Guest Worker Program and related employee verification provisions; and
+10 ● the Utah Pilot Sponsored Resident Immigrant Program Act;
+1 1 ▸ eliminates the repeal of the Private Employer Verification Act that is scheduled to occur
+12 on the Guest Worker Program start date;
+1 3 ▸ repeals the Identity Theft Victims Restricted Account that would have gone into effect on
+14 the Guest Worker Program start date; and
+1 5 ▸ makes technical and conforming changes.
+16 Money Appropriated in this Bill:
+17 None
+18 Other Special Clauses:
+19 None
+20 Utah Code Sections Affected:
+21 AMENDS:
+22 13-2-112 (Effective 05/05/27), as renumbered and amended by Laws of Utah 2026,
+23 Chapter 95
+24 13-47-102 (Effective 05/05/27), as last amended by Laws of Utah 2014, Chapter 189
+25 17-72-802 (Effective 05/05/27), as renumbered and amended by Laws of Utah 2025,
+26 First Special Session, Chapter 13
+27 34-50-102 (Effective 05/05/27), as last amended by Laws of Utah 2023, Chapter 44
+28 52-4-205 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 207
+29 53-13-106.13 (Effective 05/05/27), as enacted by Laws of Utah 2024, Chapter 130
+30 63G-2-206 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 373
+H.B.
+65
+
+H.B. 65 12-09 10:17
+31 63G-2-305 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 370
+32 63G-2-305.5 (Effective 05/05/27), as last amended by Laws of Utah 2024, Chapter 135
+33 63G-12-102 (Effective 05/05/27), as last amended by Laws of Utah 2025, First Special
+34 Session, Chapter 9
+35 63G-12-103 (Effective 05/05/27), as last amended by Laws of Utah 2012, Chapter 369
+36 63G-12-106 (Effective 05/05/27), as last amended by Laws of Utah 2025, Chapter 173
+37 63G-12-302 (Effective 05/05/27), as renumbered and amended by Laws of Utah 2011,
+38 Chapter 18
+39 63G-12-401 (Effective 05/05/27), as last amended by Laws of Utah 2011, Chapter 20
+40 and renumbered and amended by Laws of Utah 2011, Chapter 18
+41 63I-2-213 (Effective 05/05/27), as last amended by Laws of Utah 2025, Chapter 277
+42 63N-16-201 (Effective 05/05/27), as last amended by Laws of Utah 2024, Chapters 135,
+43 400
+44 67-5-22.7 (Effective 05/05/27) (Repealed 01/01/27), as last amended by Laws of Utah
+45 2026, Chapters 243, 466
+46 73-35-205 (Effective 05/05/27), as renumbered and amended by Laws of Utah 2026,
+47 Chapter 370
+48 76-14-209 (Effective 05/05/27), as renumbered and amended by Laws of Utah 2025,
+49 Chapter 173
+50 REPEALS:
+51 63G-12-101 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 18
+52 63G-12-201 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 18
+53 63G-12-202 (Effective 05/05/27), as last amended by Laws of Utah 2016, Chapter 81
+54 63G-12-203 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 18
+55 63G-12-204 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 18
+56 63G-12-205 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 18
+57 63G-12-206 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 18
+58 63G-12-207 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 18
+59 63G-12-208 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 18
+60 63G-12-209 (Effective 05/05/27), as last amended by Laws of Utah 2016, Chapter 144
+61 63G-12-210 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 18
+62 63G-12-211 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 18
+63 63G-12-212 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 18
+64 63G-12-301 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 18
+- 2 -
+
+12-09 10:17 H.B. 65
+65 63G-12-303 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 18
+66 63G-12-304 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 18
+67 63G-12-305 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 18
+68 63G-12-306 (Effective 05/05/27), as last amended by Laws of Utah 2022, Chapter 447
+69 63G-14-101 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 20
+70 63G-14-102 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 20
+71 63G-14-201 (Effective 05/05/27), as last amended by Laws of Utah 2016, Chapter 81
+72 63G-14-202 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 20
+73 63G-14-203 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 20
+74 63G-14-204 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 20
+75 63G-14-205 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 20
+76 63G-14-206 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 20
+77 63G-14-301 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 20
+78 63G-14-302 (Effective 05/05/27), as enacted by Laws of Utah 2011, Chapter 20
+79
+80 Be it enacted by the Legislature of the state of Utah:
+81 Section 1. Section 13-2-112 is amended to read:
+82 13-2-112 (Effective 05/05/27). Publication of consumer complaints.
+83 (1) As used in this section:
+84 (a) "Consumer complaint" means a complaint that:
+85 (i) is provided to the division;
+86 (ii) alleges facts relating to conduct that the division regulates under Section 13-2-102;
+87 and
+88 (iii) may contain:
+89 (A) information that identifies a respondent; and
+90 (B) a narrative description of and information relevant to the conduct described in
+91 Subsection (1)(a)(ii).
+92 (b) "Consumer narrative" means the narrative description contained in a consumer
+93 complaint as described in Subsection (1)(a)(iii)(B).
+94 (c) "Filer" means a person who files a consumer complaint.
+95 (d) "Respondent" means a person against whom a filer files a consumer complaint.
+96 (2)(a) A consumer complaint is a protected record as provided in Subsection [
+97 63G-2-305(87)] 63G-2-305(86).
+98 (b) In carrying out the division's duties, the division may not publicly disclose the
+- 3 -
+
+H.B. 65 12-09 10:17
+99 identity of a person the division investigates unless:
+100 (i) the person's identity becomes a matter of public record in an enforcement
+101 proceeding; or
+102 (ii) the person consents to public disclosure.
+103 (3) Notwithstanding Subsection (2):
+104 (a) the division may reclassify a consumer complaint as public if:
+105 (i)(A) the consumer complaint is one of at least 10 consumer complaints filed with
+106 the division against the same person, alleging the same or similar conduct, and
+107 during the 12-month period immediately [preceding] before the day on which
+108 the filer files the consumer complaint;
+109 (B) the consumer complaint does not contain information that an agreement with
+110 another state or federal agency or a condition of participation in an
+111 investigation or litigation requires the division keep confidential;
+112 (C) the consumer complaint is not classified as controlled, private, or protected as
+113 described in Sections 63G-2-302 through 63G-2-305, for a reason other than
+114 that identified by Subsection [63G-2-305(87)] 63G-2-305(86); and
+115 (D) access to the record is not restricted as described by Subsection
+116 63G-2-201(3)(b); or
+117 (ii) the division takes public enforcement action against a respondent as a result of
+118 the consumer complaint; and
+119 (b) the division may disclose a consumer complaint to the respondent.
+120 (4) In determining the number of complaints against the same person in accordance with
+121 Subsection (3)(a)(i)(A), the division may consider consumer complaints that are filed
+122 against multiple entities under common ownership as consumer complaints against the
+123 same person.
+124 (5) A respondent's initial, written response to a consumer complaint that is public under
+125 Subsection (3) is a public record.
+126 (6) Before making a consumer complaint that the division reclassifies as public under
+127 Subsection (3), or a response described in Subsection (5), available to the public, the
+128 division:
+129 (a) shall redact from the consumer complaint or the response any information that would
+130 disclose:
+131 (i) the filer's:
+132 (A) address;
+- 4 -
+
+12-09 10:17 H.B. 65
+133 (B) social security number;
+134 (C) bank account information;
+135 (D) email address; or
+136 (E) telephone number; or
+137 (ii) information similar in nature to the information described in Subsection (6)(a)(i);
+138 and
+139 (b) may redact the filer's name and any other information that could, in the division's
+140 judgment, disclose the filer's identity.
+141 (7) If the division discloses the consumer complaint to the respondent as described in
+142 Subsection (3)(b), the division may redact the filer's:
+143 (a) bank account information;
+144 (b) social security number;
+145 (c) name and any other information that could, in the division's judgment, disclose the
+146 filer's identity, if the filer requests anonymity; and
+147 (d) other information the disclosure of which constitutes a clearly unwarranted invasion
+148 of personal privacy.
+149 (8) Nothing in this section precludes the division from disclosing a consumer complaint in
+150 accordance with Section 63G-2-201.
+151 Section 2. Section 13-47-102 is amended to read:
+152 13-47-102 (Effective 05/05/27). Definitions.
+153 As used in this chapter:
+154 (1) "Department" means the Department of Commerce.
+155 (2) "Employee" means an individual:
+156 (a) who is hired to perform services in Utah; and
+157 (b) to whom a private employer provides a federal form required for federal taxation
+158 purposes to report income paid to the individual for the services performed.
+159 (3)[(a) Except as provided in Subsection (3)(b), "private] "Private employer" means a
+160 person who for federal taxation purposes is required to provide a federal form:
+161 [(i)] (a) to an individual who performs services for the person in Utah; and
+162 [(ii)] (b) to report income paid to the individual who performs the services.
+163 [(b) "Private employer" does not mean a public employer as defined in Section
+164 63G-12-102.]
+165 (4)(a) "Status verification system" means an electronic system operated by the federal
+166 government, through which an employer may inquire to verify the federal legal
+- 5 -
+
+H.B. 65 12-09 10:17
+167 working status of an individual who is a newly hired employee.
+168 (b) "Status verification system" includes:
+169 (i) the electronic verification of the work authorization program of the Illegal
+170 Immigration Reform and Immigrant Responsibility Act of 1996, 8 U.S.C. Sec.
+171 1324a;
+172 (ii) a federal program equivalent to the program described in Subsection (4)(b)(i) that
+173 is designated by the United States Department of Homeland Security or other
+174 federal agency authorized to verify the employment eligibility status of a newly
+175 hired employee [pursuant to] in accordance with the Immigration Reform and
+176 Control Act of 1986;
+177 (iii) the Social Security Number Verification Service or similar online verification
+178 process implemented by the United States Social Security Administration; or
+179 (iv) an independent third-party system with an equal or higher degree of reliability as
+180 the programs, systems, or processes described in Subsection (4)(b)(i), (ii), or (iii).
+181 Section 3. Section 17-72-802 is amended to read:
+182 17-72-802 (Effective 05/05/27). Prohibition on providing copy of booking
+183 photograph -- Statement required -- Victim access -- Criminal liability for false statement
+184 -- Remedy for failure to remove or delete.
+185 (1) As used in this section:
+186 (a) "Booking photograph" means a photograph or image of an individual that is
+187 generated:
+188 (i) for identification purposes; and
+189 (ii) when the individual is booked into a county jail.
+190 (b) "Publish-for-pay publication" or "publish-for-pay website" means a publication or
+191 website that requires the payment of a fee or other consideration in order to remove
+192 or delete a booking photograph from the publication or website.
+193 (2)(a) A sheriff may not provide a copy of a booking photograph in any format to a
+194 person requesting a copy of the booking photograph if:
+195 (i) the booking photograph will be placed in a publish-for-pay publication or posted
+196 to a publish-for-pay website; or
+197 (ii) the booking photograph is a protected record under Subsection [63G-2-305(80)]
+198 63G-2-305(79).
+199 (b)(i) A sheriff shall display a copy of a booking photograph to a person requesting to
+200 view the booking photograph if:
+- 6 -
+
+12-09 10:17 H.B. 65
+201 (A)(I) the person making the request is an alleged victim of a crime that
+202 resulted in the creation of the booking photograph; and
+203 (II) subject to Utah Rules of Evidence, Rule 617, the prosecuting agency with
+204 jurisdiction consents to the request; or
+205 (B) if an alleged victim is deceased or incapacitated, the person making the
+206 request is an immediate family member, guardian, or conservator of an alleged
+207 victim of the crime that resulted in the creation of the booking photograph.
+208 (ii) A person entitled to view a booking photograph under Subsection (2)(b)(i) is not
+209 permitted to:
+210 (A) retain the booking photograph;
+211 (B) make a copy, take a picture of, or otherwise reproduce the booking
+212 photograph; or
+213 (C) disseminate or distribute the booking photograph.
+214 (3)(a) A person who requests a copy of a booking photograph from a sheriff shall, at the
+215 time of making the request, submit a statement signed by the person affirming that
+216 the booking photograph will not be placed in a publish-for-pay publication or posted
+217 to a publish-for-pay website.
+218 (b) A person who submits a false statement under Subsection (3)(a) is subject to criminal
+219 liability as provided in Section 76-8-504.
+220 (4)(a) Except as provided in Subsection (5), a publish-for-pay publication or a
+221 publish-for-pay website shall remove and destroy a booking photograph of an
+222 individual who submits a request for removal and destruction within 30 calendar days
+223 after the day on which the individual makes the request.
+224 (b) A publish-for-pay publication or publish-for-pay website described in Subsection
+225 (4)(a) may not condition removal or destruction of the booking photograph on the
+226 payment of a fee in an amount greater than $50.
+227 (c) If the publish-for-pay publication or publish-for-pay website described in Subsection
+228 (4)(a) does not remove and destroy the booking photograph in accordance with
+229 Subsection (4)(a), the publish-for-pay publication or publish-for-pay website is liable
+230 for:
+231 (i) all costs, including reasonable attorney fees, resulting from any legal action the
+232 individual brings in relation to the failure of the publish-for-pay publication or
+233 publish-for-pay website to remove and destroy the booking photograph; and
+234 (ii) a civil penalty of $50 per day for each day after the 30-day deadline described in
+- 7 -
+
+H.B. 65 12-09 10:17
+235 Subsection (4)(a) on which the booking photograph is visible or publicly
+236 accessible in the publish-for-pay publication or on the publish-for-pay website.
+237 (5)(a) A publish-for-pay publication or a publish-for-pay website shall remove and
+238 destroy a booking photograph of an individual who submits a request for removal and
+239 destruction within seven calendar days after the day on which the individual makes
+240 the request if:
+241 (i) the booking photograph relates to a criminal charge:
+242 (A) on which the individual was acquitted or not prosecuted; or
+243 (B) that was expunged, vacated, or pardoned; and
+244 (ii) the individual submits, in relation to the request, evidence of a disposition
+245 described in Subsection (5)(a)(i).
+246 (b) If the publish-for-pay publication or publish-for-pay website described in Subsection
+247 (5)(a) does not remove and destroy the booking photograph in accordance with
+248 Subsection (5)(a), the publish-for-pay publication or publish-for-pay website is liable
+249 for:
+250 (i) all costs, including reasonable attorney fees, resulting from any legal action that
+251 the individual brings in relation to the failure of the publish-for-pay publication or
+252 publish-for-pay website to remove and destroy the booking photograph; and
+253 (ii) a civil penalty of $100 per day for each day after the seven-day deadline
+254 described in Subsection (5)(a) on which the booking photograph is visible or
+255 publicly accessible in the publish-for-pay publication or on the publish-for-pay
+256 website.
+257 (c) An act of a publish-for-pay publication or publish-for-pay website described in
+258 Subsection (5)(a) that seeks to condition removal or destruction of the booking
+259 photograph on the payment of any fee or amount constitutes theft by extortion under
+260 Section 76-6-406.
+261 Section 4. Section 34-50-102 is amended to read:
+262 34-50-102 (Effective 05/05/27). Definitions.
+263 As used in this chapter:
+264 (1) "Department" means the Department of Veterans and Military Affairs, created in
+265 Section 71A-1-201.
+266 (2) "Discharge document" means a document received by a service member upon
+267 separation from military service, including:
+268 (a) a DD 214, United States Department of Defense Certificate of Release or Discharge
+- 8 -
+
+12-09 10:17 H.B. 65
+269 from Active Duty;
+270 (b) a DD 256, United States Department of Defense Honorable Discharge Certificate;
+271 (c) a DD 257, United States General Discharge Certificate; or
+272 (d) an NGB 22, Utah National Guard Certificate of Release or Discharge.
+273 (3) "Employee" means an individual employed by an employer under a contract for hire.
+274 (4) "Employer" means a person who has one or more employees employed in the same
+275 business, or in or about the same establishment, under any contract of hire, express or
+276 implied, oral or written.
+277 [(3)] (5) "Preference eligible" means the same as that term is defined in Section 71A-2-101.
+278 [(4)] (6) "Private employer" means [the same as that term is defined in Section 63G-12-102]
+279 an employer who is not the federal government or a public employer.
+280 (7) "Public employer" means an employer that is:
+281 (a) the state of Utah or any administrative subunit of the state;
+282 (b) an institution of higher education, as that term is defined in Section 53H-1-101;
+283 (c) a political subdivision of the state including a county, city, town, school district,
+284 special district, or special service district; or
+285 (d) an administrative subunit of a political subdivision.
+286 [(5)] (8) "Service member" means a currently serving member of the armed forces.
+287 [(6)] (9) "Veteran" means the same as that term is defined in Section 68-3-12.5.
+288 Section 5. Section 52-4-205 is amended to read:
+289 52-4-205 (Effective 05/05/27). Purposes of closed meetings -- Certain issues
+290 prohibited in closed meetings.
+291 (1) A closed meeting described under Section 52-4-204 may only be held for:
+292 (a) except as provided in Subsection (3), discussion of the character, professional
+293 competence, or physical or mental health of an individual;
+294 (b) strategy sessions to discuss collective bargaining;
+295 (c) strategy sessions to discuss pending or reasonably imminent litigation;
+296 (d) strategy sessions to discuss the purchase, exchange, or lease of real property,
+297 including any form of a water right or water shares, or to discuss a proposed
+298 development agreement, project proposal, or financing proposal related to the
+299 development of land owned by the state or a political subdivision, if public
+300 discussion would:
+301 (i) disclose the appraisal or estimated value of the property under consideration; or
+302 (ii) prevent the public body from completing the transaction on the best possible
+- 9 -
+
+H.B. 65 12-09 10:17
+303 terms;
+304 (e) strategy sessions to discuss the sale of real property, including any form of a water
+305 right or water shares, if:
+306 (i) public discussion of the transaction would:
+307 (A) disclose the appraisal or estimated value of the property under consideration;
+308 or
+309 (B) prevent the public body from completing the transaction on the best possible
+310 terms;
+311 (ii) the public body previously gave public notice that the property would be offered
+312 for sale; and
+313 (iii) the terms of the sale are publicly disclosed before the public body approves the
+314 sale;
+315 (f) discussion regarding deployment of security personnel, devices, or systems;
+316 (g) investigative proceedings regarding allegations of criminal misconduct;
+317 (h) as relates to the Independent Legislative Ethics Commission, conducting business
+318 relating to the receipt or review of ethics complaints;
+319 (i) as relates to an ethics committee of the Legislature, a purpose permitted under
+320 Section 52-4-204;
+321 (j) as relates to the Independent Executive Branch Ethics Commission created in Section
+322 63A-14-202, conducting business relating to an ethics complaint;
+323 (k) as relates to a county legislative body, discussing commercial information as defined
+324 in Section 59-1-404;
+325 (l) as relates to the Utah Higher Education Savings Board of Trustees and its appointed
+326 board of directors, discussing fiduciary or commercial information;
+327 (m) deliberations, not including any information gathering activities, of a public body
+328 acting in the capacity of:
+329 (i) an evaluation committee under Title 63G, Chapter 6a, Utah Procurement Code,
+330 during the process of evaluating responses to a solicitation, as defined in Section
+331 63G-6a-103;
+332 (ii) a protest officer, defined in Section 63G-6a-103, during the process of making a
+333 decision on a protest under Title 63G, Chapter 6a, Part 16, Protests; or
+334 (iii) a procurement appeals panel under Title 63G, Chapter 6a, Utah Procurement
+335 Code, during the process of deciding an appeal under Title 63G, Chapter 6a, Part
+336 17, Procurement Appeals Board;
+- 10 -
+
+12-09 10:17 H.B. 65
+337 (n) the purpose of considering information that is designated as a trade secret, as defined
+338 in Section 13-24-2, if the public body's consideration of the information is necessary
+339 to properly conduct a procurement under Title 63G, Chapter 6a, Utah Procurement
+340 Code;
+341 (o) the purpose of discussing information provided to the public body during the
+342 procurement process under Title 63G, Chapter 6a, Utah Procurement Code, if, at the
+343 time of the meeting:
+344 (i) the information may not, under Title 63G, Chapter 6a, Utah Procurement Code, be
+345 disclosed to a member of the public or to a participant in the procurement process;
+346 and
+347 (ii) the public body needs to review or discuss the information to properly fulfill its
+348 role and responsibilities in the procurement process;
+349 (p) as relates to the governing board of a governmental nonprofit corporation, as that
+350 term is defined in Section 11-13a-102, the purpose of discussing information that is
+351 designated as a trade secret, as that term is defined in Section 13-24-2, if:
+352 (i) public knowledge of the discussion would reasonably be expected to result in
+353 injury to the owner of the trade secret; and
+354 (ii) discussion of the information is necessary for the governing board to properly
+355 discharge the board's duties and conduct the board's business;
+356 (q) as it relates to the Cannabis Production Establishment Licensing Advisory Board, to
+357 review confidential information regarding violations and security requirements in
+358 relation to the operation of cannabis production establishments;
+359 (r) considering a loan application, if public discussion of the loan application would
+360 disclose:
+361 (i) nonpublic personal financial information; or
+362 (ii) a nonpublic trade secret, as defined in Section 13-24-2, or nonpublic business
+363 financial information the disclosure of which would reasonably be expected to
+364 result in unfair competitive injury to the person submitting the information;
+365 (s) a discussion of the board of the Point of the Mountain State Land Authority, created
+366 in Section 11-59-201, regarding a potential tenant of point of the mountain state land,
+367 as defined in Section 11-59-102;
+368 (t) as it relates to the General Oversight Committee, discussing matters subject to
+369 litigation and whistleblower complaints as described in Subsection 36-35-102.5(3);
+370 (u) a purpose for which a meeting is required to be closed under Subsection (2); or
+- 11 -
+
+H.B. 65 12-09 10:17
+371 (v) as it relates to the Spaceport Exploration Committee created in Section 72-10-1302,
+372 discussion of the committee with industry experts for the purpose of considering
+373 information that is designated as a trade secret, as defined in Section 13-24-2.
+374 (2) The following meetings shall be closed:
+375 (a) a meeting of the Health and Human Services Interim Committee to review a report
+376 described in Subsection 26B-1-506(1)(a), and a response to the report described in
+377 Subsection 26B-1-506(2);
+378 (b) a meeting of the Child Welfare Legislative Oversight Panel to:
+379 (i) review a report described in Subsection 26B-1-506(1)(a), and a response to the
+380 report described in Subsection 26B-1-506(2); or
+381 (ii) review and discuss an individual case, as described in Section 36-33-103;
+382 (c) a meeting of a conservation district as defined in Section 17D-3-102 for the purpose
+383 of advising the Natural Resource Conservation Service of the United States
+384 Department of Agriculture on a farm improvement project if the discussed
+385 information is protected information under federal law;
+386 (d) a meeting of the Compassionate Use Board established in Section 4-41a-112 for the
+387 purpose of reviewing petitions for a medical cannabis card in accordance with
+388 Section [26B-1-421] 4-41a-112;
+389 (e) a meeting of the Colorado River Authority of Utah if:
+390 (i) the purpose of the meeting is to discuss an interstate claim to the use of the water
+391 in the Colorado River system; and
+392 (ii) failing to close the meeting would:
+393 (A) reveal the contents of a record classified as protected under Subsection [
+394 63G-2-305(81)] 63G-2-305(80);
+395 (B) reveal a legal strategy relating to the state's claim to the use of the water in the
+396 Colorado River system;
+397 (C) harm the ability of the Colorado River Authority of Utah or river
+398 commissioner to negotiate the best terms and conditions regarding the use of
+399 water in the Colorado River system; or
+400 (D) give an advantage to another state or to the federal government in negotiations
+401 regarding the use of water in the Colorado River system;
+402 (f) a meeting of the General Regulatory Sandbox Program Advisory Committee if:
+403 (i) the purpose of the meeting is to discuss an application for participation in the
+404 regulatory sandbox as defined in Section 63N-16-102; and
+- 12 -
+
+12-09 10:17 H.B. 65
+405 (ii) failing to close the meeting would reveal the contents of a record classified as
+406 protected under Subsection [63G-2-305(82)] 63G-2-305(81);
+407 (g) a meeting of a project entity if:
+408 (i) the purpose of the meeting is to conduct a strategy session to discuss market
+409 conditions relevant to a business decision regarding the value of a project entity
+410 asset if the terms of the business decision are publicly disclosed before the
+411 decision is finalized and a public discussion would:
+412 (A) disclose the appraisal or estimated value of the project entity asset under
+413 consideration; or
+414 (B) prevent the project entity from completing on the best possible terms a
+415 contemplated transaction concerning the project entity asset;
+416 (ii) the purpose of the meeting is to discuss a record, the disclosure of which could
+417 cause commercial injury to, or confer a competitive advantage upon a potential or
+418 actual competitor of, the project entity;
+419 (iii) the purpose of the meeting is to discuss a business decision, the disclosure of
+420 which could cause commercial injury to, or confer a competitive advantage upon a
+421 potential or actual competitor of, the project entity; or
+422 (iv) failing to close the meeting would prevent the project entity from getting the best
+423 price on the market;
+424 (h) a meeting of the General Oversight Committee to review and discuss:
+425 (i) an individual child welfare case as described in Subsection 36-35-102(3)(c); or
+426 (ii) information that is subject to a confidentiality agreement as described in
+427 Subsection 36-35-102(3)(c); and
+428 (i) a meeting of the Legislative Management Committee to discuss a notice from the
+429 Office of the Attorney General provided in accordance with Section 63J-1-1005.
+430 (3) In a closed meeting, a public body may not:
+431 (a) interview a person applying to fill an elected position;
+432 (b) discuss filling a midterm vacancy or temporary absence governed by Title 20A,
+433 Chapter 1, Part 5, Candidate Vacancy and Vacancy and Temporary Absence in
+434 Elected Office; or
+435 (c) discuss the character, professional competence, or physical or mental health of the
+436 person whose name was submitted for consideration to fill a midterm vacancy or
+437 temporary absence governed by Title 20A, Chapter 1, Part 5, Candidate Vacancy and
+438 Vacancy and Temporary Absence in Elected Office.
+- 13 -
+
+H.B. 65 12-09 10:17
+439 Section 6. Section 53-13-106.13 is amended to read:
+440 53-13-106.13 (Effective 05/05/27). Notification requirement for federal officers
+441 before the release of an alien within the state.
+442 (1) As used in this section:
+443 (a)[(i)] "Alien" means an individual who is illegally present in the United States.
+444 [(ii) "Alien" does not include a permit holder as that term is defined in Section
+445 63G-12-102.]
+446 (b) "Custody" means in the physical and legal custody of a federal law enforcement
+447 agency.
+448 (c) "Federal law enforcement agency" means an entity or division of the federal
+449 government that exists primarily to:
+450 (i) prevent and detect crime and enforce criminal laws, statutes, and ordinances; or
+451 (ii) enforce federal immigration laws.
+452 (d) "Federal officer" means an individual:
+453 (i) who works for a federal law enforcement agency; and
+454 (ii) whose duties consist of the investigation and enforcement of federal laws.
+455 (2) A federal officer may not release an alien from custody within the state unless the
+456 federal officer provides written notice three business days before the release to:
+457 (a) the attorney general or the attorney general's designee; and
+458 (b) the county sheriff or the county sheriff's designee of the county in which the release
+459 is to take place.
+460 (3) In providing the written notice under Subsection (2)(b), the federal officer shall also
+461 provide:
+462 (a) the specific address or location where the alien will be released;
+463 (b) the date and time at which the alien will be released; and
+464 (c) whether the federal officer is aware of any outstanding criminal warrants concerning
+465 the alien who will be released.
+466 Section 7. Section 63G-2-206 is amended to read:
+467 63G-2-206 (Effective 05/05/27). Sharing records.
+468 (1) A governmental entity may provide a record that is private, controlled, or protected to
+469 another governmental entity, a government-managed corporation, a political
+470 subdivision, the federal government, or another state if the requesting entity:
+471 (a) serves as a repository or archives for purposes of historical preservation,
+472 administrative maintenance, or destruction;
+- 14 -
+
+12-09 10:17 H.B. 65
+473 (b) enforces, litigates, or investigates civil, criminal, or administrative law, and the
+474 record is necessary to a proceeding or investigation;
+475 (c) is authorized by state statute to conduct an audit and the record is needed for that
+476 purpose;
+477 (d) is one that collects information for presentence, probationary, or parole purposes; or
+478 (e)(i) is:
+479 (A) the Legislature;
+480 (B) a legislative committee;
+481 (C) a member of the Legislature; or
+482 (D) a legislative staff member acting at the request of the Legislature, a legislative
+483 committee, or a member of the Legislature; and
+484 (ii) requests the record in relation to the Legislature's duties including:
+485 (A) the preparation or review of a legislative proposal or legislation;
+486 (B) appropriations; or
+487 (C) an investigation or review conducted by the Legislature or a legislative
+488 committee.
+489 (2)(a) A governmental entity may provide a private, controlled, or protected record or
+490 record series to another governmental entity, a political subdivision, a
+491 government-managed corporation, the federal government, or another state if the
+492 requesting entity provides written assurance:
+493 (i) that the record or record series is necessary to the performance of the
+494 governmental entity's duties and functions;
+495 (ii) that the record or record series will be used for a purpose similar to the purpose
+496 for which the information in the record or record series was collected or obtained;
+497 and
+498 (iii) that the use of the record or record series produces a public benefit that is greater
+499 than or equal to the individual privacy right that protects the record or record
+500 series.
+501 (b) A governmental entity may provide a private, controlled, or protected record or
+502 record series to a contractor or a private provider according to the requirements of
+503 Subsection (7)(b).
+504 (3)(a) A governmental entity shall provide a private, controlled, or protected record to
+505 another governmental entity, a political subdivision, a government-managed
+506 corporation, the federal government, or another state if the requesting entity:
+- 15 -
+
+H.B. 65 12-09 10:17
+507 (i) is entitled by law to inspect the record;
+508 (ii) is required to inspect the record as a condition of participating in a state or federal
+509 program or for receiving state or federal funds; or
+510 (iii) is an entity described in Subsection (1)(a), (b), (c), (d), or (e).
+511 (b) Subsection (3)(a)(iii) applies only if the record is a record described in Subsection
+512 63G-2-305(4).
+513 (4) A record that is classified as protected as economic development information under
+514 Subsection 63G-2-305(2)(b):
+515 (a) may be provided by the governmental entity that possesses the record and classified
+516 the record as protected to another governmental entity in lieu of the second
+517 governmental entity entering into a nondisclosure agreement with the person that
+518 requested the record be treated as protected under Section 63G-2-309;
+519 (b) may be shared with the following entities when the entities are considering an
+520 economic development project:
+521 (i) the Governor's Office of Economic Development;
+522 (ii) the Utah Inland Port Authority created in Section 11-58-201;
+523 (iii) the Military Installation Development Authority created in Section 63H-1-201;
+524 (iv) the Point of the Mountain State Land Authority created in Section 11-59-201;
+525 (v) the Utah Fairpark Area Investment and Restoration District created in Section
+526 11-70-201;
+527 (vi) the Economic Development Council created in Section 63N-1a-501;
+528 (vii) a county where the economic development opportunity may take place or be
+529 sited; and
+530 (viii) a municipality where the economic development opportunity may take place or
+531 be sited;
+532 (c) remains protected when shared as described in this Subsection (4); and
+533 (d) shall be treated as a protected record by any governmental entity that receives the
+534 record in accordance with this Subsection (4).
+535 (5) Before disclosing a record or record series under this section to another governmental
+536 entity, another state, the United States, a foreign government, or to a contractor or
+537 private provider, the originating governmental entity shall:
+538 (a) inform the recipient of the record's classification and the accompanying restrictions
+539 on access; and
+540 (b) if the recipient is not a governmental entity to which this chapter applies, obtain the
+- 16 -
+
+12-09 10:17 H.B. 65
+541 recipient's written agreement which may be by mechanical or electronic transmission
+542 that it will abide by those restrictions on access unless a statute, federal regulation, or
+543 interstate agreement otherwise governs the sharing of the record or record series.
+544 (6) A governmental entity may disclose a record to another state, the United States, or a
+545 foreign government for the reasons listed in Subsections (1) and (2) without complying
+546 with the procedures of Subsection (2) or (5) if disclosure is authorized by executive
+547 agreement, treaty, federal statute, compact, federal regulation, or state statute.
+548 (7)(a) Subject to Subsections (7)(b) and (c), an entity receiving a record under this
+549 section is subject to the same restrictions on disclosure of the record as the
+550 originating entity.
+551 (b) A contractor or a private provider may receive information under this section only if:
+552 (i) the contractor or private provider's use of the record or record series produces a
+553 public benefit that is greater than or equal to the individual privacy right that
+554 protects the record or record series;
+555 (ii) the record or record series it requests:
+556 (A) is necessary for the performance of a contract with a governmental entity;
+557 (B) will only be used for the performance of the contract with the governmental
+558 entity;
+559 (C) will not be disclosed to any other person; and
+560 (D) will not be used for advertising or solicitation purposes; and
+561 (iii) the contractor or private provider gives written assurance to the governmental
+562 entity that is providing the record or record series that the contractor or private
+563 provider will adhere to the restrictions of this Subsection (7)(b).
+564 (c) The classification of a record already held by a governmental entity and the
+565 applicable restrictions on disclosure of that record are not affected by the
+566 governmental entity's receipt under this section of a record with a different
+567 classification that contains information that is also included in the previously held
+568 record.
+569 (8) Notwithstanding any other provision of this section, if a more specific court rule or
+570 order, state statute, federal statute, or federal regulation prohibits or requires sharing
+571 information, that rule, order, statute, or federal regulation controls.
+572 (9)(a) The following records may not be shared under this section:
+573 (i) records held by the Division of Oil, Gas, and Mining that pertain to any person
+574 and that are gathered under authority of Title 40, Chapter 6, Board and Division of
+- 17 -
+
+H.B. 65 12-09 10:17
+575 Oil, Gas, and Mining; and
+576 (ii) except as provided in Subsection (9)(b), records of publicly funded libraries as
+577 described in Subsection 63G-2-302(1)(c)[; and] .
+578 [(iii) a record described in Section 63G-12-210.]
+579 (b) A publicly funded library may share a record that is a private record under
+580 Subsection 63G-2-302(1)(c) with a law enforcement agency, as defined in Section
+581 53-1-102, if:
+582 (i) the record is a video surveillance recording of the library premises; and
+583 (ii) the law enforcement agency certifies in writing that:
+584 (A) the law enforcement agency believes that the record will provide important
+585 information for a pending investigation into criminal or potentially criminal
+586 behavior; and
+587 (B) the law enforcement agency's receipt of the record will assist the agency to
+588 prevent imminent harm to an individual or imminent and substantial damage to
+589 property.
+590 (10) Records that may evidence or relate to a violation of law may be disclosed to a
+591 government prosecutor, peace officer, or auditor.
+592 Section 8. Section 63G-2-305 is amended to read:
+593 63G-2-305 (Effective 05/05/27). Protected records.
+594 The following records are protected if properly classified by a governmental entity:
+595 (1) trade secrets as defined in Section 13-24-2 if the person submitting the trade secret
+596 provides the governmental entity with the information specified in Section 63G-2-309;
+597 (2)(a) commercial information or nonindividual financial information obtained from a
+598 person if:
+599 (i) disclosure of the information could reasonably be expected to result in unfair
+600 competitive injury to the person submitting the information or would impair the
+601 ability of the governmental entity to obtain necessary information in the future;
+602 (ii) the person submitting the information has a greater interest in prohibiting access
+603 than the public in obtaining access; and
+604 (iii) the person submitting the information provides the governmental entity with the
+605 information specified in Section 63G-2-309; or
+606 (b) confidential economic development information:
+607 (i)(A) if the information is related to an economic development opportunity;
+608 (B) that a person provides to a governmental entity involved with recruiting or
+- 18 -
+
+12-09 10:17 H.B. 65
+609 negotiating with the person to expand the person's existing business within the
+610 state or bring a new business to the state; and
+611 (C) if the person submitting the information provides the governmental entity with
+612 the information specified in Section 63G-2-309; or
+613 (ii) that takes the form of a nondisclosure agreement between a person and a
+614 governmental entity exploring an economic development opportunity;
+615 (3) commercial or financial information acquired or prepared by a governmental entity to
+616 the extent that disclosure would lead to financial speculations in currencies, securities, or
+617 commodities that will interfere with a planned transaction by the governmental entity or
+618 cause substantial financial injury to the governmental entity or state economy;
+619 (4) records, the disclosure of which could cause commercial injury to, or confer a
+620 competitive advantage upon a potential or actual competitor of, a commercial project
+621 entity as defined in Subsection 11-13-103(4);
+622 (5) test questions and answers to be used in future license, certification, registration,
+623 employment, or academic examinations;
+624 (6) records, the disclosure of which would impair governmental procurement proceedings
+625 or give an unfair advantage to any person proposing to enter into a contract or agreement
+626 with a governmental entity, except, subject to Subsections (1) and (2), that this
+627 Subsection (6) does not restrict the right of a person to have access to, after the contract
+628 or grant has been awarded and signed by all parties:
+629 (a) a bid, proposal, application, or other information submitted to or by a governmental
+630 entity in response to:
+631 (i) an invitation for bids;
+632 (ii) a request for proposals;
+633 (iii) a request for quotes;
+634 (iv) a grant; or
+635 (v) other similar document; or
+636 (b) an unsolicited proposal, as defined in Section 63G-6a-712;
+637 (7) information submitted to or by a governmental entity in response to a request for
+638 information, except, subject to Subsections (1) and (2), that this Subsection (7) does not
+639 restrict the right of a person to have access to the information, after:
+640 (a) a contract directly relating to the subject of the request for information has been
+641 awarded and signed by all parties; or
+642 (b)(i) a final determination is made not to enter into a contract that relates to the
+- 19 -
+
+H.B. 65 12-09 10:17
+643 subject of the request for information; and
+644 (ii) at least two years have passed after the day on which the request for information
+645 is issued;
+646 (8) records that would identify real property or the appraisal or estimated value of real or
+647 personal property, including intellectual property, under consideration for public
+648 acquisition before any rights to the property are acquired unless:
+649 (a) public interest in obtaining access to the information is greater than or equal to the
+650 governmental entity's need to acquire the property on the best terms possible;
+651 (b) the information has already been disclosed to persons not employed by or under a
+652 duty of confidentiality to the entity;
+653 (c) in the case of records that would identify property, potential sellers of the described
+654 property have already learned of the governmental entity's plans to acquire the
+655 property;
+656 (d) in the case of records that would identify the appraisal or estimated value of
+657 property, the potential sellers have already learned of the governmental entity's
+658 estimated value of the property; or
+659 (e) the property under consideration for public acquisition is a single family residence
+660 and the governmental entity seeking to acquire the property has initiated negotiations
+661 to acquire the property as required under Section 78B-6-505;
+662 (9) records prepared in contemplation of sale, exchange, lease, rental, or other compensated
+663 transaction of real or personal property including intellectual property, which, if
+664 disclosed before completion of the transaction, would reveal the appraisal or estimated
+665 value of the subject property, unless:
+666 (a) the public interest in access is greater than or equal to the interests in restricting
+667 access, including the governmental entity's interest in maximizing the financial
+668 benefit of the transaction; or
+669 (b) when prepared by or on behalf of a governmental entity, appraisals or estimates of
+670 the value of the subject property have already been disclosed to persons not
+671 employed by or under a duty of confidentiality to the entity;
+672 (10) records created or maintained for civil, criminal, or administrative enforcement
+673 purposes or audit purposes, or for discipline, licensing, certification, or registration
+674 purposes, if release of the records:
+675 (a) reasonably could be expected to interfere with investigations undertaken for
+676 enforcement, discipline, licensing, certification, or registration purposes;
+- 20 -
+
+12-09 10:17 H.B. 65
+677 (b) reasonably could be expected to interfere with audits, disciplinary, or enforcement
+678 proceedings;
+679 (c) would create a danger of depriving a person of a right to a fair trial or impartial
+680 hearing;
+681 (d) reasonably could be expected to disclose the identity of a source who is not generally
+682 known outside of government and, in the case of a record compiled in the course of
+683 an investigation, disclose information furnished by a source not generally known
+684 outside of government if disclosure would compromise the source; or
+685 (e) reasonably could be expected to disclose investigative or audit techniques,
+686 procedures, policies, or orders not generally known outside of government if
+687 disclosure would interfere with enforcement or audit efforts;
+688 (11) records the disclosure of which would jeopardize the life or safety of an individual;
+689 (12) records the disclosure of which would jeopardize the security of governmental
+690 property, governmental programs, or governmental recordkeeping systems from
+691 damage, theft, or other appropriation or use contrary to law or public policy;
+692 (13) records that, if disclosed, would jeopardize the security or safety of a correctional
+693 facility, or records relating to incarceration, treatment, probation, or parole, that would
+694 interfere with the control and supervision of an offender's incarceration, treatment,
+695 probation, or parole;
+696 (14) records that, if disclosed, would reveal recommendations made to the Board of
+697 Pardons and Parole by an employee of or contractor for the Department of Corrections,
+698 the Board of Pardons and Parole, or the Department of Health and Human Services that
+699 are based on the employee's or contractor's supervision, diagnosis, or treatment of any
+700 person within the board's jurisdiction;
+701 (15) records and audit workpapers that identify audit, collection, and operational procedures
+702 and methods used by the State Tax Commission, if disclosure would interfere with
+703 audits or collections;
+704 (16) records of a governmental audit agency relating to an ongoing or planned audit until
+705 the final audit is released;
+706 (17) records that are subject to the attorney client privilege;
+707 (18) records prepared for or by an attorney, consultant, surety, indemnitor, insurer,
+708 employee, or agent of a governmental entity for, or in anticipation of, litigation or a
+709 judicial, quasi-judicial, or administrative proceeding;
+710 (19)(a)(i) personal files of a state legislator, including personal correspondence to or
+- 21 -
+
+H.B. 65 12-09 10:17
+711 from a member of the Legislature; and
+712 (ii) notwithstanding Subsection (19)(a)(i), correspondence that gives notice of
+713 legislative action or policy may not be classified as protected under this section;
+714 and
+715 (b)(i) an internal communication that is part of the deliberative process in connection
+716 with the preparation of legislation between:
+717 (A) members of a legislative body;
+718 (B) a member of a legislative body and a member of the legislative body's staff; or
+719 (C) members of a legislative body's staff; and
+720 (ii) notwithstanding Subsection (19)(b)(i), a communication that gives notice of
+721 legislative action or policy may not be classified as protected under this section;
+722 (20)(a) records in the custody or control of the Office of Legislative Research and
+723 General Counsel, that, if disclosed, would reveal a particular legislator's
+724 contemplated legislation or contemplated course of action before the legislator has
+725 elected to support the legislation or course of action, or made the legislation or course
+726 of action public; and
+727 (b) notwithstanding Subsection (20)(a), the form to request legislation submitted to the
+728 Office of Legislative Research and General Counsel is a public document unless a
+729 legislator asks that the records requesting the legislation be maintained as protected
+730 records until such time as the legislator elects to make the legislation or course of
+731 action public;
+732 (21) a research request from a legislator to a legislative staff member and research findings
+733 prepared in response to the request;
+734 (22) drafts, unless otherwise classified as public;
+735 (23) records concerning a governmental entity's strategy about:
+736 (a) collective bargaining; or
+737 (b) imminent or pending litigation;
+738 (24) records of investigations of loss occurrences and analyses of loss occurrences that may
+739 be covered by the Risk Management Fund, the Employers' Reinsurance Fund, the
+740 Uninsured Employers' Fund, or similar divisions in other governmental entities;
+741 (25) records, other than personnel evaluations, that contain a personal recommendation
+742 concerning an individual if disclosure would constitute a clearly unwarranted invasion
+743 of personal privacy, or disclosure is not in the public interest;
+744 (26) records that reveal the location of historic, prehistoric, paleontological, or biological
+- 22 -
+
+12-09 10:17 H.B. 65
+745 resources that if known would jeopardize the security of those resources or of valuable
+746 historic, scientific, educational, or cultural information;
+747 (27) records of independent state agencies if the disclosure of the records would conflict
+748 with the fiduciary obligations of the agency;
+749 (28) records of an institution of higher education defined in Section 53H-1-101 regarding
+750 tenure evaluations, appointments, applications for admissions, retention decisions, and
+751 promotions, which could be properly discussed in a meeting closed in accordance with
+752 Title 52, Chapter 4, Open and Public Meetings Act, provided that records of the final
+753 decisions about tenure, appointments, retention, promotions, or those students admitted,
+754 may not be classified as protected under this section;
+755 (29) records of the governor's office, including budget recommendations, legislative
+756 proposals, and policy statements, that if disclosed would reveal the governor's
+757 contemplated policies or contemplated courses of action before the governor has
+758 implemented or rejected those policies or courses of action or made them public;
+759 (30) records of the Office of the Legislative Fiscal Analyst relating to budget analysis,
+760 revenue estimates, and fiscal notes of proposed legislation before issuance of the final
+761 recommendations in these areas;
+762 (31) records provided by the United States or by a government entity outside the state that
+763 are given to the governmental entity with a requirement that they be managed as
+764 protected records if the providing entity certifies that the record would not be subject to
+765 public disclosure if retained by it;
+766 (32) transcripts, minutes, recordings, or reports of the closed portion of a meeting of a
+767 public body except as provided in Section 52-4-206;
+768 (33) records that would reveal the contents of settlement negotiations but not including final
+769 settlements or empirical data to the extent that they are not otherwise exempt from
+770 disclosure;
+771 (34) memoranda prepared by staff and used in the decision-making process by an
+772 administrative law judge, a member of the Board of Pardons and Parole, or a member of
+773 any other body charged by law with performing a quasi-judicial function;
+774 (35) records that would reveal negotiations regarding assistance or incentives offered by or
+775 requested from a governmental entity for the purpose of encouraging a person to expand
+776 or locate a business in Utah, but only if disclosure would result in actual economic harm
+777 to the person or place the governmental entity at a competitive disadvantage, but this
+778 section may not be used to restrict access to a record evidencing a final contract;
+- 23 -
+
+H.B. 65 12-09 10:17
+779 (36) materials to which access must be limited for purposes of securing or maintaining the
+780 governmental entity's proprietary protection of intellectual property rights including
+781 patents, copyrights, and trade secrets;
+782 (37) the name of a donor or a prospective donor to a governmental entity, including an
+783 institution of higher education defined in Section 53H-1-101, and other information
+784 concerning the donation that could reasonably be expected to reveal the identity of the
+785 donor, provided that:
+786 (a) the donor requests anonymity in writing;
+787 (b) any terms, conditions, restrictions, or privileges relating to the donation may not be
+788 classified protected by the governmental entity under this Subsection (37); and
+789 (c) except for an institution of higher education defined in Section 53H-1-101, the
+790 governmental unit to which the donation is made is primarily engaged in educational,
+791 charitable, or artistic endeavors, and has no regulatory or legislative authority over
+792 the donor, a member of the donor's immediate family, or any entity owned or
+793 controlled by the donor or the donor's immediate family;
+794 (38) accident reports, except as provided in Sections 41-6a-404, 41-12a-202, and 73-18-13;
+795 (39) a notification of workers' compensation insurance coverage described in Section
+796 34A-2-205;
+797 (40) subject to Subsections (40)(g) and (h), the following records of an institution of higher
+798 education defined in Section 53H-1-101, which have been developed, discovered,
+799 disclosed to, or received by or on behalf of faculty, staff, employees, or students of the
+800 institution:
+801 (a) unpublished lecture notes;
+802 (b) unpublished notes, data, and information:
+803 (i) relating to research; and
+804 (ii) of:
+805 (A) the institution of higher education defined in Section 53H-1-101; or
+806 (B) a sponsor of sponsored research;
+807 (c) unpublished manuscripts;
+808 (d) creative works in process;
+809 (e) scholarly correspondence;
+810 (f) confidential information contained in research proposals;
+811 (g) this Subsection (40) may not be construed to prohibit disclosure of public
+812 information required in accordance with Subsection 53H-14-202(2)(a) or (b); and
+- 24 -
+
+12-09 10:17 H.B. 65
+813 (h) this Subsection (40) may not be construed to affect the ownership of a record;
+814 (41)(a) records in the custody or control of the Office of the Legislative Auditor General
+815 that would reveal the name of a particular legislator who requests a legislative audit
+816 before the date that audit is completed and made public; and
+817 (b) notwithstanding Subsection (41)(a), a request for a legislative audit submitted to the
+818 Office of the Legislative Auditor General is a public document unless the legislator
+819 asks that the records in the custody or control of the Office of the Legislative Auditor
+820 General that would reveal the name of a particular legislator who requests a
+821 legislative audit be maintained as protected records until the audit is completed and
+822 made public;
+823 (42) records that provide detail as to the location of an explosive, including a map or other
+824 document that indicates the location of:
+825 (a) a production facility; or
+826 (b) a magazine;
+827 (43) information contained in the statewide database of the Division of Aging and Adult
+828 Services created by Section 26B-6-210;
+829 (44) information contained in the Licensing Information System described in Title 80,
+830 Chapter 2, Child Welfare Services;
+831 (45) information regarding National Guard operations or activities in support of the
+832 National Guard's federal mission;
+833 (46) records provided by any pawn or secondhand business to a law enforcement agency or
+834 to the central database in compliance with Title 13, Chapter 32a, Pawnshop, Secondhand
+835 Merchandise, and Catalytic Converter Transaction Information Act;
+836 (47) information regarding food security, risk, and vulnerability assessments performed by
+837 the Department of Agriculture and Food;
+838 (48) except to the extent that the record is exempt from this chapter in accordance with
+839 Section 63G-2-106, records related to an emergency plan or program, a copy of which is
+840 provided to or prepared or maintained by the Division of Emergency Management, and
+841 the disclosure of which would jeopardize:
+842 (a) the safety of the general public; or
+843 (b) the security of:
+844 (i) governmental property;
+845 (ii) governmental programs; or
+846 (iii) the property of a private person who provides the Division of Emergency
+- 25 -
+
+H.B. 65 12-09 10:17
+847 Management information;
+848 (49) records of the Department of Agriculture and Food that provides for the identification,
+849 tracing, or control of livestock diseases, including any program established under Title
+850 4, Chapter 24, Utah Livestock Brand and Anti-Theft Act, or Title 4, Chapter 31, Control
+851 of Animal Disease;
+852 (50) as provided in Section 26B-2-709:
+853 (a) information or records held by the Department of Health and Human Services related
+854 to a complaint regarding a provider, program, or facility which the department is
+855 unable to substantiate; and
+856 (b) information or records related to a complaint received by the Department of Health
+857 and Human Services from an anonymous complainant regarding a provider, program,
+858 or facility;
+859 (51) unless otherwise classified as public under Section 63G-2-301 and except as provided
+860 under Section 41-1a-116, an individual's home address, home telephone number, or
+861 personal mobile phone number, if:
+862 (a) the individual is required to provide the information in order to comply with a law,
+863 ordinance, rule, or order of a government entity; and
+864 (b) the subject of the record has a reasonable expectation that this information will be
+865 kept confidential due to:
+866 (i) the nature of the law, ordinance, rule, or order; and
+867 (ii) the individual complying with the law, ordinance, rule, or order;
+868 (52) the portion of the following documents that contains a candidate's residential or
+869 mailing address, if the candidate provides to the filing officer another address or phone
+870 number where the candidate may be contacted:
+871 (a) a declaration of candidacy, a nomination petition, or a certificate of nomination,
+872 described in Section 20A-9-201, 20A-9-202, 20A-9-203, 20A-9-404, 20A-9-405,
+873 20A-9-408, 20A-9-408.5, 20A-9-502, or 20A-9-601;
+874 (b) an affidavit of impecuniosity, described in Section 20A-9-201; or
+875 (c) a notice of intent to gather signatures for candidacy, described in Section 20A-9-408;
+876 (53) the name, home address, work addresses, and telephone numbers of an individual that
+877 is engaged in, or that provides goods or services for, medical or scientific research that is:
+878 (a) conducted within the state system of higher education, as described in Section
+879 53H-1-102; and
+880 (b) conducted using animals;
+- 26 -
+
+12-09 10:17 H.B. 65
+881 (54) in accordance with Section 78A-12-203, any record of the Judicial Performance
+882 Evaluation Commission concerning an individual commissioner's vote, in relation to
+883 whether a judge meets or exceeds minimum performance standards under Subsection
+884 78A-12-203(4), and information disclosed under Subsection 78A-12-203(5)(e);
+885 (55) information collected and a report prepared by the Judicial Performance Evaluation
+886 Commission concerning a judge, unless Section 20A-7-702 or Title 78A, Chapter 12,
+887 Judicial Performance Evaluation Commission, requires disclosure of, or makes public,
+888 the information or report;
+889 (56) records provided or received by the Public Lands Policy Coordinating Office in
+890 furtherance of any contract or other agreement made in accordance with Section
+891 63L-11-202;
+892 (57) information requested by and provided to the 911 Division under Section 63H-7a-302;
+893 (58) in accordance with Section 73-10-33:
+894 (a) a management plan for a water conveyance facility in the possession of the Division
+895 of Water Resources or the Board of Water Resources; or
+896 (b) an outline of an emergency response plan in possession of the state or a county or
+897 municipality;
+898 (59) the following records in the custody or control of the Office of Inspector General of
+899 Medicaid Services, created in Section 63A-13-201:
+900 (a) records that would disclose information relating to allegations of personal
+901 misconduct, gross mismanagement, or illegal activity of a person if the information
+902 or allegation cannot be corroborated by the Office of Inspector General of Medicaid
+903 Services through other documents or evidence, and the records relating to the
+904 allegation are not relied upon by the Office of Inspector General of Medicaid
+905 Services in preparing a final investigation report or final audit report;
+906 (b) records and audit workpapers to the extent they would disclose the identity of a
+907 person who, during the course of an investigation or audit, communicated the
+908 existence of any Medicaid fraud, waste, or abuse, or a violation or suspected
+909 violation of a law, rule, or regulation adopted under the laws of this state, a political
+910 subdivision of the state, or any recognized entity of the United States, if the
+911 information was disclosed on the condition that the identity of the person be
+912 protected;
+913 (c) before the time that an investigation or audit is completed and the final investigation
+914 or final audit report is released, records or drafts circulated to a person who is not an
+- 27 -
+
+H.B. 65 12-09 10:17
+915 employee or head of a governmental entity for the person's response or information;
+916 (d) records that would disclose an outline or part of any investigation, audit survey plan,
+917 or audit program; or
+918 (e) requests for an investigation or audit, if disclosure would risk circumvention of an
+919 investigation or audit;
+920 (60) records that reveal methods used by the Office of Inspector General of Medicaid
+921 Services, the fraud unit, or the Department of Health and Human Services, to discover
+922 Medicaid fraud, waste, or abuse;
+923 (61) information provided to the Department of Health and Human Services or the Division
+924 of Professional Licensing under Subsections 58-67-304(3) and (4) and Subsections
+925 58-68-304(3) and (4);
+926 [(62) a record described in Section 63G-12-210;]
+927 [(63)] (62) captured plate data that is obtained through an automatic license plate reader
+928 system used by a governmental entity as authorized in Section 41-6a-2003;
+929 [(64)] (63) an audio or video recording created by a body-worn camera, as that term is
+930 defined in Section 77-7a-103, that records sound or images inside a hospital or health
+931 care facility as those terms are defined in Section 78B-3-403, inside a clinic of a health
+932 care provider, as that term is defined in Section 78B-3-403, or inside a human services
+933 program as that term is defined in Section 26B-2-101, except for recordings that:
+934 (a) depict the commission of an alleged crime;
+935 (b) record any encounter between a law enforcement officer and a person that results in
+936 death or bodily injury, or includes an instance when an officer fires a weapon;
+937 (c) record any encounter that is the subject of a complaint or a legal proceeding against a
+938 law enforcement officer or law enforcement agency;
+939 (d) contain an officer-involved critical incident as defined in Subsection 76-2-408(1)(f);
+940 or
+941 (e) have been requested for reclassification as a public record by a subject or authorized
+942 agent of a subject featured in the recording;
+943 [(65)] (64) a record pertaining to the search process for a president of an institution of higher
+944 education described in Section 53H-3-302;
+945 [(66)] (65) an audio recording that is:
+946 (a) produced by an audio recording device that is used in conjunction with a device or
+947 piece of equipment designed or intended for resuscitating an individual or for treating
+948 an individual with a life-threatening condition;
+- 28 -
+
+12-09 10:17 H.B. 65
+949 (b) produced during an emergency event when an individual employed to provide law
+950 enforcement, fire protection, paramedic, emergency medical, or other first responder
+951 service:
+952 (i) is responding to an individual needing resuscitation or with a life-threatening
+953 condition; and
+954 (ii) uses a device or piece of equipment designed or intended for resuscitating an
+955 individual or for treating an individual with a life-threatening condition; and
+956 (c) intended and used for purposes of training emergency responders how to improve
+957 their response to an emergency situation;
+958 [(67)] (66) records submitted by or prepared in relation to an applicant seeking a
+959 recommendation by the Research and General Counsel Subcommittee, the Budget
+960 Subcommittee, or the Legislative Audit Subcommittee, established under Section
+961 36-12-8, for an employment position with the Legislature;
+962 [(68)] (67) work papers as defined in Section 31A-2-204;
+963 [(69)] (68) a record made available to Adult Protective Services or a law enforcement
+964 agency under Section 61-1-206;
+965 [(70)] (69) a record submitted to the Insurance Department in accordance with Section
+966 31A-37-201;
+967 [(71)] (70) a record described in Section 31A-37-503;
+968 [(72)] (71) any record created by the Division of Professional Licensing as a result of
+969 Subsection 58-37f-304(5) or 58-37f-702(2)(a)(ii);
+970 [(73)] (72) a record described in Section 72-16-306 that relates to the reporting of an injury
+971 involving an amusement ride;
+972 [(74)] (73) except as provided in Subsection 63G-2-305.5(1), the signature of an individual
+973 on a political petition, or on a request to withdraw a signature from a political petition,
+974 including a petition or request described in the following titles:
+975 (a) Title 10, Utah Municipal Code;
+976 (b) Title 17, Counties;
+977 (c) Title 17B, Limited Purpose Local Government Entities - Special Districts;
+978 (d) Title 17D, Limited Purpose Local Government Entities - Other Entities; and
+979 (e) Title 20A, Election Code;
+980 [(75)] (74) except as provided in Subsection 63G-2-305.5(2), the signature of an individual
+981 in a voter registration record;
+982 [(76)] (75) except as provided in Subsection 63G-2-305.5(3), any signature, other than a
+- 29 -
+
+H.B. 65 12-09 10:17
+983 signature described in Subsection [(74) or (75)] (73) or (74), in the custody of the
+984 lieutenant governor or a local political subdivision collected or held under, or in relation
+985 to, Title 20A, Election Code;
+986 [(77)] (76) a Form I-918 Supplement B certification as described in Title 77, Chapter 38,
+987 Part 5, Victims Guidelines for Prosecutors Act;
+988 [(78)] (77) a record submitted to the Insurance Department under Section 31A-48-103;
+989 [(79)] (78) personal information, as defined in Section 63G-26-102, to the extent disclosure
+990 is prohibited under Section 63G-26-103;
+991 [(80)] (79) an image taken of an individual during the process of booking the individual into
+992 jail, unless:
+993 (a) the individual is convicted of a criminal offense based upon the conduct for which
+994 the individual was incarcerated at the time the image was taken;
+995 (b) a law enforcement agency releases or disseminates the image:
+996 (i) after determining that the individual is a fugitive or an imminent threat to an
+997 individual or to public safety and releasing or disseminating the image will assist
+998 in apprehending the individual or reducing or eliminating the threat; or
+999 (ii) to a potential witness or other individual with direct knowledge of events relevant
+1000 to a criminal investigation or criminal proceeding for the purpose of identifying or
+1001 locating an individual in connection with the criminal investigation or criminal
+1002 proceeding;
+1003 (c) a judge orders the release or dissemination of the image based on a finding that the
+1004 release or dissemination is in furtherance of a legitimate law enforcement interest; or
+1005 (d) the image is displayed to a person who is permitted to view the image under Section
+1006 17-72-802;
+1007 [(81)] (80) a record:
+1008 (a) concerning an interstate claim to the use of waters in the Colorado River system;
+1009 (b) relating to a judicial proceeding, administrative proceeding, or negotiation with a
+1010 representative from another state or the federal government as provided in Section
+1011 73-35-205; and
+1012 (c) the disclosure of which would:
+1013 (i) reveal a legal strategy relating to the state's claim to the use of the water in the
+1014 Colorado River system;
+1015 (ii) harm the ability of the Colorado River Authority of Utah or river commissioner to
+1016 negotiate the best terms and conditions regarding the use of water in the Colorado
+- 30 -
+
+12-09 10:17 H.B. 65
+1017 River system; or
+1018 (iii) give an advantage to another state or to the federal government in negotiations
+1019 regarding the use of water in the Colorado River system;
+1020 [(82)] (81) any part of an application described in Section 63N-16-201 that the Governor's
+1021 Office of Economic Development determines is nonpublic, confidential information that
+1022 if disclosed would result in actual economic harm to the applicant, but this Subsection [
+1023 (82)] (81) may not be used to restrict access to a record evidencing a final contract or
+1024 approval decision;
+1025 [(83)] (82) the following records of a drinking water or wastewater facility:
+1026 (a) an engineering or architectural drawing of the drinking water or wastewater facility;
+1027 (b) except as provided in Section 63G-2-106, a record detailing tools or processes the
+1028 drinking water or wastewater facility uses to secure, or prohibit access to, the records
+1029 described in Subsection [(83)(a)] (82)(a); and
+1030 (c) any record related to an emergency response plan or incident report described in
+1031 Section 19-4-117;
+1032 [(84)] (83) a statement that an employee of a governmental entity provides to the
+1033 governmental entity as part of the governmental entity's personnel or administrative
+1034 investigation into potential misconduct involving the employee if the governmental
+1035 entity:
+1036 (a) requires the statement under threat of employment disciplinary action, including
+1037 possible termination of employment, for the employee's refusal to provide the
+1038 statement; and
+1039 (b) provides the employee assurance that the statement cannot be used against the
+1040 employee in any criminal proceeding;
+1041 [(85)] (84) any part of an application for a Utah Fits All Scholarship account described in
+1042 Section 53F-6-402 or other information identifying a scholarship student as defined in
+1043 Section 53F-6-401;
+1044 [(86)] (85) a record:
+1045 (a) concerning a claim to the use of waters in the Great Salt Lake;
+1046 (b) relating to a judicial proceeding, administrative proceeding, or negotiation with a
+1047 person concerning the claim, including a representative from another state or the
+1048 federal government; and
+1049 (c) the disclosure of which would:
+1050 (i) reveal a legal strategy relating to the state's claim to the use of the water in the
+- 31 -
+
+H.B. 65 12-09 10:17
+1051 Great Salt Lake;
+1052 (ii) harm the ability of the Great Salt Lake commissioner to negotiate the best terms
+1053 and conditions regarding the use of water in the Great Salt Lake; or
+1054 (iii) give an advantage to another person including another state or to the federal
+1055 government in negotiations regarding the use of water in the Great Salt Lake;
+1056 [(87)] (86) a consumer complaint described in Section 13-2-112, unless the consumer
+1057 complaint is reclassified as public as described in Subsection 13-2-112(3);
+1058 [(88)] (87) a record of the Utah water agent, appointed under Section 73-10g-702:
+1059 (a) concerning a claim to the use of waters;
+1060 (b) relating to a judicial proceeding, administrative proceeding, or negotiation with a
+1061 representative from another state, a tribe, the federal government, or other
+1062 government entity as provided in Title 73, Chapter 10g, Part 7, Utah Water Agent;
+1063 and
+1064 (c) the disclosure of which would:
+1065 (i) reveal a legal strategy relating to the state's claim to the use of the water;
+1066 (ii) harm the ability of the Utah water agent to negotiate the best terms and conditions
+1067 regarding the use of water; or
+1068 (iii) give an advantage to another state, a tribe, the federal government, or other
+1069 government entity in negotiations regarding the use of water;
+1070 [(89)] (88) a record created or maintained for an investigation of the Prosecutor Conduct
+1071 Commission, created in Section 75E-8-102, that contains any personal identifying
+1072 information of a prosecuting attorney, including:
+1073 (a) a complaint, or a document that is submitted or created for a complaint, received by
+1074 the Prosecutor Conduct Commission; or
+1075 (b) a finding by the Prosecutor Conduct Commission;
+1076 [(90)] (89) the identity of an agency title insurance producer that makes a report to the
+1077 Insurance Commissioner in accordance with Subsection 31A-23a-204(11)(a);
+1078 [(91)] (90) a record created, submitted, or maintained for an investigation by the Judicial
+1079 Conduct Commission, created in Section 78A-11-101; and
+1080 [(92)] (91) a report that a participating plan provider submits to the state treasurer's office in
+1081 accordance with Subsection 67-4-23(5).
+1082 Section 9. Section 63G-2-305.5 is amended to read:
+1083 63G-2-305.5 (Effective 05/05/27). Viewing or obtaining lists of signatures.
+1084 (1) The records custodian of a signature described in Subsection [63G-2-305(74)]
+- 32 -
+
+12-09 10:17 H.B. 65
+1085 63G-2-305(73) shall, upon request, except for a name or signature classified as private
+1086 under Title 20A, Chapter 2, Voter Registration:
+1087 (a) provide a list of the names of the individuals who signed the petition or request; and
+1088 (b) permit an individual to view, but not take a copy or other image of, the signatures on
+1089 a political petition described in Subsection [63G-2-305(74)] 63G-2-305(73).
+1090 (2) The records custodian of a signature described in Subsection [63G-2-305(75)]
+1091 63G-2-305(74) shall, upon request, except for a name or signature classified as private
+1092 under Title 20A, Chapter 2, Voter Registration:
+1093 (a) provide a list of the names of registered voters, excluding the names that are
+1094 classified as private under Title 20A, Chapter 2, Voter Registration; and
+1095 (b) except for a signature classified as private under Title 20A, Chapter 2, Voter
+1096 Registration, permit an individual to view, but not take a copy or other image of, the
+1097 signature on a voter registration record.
+1098 (3) Except for a signature classified as private under Title 20A, Chapter 2, Voter
+1099 Registration, the records custodian of a signature described in Subsection [
+1100 63G-2-305(76)] 63G-2-305(75) shall, upon request, permit an individual to view, but not
+1101 take a copy or other image of, a signature.
+1102 Section 10. Section 63G-12-102 is amended to read:
+1103 63G-12-102 (Effective 05/05/27). Definitions.
+1104 As used in this chapter:
+1105 [(1) "Basic health insurance plan" means a health plan that is actuarially equivalent to a
+1106 federally qualified high deductible health plan.]
+1107 [(2)] (1) "Department" means the Department of Public Safety created in Section 53-1-103.
+1108 [(3)] (2) "Employee" means an individual employed by an employer under a contract for
+1109 hire.
+1110 [(4)] (3) "Employer" means a person who has one or more employees employed in the same
+1111 business, or in or about the same establishment, under any contract of hire, express or
+1112 implied, oral or written.
+1113 [(5)] (4) "E-verify program" means the electronic verification of the work authorization
+1114 program of the Illegal Immigration Reform and Immigration Responsibility Act of 1996,
+1115 8 U.S.C. Sec. 1324a, known as the e-verify program.
+1116 [(6) "Family member" means for an undocumented individual:]
+1117 [(a) a member of the undocumented individual's immediate family;]
+1118 [(b) the undocumented individual's grandparent;]
+- 33 -
+
+H.B. 65 12-09 10:17
+1119 [(c) the undocumented individual's sibling;]
+1120 [(d) the undocumented individual's grandchild;]
+1121 [(e) the undocumented individual's nephew;]
+1122 [(f) the undocumented individual's niece;]
+1123 [(g) a spouse of an individual described in this Subsection (6); or]
+1124 [(h) an individual who is similar to one listed in this Subsection (6).]
+1125 [(7)] (5) "Federal SAVE program" means the Systematic Alien Verification for Entitlements
+1126 Program operated by the United States Department of Homeland Security or an
+1127 equivalent program designated by the Department of Homeland Security.
+1128 [(8) "Guest worker" means an undocumented individual who holds a guest worker permit.]
+1129 [(9) "Guest worker permit" means a permit issued in accordance with Section 63G-12-207
+1130 to an undocumented individual who meets the eligibility criteria of Section 63G-12-205.]
+1131 [(10) "Immediate family" means for an undocumented individual:]
+1132 [(a) the undocumented individual's spouse; or]
+1133 [(b) a child of the undocumented individual if the child is:]
+1134 [(i) under 21 years old; and]
+1135 [(ii) unmarried.]
+1136 [(11) "Immediate family permit" means a permit issued in accordance with Section
+1137 63G-12-207 to an undocumented individual who meets the eligibility criteria of Section
+1138 63G-12-206.]
+1139 [(12) "Permit" means a permit issued under Part 2, Guest Worker Program, and includes:]
+1140 [(a) a guest worker permit; and]
+1141 [(b) an immediate family permit.]
+1142 [(13) "Permit holder" means an undocumented individual who holds a permit.]
+1143 [(14) "Private employer" means an employer who is not the federal government or a public
+1144 employer.]
+1145 [(15) "Program" means the Guest Worker Program described in Section 63G-12-201.]
+1146 [(16) "Program start date" means the day on which the department is required to implement
+1147 the program under Subsection 63G-12-202(3).]
+1148 [(17)] (6) "Public employer" means an employer that is:
+1149 (a) the state of Utah or any administrative subunit of the state;
+1150 (b) an institution of higher education, as defined in Section 53H-1-101;
+1151 (c) a political subdivision of the state including a county, city, town, school district,
+1152 special district, or special service district; or
+- 34 -
+
+12-09 10:17 H.B. 65
+1153 (d) an administrative subunit of a political subdivision.
+1154 [(18) "Relevant contact information" means the following for an undocumented individual:]
+1155 [(a) the undocumented individual's name;]
+1156 [(b) the undocumented individual's residential address;]
+1157 [(c) the undocumented individual's residential telephone number;]
+1158 [(d) the undocumented individual's personal email address;]
+1159 [(e) the name of the person with whom the undocumented individual has a contract for
+1160 hire;]
+1161 [(f) the name of the contact person for the person listed in Subsection (18)(e);]
+1162 [(g) the address of the person listed in Subsection (18)(e);]
+1163 [(h) the telephone number for the person listed in Subsection (18)(e);]
+1164 [(i) the names of the undocumented individual's immediate family members;]
+1165 [(j) the names of the family members who reside with the undocumented individual; and]
+1166 [(k) any other information required by the department by rule made in accordance with
+1167 Chapter 3, Utah Administrative Rulemaking Act.]
+1168 [(19)] (7) "Restricted account" means the Immigration Act Restricted Account created in
+1169 Section 63G-12-103.
+1170 [(20) "Serious felony" means a felony under:]
+1171 [(a) Section 53-5a-304;]
+1172 [(b) Title 76, Chapter 5, Offenses Against the Individual;]
+1173 [(c) Title 76, Chapter 5b, Sexual Exploitation Act;]
+1174 [(d) Title 76, Chapter 5c, Pornographic and Harmful Materials and Performances;]
+1175 [(e) Title 76, Chapter 5d, Prostitution;]
+1176 [(f) Title 76, Chapter 6, Offenses Against Property;]
+1177 [(g) Title 76, Chapter 7, Offenses Against the Family;]
+1178 [(h) Title 76, Chapter 8, Offenses Against the Administration of Government;]
+1179 [(i) Title 76, Chapter 9, Offenses Against Public Order, Health, and Safety;]
+1180 [(j) Title 76, Chapter 11, Weapons;]
+1181 [(k) Title 76, Chapter 12, Offenses Related to Privacy, Information, and Communication;]
+1182 [(l) Title 76, Chapter 13, Offenses Involving Cruelty to Animals;]
+1183 [(m) Title 76, Chapter 14, Offenses Related to Immigration Status;]
+1184 [(n) Title 76, Chapter 15, Explosives and Weapons of Mass Destruction;]
+1185 [(o) Title 76, Chapter 16, Offenses Concerning Business Practices; and]
+1186 [(p) Title 76, Chapter 17, Offenses Concerning Kickbacks, Pyramid Schemes, and
+- 35 -
+
+H.B. 65 12-09 10:17
+1187 Patterns of Unlawful Activity.]
+1188 [(21)] (8)(a) "Status verification system" means an electronic system operated by the
+1189 federal government, through which an authorized official of a state agency or a
+1190 political subdivision of the state may inquire by exercise of authority delegated
+1191 pursuant to 8 U.S.C. Sec. 1373, to verify the citizenship or immigration status of an
+1192 individual within the jurisdiction of the agency or political subdivision for a purpose
+1193 authorized under this section.
+1194 (b) "Status verification system" includes:
+1195 (i) the e-verify program;
+1196 (ii) an equivalent federal program designated by the United States Department of
+1197 Homeland Security or other federal agency authorized to verify the work
+1198 eligibility status of a newly hired employee pursuant to the Immigration Reform
+1199 and Control Act of 1986;
+1200 (iii) the Social Security Number Verification Service or similar online verification
+1201 process implemented by the United States Social Security Administration; or
+1202 (iv) an independent third-party system with an equal or higher degree of reliability as
+1203 the programs, systems, or processes described in Subsection [(21)(b)(i)] (8)(b)(i),
+1204 (ii), or (iii).
+1205 [(22)] (9) "Unauthorized alien" is as defined in 8 U.S.C. Sec. 1324a(h)(3).
+1206 [(23) "Undocumented individual" means an individual who:]
+1207 [(a) lives or works in the state; and]
+1208 [(b) is not in compliance with the Immigration and Nationality Act, 8 U.S.C. Sec. 1101
+1209 et seq. with regard to presence in the United States.]
+1210 [(24) "U-verify program" means the verification procedure developed by the department in
+1211 accordance with Section 63G-12-210.]
+1212 Section 11. Section 63G-12-103 is amended to read:
+1213 63G-12-103 (Effective 05/05/27). Immigration Act Restricted Account.
+1214 (1) There is created a restricted account within the General Fund known as the
+1215 "Immigration Act Restricted Account."
+1216 (2)(a) The restricted account shall consist of:
+1217 (i) a fee collected under this chapter;
+1218 [(ii) a fine collected under Section 63G-12-207;]
+1219 [(iii) civil penalties imposed under Section 63G-12-211 or 63G-12-306;]
+1220 [(iv)] (ii) money appropriated to the restricted account by the Legislature; and
+- 36 -
+
+12-09 10:17 H.B. 65
+1221 [(v)] (iii) interest earned on the restricted account.
+1222 (b) The restricted account shall earn interest.
+1223 (3) The Legislature may appropriate money from the restricted account to:
+1224 [(a) the department and the Office of the Governor to pay the costs associated with the
+1225 implementation of Section 63G-12-202;]
+1226 [(b)] (a) the department to administer this chapter; and
+1227 [(c) the State Tax Commission for costs associated with implementing Section
+1228 63G-12-203;]
+1229 [(d)] (b) the attorney general for costs associated with:
+1230 (i) litigation related to this chapter;
+1231 (ii) a multi-agency strike force created under Section 67-5-22.7; or
+1232 (iii) a memorandum of understanding executed under Section 67-5-28[; and] .
+1233 [(e) the Identity Theft Restricted Account created in Section 67-5-22.7.]
+1234 Section 12. Section 63G-12-106 is amended to read:
+1235 63G-12-106 (Effective 05/05/27). Severability.
+1236 [(1) If a provision of Part 2, Guest Worker Program, or the application of a provision to a
+1237 person or circumstance is held invalid, the remainder of this chapter may not be given
+1238 effect without the invalid provision or application so that the provisions of this chapter
+1239 are not severable.]
+1240 [(2)] The following provisions are severable from this chapter:
+1241 [(a)] (1) Title 76, Chapter 14, Offenses Related to Immigration Status; and
+1242 [(b)] (2) Section 77-7-2.
+1243 Section 13. Section 63G-12-302 is amended to read:
+1244 63G-12-302 (Effective 05/05/27). Status verification system -- Registration and
+1245 use -- Performance of services -- Unlawful practice.
+1246 (1) As used in this section:
+1247 (a) "Contract" means an agreement for the procurement of goods or services that is
+1248 awarded through a request for proposals process with a public employer and includes
+1249 a sole source contract.
+1250 (b) "Contractor" means a subcontractor, contract employee, staffing agency, or any
+1251 contractor regardless of its tier.
+1252 (2)(a) [Subject to Subsection (5), a] A public employer shall register with and use a
+1253 Status Verification System to verify the federal employment authorization status of a
+1254 new employee.
+- 37 -
+
+H.B. 65 12-09 10:17
+1255 (b) This section shall be enforced without regard to race, religion, gender, ethnicity, or
+1256 national origin.
+1257 (3)(a) [Subject to Subsection (5), beginning] Beginning July 1, 2009:
+1258 (i) a public employer may not enter into a contract for the physical performance of
+1259 services within the state with a contractor unless the contractor registers and
+1260 participates in the Status Verification System to verify the work eligibility status
+1261 of the contractor's new employees that are employed in the state; and
+1262 (ii) a contractor shall register and participate in the Status Verification System in
+1263 order to enter into a contract with a public employer.
+1264 (b)(i) For purposes of compliance with Subsection (3)(a), a contractor is individually
+1265 responsible for verifying the employment status of only new employees who work
+1266 under the contractor's supervision or direction and not those who work for another
+1267 contractor or subcontractor, except as otherwise provided in Subsection (3)(b)(ii).
+1268 (ii) Each contractor or subcontractor who works under or for another contractor shall
+1269 certify to the main contractor by affidavit that the contractor or subcontractor has
+1270 verified through the Status Verification System the employment status of each
+1271 new employee of the respective contractor or subcontractor.
+1272 (c) Subsection (3)(a) does not apply to a contract:
+1273 (i) entered into by the entities referred to in Subsection (3)(a) prior to July 1, 2009,
+1274 even though the contract may involve the physical performance of services within
+1275 the state on or after July 1, 2009; or
+1276 (ii) that involves underwriting, remarketing, broker-dealer activities, securities
+1277 placement, investment advisory, financial advisory, or other financial or
+1278 investment banking services.
+1279 (4)(a) It is unlawful for an employing entity in the state to discharge an employee
+1280 working in Utah who is a United States citizen or permanent resident alien and
+1281 replace the employee with, or have the employee's duties assumed by, an employee
+1282 who:
+1283 (i) the employing entity knows, or reasonably should have known, is an unauthorized
+1284 alien hired on or after July 1, 2009; and
+1285 (ii) is working in the state in a job category:
+1286 (A) that requires equal skill, effort, and responsibility; and
+1287 (B) which is performed under similar working conditions, as defined in 29 U.S.C.[,]
+1288 Sec. 206 (d)(1), as the job category held by the discharged employee.
+- 38 -
+
+12-09 10:17 H.B. 65
+1289 (b) An employing entity, which on the date of a discharge in question referred to in
+1290 Subsection (4)(a) is enrolled in and using the Status Verification System to verify the
+1291 employment eligibility of [its] the employing entity's employees in Utah who are
+1292 hired on or after July 1, 2009, is exempt from liability, investigation, or lawsuit
+1293 arising from an action under this section.
+1294 (c) A cause of action for a violation of this Subsection (4) arises exclusively from the
+1295 provisions of this Subsection (4).
+1296 [(5) On and after the program start date:]
+1297 [(a) a public employer, after hiring an employee, shall verify the employment eligibility
+1298 of the new employee:]
+1299 [(i) through the status verification system if the individual does not hold a permit; and]
+1300 [(ii) through the u-verify program if the individual holds a permit; and]
+1301 [(b) a contractor is considered to be in compliance with this section if, after hiring an
+1302 employee, the contractor verifies the employment eligibility of the new employee:]
+1303 [(i) through the status verification system if the individual does not hold a permit; and]
+1304 [(ii) through the u-verify program if the individual holds a permit.]
+1305 Section 14. Section 63G-12-401 is amended to read:
+1306 63G-12-401 (Effective 05/05/27). Creation of identity documents -- Issuance to
+1307 citizens, nationals, and legal permanent resident aliens -- Exceptions.
+1308 (1) The following entities may create, publish, or otherwise manufacture an identification
+1309 document, identification card, or identification certificate and possess an engraved plate
+1310 or other device for the printing of an identification document:
+1311 (a) a federal, state, or local government agency for employee identification, which is
+1312 designed to identify the bearer as an employee;
+1313 (b) a federal, state, or local government agency for purposes authorized or required by
+1314 law or a legitimate purpose consistent with the duties of the agency, including such
+1315 documents as voter identification cards, identification cards, passports, birth
+1316 certificates, and [Social Security] social security cards; and
+1317 (c) a public school or state or private educational institution to identify the bearer as an
+1318 administrator, faculty member, student, or employee.
+1319 (2) The name of the issuing entity shall be clearly printed upon the face of the identification
+1320 document.
+1321 (3) Except as otherwise provided in Subsections (4) and (5) or by federal law, an entity
+1322 providing an identity document, card, or certificate under Subsection (1)(b) or (c) shall
+- 39 -
+
+H.B. 65 12-09 10:17
+1323 issue the document, card, or certificate only to:
+1324 (a) a United States citizen;
+1325 (b) a national; or
+1326 (c) a legal permanent resident alien.
+1327 (4)(a) Subsection (3) does not apply to an applicant for an identification document who
+1328 presents, in person, valid documentary evidence of the applicant's:
+1329 (i) unexpired immigrant or nonimmigrant visa status for admission into the United
+1330 States;
+1331 (ii) pending or approved application for asylum in the United States;
+1332 (iii) admission into the United States as a refugee;
+1333 (iv) pending or approved application for temporary protected status in the United
+1334 States;
+1335 (v) approved deferred action status; or
+1336 (vi) pending application for adjustment of status to legal permanent resident or
+1337 conditional resident.
+1338 (b)(i) An entity listed in Subsection (1)(b) or (c) may issue a Subsection (1)(b) or (c)
+1339 identification document to an applicant who satisfies the requirements of
+1340 Subsection (4)(a).
+1341 (ii) Except as otherwise provided by federal law, the document is valid only:
+1342 (A) during the period of time of the individual's authorized stay in the United
+1343 States; or
+1344 (B) for one year from the date of issuance if there is no definite end to the
+1345 individual's period of authorized stay.
+1346 (iii) An entity issuing an identification document under this Subsection (4) shall
+1347 clearly indicate on the document:
+1348 (A) that [it] the document is temporary; and
+1349 (B) [its] the document's expiration date.
+1350 (c) An individual may renew a document issued under this Subsection (4) only upon
+1351 presentation of valid documentary evidence that the status by which the individual
+1352 originally qualified for the identification document has been extended by the United
+1353 States Citizenship and Immigration Services or other authorized agency of the United
+1354 States Department of Homeland Security.
+1355 (5)(a) Subsection (3) does not apply to an identification document issued under
+1356 Subsection (1)(c) that:
+- 40 -
+
+12-09 10:17 H.B. 65
+1357 (i) is only valid for use on the educational institution's campus or facility; and
+1358 (ii) includes a statement of the restricted use conspicuously printed upon the face of
+1359 the identification document.
+1360 (b) Subsection (3) does not apply to a license certificate, driving privilege card, or
+1361 identification card issued or renewed under Title 53, Chapter 3, Uniform Driver
+1362 License Act.
+1363 (c) Subsection (3) does not apply to a public transit pass issued by a public transit
+1364 district as defined in Title 17B, Chapter 2a, Part 8, Public Transit District Act, that:
+1365 (i) is only valid for use on the public transit system; and
+1366 (ii) includes a statement of the restricted use conspicuously printed on the face of the
+1367 public transit pass.
+1368 [(d) Subsection (3) does not apply to a permit issued under Section 63G-12-207.]
+1369 [(e) Subsection (3) does not apply to a permit issued under Chapter 14, Utah Pilot
+1370 Sponsored Resident Immigrant Program Act.]
+1371 (6) This section shall be enforced without regard to race, religion, gender, ethnicity, or
+1372 national origin.
+1373 Section 15. Section 63I-2-213 is amended to read:
+1374 63I-2-213 (Effective 05/05/27). Repeal dates: Title 13.
+1375 [(1) Title 13, Chapter 47, Private Employer Verification Act, is repealed on the program
+1376 start date, as defined in Section 63G-12-102.]
+1377 [(2)] Title 13, Chapter 72, Artificial Intelligence Policy Act, is repealed July 1, 2027.
+1378 Section 16. Section 63N-16-201 is amended to read:
+1379 63N-16-201 (Effective 05/05/27). General Regulatory Sandbox Program --
+1380 Application requirements.
+1381 (1) There is created in the regulatory relief office the General Regulatory Sandbox Program.
+1382 (2) In administering the regulatory sandbox, the regulatory relief office:
+1383 (a) shall consult with each applicable agency;
+1384 (b) shall establish a program to enable a person to obtain legal protections and limited
+1385 access to the market in the state to demonstrate an offering without obtaining a
+1386 license or other authorization that might otherwise be required;
+1387 (c) may enter into agreements with or adopt the best practices of corresponding federal
+1388 regulatory agencies or other states that are administering similar programs; and
+1389 (d) may consult with businesses in the state about existing or potential proposals for the
+1390 regulatory sandbox.
+- 41 -
+
+H.B. 65 12-09 10:17
+1391 (3)(a) An applicant for the regulatory sandbox may contact the regulatory relief office to
+1392 request a consultation regarding the regulatory sandbox before submitting an
+1393 application.
+1394 (b) The regulatory relief office shall provide relevant information regarding the
+1395 regulatory sandbox program.
+1396 (c) The regulatory relief office may provide assistance to an applicant in preparing an
+1397 application for submission.
+1398 (4) An applicant for the regulatory sandbox shall provide to the regulatory relief office an
+1399 application in a form prescribed by the regulatory relief office that:
+1400 (a) confirms the applicant is subject to the jurisdiction of the state;
+1401 (b) confirms the applicant has established a physical or virtual location in the state, from
+1402 which the demonstration of an offering will be developed and performed and where
+1403 all required records, documents, and data will be maintained;
+1404 (c) contains relevant personal and contact information for the applicant, including legal
+1405 names, addresses, telephone numbers, email addresses, website addresses, and other
+1406 information required by the regulatory relief office;
+1407 (d) discloses criminal convictions of the applicant or other participating personnel, if any;
+1408 (e) contains a description of the offering to be demonstrated, including statements
+1409 regarding:
+1410 (i) how the offering is subject to licensing, legal prohibition, or other authorization
+1411 requirements outside of the regulatory sandbox;
+1412 (ii) each law or regulation, accompanied by their statutory reference or citation, that
+1413 the applicant seeks to have waived or suspended while participating in the
+1414 regulatory sandbox program;
+1415 (iii) how the offering would benefit consumers;
+1416 (iv) how the offering is different from other offerings available in the state;
+1417 (v) any identifiable, likely, and significant harm to the health, safety, or financial
+1418 well-being of consumers that each law or regulation described in Subsection
+1419 (4)(e)(ii) protects against;
+1420 (vi) what risks might exist for consumers who use or purchase the offering;
+1421 (vii) how participating in the regulatory sandbox would enable a successful
+1422 demonstration of the offering;
+1423 (viii) a description of the proposed demonstration plan, including estimated time
+1424 periods for beginning and ending the demonstration;
+- 42 -
+
+12-09 10:17 H.B. 65
+1425 (ix) recognition that the applicant will be subject to all laws and regulations
+1426 pertaining to the applicant's offering after conclusion of the demonstration; and
+1427 (x) how the applicant will end the demonstration and protect consumers if the
+1428 demonstration fails;
+1429 (f) lists each government agency, if any, that the applicant knows regulates the
+1430 applicant's business; and
+1431 (g) provides any other required information as determined by the regulatory relief office.
+1432 (5) The regulatory relief office may collect an application fee from an applicant that is set in
+1433 accordance with Section 63J-1-504.
+1434 (6) An applicant shall file a separate application for each offering that the applicant wishes
+1435 to demonstrate.
+1436 (7) After an application is filed, the regulatory relief office shall:
+1437 (a) classify, as a protected record, any part of the application that the office determines is
+1438 nonpublic, confidential information that if disclosed would result in actual economic
+1439 harm to the applicant in accordance with Subsection [63G-2-305(82)] 63G-2-305(81);
+1440 (b) consult with each applicable government agency that regulates the applicant's
+1441 business regarding whether more information is needed from the applicant; and
+1442 (c) seek additional information from the applicant that the regulatory relief office
+1443 determines is necessary.
+1444 (8) No later than five business days after the day on which a complete application is
+1445 received by the regulatory relief office, the regulatory relief office shall:
+1446 (a) review the application and refer the application to each applicable government
+1447 agency that regulates the applicant's business;
+1448 (b) provide to the applicant:
+1449 (i) an acknowledgment of receipt of the application; and
+1450 (ii) the identity and contact information of each regulatory agency to which the
+1451 application has been referred for review; and
+1452 (c) provide public notice, on the office's website and through other appropriate means, of
+1453 each law or regulation that the office is considering to suspend or waive under the
+1454 application.
+1455 (9)(a) Subject to Subsections (9)(c) and (9)(g), no later than 30 days after the day on
+1456 which an applicable agency receives a complete application for review, the applicable
+1457 agency shall provide a written report to the director of the applicable agency's
+1458 findings.
+- 43 -
+
+H.B. 65 12-09 10:17
+1459 (b) The report shall:
+1460 (i) describe any identifiable, likely, and significant harm to the health, safety, or
+1461 financial well-being of consumers that the relevant law or regulation protects
+1462 against; and
+1463 (ii) make a recommendation to the regulatory relief office that the applicant either be
+1464 admitted or denied entrance into the regulatory sandbox.
+1465 (c)(i) The applicable agency may request an additional five business days to deliver
+1466 the written report by providing notice to the director, which request shall
+1467 automatically be granted.
+1468 (ii) The applicable agency may only request one extension per application.
+1469 (d) If the applicable agency recommends an applicant under this section be denied
+1470 entrance into the regulatory sandbox, the written report shall include a description of
+1471 the reasons for the recommendation, including why a temporary waiver or suspension
+1472 of the relevant laws or regulations would potentially significantly harm the health,
+1473 safety, or financial well-being of consumers or the public and the likelihood of such
+1474 harm occurring.
+1475 (e) If the agency determines that the consumer's or public's health, safety, and financial
+1476 well-being can be protected through less restrictive means than the existing relevant
+1477 laws or regulations, then the applicable agency shall provide a recommendation of
+1478 how that can be achieved.
+1479 (f) If an applicable agency fails to deliver a written report as described in this Subsection
+1480 (9), the director shall assume that the applicable agency does not object to the
+1481 temporary waiver or suspension of the relevant laws or regulations for an applicant
+1482 seeking to participate in the regulatory sandbox.
+1483 (g) Notwithstanding any other provision of this section, an applicable agency may by
+1484 written notice to the regulatory relief office:
+1485 (i) within the 30 days after the day on which the applicable agency receives a
+1486 complete application for review, or within 35 days if an extension has been
+1487 requested by the applicable agency, reject an application if the applicable agency
+1488 determines, in the applicable agency's discretion, that the applicant's offering fails
+1489 to comply with standards or specifications:
+1490 (A) required by federal law or regulation; or
+1491 (B) previously approved for use by a federal agency; or
+1492 (ii) reject an application that is preliminarily approved by the regulatory relief office,
+- 44 -
+
+12-09 10:17 H.B. 65
+1493 if the applicable agency:
+1494 (A) recommended rejection of the application in accordance with Subsection (9)(d)
+1495 in the agency's written report; and
+1496 (B) provides in the written notice under this Subsection (9)(g), a description of the
+1497 applicable agency's reasons why approval of the application would create a
+1498 substantial risk of harm to the health, safety, or financial well-being of the
+1499 public, or create unreasonable expenses for taxpayers in the state.
+1500 (h) If an applicable agency rejects an application under Subsection (9)(g), the regulatory
+1501 relief office may not approve the application.
+1502 (i) If the applicable agency rejects an application under Subsection (9)(g), the
+1503 applicable agency shall provide the rejection on a form created by the agency and
+1504 signed by the director of the applicable agency.
+1505 (ii) The form shall document the reason for the rejection and show every reasonable
+1506 effort was made to meet with the applicant.
+1507 (10)(a) Upon receiving a written report described in Subsection (9), the director shall
+1508 provide the application and the written report to the advisory committee.
+1509 (b) The director may call the advisory committee to meet as needed, but not less than
+1510 once per quarter if applications are available for review.
+1511 (c) After receiving and reviewing the application and each written report, the advisory
+1512 committee shall provide to the director the advisory committee's recommendation as
+1513 to whether [or not ]the applicant should be admitted as a sandbox participant under
+1514 this chapter.
+1515 (d) As part of the advisory committee's review of each written report, the advisory
+1516 committee shall use the criteria required for an applicable agency as described in
+1517 Subsection (9).
+1518 (11)(a) In reviewing an application and each applicable agency's written report, the
+1519 regulatory relief office shall consult with each applicable agency before admitting an
+1520 applicant into the regulatory sandbox.
+1521 (b) The consultation with each applicable agency may include seeking information about
+1522 whether:
+1523 (i) the applicable agency has previously issued a license or other authorization to the
+1524 applicant; and
+1525 (ii) the applicable agency has previously investigated, sanctioned, or pursued legal
+1526 action against the applicant.
+- 45 -
+
+H.B. 65 12-09 10:17
+1527 (12) In reviewing an application under this section, the regulatory relief office and each
+1528 applicable agency shall consider whether a competitor to the applicant is or has been a
+1529 sandbox participant and, if so, weigh that as a factor in favor of allowing the applicant to
+1530 also become a sandbox participant.
+1531 (13) In reviewing an application under this section, the regulatory relief office shall
+1532 consider whether:
+1533 (a) the applicant's plan will adequately protect consumers from potential harm identified
+1534 by an applicable agency in the applicable agency's written report;
+1535 (b) the risk of harm to consumers is outweighed by the potential benefits to consumers
+1536 from the applicant's participation in the regulatory sandbox; and
+1537 (c) certain state laws or regulations that regulate an offering should not be waived or
+1538 suspended even if the applicant is approved as a sandbox participant, including
+1539 applicable antifraud or disclosure provisions.
+1540 (14)(a) An applicant becomes a sandbox participant if the regulatory relief office
+1541 approves the application for the regulatory sandbox and the regulatory relief office
+1542 enters into a written agreement with the applicant describing the specific laws and
+1543 regulations that are waived or suspended as part of participation in the regulatory
+1544 sandbox.
+1545 (b) Notwithstanding any other provision of this chapter, the regulatory relief office may
+1546 not enter into a written agreement with an applicant and related parties that waives or
+1547 suspends a tax, fee, or charge that is administered by the State Tax Commission or
+1548 that is described in Title 59, Revenue and Taxation.
+1549 (15)(a) The director may deny at the director's sole discretion any application submitted
+1550 under this section for any reason, including if the director determines that the
+1551 preponderance of evidence demonstrates that suspending or waiving enforcement of
+1552 a law or regulation would cause a significant risk of harm to consumers or residents
+1553 of the state.
+1554 (b) If the director denies an application submitted under this section, the regulatory relief
+1555 office shall provide to the applicant a written description of the reasons for not
+1556 allowing the applicant to be a sandbox participant.
+1557 (c) The denial of an application submitted under this section is not subject to:
+1558 (i) agency or judicial review; or
+1559 (ii) the provisions of Title 63G, Chapter 4, Administrative Procedures Act.
+1560 (16) The director shall deny an application for participation in the regulatory sandbox
+- 46 -
+
+12-09 10:17 H.B. 65
+1561 described by this section if the applicant or any person who seeks to participate with the
+1562 applicant in demonstrating an offering has been convicted, entered a plea of nolo
+1563 contendere, or entered a plea of guilty or nolo contendere held in abeyance, for any
+1564 crime involving significant theft, fraud, or dishonesty if the crime bears a significant
+1565 relationship to the applicant's or other participant's ability to safely and competently
+1566 participate in the regulatory sandbox program.
+1567 (17)(a) When an applicant is approved for participation in the regulatory sandbox, the
+1568 director shall provide public notice of the approval on the office's website and
+1569 through other appropriate means.
+1570 (b) The public notice described in Subsection (17)(a) shall state:
+1571 (i) the name of the sandbox participant;
+1572 (ii) the industries the sandbox participant represents; and
+1573 (iii) each law or regulation that is suspended or waived for the sandbox participant as
+1574 allowed by the regulatory sandbox.
+1575 (18) In addition to the information described in Subsection (17), the office shall make the
+1576 following information available on the office's website and through other appropriate
+1577 means:
+1578 (a) documentation regarding the office's determination and grounds for approving each
+1579 sandbox participant; and
+1580 (b) public notice regarding any sandbox participant's revocation to participate in the
+1581 regulatory sandbox.
+1582 Section 17. Section 67-5-22.7 is amended to read:
+1583 67-5-22.7 (Effective 05/05/27) (Repealed 01/01/27). Multi-agency strike force to
+1584 combat violent and other major felony crimes associated with illegal immigration and
+1585 human trafficking -- Fraudulent Documents Identification Unit.
+1586 (1) The Office of the Attorney General is authorized to administer and coordinate the
+1587 operation of a multi-agency strike force to combat violent and other major felony crimes
+1588 committed within the state that are associated with illegal immigration and human
+1589 trafficking.
+1590 (2) The office shall invite officers of the United States Immigration and Customs
+1591 Enforcement and state and local law enforcement personnel to participate in this
+1592 mutually supportive, multi-agency strike force to more effectively utilize their combined
+1593 skills, expertise, and resources.
+1594 (3) The strike force shall focus its efforts on detecting, investigating, deterring, and
+- 47 -
+
+H.B. 65 12-09 10:17
+1595 eradicating violent and other major felony criminal activity related to illegal
+1596 immigration and human trafficking.
+1597 (4) In conjunction with the strike force and subject to available funding, the Office of the
+1598 Attorney General shall establish a Fraudulent Documents Identification Unit:
+1599 (a) for the primary purpose of investigating, apprehending, and prosecuting individuals
+1600 or entities that participate in the sale or distribution of fraudulent documents used for
+1601 identification purposes; and
+1602 (b) to specialize in fraudulent identification documents created and prepared for
+1603 individuals who are unlawfully residing within the state[; and] .
+1604 [(c) to administer the Identity Theft Victims Restricted Account created under
+1605 Subsection (5).]
+1606 [(5)(a) There is created a restricted account in the General Fund known as the "Identity
+1607 Theft Victims Restricted Account."]
+1608 [(b) The Identity Theft Victims Restricted Account shall consist of money appropriated
+1609 to the Identity Theft Victims Restricted Account by the Legislature.]
+1610 [(c) Subject to appropriations from the Legislature, beginning on the program start date,
+1611 as defined in Section 63G-12-102, the Fraudulent Documents Identification Unit may
+1612 expend the money in the Identity Theft Victims Restricted Account to pay a claim as
+1613 provided in this Subsection (5) to a person who is a victim of identity theft
+1614 prosecuted under Section 76-11-215 or 76-6-1102.]
+1615 [(d) To obtain payment from the Identity Theft Victims Restricted Account, a person
+1616 shall file a claim with the Fraudulent Documents Identification Unit by no later than
+1617 one year after the day on which an individual is convicted, pleads guilty to, pleads no
+1618 contest to, pleads guilty in a similar manner to, or resolved by diversion or its
+1619 equivalent an offense under Section 76-11-215 or 76-6-1102 for the theft of the
+1620 identity of the person filing the claim.]
+1621 [(e) A claim filed under this Subsection (5) shall include evidence satisfactory to the
+1622 Fraudulent Documents Identification Unit:]
+1623 [(i) that the person is the victim of identity theft described in Subsection (5)(d); and]
+1624 [(ii) of the actual damages experienced by the person as a result of the identity theft
+1625 that are not recovered from a public or private source.]
+1626 [(f) The Fraudulent Documents Identification Unit shall pay a claim from the Identity
+1627 Theft Victims Restricted Account:]
+1628 [(i) if the Fraudulent Documents Identification Unit determines that the person has
+- 48 -
+
+12-09 10:17 H.B. 65
+1629 provided sufficient evidence to meet the requirements of Subsection (5)(e);]
+1630 [(ii) in the order that claims are filed with the Fraudulent Documents Identification
+1631 Unit; and]
+1632 [(iii) to the extent that it there is money in the Identity Theft Victims Restricted
+1633 Account.]
+1634 [(g) If there is insufficient money in the Identity Theft Victims Restrict Account when a
+1635 claim is filed under this Subsection (5) to pay the claim in full, the Fraudulent
+1636 Documents Identification Unit may pay a claim when there is sufficient money in the
+1637 account to pay the claim in the order that the claims are filed.]
+1638 Section 18. Section 73-35-205 is amended to read:
+1639 73-35-205 (Effective 05/05/27). Records.
+1640 (1) The authority shall maintain a record of the authority and the river commissioner.
+1641 (2) The authority may classify a record in accordance with Title 63G, Chapter 2,
+1642 Government Records Access and Management Act, including a record described in
+1643 Subsection [63G-2-305(81)] 63G-2-305(80).
+1644 Section 19. Section 76-14-209 is amended to read:
+1645 76-14-209 (Effective 05/05/27). Transporting or harboring an alien.
+1646 (1)(a) As used in this section[:]
+1647 [(i) Except as provided in Subsection (1)(a)(ii)], "alien" means an individual who is
+1648 illegally present in the United States.
+1649 [(ii) On or after the program start date, as defined in Section 63G-12-102, "alien"
+1650 does not include an individual who holds a valid permit, as defined in Section
+1651 63G-12-102.]
+1652 (b) Terms defined in Sections 76-1-101.5, 76-14-101, and 76-14-201 apply to this
+1653 section.
+1654 (2) An actor commits transporting or harboring an alien if the actor:
+1655 (a) transports, moves, or attempts to transport into this state or within the state an alien
+1656 for commercial advantage or private financial gain, knowing or in reckless disregard
+1657 of the fact that the alien is in the United States in violation of federal law, in
+1658 furtherance of the illegal presence of the alien in the United States;
+1659 (b) knowingly, with the intent to violate federal immigration law, conceals, harbors, or
+1660 shelters from detection an alien in a place within this state, including a building or
+1661 means of transportation for commercial advantage or private financial gain, knowing
+1662 or in reckless disregard of the fact that the alien is in the United States in violation of
+- 49 -
+
+H.B. 65 12-09 10:17
+1663 federal law;
+1664 (c) encourages or induces an alien to come to, enter, or reside in this state, knowing or in
+1665 reckless disregard of the fact that the alien's coming to, entry, or residence is or will
+1666 be in violation of law; or
+1667 (d) engages in a conspiracy, for commercial advantage or private financial gain, to
+1668 commit any of the offenses listed in Subsection (2)(a), (b), or (c).
+1669 (3)(a) A violation of Subsection (2)(a), (c), or (d) is a third degree felony.
+1670 (b) A violation of Subsection (2)(b) is a class A misdemeanor.
+1671 (4) Nothing in this section prohibits or restricts the provision of:
+1672 (a) a state or local public benefit described in 8 U.S.C. Sec. 1621(b); or
+1673 (b) charitable or humanitarian assistance, including medical care, housing, counseling,
+1674 food, victim assistance, religious services and sacraments, or transportation to and
+1675 from a location where the assistance is provided, by a charitable, educational, or
+1676 religious organization or the employees, agents, or volunteers of a charitable,
+1677 educational, or religious organization, using private funds.
+1678 (5)(a) It is not a violation of this section for a religious denomination or organization or
+1679 an agent, officer, or member of a religious denomination or organization to
+1680 encourage, invite, call, allow, or enable an alien to perform the vocation of a minister
+1681 or missionary for the denomination or organization in the United States as a volunteer
+1682 who is not compensated as an employee, notwithstanding the provision of room,
+1683 board, travel, medical assistance, and other basic living expenses.
+1684 (b) Subsection (5)(a) applies only to an alien who has been a member of the religious
+1685 denomination or organization for at least one year.
+1686 [(6) An individual's participation in Title 63G, Chapter 14, Utah Pilot Sponsored Resident
+1687 Immigrant Program Act, either as a sponsor or resident alien, does not constitute
+1688 encouraging or inducing an alien to come to, enter, or reside in this state in violation of
+1689 Subsection (2)(c).]
+1690 Section 20. Repealer.
+1691 This bill repeals:
+1692 Section 63G-12-101, Title.
+1693 Section 63G-12-201, Department to create program.
+1694 Section 63G-12-202, Federal waivers, exemptions, or authorizations -- Implementation
+1695 without waiver, exemption, or authorization.
+1696 Section 63G-12-203, Coordination with other federal or state laws or programs.
+- 50 -
+
+12-09 10:17 H.B. 65
+1697 Section 63G-12-204, Obtaining a permit -- Uses of permit.
+1698 Section 63G-12-205, Eligibility criteria to obtain and maintain a guest worker permit.
+1699 Section 63G-12-206, Eligibility to obtain and maintain an immediate family permit.
+1700 Section 63G-12-207, Application and renewal process.
+1701 Section 63G-12-208, Conditions during permit term.
+1702 Section 63G-12-209, Proficiency standards for English.
+1703 Section 63G-12-210, Verification of valid permit -- Protected status of information.
+1704 Section 63G-12-211, Prohibited conduct -- Administrative penalties -- Criminal penalties.
+1705 Section 63G-12-212, Sharing of information related to enforcement.
+1706 Section 63G-12-301, Employing unauthorized alien -- Verification of employment
+1707 Section 63G-12-303, Liability protections.
+1708 Section 63G-12-304, Voluntary registration by private employer certifying participation
+1709 Section 63G-12-305, Administrative actions -- Defenses.
+1710 Section 63G-12-306, Penalties.
+1711 Section 63G-14-101, Title.
+1712 Section 63G-14-102, Definitions.
+1713 Section 63G-14-201, Creation of program.
+1714 Section 63G-14-202, Approval as a resident immigrant -- Ineligibility.
+1715 Section 63G-14-203, Sponsorship.
+1716 Section 63G-14-204, Resident immigrant permit.
+1717 Section 63G-14-205, Employment and taxation obligations under the program.
+1718 Section 63G-14-206, Restrictions on activities of resident immigrant.
+1719 Section 63G-14-301, Disqualification from program.
+1720 Section 63G-14-302, Penalties on sponsors.
+1721 Section 21. Effective Date.
+1722 This bill takes effect on May 5, 2027.
+- 51 -

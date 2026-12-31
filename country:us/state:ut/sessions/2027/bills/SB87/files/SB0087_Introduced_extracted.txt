@@ -1,0 +1,283 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-21 14:30 S.B. 87
+1 Master Esthetician Modifications
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Heidi Balderree
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill modifies provisions related to the practice of master esthetics.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ authorizes a licensed master esthetician to perform buccal massage;
+9 ▸ exempts a licensed master esthetician performing massage services within the scope of
+10 master esthetics from certain massage therapy licensure requirements;
+1 1 ▸ allows a licensed master esthetician to advertise, offer, and charge for massage services
+12 within the scope of master esthetics;
+1 3 ▸ exempts certain establishments from massage establishment registration requirements; and
+1 4 ▸ makes technical and conforming changes.
+15 Money Appropriated in this Bill:
+16 None
+17 Other Special Clauses:
+18 None
+19 Utah Code Sections Affected:
+20 AMENDS:
+21 58-11a-302.18 (Effective 05/05/27), as enacted by Laws of Utah 2025, Chapter 491
+22 58-47b-304 (Effective 05/05/27) (Repealed 07/01/34), as last amended by Laws of Utah
+23 2025, Chapter 236
+24 58-47b-304.1 (Effective 05/05/27) (Repealed 07/01/34), as enacted by Laws of Utah
+25 2025, Chapter 236
+26
+27 Be it enacted by the Legislature of the state of Utah:
+28 Section 1. Section 58-11a-302.18 is amended to read:
+29 58-11a-302.18 (Effective 05/05/27). Practice of master esthetics -- Master
+30 esthetics license -- Qualifications.
+S.B.
+87
+
+S.B. 87 12-21 14:30
+31 (1)(a) The practice of master esthetics includes:
+32 (i) body wraps, as defined by administrative rules made by the division;
+33 (ii) hydrotherapy, as defined by administrative rules made by the division;
+34 (iii) limited chemical exfoliation and chemical exfoliation, as defined by
+35 administrative rules made by the division;
+36 (iv) callous removal by buffing or filing;
+37 (v) sanding, including microdermabrasion;
+38 (vi) advanced extraction;
+39 (vii) dermaplaning;
+40 (viii) other esthetic preparations or procedures that use:
+41 (A) the hands; or
+42 (B) a mechanical or electrical apparatus that is approved for use by administrative
+43 rules made by the division;
+44 (ix) the use of a cosmetic medical device to perform nonablative procedures,
+45 including:
+46 (A) laser hair removal;
+47 (B) body contouring;
+48 (C) anti-aging resurfacing enhancements; and
+49 (D) photo rejuvenation;
+50 (x) lymphatic massage by manual or other means as defined by administrative rules
+51 made by the division;
+52 (xi) buccal massage, consisting of manual manipulation of facial tissues from inside
+53 the mouth;
+54 [(xi)] (xii) manual hair removal;
+55 [(xii)] (xiii) cleansing, stimulating, manipulating, exercising, applying oils,
+56 antiseptics, clays or masks, and manual extraction, including a comedone
+57 extractor;
+58 [(xiii)] (xiv) natural nail manicures and pedicures; and
+59 [(xiv)] (xv) eyelash and eyebrow technology.
+60 (b) An individual with a master esthetics license may not perform [any] a service
+61 described in Subsection (1)(a) for the treatment of medical, physical, or mental
+62 ailments.
+63 (c) An individual with a master esthetics license may perform:
+64 (i) a procedure described in Subsections (1)(a)(ix)(A) through (D) [pursuant to] in
+- 2 -
+
+12-21 14:30 S.B. 87
+65 accordance with the requirements described in Section 58-1-506; and
+66 (ii) chemical exfoliation [pursuant to] in accordance with the supervision
+67 requirements established by administrative rules made by the division in
+68 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act.
+69 (d) Except as required in Subsection (1)(c), [a procedure described in this section that is
+70 performed by an individual with a master esthetics license may be performed without
+71 supervision by a medical professional] an individual with a master esthetics license
+72 may perform a procedure described in this section without supervision by a medical
+73 professional.
+74 (2) An individual may not engage in the practice of master esthetics unless the individual
+75 holds a master esthetics license.
+76 (3) An applicant for a master esthetics license shall comply with the requirements of
+77 Section 58-11a-302 and:
+78 (a) attend a licensed or recognized school and complete a curriculum that:
+79 (i) covers:
+80 (A) eyelash and eyebrow technology;
+81 (B) cosmetic medical procedures;
+82 (C) body contouring and lymphatic massage; and
+83 (D) advanced skincare; and
+84 (ii) has a minimum of 1,200 hours of instruction or the equivalent number of credit
+85 hours; or
+86 (b) complete an approved master esthetics apprenticeship.
+87 (4) If the applicant graduates from a recognized school with less than 1,200 hours of
+88 instruction, the applicant may count hours practiced as an esthetician in a jurisdiction
+89 other than Utah to satisfy the 1,200 total hours requirement.
+90 (5) An individual with a master esthetics license may apply credit hours to another license
+91 or permit under this chapter, as allowed in Subsection 58-11a-302(2).
+92 Section 2. Section 58-47b-304 is amended to read:
+93 58-47b-304 (Effective 05/05/27) (Repealed 07/01/34). Exemptions from licensure
+94 -- Individuals.
+95 [(1) In addition to the exemptions from licensure in Section 58-1-307, the following
+96 individuals may perform massage services, subject to the stated circumstances and
+97 limitations, without being a licensed individual:]
+98 [(a) a physician or surgeon licensed under Chapter 67, Utah Medical Practice Act;]
+- 3 -
+
+S.B. 87 12-21 14:30
+99 [(b) a physician assistant licensed under Chapter 70a, Utah Physician Assistant Act;]
+100 [(c) a nurse licensed under Chapter 31b, Nurse Practice Act, or under Chapter 44a,
+101 Nurse Midwife Practice Act;]
+102 [(d) a physical therapist licensed under Chapter 24b, Physical Therapy Practice Act;]
+103 [(e) a physical therapist assistant licensed under Chapter 24b, Physical Therapy Practice
+104 Act, while under the general supervision of a physical therapist;]
+105 [(f) an osteopathic physician or surgeon licensed under Chapter 68, Utah Osteopathic
+106 Medical Practice Act;]
+107 [(g) a chiropractic physician licensed under Chapter 73, Chiropractic Physician Practice
+108 Act;]
+109 [(h) a hospital staff member employed by a hospital, who practices massage as part of
+110 the staff member's responsibilities;]
+111 [(i) an athletic trainer licensed under Chapter 40a, Athletic Trainer Licensing Act;]
+112 [(j) a student in training enrolled in a massage therapy school approved by the division;]
+113 [(k) a naturopathic physician licensed under Chapter 71, Naturopathic Physician Practice
+114 Act;]
+115 [(l)(i) an occupational therapist licensed under Chapter 42a, Occupational Therapy
+116 Practice Act; and]
+117 [(ii) an occupational therapy assistant licensed under Chapter 42a, Occupational
+118 Therapy Practice Act, while under the general supervision of an occupational
+119 therapist;]
+120 [(m) an individual performing animal massage therapy under the rules made by the
+121 division in accordance with Subsection 58-28-307(12);]
+122 [(n) an individual performing gratuitous massage; ]
+123 [(o) an individual:]
+124 [(i) certified by or through, and in good standing with, an industry organization that is
+125 recognized by the division and that represents a profession with established
+126 standards and ethics:]
+127 [(A) who is certified to practice reflexology and whose practice is limited to the
+128 scope of practice of reflexology;]
+129 [(B) who is certified to practice a type of zone therapy, including foot zone
+130 therapy, and whose practice is limited to the scope of practice for which the
+131 individual is certified;]
+132 [(C) who is certified to practice ortho-bionomy and whose practice is limited to
+- 4 -
+
+12-21 14:30 S.B. 87
+133 the scope of practice of ortho-bionomy;]
+134 [(D) who is certified to practice bowenwork and whose practice is limited to the
+135 scope of practice of bowenwork; or]
+136 [(E) who is certified to practice a type of brain integration and whose practice is
+137 limited to the scope of practice for which the individual is certified;]
+138 [(ii) whose clients remain fully clothed from the shoulders to the knees; and]
+139 [(iii) whose clients do not receive gratuitous massage from the individual; and]
+140 [(p)(i) an individual performing massage services who:]
+141 [(A) holds a valid license, permit, certificate, or registration, for massage services
+142 issued by any other jurisdiction of the United States or by a foreign country; or]
+143 [(B) holds a certification from a nationally recognized massage therapy
+144 organization if the nonresident individual is from a jurisdiction of the United
+145 States that does not regulate massage therapy; and]
+146 [(ii) is temporarily performing massage services in this state for a period that does not
+147 exceed 30 days for the purpose of:]
+148 [(A) presenting educational or clinical programs, lectures, seminars, or workshops;]
+149 [(B) providing massage services during an emergency as part of a disaster
+150 response team; or]
+151 [(C) consulting with a licensed individual regarding massage services.]
+152 [(2)] (1) In addition to the exemptions from licensure in Section 58-1-307, the following
+153 individuals may perform massage services, subject to the stated circumstances and
+154 limitations, without being a licensed individual:
+155 (a) an individual who holds a master esthetics license under Chapter 11a, Cosmetology
+156 and Associated Professions Licensing Act, when performing massage services within
+157 the scope of practice described in Subsection 58-11a-302.18(1)(a);
+158 (b) a physical therapist licensed under Chapter 24b, Physical Therapy Practice Act;
+159 (c) a physical therapist assistant licensed under Chapter 24b, Physical Therapy Practice
+160 Act, while under the general supervision of a physical therapist;
+161 (d) an individual performing animal massage therapy under the rules made by the
+162 division in accordance with Subsection 58-28-307(12);
+163 (e) a nurse licensed under Chapter 31b, Nurse Practice Act, or under Chapter 44a, Nurse
+164 Midwife Practice Act;
+165 (f) an athletic trainer licensed under Chapter 40a, Athletic Trainer Licensing Act;
+166 (g)(i) an occupational therapist licensed under Chapter 42a, Occupational Therapy
+- 5 -
+
+S.B. 87 12-21 14:30
+167 Practice Act; and
+168 (ii) an occupational therapy assistant licensed under Chapter 42a, Occupational
+169 Therapy Practice Act, while under the general supervision of an occupational
+170 therapist;
+171 (h) a physician or surgeon licensed under Chapter 67, Utah Medical Practice Act;
+172 (i) an osteopathic physician or surgeon licensed under Chapter 68, Utah Osteopathic
+173 Medical Practice Act;
+174 (j) a physician assistant licensed under Chapter 70a, Utah Physician Assistant Act;
+175 (k) a naturopathic physician licensed under Chapter 71, Naturopathic Physician Practice
+176 Act;
+177 (l) a chiropractic physician licensed under Chapter 73, Chiropractic Physician Practice
+178 Act;
+179 (m) a hospital staff member employed by a hospital who practices massage as part of the
+180 staff member's responsibilities;
+181 (n) a student in training enrolled in a massage therapy school approved by the division;
+182 (o) an individual performing gratuitous massage;
+183 (p) an individual:
+184 (i) certified by or through, and in good standing with, an industry organization that is
+185 recognized by the division and that represents a profession with established
+186 standards and ethics:
+187 (A) who is certified to practice reflexology and whose practice is limited to the
+188 scope of practice of reflexology;
+189 (B) who is certified to practice a type of zone therapy, including foot zone
+190 therapy, and whose practice is limited to the scope of practice for which the
+191 individual is certified;
+192 (C) who is certified to practice ortho-bionomy and whose practice is limited to the
+193 scope of practice of ortho-bionomy;
+194 (D) who is certified to practice bowenwork and whose practice is limited to the
+195 scope of practice of bowenwork; or
+196 (E) who is certified to practice a type of brain integration and whose practice is
+197 limited to the scope of practice for which the individual is certified;
+198 (ii) whose clients remain fully clothed from the shoulders to the knees; and
+199 (iii) whose clients do not receive gratuitous massage from the individual; and
+200 (q)(i) an individual performing massage services who:
+- 6 -
+
+12-21 14:30 S.B. 87
+201 (A) holds a valid license, permit, certificate, or registration for massage services
+202 issued by a jurisdiction of the United States other than Utah or by a foreign
+203 country; or
+204 (B) holds a certification from a nationally recognized massage therapy
+205 organization if the nonresident individual is from a jurisdiction of the United
+206 States that does not regulate massage therapy; and
+207 (ii) is temporarily performing massage services in this state for a period that does not
+208 exceed 30 days:
+209 (A) to present educational or clinical programs, lectures, seminars, or workshops;
+210 (B) to provide massage services during an emergency as part of a disaster
+211 response team; or
+212 (C) to consult with a licensed individual regarding massage services.
+213 (2) An individual described in Subsection (1) may not represent oneself as a massage
+214 assistant-in-training, a massage assistant, a massage apprentice, or a licensed massage
+215 therapist.
+216 (3) This chapter may not be construed to:
+217 (a) authorize [any ] an individual licensed under this chapter to engage in [any manner in ]
+218 the practice of medicine as defined by the laws of this state;
+219 (b) require insurance coverage or reimbursement for massage services from third party
+220 payors; or
+221 (c) prevent an insurance carrier from offering coverage for massage services.
+222 (4) Notwithstanding Subsection 58-47b-301(2), an individual described in Subsection (1)(a)
+223 may advertise, offer, and charge for massage services within the scope of practice
+224 described in Subsection 58-11a-302.18(1)(a) without obtaining a license under this
+225 chapter.
+226 Section 3. Section 58-47b-304.1 is amended to read:
+227 58-47b-304.1 (Effective 05/05/27) (Repealed 07/01/34). Exemptions from
+228 registration -- Massage establishments.
+229 The following establishments or facilities are exempt from registering as massage
+230 establishments:
+231 (1) hospitals or medical clinics;
+232 (2) physician offices;
+233 (3) physical therapy facilities;
+234 (4) chiropractic offices;
+- 7 -
+
+S.B. 87 12-21 14:30
+235 (5) athletic training facilities or institutions of secondary or higher education when massage
+236 services are performed in connection with employment related to athletic teams;
+237 (6) a sole practitioner who only rents or leases to a sole practitioner if the sole practitioner
+238 meets the requirements described in Section 58-47b-504;[ and]
+239 (7) an establishment or facility where the only massage services performed are within the
+240 scope of practice described in Subsection 58-11a-302.18(1)(a) by individuals who hold a
+241 master esthetics license under Chapter 11a, Cosmetology and Associated Professions
+242 Licensing Act; and
+243 [(7)] (8) other facilities as defined by rule.
+244 Section 4. Effective Date.
+245 This bill takes effect on May 5, 2027.
+- 8 -

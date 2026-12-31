@@ -1,0 +1,157 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-07 12:07 S.B. 31
+1 Open and Public Meeting Modifications
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Todd Weiler
+House Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Political Subdivisions Interim Committee recommended this bill.
+6 Legislative Vote: 12 voting for 1 voting against 2 absent
+7 General Description:
+8 This bill modifies remedies available in certain actions brought under the Open and Public
+9 Meetings Act.
+10 Highlighted Provisions:
+11 This bill:
+1 2 ▸ modifies the time period to commence a suit challenging a final action;
+1 3 ▸ removes a provision authorizing a court to award attorney fees and costs to a plaintiff in
+14 certain actions brought under the Open and Public Meetings Act (OPMA);
+1 5 ▸ provides retrospective operation, back to March 25, 2027, relating to a provision
+16 authorizing a court to award attorney fees and costs to a prevailing party in an action
+17 brought under OPMA;
+1 8 ▸ provides a process for a public body to cure an alleged violation of the Open and Public
+19 Meetings Act before a person may commence a suit based on the alleged violation; and
+2 0 ▸ makes technical and conforming changes.
+21 Money Appropriated in this Bill:
+22 None
+23 Other Special Clauses:
+24 This bill provides retrospective operation.
+25 Utah Code Sections Affected:
+26 AMENDS:
+27 52-4-302 (Effective 05/05/27), as last amended by Laws of Utah 2024, Chapter 392
+28 52-4-303 (Effective 05/05/27) (Applies beginning 03/25/27), as last amended by Laws of
+29 Utah 2006, Chapter 263 and renumbered and amended by Laws of Utah 2006, Chapter 14
+30 ENACTS:
+S.B.
+31
+
+S.B. 31 12-07 12:07
+31 52-4-306 (Effective 05/05/27), Utah Code Annotated 1953
+32
+33 Be it enacted by the Legislature of the state of Utah:
+34 Section 1. Section 52-4-302 is amended to read:
+35 52-4-302 (Effective 05/05/27). Suit to void final action -- Exceptions.
+36 (1)[(a) Any] Subject to Section 52-4-306, a court of competent jurisdiction may void a
+37 final action taken in violation of:
+38 (a) Section 52-4-201[,] ;
+39 (b) Section 52-4-202[,] ;
+40 (c) Section 52-4-207[,] ;
+41 (d) Section 52-4-208[,] ; or
+42 (e) Section 52-4-209[ is voidable by a court of competent jurisdiction].
+43 [(b)] (2) A court may not void a final action:
+44 (a) taken by a public body for failure to comply with the posting written notice
+45 requirements under Subsection 52-4-202(3)(a) if:
+46 (i) the posting is made for a meeting that is held before April 1, 2009; or
+47 (ii)(A) the public body otherwise complies with the provisions of Section 52-4-202;
+48 and
+49 (B) the failure [was a result of] results from an unforeseen [Internet] internet
+50 hosting or communication technology failure[.] ; or
+51 (b) that a public body has cured under Section 52-4-306.
+52 [(2) Except as provided under Subsection (3), a suit to void final action shall be
+53 commenced within 90 days after the date of the action.]
+54 [(3) A suit to void final action concerning the issuance of bonds, notes, or other evidences
+55 of indebtedness shall be commenced within 30 days after the date of the action.]
+56 [(4) In a suit under this section to void a final action in violation of Section 52-4-208, a
+57 court may award a prevailing plaintiff a reasonable attorney fee and costs.]
+58 Section 2. Section 52-4-303 is amended to read:
+59 52-4-303 (Effective 05/05/27) (Applies beginning 03/25/27). Enforcement of
+60 chapter -- Suit to compel compliance.
+61 (1) The attorney general and county attorneys of the state shall enforce this chapter.
+62 (2) The attorney general shall, on at least a yearly basis, provide notice to all public bodies
+63 that are subject to this chapter of any material changes to the requirements for the
+64 conduct of meetings under this chapter.
+- 2 -
+
+12-07 12:07 S.B. 31
+65 (3) [A] Subject to Section 52-4-306, a person denied any right under this chapter may
+66 commence suit in a court of competent jurisdiction to:
+67 (a) compel compliance with or enjoin violations of this chapter; or
+68 (b) determine the chapter's applicability to discussions or decisions of a public body.
+69 (4) [The] Except as provided in Subsection (5), the court may award reasonable attorney
+70 fees and court costs to a [successful plaintiff] prevailing party in a suit under this chapter.
+71 (5) The court may not award attorney fees or court costs to a prevailing party in a suit filed
+72 under this chapter before March 25, 2027.
+73 Section 3. Section 52-4-306 is enacted to read:
+74 52-4-306 (Effective 05/05/27). Opportunity to cure alleged violations.
+75 (1) A person may not bring a suit under Section 52-4-302 or 52-4-303, unless:
+76 (a) the person timely provides the notice described in Subsection (3); and
+77 (b) the public body fails to cure the violations alleged in the notice described in
+78 Subsection (3), in accordance with the requirements of this section, before the
+79 applicable cure period described in Subsection (7) ends.
+80 (2) A suit to void final action under Section 52-4-302 is barred unless the person described
+81 in Subsection (1):
+82 (a) if the final action relates to the issuance of bonds, notes, or other evidence of
+83 indebtedness, brings the suit within 30 days after the day on which the applicable
+84 cure period described in Subsection (7) ends; or
+85 (b) if the final action relates to a matter other than a matter described in Subsection (2)(a),
+86 brings the suit within 60 days after the day on which the applicable cure period
+87 described in Subsection (7) ends.
+88 (3) Before a person brings a suit under Section 52-4-302 or 52-4-303, the person shall
+89 provide written notice to the public body that committed the alleged violation, before the
+90 later of:
+91 (a) 15 days after the day on which the public body committed the alleged violation; or
+92 (b) 15 days after the day on which the person could have reasonably been aware of the
+93 alleged violation.
+94 (4) No later than 14 days after the day on which a public body receives a notice described
+95 in Subsection (3), the public body shall respond in writing to the person who provided
+96 the notice stating whether the public body intends to cure each alleged violation
+97 described in the notice.
+98 (5) A public body that states under Subsection (4) that the public body intends to cure an
+- 3 -
+
+S.B. 31 12-07 12:07
+99 alleged violation of this chapter shall, for each alleged violation, include in the written
+100 response:
+101 (a) a description of any final action that the public body intends to cure;
+102 (b) the steps the public body intends to take to cure the alleged violation; and
+103 (c) a proposed timeline to cure the alleged violation, including the date, time, and place
+104 of any public meeting that is required to cure the alleged violation.
+105 (6)(a) If curing an alleged violation requires a public meeting, the public body shall hold
+106 the public meeting no later than 30 days after the day on which the public body
+107 provides the response described in Subsections (4) and (5).
+108 (b) If a public body may cure an alleged violation by a means other than holding a
+109 public meeting, the public body shall cure the alleged violation no later than 30 days
+110 after the day on which the public body provides the response described in
+111 Subsections (4) and (5).
+112 (7) The cure period ends:
+113 (a) 14 days after the day on which the public body receives the notice described in
+114 Subsection (3), if the public body fails to timely provide the response described in
+115 Subsections (4) and (5);
+116 (b) 30 days after the day on which the public body timely provides the response
+117 described in Subsections (4) and (5), if the public body fails to timely cure an alleged
+118 violation included in the written notice described in Subsection (3); or
+119 (c) the day on which the public body timely provides the response described in
+120 Subsection (4), concerning a violation alleged by the person in the notice described in
+121 Subsection (3) that the public body declines to cure in the response described in
+122 Subsection (4).
+123 (8) Notwithstanding any other provision of this section, a suit to void final action under
+124 Section 52-4-302, or a suit described in Section 52-4-303, is barred unless the person
+125 brings the suit within 90 days after the day on which the public body commits an alleged
+126 violation of this chapter.
+127 Section 4. Effective Date.
+128 This bill takes effect on May 5, 2027.
+129 Section 5. Retrospective operation.
+130 Section 52-4-303 (Effective 05/05/27) (Applies beginning 03/25/27) has retrospective
+131 operation to March 25, 2027.
+- 4 -

@@ -1,0 +1,71 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-03 13:30 H.B. 14
+1 Alarm System and Security Licensing Advisory Board Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: A. Cory Maloy
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Business and Labor Interim Committee recommended this bill.
+6 Legislative Vote: 14 voting for 0 voting against 6 absent
+7 General Description:
+8 This bill amends provisions related to the Alarm System and Security Licensing Advisory
+9 Board.
+10 Highlighted Provisions:
+11 This bill:
+1 2 ▸ extends the sunset date of the Alarm System and Security Licensing Advisory Board by
+13 10 years.
+14 Money Appropriated in this Bill:
+15 None
+16 Other Special Clauses:
+17 None
+18 Utah Code Sections Affected:
+19 AMENDS:
+20 63I-1-258, as last amended by Laws of Utah 2026, Chapter 42
+21
+22 Be it enacted by the Legislature of the state of Utah:
+23 Section 1. Section 63I-1-258 is amended to read:
+24 63I-1-258 . Repeal dates: Title 58.
+25 (1) Title 58, Chapter 13, Health Care Providers Immunity from Liability Act, is repealed
+26 July 1, 2036.
+27 (2) Title 58, Chapter 15, Health Facility Administrator Act, is repealed July 1, 2035.
+28 (3) Title 58, Chapter 20b, Environmental Health Scientist Act, is repealed July 1, 2028.
+29 (4) Subsection 58-37-304(6)(d), regarding a seven-day opiate supply restriction, is repealed
+30 July 1, 2032.
+H.B.
+14
+
+H.B. 14 12-03 13:30
+31 (5) Section 58-37-309, Drugs for behavioral health treatment, is repealed July 1, 2027.
+32 (6) Title 58, Chapter 40, Recreational Therapy Practice Act, is repealed July 1, 2033.
+33 (7) Title 58, Chapter 41, Speech-Language Pathology and Audiology Licensing Act, is
+34 repealed July 1, 2036.
+35 (8) Title 58, Chapter 46a, Hearing Instrument Specialist Licensing Act, is repealed July 1,
+36 2036.
+37 (9) Title 58, Chapter 47b, Massage Therapy Practice Act, is repealed July 1, 2034.
+38 (10) Subsection 58-47b-102(8), defining massage assistant, is repealed July 1, 2029.
+39 (11) Subsection 58-47b-102(9), defining massage assistant-in-training, is repealed July 1,
+40 2029.
+41 (12) Subsection 58-47b-302(1), regarding applicant for a massage assistant-in-training, is
+42 repealed July 1, 2029.
+43 (13) Subsection 58-47b-302(2), regarding applicant for a massage assistant, is repealed July
+44 1, 2029.
+45 (14) Subsection 58-47b-303(3)(b), regarding expiration of a massage assistant-in-training
+46 license, is repealed July 1, 2029.
+47 (15) Title 58, Chapter 61, Part 7, Behavior Analyst Licensing Act, is repealed July 1, 2036.
+48 (16) Subsection 58-91-201(1)(a), regarding the Alarm System and Security Licensing
+49 Advisory Board, is repealed [July 1, 2027] July 1, 2037.
+50 Section 2. Effective Date.
+51 This bill takes effect on May 5, 2027.
+- 2 -

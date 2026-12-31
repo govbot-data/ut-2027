@@ -1,0 +1,169 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-15 13:51 S.B. 82
+1 Biomarker Testing Privacy
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Keith Grover
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses privacy of an individual's biomarker information.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ establishes that an employer may not access or consider an individual's biomarker
+9 information;
+1 0 ▸ prohibits an employer from requiring an individual to take a biomarker test; and
+1 1 ▸ defines terms.
+12 Money Appropriated in this Bill:
+13 None
+14 Other Special Clauses:
+15 None
+16 Utah Code Sections Affected:
+17 AMENDS:
+18 13-60-203, as renumbered and amended by Laws of Utah 2023, Chapter 327
+19 13-60-204, as renumbered and amended by Laws of Utah 2023, Chapter 327
+20
+21 Be it enacted by the Legislature of the state of Utah:
+22 Section 1. Section 13-60-203 is amended to read:
+23 13-60-203 . Definitions.
+24 As used in this part:
+25 (1)(a) "Biomarker" means a characteristic that is objectively measured and evaluated as
+26 an indicator of normal biological processes, pathogenic processes, or pharmacologic
+27 responses to a specific therapeutic intervention, including known gene-drug
+28 interactions for medications that are being used or considered for use.
+29 (b) "Biomarker" includes gene mutation, characteristics of genes, or protein expression.
+30 (2) "Biomarker analysis" or "biomarker test" means the testing or analysis of an individual's
+S.B.
+82
+
+S.B. 82 12-15 13:51
+31 tissue, blood, or other biospecimen for the presence of a biomarker, including a
+32 single-analyte test, multi-plex panel test, protein expression, and whole exome, whole
+33 genome, and whole transcriptome sequencing.
+34 (3) "Blood relative" means an individual's biologically related:
+35 (a) parent;
+36 (b) grandparent;
+37 (c) child;
+38 (d) grandchild;
+39 (e) sibling;
+40 (f) uncle;
+41 (g) aunt;
+42 (h) nephew;
+43 (i) niece; or
+44 (j) first cousin.
+45 [(2)] (4) "DNA" means:
+46 (a) deoxyribonucleic acid, ribonucleic acid, and chromosomes, which may be analyzed
+47 to detect heritable diseases or conditions, including the identification of carriers,
+48 predicting risk of disease, or establishing a clinical diagnosis; or
+49 (b) proteins, enzymes, or other molecules associated with a genetic process, which may
+50 be modified, replaced in part or whole, superseded, or bypassed in function by a
+51 health or medical procedure.
+52 [(3)] (5) "DNA sample" means any human biological specimen from which DNA can be
+53 extracted, or DNA extracted from such specimen.
+54 [(4)] (6) "Employer" means the same as that term is defined in Section 34A-2-103.
+55 [(5)] (7)(a) "Genetic analysis" or "genetic test" means the testing, detection, or analysis
+56 of an identifiable individual's DNA that results in information that is derived from the
+57 presence, absence, alteration, or mutation of an inherited gene or genes, or the
+58 presence or absence of a specific DNA marker or markers.
+59 (b) "Genetic analysis" or "genetic test" does not mean:
+60 (i) a routine physical examination;
+61 (ii) a routine chemical, blood, or urine analysis;
+62 (iii) a test to identify the presence of drugs or HIV infection; or
+63 (iv) a test performed due to the presence of signs, symptoms, or other manifestations
+64 of a disease, illness, impairment, or other disorder.
+- 2 -
+
+12-15 13:51 S.B. 82
+65 [(6)] (8) "Genetic procedure" means any therapy, treatment, or medical procedure that is
+66 intended to:
+67 (a) add, remove, alter, activate, change, or cause mutation in an individual's inherited
+68 DNA; or
+69 (b) replace, supersede, or bypass a normal DNA function.
+70 [(7)] (9) "Health care insurance" means the same as that term is defined in Section
+71 31A-1-301.
+72 (10) "Private biomarker information" means any information about an identifiable
+73 individual that:
+74 (a) is derived from the presence or absence of a biomarker;
+75 (b) has been obtained from a biomarker test or analysis of the individual or a blood
+76 relative of the individual; or
+77 (c) relates to the participation of the individual or the individual's blood relative in
+78 research that involves biomarker testing.
+79 [(8)] (11)(a) "Private genetic information" means any information about an identifiable
+80 individual that:
+81 (i) is derived from:
+82 (A) the presence, absence, alteration, or mutation of an inherited gene or genes; or
+83 (B) the presence or absence of a specific DNA marker or markers; and
+84 (ii) has been obtained:
+85 (A) from a genetic test or analysis of the individual's DNA;
+86 (B) from a genetic test or analysis of the DNA of a blood relative of the
+87 individual; or
+88 (C) from a genetic procedure.
+89 (b) "Private genetic information" does not include information that is derived from:
+90 (i) a routine physical examination;
+91 (ii) a routine chemical, blood, or urine analysis;
+92 (iii) a test to identify the presence of drugs or HIV infection; or
+93 (iv) a test performed due to the presence of signs, symptoms, or other manifestations
+94 of a disease, illness, impairment, or other disorder.
+95 Section 2. Section 13-60-204 is amended to read:
+96 13-60-204 . Restrictions on employers.
+97 (1) Except as provided in Subsection (2), an employer may not in connection with a hiring,
+98 promotion, retention, or other related decision:
+- 3 -
+
+S.B. 82 12-15 13:51
+99 (a) access or otherwise [take into consideration] consider private genetic information or
+100 private biomarker information about an individual;
+101 (b) request or require an individual to consent to a release for the purpose of accessing
+102 private genetic information or private biomarker information about the individual;
+103 (c) request or require an individual or the individual's blood relative to submit to:
+104 (i) a genetic test;[ or]
+105 (ii) a genetic procedure; or
+106 (iii) a biomarker test; or
+107 (d) inquire into or otherwise [take into consideration the fact] consider that an individual
+108 or the individual's blood relative has:
+109 (i) taken or refused to take a genetic test;[ or]
+110 (ii) undergone or refused to undergo a genetic procedure[.] ; or
+111 (iii) taken or refused to take a biomarker test.
+112 (2)(a) Notwithstanding Subsection (1), an employer may seek an order compelling the
+113 disclosure of private genetic information held by an individual or third party pursuant
+114 to Subsection (2)(b) in connection with:
+115 (i) an employment-related judicial or administrative proceeding in which the
+116 individual has placed [his] the individual's health at issue; or
+117 (ii) an employment-related decision in which the employer has a reasonable basis to
+118 believe that the individual's health condition poses a real and unjustifiable safety
+119 risk requiring the change or denial of an assignment.
+120 (b)(i) An order compelling the disclosure of private genetic information pursuant to
+121 this Subsection (2) may only be entered upon a finding that:
+122 (A) other ways of obtaining the private information are not available or would not
+123 be effective; and
+124 (B) there is a compelling need for the private genetic information which
+125 substantially outweighs the potential harm to the privacy interests of the
+126 individual.
+127 (ii) An order compelling the disclosure of private genetic information pursuant to this
+128 Subsection (2) shall:
+129 (A) limit disclosure to those parts of the record containing information essential to
+130 fulfill the objective of the order;
+131 (B) limit disclosure to those persons whose need for the information is the basis of
+132 the order; and
+- 4 -
+
+12-15 13:51 S.B. 82
+133 (C) include such other measures as may be necessary to limit disclosure for the
+134 protection of the individual.
+135 (3) Notwithstanding Subsection (1), an employer may require an individual to submit to a
+136 test:
+137 (a) to identify the presence of drugs or alcohol; or
+138 (b) that is required by federal or state law, rule, or regulation.
+139 Section 3. Effective Date.
+140 This bill takes effect on May 5, 2027.
+- 5 -

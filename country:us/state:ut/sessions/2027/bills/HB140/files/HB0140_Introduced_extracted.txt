@@ -1,0 +1,1445 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-17 15:04 H.B. 140
+1 License Plate Reader Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Kristen Chevrier
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill modifies and enacts provisions governing the governmental use of automatic
+6 license plate reader systems.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ defines terms;
+1 0 ▸ limits governmental use of automatic license plate reader systems to specified purposes;
+1 1 ▸ establishes requirements for the ownership, use, sharing, and retention of automatic
+12 license plate reader data;
+1 3 ▸ establishes requirements for automatic license plate reader providers and contracts;
+1 4 ▸ requires audit logs, internal reviews and audits, annual reports, and referral to the state
+15 auditor;
+1 6 ▸ establishes requirements for law enforcement use of automatic license plate reader
+17 systems, including requests from out-of-state law enforcement agencies;
+1 8 ▸ requires a law enforcement agency to obtain supervisory approval before conducting a
+19 historical search of automatic license plate reader data, and a warrant before conducting
+20 a tracking search, subject to specified exceptions;
+2 1 ▸ renumbers the existing criminal penalty and requires referral of misuse by a law
+22 enforcement officer;
+2 3 ▸ makes conforming changes; and
+2 4 ▸ repeals the Automatic License Plate Reader System Act.
+25 Money Appropriated in this Bill:
+26 None
+27 Other Special Clauses:
+28 None
+29 Utah Code Sections Affected:
+30 AMENDS:
+H.B.
+140
+
+H.B. 140 12-17 15:04
+31 53G-8-805, as last amended by Laws of Utah 2026, Chapter 170
+32 63G-2-305, as last amended by Laws of Utah 2026, Chapter 370
+33 72-1-212, as last amended by Laws of Utah 2025, Chapter 452
+34 ENACTS:
+35 63A-19-701, Utah Code Annotated 1953
+36 63A-19-702, Utah Code Annotated 1953
+37 63A-19-703, Utah Code Annotated 1953
+38 63A-19-704, Utah Code Annotated 1953
+39 63A-19-705, Utah Code Annotated 1953
+40 63A-19-706, Utah Code Annotated 1953
+41 63A-19-707, Utah Code Annotated 1953
+42 63A-19-708, Utah Code Annotated 1953
+43 77-23g-101, Utah Code Annotated 1953
+44 77-23g-102, Utah Code Annotated 1953
+45 77-23g-103, Utah Code Annotated 1953
+46 77-23g-104, Utah Code Annotated 1953
+47 RENUMBERS AND AMENDS:
+48 77-23g-105, (Renumbered from 41-6a-2006, as last amended by Laws of Utah 2023,
+49 Chapter 524)
+50 REPEALS:
+51 41-6a-2001, as enacted by Laws of Utah 2013, Chapter 447
+52 41-6a-2002, as last amended by Laws of Utah 2024, Chapter 251
+53 41-6a-2003, as last amended by Laws of Utah 2025, First Special Session, Chapter 9
+54 41-6a-2004, as last amended by Laws of Utah 2023, Chapter 524
+55 41-6a-2005, as last amended by Laws of Utah 2023, Chapter 524
+56
+57 Be it enacted by the Legislature of the state of Utah:
+58 Section 1. Section 53G-8-805 is amended to read:
+59 53G-8-805 . Panic alert device -- Security cameras -- Key box.
+60 (1) As used in this section:
+61 (a) "Emergency responder" means law enforcement, fire service, or emergency medical
+62 personnel authorized by local authorities to respond to school emergencies.
+63 (b) "Universal access key box" means a UL Standard 1037 compliant secure container
+64 designed to store and protect emergency access keys and devices.
+- 2 -
+
+12-17 15:04 H.B. 140
+65 [(b) "Emergency responder" means law enforcement, fire service, or emergency medical
+66 personnel authorized by local authorities to respond to school emergencies.]
+67 (2) In accordance with the results of the school safety needs assessment described in
+68 Section 53G-8-701.5, an LEA shall provide the following with a wearable panic alert
+69 device that shall communicate directly with public safety answering points:
+70 (a) the lead teacher in each classroom; and
+71 (b) beginning July 1, 2027, the appropriate school safety personnel described in
+72 Subsection 53G-8-701.5(2).
+73 (3) An LEA shall ensure, before the school year begins, all school building personnel
+74 receive training on the protocol and appropriate use of the panic alert device described in
+75 Subsection (2).
+76 (4) An LEA shall:
+77 (a) ensure all security cameras within a school building are accessible by:
+78 (i) a local law enforcement agency; and
+79 (ii) public safety answering points;
+80 (b) coordinate with a local law enforcement agency to establish appropriate access
+81 protocols; and
+82 (c) physically mark all hallways and doorways consistent with the incident response
+83 method or system the state security chief creates.
+84 (5) A school building shall include universal access key boxes that:
+85 (a) are installed at main entry points;
+86 (b) contain master keys and access devices providing complete access to all areas of the
+87 school;
+88 (c) are accessible only to authorized emergency responders;
+89 (d) are electronically monitored for tampering; and
+90 (e) are weather-resistant and vandal-resistant.
+91 (6) An LEA shall:
+92 (a) maintain universal access key boxes by:
+93 (i) conducting quarterly inspections;
+94 (ii) updating contents within 24 hours of any lock or access control changes;
+95 (iii) maintaining current key and access device inventories;
+96 (iv) documenting all inspections and updates; and
+97 (v) immediately replacing any damaged or malfunctioning boxes;
+98 (b) coordinate with local emergency responders to:
+- 3 -
+
+H.B. 140 12-17 15:04
+99 (i) determine optimal box placement;
+100 (ii) establish access protocols;
+101 (iii) maintain current emergency contact information; and
+102 (iv) conduct annual reviews of box usage and effectiveness; and
+103 (c) include universal access key box locations and protocols in:
+104 (i) school emergency response plans;
+105 (ii) building schematic diagrams provided to emergency responders; and
+106 (iii) school safety and security training materials.
+107 (7) The state board shall:
+108 (a) establish standards for:
+109 (i) box installation and placement;
+110 (ii) access control and monitoring;
+111 (iii) maintenance schedules; and
+112 (iv) compliance verification;
+113 (b) in direct coordination with the state security chief, ensure new construction or major
+114 remodeling of a school building shall include the installation of automated external
+115 defibrillators in appropriate locations as the state board determines; and
+116 (c) provide technical assistance to LEAs implementing this section.
+117 (8) Nothing in this section:
+118 (a) affects requirements for fire department key boxes under applicable building or fire
+119 codes; or
+120 (b) restricts additional security measures implemented by LEAs that exceed these
+121 requirements.
+122 (9) This section is not subject to the restrictions in Section [41-6a-2003] 63A-19-702.
+123 Section 2. Section 63A-19-701 is enacted to read:
+124 Part 7. Automatic License Plate Reader Systems
+125 63A-19-701 . Definitions.
+126 As used in this part:
+127 (1) "Alert" means a notification that an automatic license plate reader system generates
+128 when automatic license plate reader data matches a license plate or vehicle on a hotlist.
+129 (2)(a) "Automatic license plate reader data" means information that is captured by, or
+130 derived from, an automatic license plate reader system, including:
+131 (i) a license plate number;
+132 (ii) an image of a vehicle or a license plate;
+- 4 -
+
+12-17 15:04 H.B. 140
+133 (iii) the date and time of capture;
+134 (iv) global positioning system coordinates or other information identifying the
+135 location of capture;
+136 (v) information identifying the camera or device that captured the information; and
+137 (vi) a characteristic of a vehicle, including the make, model, color, or a distinguishing
+138 feature of the vehicle.
+139 (b) "Automatic license plate reader data" includes:
+140 (i) raw camera data;
+141 (ii) metadata associated with information described in Subsection (2)(a); and
+142 (iii) information derived from information described in Subsection (2)(a), including
+143 an alert, an analysis, or a compilation.
+144 (3)(a) "Automatic license plate reader provider" means a person, other than a
+145 governmental entity, that provides to, or on behalf of, a governmental entity:
+146 (i) an automatic license plate reader system;
+147 (ii) storage, hosting, or database services for automatic license plate reader data;
+148 (iii) software or a platform used to search, analyze, or share automatic license plate
+149 reader data; or
+150 (iv) maintenance, support, or another service that involves access to automatic license
+151 plate reader data.
+152 (b) "Automatic license plate reader provider" includes an employee, agent, or
+153 subcontractor of a person described in Subsection (3)(a).
+154 (4)(a) "Automatic license plate reader system" means a system of one or more mobile or
+155 fixed cameras used in combination with computer algorithms to convert an image of
+156 a license plate into computer-readable data.
+157 (b) "Automatic license plate reader system" includes software, a database, a network, or
+158 a platform used to store, search, analyze, or share automatic license plate reader data.
+159 (5) "Disclose" means to provide automatic license plate reader data to a person other than:
+160 (a) the governmental entity that owns the automatic license plate reader data; or
+161 (b) an automatic license plate reader provider acting on behalf of the governmental
+162 entity.
+163 (6) "Historical search" means the same as that term is defined in Section 77-23g-101.
+164 (7) "Hotlist" means a list of license plates or vehicles that an automatic license plate reader
+165 system compares against automatic license plate reader data to generate an alert.
+166 (8) "Law enforcement agency" means the same as that term is defined in Section 53-1-102.
+- 5 -
+
+H.B. 140 12-17 15:04
+167 (9) "Multijurisdictional aggregation service" means a database, platform, or service that
+168 stores, combines, or analyzes automatic license plate reader data collected by or on
+169 behalf of a governmental entity together with automatic license plate reader data from a
+170 jurisdiction outside this state.
+171 (10) "Nongovernmental entity" means a person that is not a governmental entity.
+172 (11) "Secured area" means an area:
+173 (a) enclosed by clear boundaries;
+174 (b) to which access is limited and not open to the public; and
+175 (c) that may be entered only through specific access-control points.
+176 (12) "Tracking search" means the same as that term is defined in Section 77-23g-101.
+177 Section 3. Section 63A-19-702 is enacted to read:
+178 63A-19-702 . Governmental use of automatic license plate reader systems.
+179 (1) This part applies to:
+180 (a) automatic license plate reader data, regardless of whether the automatic license plate
+181 reader data is personal data; and
+182 (b) an automatic license plate reader provider, regardless of whether the automatic
+183 license plate reader provider is a contractor.
+184 (2) Except as provided in Subsection (3), a governmental entity may not:
+185 (a) use an automatic license plate reader system; or
+186 (b) process automatic license plate reader data.
+187 (3) An automatic license plate reader system may be used, and automatic license plate
+188 reader data may be processed by:
+189 (a) a law enforcement agency for a purpose described in Subsection 77-23g-102(1);
+190 (b) a governmental parking enforcement entity to enforce state and local parking laws;
+191 (c) a parking enforcement entity to regulate the use of a parking facility;
+192 (d) a governmental entity to control access to a secured area;
+193 (e) a governmental entity to collect an electronic toll in accordance with Section
+194 72-6-118;
+195 (f) a governmental entity to enforce motor carrier laws;
+196 (g) a public transit district to assess parking needs and conduct a travel pattern analysis;
+197 (h) an institution of higher education described in Section 53H-1-102:
+198 (i) for a purpose described in Subsections (3)(a) through (d); or
+199 (ii) for a research or educational purpose, if the institution of higher education uses
+200 only anonymized data;
+- 6 -
+
+12-17 15:04 H.B. 140
+201 (i) the Utah Inland Port Authority, created in Section 11-58-201, or by an automatic
+202 license plate reader provider acting on behalf of the Utah Inland Port Authority with
+203 the approval of the board of the Utah Inland Port Authority, if:
+204 (i) the automatic license plate reader system is used only within a project area, as
+205 defined in Section 11-58-102, of the Utah Inland Port Authority;
+206 (ii) the purpose of using the automatic license plate reader system is to improve
+207 supply chain efficiency or the efficiency of the movement of goods by analyzing
+208 and researching data related to commercial vehicle traffic; and
+209 (iii) specific license plate information is anonymized;
+210 (j) an international airport owned by a governmental entity to promote efficient
+211 regulation and implementation of traffic control and direction, parking, security, and
+212 other similar operational objectives on the airport campus; or
+213 (k) a governmental entity, including an institution of higher education, to measure
+214 vehicle counts, traffic volume, or visitor use of a park or recreation area, if the
+215 governmental entity discloses only aggregate automatic license plate reader data as
+216 described in Subsection 63A-19-703(9).
+217 (4) A governmental entity may not authorize an automatic license plate reader provider, or
+218 another person acting on behalf of the governmental entity, to use an automatic license
+219 plate reader system or process automatic license plate reader data for a purpose not
+220 described in Subsection (3).
+221 (5) A governmental entity may not use an automatic license plate reader system, or process
+222 automatic license plate reader data, to target an individual based on the individual's
+223 exercise of a right protected by the First Amendment to the United States Constitution.
+224 (6) A governmental entity, or a person acting on behalf of a governmental entity, may not
+225 configure an automatic license plate reader system to exempt a specific vehicle or
+226 license plate from capture, retention, or alerts.
+227 (7) A governmental entity, or a person acting on behalf of a governmental entity, that
+228 operates a camera that is part of an automatic license plate reader system:
+229 (a) shall position the camera to observe a public road, public property, or an area that is
+230 open to the public; and
+231 (b) may not position the camera to capture images of an area in which an individual has
+232 a reasonable expectation of privacy, including an area of private property that is not
+233 readily observable from a public road, public property, or another location that is
+234 open to the public.
+- 7 -
+
+H.B. 140 12-17 15:04
+235 (8) Except for an automatic license plate reader provider that places or operates a camera on
+236 behalf of a governmental entity under a contract that complies with Section 63A-19-705:
+237 (a) a nongovernmental entity may not place or operate a camera that is part of an
+238 automatic license plate reader system on property owned or controlled by a
+239 governmental entity; and
+240 (b) a governmental entity may not authorize a nongovernmental entity to place or
+241 operate a camera described in Subsection (8)(a).
+242 (9) A governmental entity that is not a law enforcement agency may search automatic
+243 license plate reader data that an automatic license plate reader system previously
+244 captured only if:
+245 (a) the individual conducting the search is authorized in writing by the governmental
+246 entity to conduct the search; and
+247 (b) the search is conducted in connection with a specific citation, parking session, toll
+248 transaction, access event, or other specific matter related to a purpose described in
+249 Subsection (3), which the individual conducting the search identifies in the audit log
+250 described in Section 63A-19-706.
+251 (10) A governmental entity may compare automatic license plate reader data to a hotlist
+252 only if:
+253 (a) each license plate or vehicle on the hotlist relates to a purpose described in
+254 Subsection (3); and
+255 (b) the governmental entity updates the hotlist at least once every 24 hours.
+256 Section 4. Section 63A-19-703 is enacted to read:
+257 63A-19-703 . Automatic license plate reader data.
+258 (1) Automatic license plate reader data collected by, or on behalf of, a governmental entity
+259 is owned exclusively by, and remains under the control of, the governmental entity.
+260 (2) An automatic license plate reader provider:
+261 (a) does not acquire an ownership interest or other right in automatic license plate reader
+262 data described in Subsection (1), regardless of a contract term, terms of service,
+263 license, or other agreement;
+264 (b) may process automatic license plate reader data described in Subsection (1) only on
+265 behalf of the governmental entity, for a purpose described in Subsection
+266 63A-19-702(3), and in accordance with this part; and
+267 (c) may not use automatic license plate reader data described in Subsection (1) for the
+268 automatic license plate reader provider's own purposes, sell the automatic license
+- 8 -
+
+12-17 15:04 H.B. 140
+269 plate reader data, or disclose the automatic license plate reader data unless the
+270 governmental entity directs the disclosure in accordance with this part and Title 77,
+271 Chapter 23g, Law Enforcement Use of Automatic License Plate Reader Systems.
+272 (3) A governmental entity or other person may not use automatic license plate reader data
+273 described in Subsection (1) to train, develop, or improve an artificial intelligence model,
+274 a machine learning model, or another algorithm.
+275 (4) Automatic license plate reader data that is maintained by a governmental entity:
+276 (a) in accordance with Section 63G-2-305, is a protected record under Title 63G,
+277 Chapter 2, Government Records Access and Management Act; and
+278 (b) may only be disclosed:
+279 (i) in accordance with the disclosure requirements for a protected record described in
+280 Section 63G-2-202;
+281 (ii) under a court order issued in accordance with Section 77-23g-103;
+282 (iii) under a warrant issued under the Utah Rules of Criminal Procedure or an
+283 equivalent federal warrant; or
+284 (iv) in accordance with Section 77-23g-104.
+285 (5) A governmental entity may not:
+286 (a) sell automatic license plate reader data; or
+287 (b) use or share automatic license plate reader data for a purpose not described in
+288 Subsection 63A-19-702(3).
+289 (6) Except as provided in Section 77-23g-104, a governmental entity or an automatic
+290 license plate reader provider may not contribute, transfer, or provide access to automatic
+291 license plate reader data described in Subsection (1) to a multijurisdictional aggregation
+292 service.
+293 (7) A governmental entity may share automatic license plate reader data with another
+294 governmental entity in this state only:
+295 (a) under a written agreement between the governmental entities; and
+296 (b) for a purpose described in Subsection 63A-19-702(3).
+297 (8) Except for automatic license plate reader data that an automatic license plate reader
+298 provider collects on behalf of a governmental entity, a governmental entity may obtain,
+299 receive, or use automatic license plate reader data from a nongovernmental entity only:
+300 (a) under a warrant issued under the Utah Rules of Criminal Procedure, an equivalent
+301 federal warrant, or a court order issued in accordance with Section 77-23g-103; and
+302 (b) for a purpose described in Subsection 63A-19-702(3).
+- 9 -
+
+H.B. 140 12-17 15:04
+303 (9) Notwithstanding Subsections (4) and (5), a governmental entity may retain and disclose
+304 aggregate automatic license plate reader data for planning or statistical purposes if the
+305 governmental entity does not retain or disclose information identifying a specific license
+306 plate or vehicle.
+307 (10) Except as provided in Subsections (11) and (12), a governmental entity, and an
+308 automatic license plate reader provider acting on behalf of the governmental entity, shall
+309 delete automatic license plate reader data on or before the earlier of:
+310 (a) the day on which the automatic license plate reader data is no longer necessary for
+311 the purpose described in Subsection 63A-19-702(3) for which the governmental
+312 entity collected or obtained the automatic license plate reader data; or
+313 (b) 21 days after the day on which the automatic license plate reader system captures the
+314 automatic license plate reader data.
+315 (11)(a) A governmental entity may retain an individual record of automatic license plate
+316 reader data after the period described in Subsection (10) if:
+317 (i) the governmental entity stores the record separately from the database in which
+318 the automatic license plate reader system stores automatic license plate reader
+319 data; and
+320 (ii) the record is:
+321 (A) the subject of a request described in Subsection 77-23g-103(4);
+322 (B) the subject of a court order described in Subsection 77-23g-103(5), or of a
+323 warrant issued under the Utah Rules of Criminal Procedure or an equivalent
+324 federal warrant;
+325 (C) evidence of a criminal offense; or
+326 (D) evidence in a specific enforcement action or civil action.
+327 (b) Unless another provision of Subsection (11)(a)(ii) applies to the record, a
+328 governmental entity shall delete a record retained under Subsection (11)(a):
+329 (i) for a record described in Subsection (11)(a)(ii)(A), when the period described in
+330 Subsection 77-23g-103(4)(c) ends;
+331 (ii) for a record described in Subsection (11)(a)(ii)(B), after the governmental entity
+332 complies with the court order or warrant;
+333 (iii) for a record described in Subsection (11)(a)(ii)(C), when a law enforcement
+334 agency or prosecuting attorney determines that the record no longer needs to be
+335 retained as evidence under Title 77, Chapter 11c, Retention of Evidence; and
+336 (iv) for a record described in Subsection (11)(a)(ii)(D), in accordance with an
+- 10 -
+
+12-17 15:04 H.B. 140
+337 applicable retention schedule.
+338 (12) A governmental entity may retain automatic license plate reader data collected in
+339 accordance with Section 72-6-118 for as long as necessary to collect a toll or penalty
+340 imposed in accordance with Section 72-6-118.
+341 (13)(a) A governmental entity or an automatic license plate reader provider shall delete
+342 automatic license plate reader data under this section in a manner that makes the
+343 automatic license plate reader data unrecoverable.
+344 (b) A retention schedule may not authorize a governmental entity to retain automatic
+345 license plate reader data for longer than the period permitted under this section.
+346 (14) A governmental entity that, on May 5, 2027, retains automatic license plate reader data
+347 that the governmental entity is not permitted to retain under this section shall delete the
+348 automatic license plate reader data on or before July 1, 2027.
+349 Section 5. Section 63A-19-704 is enacted to read:
+350 63A-19-704 . Automatic license plate reader providers.
+351 (1) An automatic license plate reader provider shall:
+352 (a) provide to the governmental entity a written certification, supported by the results of
+353 testing conducted across differing license plate types, imaging conditions, and
+354 weather conditions, that the automatic license plate reader system meets the
+355 requirements of Subsection (1)(b):
+356 (i) before providing the automatic license plate reader system to the governmental
+357 entity;
+358 (ii) at least once each calendar year after the automatic license plate reader provider
+359 provides the automatic license plate reader system; and
+360 (iii) within 30 days after the day on which the automatic license plate reader provider
+361 makes a change to the hardware or software of the automatic license plate reader
+362 system that may affect the accuracy of the automatic license plate reader system;
+363 (b) ensure that the automatic license plate reader system maintains, across differing
+364 imaging and weather conditions:
+365 (i) before January 1, 2030:
+366 (A) at least 95% character-level accuracy;
+367 (B) at least 95% full-plate accuracy;
+368 (C) a false positive rate of 5% or lower for hotlist and alert matching;
+369 (D) an error rate of 5% or lower for license plate type identification; and
+370 (E) an error rate of 5% or lower for license plate jurisdiction identification; and
+- 11 -
+
+H.B. 140 12-17 15:04
+371 (ii) on or after January 1, 2030:
+372 (A) at least 99% character-level accuracy;
+373 (B) at least 99% full-plate accuracy;
+374 (C) a false positive rate of 1% or lower for hotlist and alert matching;
+375 (D) an error rate of 1% or lower for license plate type identification; and
+376 (E) an error rate of 1% or lower for license plate jurisdiction identification;
+377 (c) maintain the audit log described in Section 63A-19-706;
+378 (d) encrypt automatic license plate reader data during transmission and storage;
+379 (e) comply with Section 63A-19-703 and, upon request of the governmental entity,
+380 certify in writing that the automatic license plate reader provider has deleted
+381 automatic license plate reader data as required by Section 63A-19-703; and
+382 (f) upon request of the governmental entity, permit a person that is independent of the
+383 automatic license plate reader provider to test the automatic license plate reader
+384 system to verify a certification described in Subsection (1)(a).
+385 (2) An automatic license plate reader provider may not:
+386 (a) design, configure, or operate an automatic license plate reader system, or use another
+387 technical or contractual mechanism, for the purpose of circumventing a requirement
+388 of this part;
+389 (b) store or process automatic license plate reader data at a location outside the United
+390 States; or
+391 (c) permit an individual located outside the United States to access automatic license
+392 plate reader data.
+393 Section 6. Section 63A-19-705 is enacted to read:
+394 63A-19-705 . Contracts.
+395 (1) On or before January 1, 2028, the Division of Purchasing and General Services, in
+396 consultation with the Division of Technology Services and the office, shall establish, in
+397 accordance with Title 63G, Chapter 6a, Utah Procurement Code, a cooperative contract
+398 for automatic license plate reader systems and services that:
+399 (a) requires an automatic license plate reader provider to comply with this part;
+400 (b) establishes methods for testing and verifying compliance with the accuracy standards
+401 described in Subsection 63A-19-704(1)(b); and
+402 (c) provides for termination, financial penalties, and other contractual remedies for a
+403 violation of this part.
+404 (2) Beginning May 5, 2028, a governmental entity may enter into, renew, or amend a
+- 12 -
+
+12-17 15:04 H.B. 140
+405 contract for an automatic license plate reader system or service only under the
+406 cooperative contract described in Subsection (1).
+407 (3) An automatic license plate reader provider may not enter into, renew, or amend a
+408 contract, terms of service, license, or other agreement with a governmental entity that
+409 includes a term that conflicts with this part or grants the automatic license plate reader
+410 provider a right described in Subsection 63A-19-703(2)(a), or enforce the term against
+411 the governmental entity.
+412 (4) For a three-year period beginning on the day on which a contract for an automatic
+413 license plate reader system or service is terminated for a violation of this part, the
+414 Division of Purchasing and General Services may not award, and a governmental entity
+415 may not enter into, a contract for an automatic license plate reader system or service
+416 with the automatic license plate reader provider whose contract was terminated.
+417 Section 7. Section 63A-19-706 is enacted to read:
+418 63A-19-706 . Audit logs.
+419 (1) A governmental entity that uses an automatic license plate reader system shall maintain
+420 an audit log that records each:
+421 (a) access to, search of, request for, disclosure of, and deletion of automatic license plate
+422 reader data; and
+423 (b) change to a hotlist or to the configuration or settings of the automatic license plate
+424 reader system.
+425 (2) An entry in the audit log described in Subsection (1) shall identify:
+426 (a) the individual who took the action;
+427 (b) the date and time of the action;
+428 (c) the action taken;
+429 (d) for a search, request, or disclosure, the purpose and any case, incident, citation, or
+430 transaction number, or other matter, associated with the action; and
+431 (e) for a historical search conducted by a law enforcement agency, the individual who
+432 approved the historical search.
+433 (3) A governmental entity:
+434 (a) may not alter or delete an entry in the audit log described in Subsection (1) before
+435 five years after the day on which the recorded event occurs; and
+436 (b) shall make the audit log described in Subsection (1) available to:
+437 (i) the state auditor; and
+438 (ii)(A) if the governmental entity is a law enforcement agency, the Department of
+- 13 -
+
+H.B. 140 12-17 15:04
+439 Criminal Justice, created in Section 75E-2-102; or
+440 (B) if the governmental entity is not a law enforcement agency, the office.
+441 Section 8. Section 63A-19-707 is enacted to read:
+442 63A-19-707 . Audits -- Reports.
+443 (1) At least once each month, a governmental entity that uses an automatic license plate
+444 reader system shall review the audit log described in Section 63A-19-706 to identify any
+445 unauthorized access to, search of, request for, or disclosure of automatic license plate
+446 reader data.
+447 (2) Each calendar year, a governmental entity that uses an automatic license plate reader
+448 system shall conduct an internal audit and, on or before July 1, submit a report of the
+449 internal audit to:
+450 (a) if the governmental entity is a law enforcement agency, the Department of Criminal
+451 Justice; or
+452 (b) if the governmental entity is not a law enforcement agency, the office.
+453 (3) The report described in Subsection (2) shall include, for the preceding calendar year:
+454 (a) the number of cameras the governmental entity uses and the number of alerts
+455 generated;
+456 (b) for a law enforcement agency, for each historical search:
+457 (i) the date of the historical search;
+458 (ii) the dates on which the automatic license plate reader data search was captured;
+459 (iii) the associated crime type or incident category; and
+460 (iv) whether the historical search was a tracking search and, if so, whether the
+461 tracking search was conducted under a warrant or an exception described in
+462 Subsection 77-23g-102(6) or (7);
+463 (c) for a governmental entity that is not a law enforcement agency:
+464 (i) the number of searches described in Subsection 63A-19-702(9); and
+465 (ii) the purposes for which the searches were conducted;
+466 (d) whether the governmental entity deleted automatic license plate reader data as
+467 required by Section 63A-19-703;
+468 (e) the number of disclosures of automatic license plate reader data, by type of recipient;
+469 (f) the number of breaches of system security involving automatic license plate reader
+470 data; and
+471 (g) each instance of noncompliance identified in the internal audit or in a review
+472 described in Subsection (1), and the action the governmental entity took in response.
+- 14 -
+
+12-17 15:04 H.B. 140
+473 (4)(a) If the Department of Criminal Justice or the office determines, based on a report
+474 described in Subsection (2) or other information, that a governmental entity may not
+475 be complying with this part or Title 77, Chapter 23g, Law Enforcement Use of
+476 Automatic License Plate Reader Systems, the Department of Criminal Justice or the
+477 office shall refer the governmental entity to the state auditor.
+478 (b) The state auditor may audit the governmental entity's compliance described in
+479 Subsection (4)(a).
+480 (c) A governmental entity, and an automatic license plate reader provider acting on
+481 behalf of the governmental entity, shall provide the state auditor access to the
+482 records, systems, and personnel necessary to conduct an audit described in
+483 Subsection (4)(b).
+484 (5) On or before November 30 of each year, the Department of Criminal Justice and the
+485 office shall each submit to the Government Operations Interim Committee, the Law
+486 Enforcement and Criminal Justice Interim Committee, and the commission a report that
+487 includes:
+488 (a) a summary of the reports received under Subsection (2);
+489 (b) an evaluation of the value that automatic license plate reader systems provide to
+490 public safety or to the purposes described in Subsection 63A-19-702(3), as applicable;
+491 (c) data regarding retention practices and the frequency of access to retained automatic
+492 license plate reader data over time;
+493 (d) data regarding sharing of automatic license plate reader data among governmental
+494 entities, including with out-of-state law enforcement agencies;
+495 (e) each referral made under Subsection (4)(a); and
+496 (f) any recommendations for legislation.
+497 (6) The Department of Criminal Justice and the office shall each publish the report
+498 described in Subsection (5) on the Department of Criminal Justice's or the office's
+499 website, as applicable.
+500 (7) The office, in consultation with the Department of Criminal Justice, shall make rules, in
+501 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act,
+502 establishing a standard form for the report described in Subsection (2).
+503 Section 9. Section 63A-19-708 is enacted to read:
+504 63A-19-708 . Training.
+505 (1) A governmental entity that uses an automatic license plate reader system shall ensure
+506 that each employee of the governmental entity who has access to automatic license plate
+- 15 -
+
+H.B. 140 12-17 15:04
+507 reader data completes training on:
+508 (a) the requirements of this part; and
+509 (b) the governmental entity's policies regarding automatic license plate reader systems
+510 and automatic license plate reader data.
+511 (2) A law enforcement agency shall ensure that each employee described in Subsection (1)
+512 completes training on Title 77, Chapter 23g, Law Enforcement Use of Automatic
+513 License Plate Reader Systems.
+514 (3) A governmental entity shall ensure that an employee completes the training described in
+515 Subsections (1) and (2):
+516 (a) before the employee first accesses automatic license plate reader data; and
+517 (b) at least once each calendar year after that.
+518 Section 10. Section 63G-2-305 is amended to read:
+519 63G-2-305 . Protected records.
+520 The following records are protected if properly classified by a governmental entity:
+521 (1) trade secrets as defined in Section 13-24-2 if the person submitting the trade secret
+522 provides the governmental entity with the information specified in Section 63G-2-309;
+523 (2)(a) commercial information or nonindividual financial information obtained from a
+524 person if:
+525 (i) disclosure of the information could reasonably be expected to result in unfair
+526 competitive injury to the person submitting the information or would impair the
+527 ability of the governmental entity to obtain necessary information in the future;
+528 (ii) the person submitting the information has a greater interest in prohibiting access
+529 than the public in obtaining access; and
+530 (iii) the person submitting the information provides the governmental entity with the
+531 information specified in Section 63G-2-309; or
+532 (b) confidential economic development information:
+533 (i)(A) if the information is related to an economic development opportunity;
+534 (B) that a person provides to a governmental entity involved with recruiting or
+535 negotiating with the person to expand the person's existing business within the
+536 state or bring a new business to the state; and
+537 (C) if the person submitting the information provides the governmental entity with
+538 the information specified in Section 63G-2-309; or
+539 (ii) that takes the form of a nondisclosure agreement between a person and a
+540 governmental entity exploring an economic development opportunity;
+- 16 -
+
+12-17 15:04 H.B. 140
+541 (3) commercial or financial information acquired or prepared by a governmental entity to
+542 the extent that disclosure would lead to financial speculations in currencies, securities, or
+543 commodities that will interfere with a planned transaction by the governmental entity or
+544 cause substantial financial injury to the governmental entity or state economy;
+545 (4) records, the disclosure of which could cause commercial injury to, or confer a
+546 competitive advantage upon a potential or actual competitor of, a commercial project
+547 entity as defined in Subsection 11-13-103(4);
+548 (5) test questions and answers to be used in future license, certification, registration,
+549 employment, or academic examinations;
+550 (6) records, the disclosure of which would impair governmental procurement proceedings
+551 or give an unfair advantage to any person proposing to enter into a contract or agreement
+552 with a governmental entity, except, subject to Subsections (1) and (2), that this
+553 Subsection (6) does not restrict the right of a person to have access to, after the contract
+554 or grant has been awarded and signed by all parties:
+555 (a) a bid, proposal, application, or other information submitted to or by a governmental
+556 entity in response to:
+557 (i) an invitation for bids;
+558 (ii) a request for proposals;
+559 (iii) a request for quotes;
+560 (iv) a grant; or
+561 (v) other similar document; or
+562 (b) an unsolicited proposal, as defined in Section 63G-6a-712;
+563 (7) information submitted to or by a governmental entity in response to a request for
+564 information, except, subject to Subsections (1) and (2), that this Subsection (7) does not
+565 restrict the right of a person to have access to the information, after:
+566 (a) a contract directly relating to the subject of the request for information has been
+567 awarded and signed by all parties; or
+568 (b)(i) a final determination is made not to enter into a contract that relates to the
+569 subject of the request for information; and
+570 (ii) at least two years have passed after the day on which the request for information
+571 is issued;
+572 (8) records that would identify real property or the appraisal or estimated value of real or
+573 personal property, including intellectual property, under consideration for public
+574 acquisition before any rights to the property are acquired unless:
+- 17 -
+
+H.B. 140 12-17 15:04
+575 (a) public interest in obtaining access to the information is greater than or equal to the
+576 governmental entity's need to acquire the property on the best terms possible;
+577 (b) the information has already been disclosed to persons not employed by or under a
+578 duty of confidentiality to the entity;
+579 (c) in the case of records that would identify property, potential sellers of the described
+580 property have already learned of the governmental entity's plans to acquire the
+581 property;
+582 (d) in the case of records that would identify the appraisal or estimated value of
+583 property, the potential sellers have already learned of the governmental entity's
+584 estimated value of the property; or
+585 (e) the property under consideration for public acquisition is a single family residence
+586 and the governmental entity seeking to acquire the property has initiated negotiations
+587 to acquire the property as required under Section 78B-6-505;
+588 (9) records prepared in contemplation of sale, exchange, lease, rental, or other compensated
+589 transaction of real or personal property including intellectual property, which, if
+590 disclosed before completion of the transaction, would reveal the appraisal or estimated
+591 value of the subject property, unless:
+592 (a) the public interest in access is greater than or equal to the interests in restricting
+593 access, including the governmental entity's interest in maximizing the financial
+594 benefit of the transaction; or
+595 (b) when prepared by or on behalf of a governmental entity, appraisals or estimates of
+596 the value of the subject property have already been disclosed to persons not
+597 employed by or under a duty of confidentiality to the entity;
+598 (10) records created or maintained for civil, criminal, or administrative enforcement
+599 purposes or audit purposes, or for discipline, licensing, certification, or registration
+600 purposes, if release of the records:
+601 (a) reasonably could be expected to interfere with investigations undertaken for
+602 enforcement, discipline, licensing, certification, or registration purposes;
+603 (b) reasonably could be expected to interfere with audits, disciplinary, or enforcement
+604 proceedings;
+605 (c) would create a danger of depriving a person of a right to a fair trial or impartial
+606 hearing;
+607 (d) reasonably could be expected to disclose the identity of a source who is not generally
+608 known outside of government and, in the case of a record compiled in the course of
+- 18 -
+
+12-17 15:04 H.B. 140
+609 an investigation, disclose information furnished by a source not generally known
+610 outside of government if disclosure would compromise the source; or
+611 (e) reasonably could be expected to disclose investigative or audit techniques,
+612 procedures, policies, or orders not generally known outside of government if
+613 disclosure would interfere with enforcement or audit efforts;
+614 (11) records the disclosure of which would jeopardize the life or safety of an individual;
+615 (12) records the disclosure of which would jeopardize the security of governmental
+616 property, governmental programs, or governmental recordkeeping systems from
+617 damage, theft, or other appropriation or use contrary to law or public policy;
+618 (13) records that, if disclosed, would jeopardize the security or safety of a correctional
+619 facility, or records relating to incarceration, treatment, probation, or parole, that would
+620 interfere with the control and supervision of an offender's incarceration, treatment,
+621 probation, or parole;
+622 (14) records that, if disclosed, would reveal recommendations made to the Board of
+623 Pardons and Parole by an employee of or contractor for the Department of Corrections,
+624 the Board of Pardons and Parole, or the Department of Health and Human Services that
+625 are based on the employee's or contractor's supervision, diagnosis, or treatment of any
+626 person within the board's jurisdiction;
+627 (15) records and audit workpapers that identify audit, collection, and operational procedures
+628 and methods used by the State Tax Commission, if disclosure would interfere with
+629 audits or collections;
+630 (16) records of a governmental audit agency relating to an ongoing or planned audit until
+631 the final audit is released;
+632 (17) records that are subject to the attorney client privilege;
+633 (18) records prepared for or by an attorney, consultant, surety, indemnitor, insurer,
+634 employee, or agent of a governmental entity for, or in anticipation of, litigation or a
+635 judicial, quasi-judicial, or administrative proceeding;
+636 (19)(a)(i) personal files of a state legislator, including personal correspondence to or
+637 from a member of the Legislature; and
+638 (ii) notwithstanding Subsection (19)(a)(i), correspondence that gives notice of
+639 legislative action or policy may not be classified as protected under this section;
+640 and
+641 (b)(i) an internal communication that is part of the deliberative process in connection
+642 with the preparation of legislation between:
+- 19 -
+
+H.B. 140 12-17 15:04
+643 (A) members of a legislative body;
+644 (B) a member of a legislative body and a member of the legislative body's staff; or
+645 (C) members of a legislative body's staff; and
+646 (ii) notwithstanding Subsection (19)(b)(i), a communication that gives notice of
+647 legislative action or policy may not be classified as protected under this section;
+648 (20)(a) records in the custody or control of the Office of Legislative Research and
+649 General Counsel, that, if disclosed, would reveal a particular legislator's
+650 contemplated legislation or contemplated course of action before the legislator has
+651 elected to support the legislation or course of action, or made the legislation or course
+652 of action public; and
+653 (b) notwithstanding Subsection (20)(a), the form to request legislation submitted to the
+654 Office of Legislative Research and General Counsel is a public document unless a
+655 legislator asks that the records requesting the legislation be maintained as protected
+656 records until such time as the legislator elects to make the legislation or course of
+657 action public;
+658 (21) a research request from a legislator to a legislative staff member and research findings
+659 prepared in response to the request;
+660 (22) drafts, unless otherwise classified as public;
+661 (23) records concerning a governmental entity's strategy about:
+662 (a) collective bargaining; or
+663 (b) imminent or pending litigation;
+664 (24) records of investigations of loss occurrences and analyses of loss occurrences that may
+665 be covered by the Risk Management Fund, the Employers' Reinsurance Fund, the
+666 Uninsured Employers' Fund, or similar divisions in other governmental entities;
+667 (25) records, other than personnel evaluations, that contain a personal recommendation
+668 concerning an individual if disclosure would constitute a clearly unwarranted invasion
+669 of personal privacy, or disclosure is not in the public interest;
+670 (26) records that reveal the location of historic, prehistoric, paleontological, or biological
+671 resources that if known would jeopardize the security of those resources or of valuable
+672 historic, scientific, educational, or cultural information;
+673 (27) records of independent state agencies if the disclosure of the records would conflict
+674 with the fiduciary obligations of the agency;
+675 (28) records of an institution of higher education defined in Section 53H-1-101 regarding
+676 tenure evaluations, appointments, applications for admissions, retention decisions, and
+- 20 -
+
+12-17 15:04 H.B. 140
+677 promotions, which could be properly discussed in a meeting closed in accordance with
+678 Title 52, Chapter 4, Open and Public Meetings Act, provided that records of the final
+679 decisions about tenure, appointments, retention, promotions, or those students admitted,
+680 may not be classified as protected under this section;
+681 (29) records of the governor's office, including budget recommendations, legislative
+682 proposals, and policy statements, that if disclosed would reveal the governor's
+683 contemplated policies or contemplated courses of action before the governor has
+684 implemented or rejected those policies or courses of action or made them public;
+685 (30) records of the Office of the Legislative Fiscal Analyst relating to budget analysis,
+686 revenue estimates, and fiscal notes of proposed legislation before issuance of the final
+687 recommendations in these areas;
+688 (31) records provided by the United States or by a government entity outside the state that
+689 are given to the governmental entity with a requirement that they be managed as
+690 protected records if the providing entity certifies that the record would not be subject to
+691 public disclosure if retained by [it] the providing entity;
+692 (32) transcripts, minutes, recordings, or reports of the closed portion of a meeting of a
+693 public body except as provided in Section 52-4-206;
+694 (33) records that would reveal the contents of settlement negotiations but not including final
+695 settlements or empirical data to the extent that they are not otherwise exempt from
+696 disclosure;
+697 (34) memoranda prepared by staff and used in the decision-making process by an
+698 administrative law judge, a member of the Board of Pardons and Parole, or a member of
+699 any other body charged by law with performing a quasi-judicial function;
+700 (35) records that would reveal negotiations regarding assistance or incentives offered by or
+701 requested from a governmental entity for the purpose of encouraging a person to expand
+702 or locate a business in Utah, but only if disclosure would result in actual economic harm
+703 to the person or place the governmental entity at a competitive disadvantage, but this
+704 section may not be used to restrict access to a record evidencing a final contract;
+705 (36) materials to which access must be limited for purposes of securing or maintaining the
+706 governmental entity's proprietary protection of intellectual property rights including
+707 patents, copyrights, and trade secrets;
+708 (37) the name of a donor or a prospective donor to a governmental entity, including an
+709 institution of higher education defined in Section 53H-1-101, and other information
+710 concerning the donation that could reasonably be expected to reveal the identity of the
+- 21 -
+
+H.B. 140 12-17 15:04
+711 donor, provided that:
+712 (a) the donor requests anonymity in writing;
+713 (b) any terms, conditions, restrictions, or privileges relating to the donation may not be
+714 classified protected by the governmental entity under this Subsection (37); and
+715 (c) except for an institution of higher education defined in Section 53H-1-101, the
+716 governmental unit to which the donation is made is primarily engaged in educational,
+717 charitable, or artistic endeavors, and has no regulatory or legislative authority over
+718 the donor, a member of the donor's immediate family, or any entity owned or
+719 controlled by the donor or the donor's immediate family;
+720 (38) accident reports, except as provided in Sections 41-6a-404, 41-12a-202, and 73-18-13;
+721 (39) a notification of workers' compensation insurance coverage described in Section
+722 34A-2-205;
+723 (40) subject to Subsections (40)(g) and (h), the following records of an institution of higher
+724 education defined in Section 53H-1-101, which have been developed, discovered,
+725 disclosed to, or received by or on behalf of faculty, staff, employees, or students of the
+726 institution:
+727 (a) unpublished lecture notes;
+728 (b) unpublished notes, data, and information:
+729 (i) relating to research; and
+730 (ii) of:
+731 (A) the institution of higher education defined in Section 53H-1-101; or
+732 (B) a sponsor of sponsored research;
+733 (c) unpublished manuscripts;
+734 (d) creative works in process;
+735 (e) scholarly correspondence;
+736 (f) confidential information contained in research proposals;
+737 (g) this Subsection (40) may not be construed to prohibit disclosure of public
+738 information required in accordance with Subsection 53H-14-202(2)(a) or (b); and
+739 (h) this Subsection (40) may not be construed to affect the ownership of a record;
+740 (41)(a) records in the custody or control of the Office of the Legislative Auditor General
+741 that would reveal the name of a particular legislator who requests a legislative audit
+742 before the date that audit is completed and made public; and
+743 (b) notwithstanding Subsection (41)(a), a request for a legislative audit submitted to the
+744 Office of the Legislative Auditor General is a public document unless the legislator
+- 22 -
+
+12-17 15:04 H.B. 140
+745 asks that the records in the custody or control of the Office of the Legislative Auditor
+746 General that would reveal the name of a particular legislator who requests a
+747 legislative audit be maintained as protected records until the audit is completed and
+748 made public;
+749 (42) records that provide detail as to the location of an explosive, including a map or other
+750 document that indicates the location of:
+751 (a) a production facility; or
+752 (b) a magazine;
+753 (43) information contained in the statewide database of the Division of Aging and Adult
+754 Services created by Section 26B-6-210;
+755 (44) information contained in the Licensing Information System described in Title 80,
+756 Chapter 2, Child Welfare Services;
+757 (45) information regarding National Guard operations or activities in support of the
+758 National Guard's federal mission;
+759 (46) records provided by any pawn or secondhand business to a law enforcement agency or
+760 to the central database in compliance with Title 13, Chapter 32a, Pawnshop, Secondhand
+761 Merchandise, and Catalytic Converter Transaction Information Act;
+762 (47) information regarding food security, risk, and vulnerability assessments performed by
+763 the Department of Agriculture and Food;
+764 (48) except to the extent that the record is exempt from this chapter in accordance with
+765 Section 63G-2-106, records related to an emergency plan or program, a copy of which is
+766 provided to or prepared or maintained by the Division of Emergency Management, and
+767 the disclosure of which would jeopardize:
+768 (a) the safety of the general public; or
+769 (b) the security of:
+770 (i) governmental property;
+771 (ii) governmental programs; or
+772 (iii) the property of a private person who provides the Division of Emergency
+773 Management information;
+774 (49) records of the Department of Agriculture and Food that provides for the identification,
+775 tracing, or control of livestock diseases, including any program established under Title
+776 4, Chapter 24, Utah Livestock Brand and Anti-Theft Act, or Title 4, Chapter 31, Control
+777 of Animal Disease;
+778 (50) as provided in Section 26B-2-709:
+- 23 -
+
+H.B. 140 12-17 15:04
+779 (a) information or records held by the Department of Health and Human Services related
+780 to a complaint regarding a provider, program, or facility which the department is
+781 unable to substantiate; and
+782 (b) information or records related to a complaint received by the Department of Health
+783 and Human Services from an anonymous complainant regarding a provider, program,
+784 or facility;
+785 (51) unless otherwise classified as public under Section 63G-2-301 and except as provided
+786 under Section 41-1a-116, an individual's home address, home telephone number, or
+787 personal mobile phone number, if:
+788 (a) the individual is required to provide the information in order to comply with a law,
+789 ordinance, rule, or order of a government entity; and
+790 (b) the subject of the record has a reasonable expectation that this information will be
+791 kept confidential due to:
+792 (i) the nature of the law, ordinance, rule, or order; and
+793 (ii) the individual complying with the law, ordinance, rule, or order;
+794 (52) the portion of the following documents that contains a candidate's residential or
+795 mailing address, if the candidate provides to the filing officer another address or phone
+796 number where the candidate may be contacted:
+797 (a) a declaration of candidacy, a nomination petition, or a certificate of nomination,
+798 described in Section 20A-9-201, 20A-9-202, 20A-9-203, 20A-9-404, 20A-9-405,
+799 20A-9-408, 20A-9-408.5, 20A-9-502, or 20A-9-601;
+800 (b) an affidavit of impecuniosity, described in Section 20A-9-201; or
+801 (c) a notice of intent to gather signatures for candidacy, described in Section 20A-9-408;
+802 (53) the name, home address, work addresses, and telephone numbers of an individual that
+803 is engaged in, or that provides goods or services for, medical or scientific research that is:
+804 (a) conducted within the state system of higher education, as described in Section
+805 53H-1-102; and
+806 (b) conducted using animals;
+807 (54) in accordance with Section 78A-12-203, any record of the Judicial Performance
+808 Evaluation Commission concerning an individual commissioner's vote, in relation to
+809 whether a judge meets or exceeds minimum performance standards under Subsection
+810 78A-12-203(4), and information disclosed under Subsection 78A-12-203(5)(e);
+811 (55) information collected and a report prepared by the Judicial Performance Evaluation
+812 Commission concerning a judge, unless Section 20A-7-702 or Title 78A, Chapter 12,
+- 24 -
+
+12-17 15:04 H.B. 140
+813 Judicial Performance Evaluation Commission, requires disclosure of, or makes public,
+814 the information or report;
+815 (56) records provided or received by the Public Lands Policy Coordinating Office in
+816 furtherance of any contract or other agreement made in accordance with Section
+817 63L-11-202;
+818 (57) information requested by and provided to the 911 Division under Section 63H-7a-302;
+819 (58) in accordance with Section 73-10-33:
+820 (a) a management plan for a water conveyance facility in the possession of the Division
+821 of Water Resources or the Board of Water Resources; or
+822 (b) an outline of an emergency response plan in possession of the state or a county or
+823 municipality;
+824 (59) the following records in the custody or control of the Office of Inspector General of
+825 Medicaid Services, created in Section 63A-13-201:
+826 (a) records that would disclose information relating to allegations of personal
+827 misconduct, gross mismanagement, or illegal activity of a person if the information
+828 or allegation cannot be corroborated by the Office of Inspector General of Medicaid
+829 Services through other documents or evidence, and the records relating to the
+830 allegation are not relied upon by the Office of Inspector General of Medicaid
+831 Services in preparing a final investigation report or final audit report;
+832 (b) records and audit workpapers to the extent they would disclose the identity of a
+833 person who, during the course of an investigation or audit, communicated the
+834 existence of any Medicaid fraud, waste, or abuse, or a violation or suspected
+835 violation of a law, rule, or regulation adopted under the laws of this state, a political
+836 subdivision of the state, or any recognized entity of the United States, if the
+837 information was disclosed on the condition that the identity of the person be
+838 protected;
+839 (c) before the time that an investigation or audit is completed and the final investigation
+840 or final audit report is released, records or drafts circulated to a person who is not an
+841 employee or head of a governmental entity for the person's response or information;
+842 (d) records that would disclose an outline or part of any investigation, audit survey plan,
+843 or audit program; or
+844 (e) requests for an investigation or audit, if disclosure would risk circumvention of an
+845 investigation or audit;
+846 (60) records that reveal methods used by the Office of Inspector General of Medicaid
+- 25 -
+
+H.B. 140 12-17 15:04
+847 Services, the fraud unit, or the Department of Health and Human Services, to discover
+848 Medicaid fraud, waste, or abuse;
+849 (61) information provided to the Department of Health and Human Services or the Division
+850 of Professional Licensing under Subsections 58-67-304(3) and (4) and Subsections
+851 58-68-304(3) and (4);
+852 (62) a record described in Section 63G-12-210;
+853 (63) [captured plate data that is obtained through an automatic license plate reader system
+854 used by a governmental entity as authorized in Section 41-6a-2003] automatic license
+855 plate reader data, as defined in Section 63A-19-701, that is maintained by a
+856 governmental entity, and an audit log described in Section 63A-19-706;
+857 (64) an audio or video recording created by a body-worn camera, as that term is defined in
+858 Section 77-7a-103, that records sound or images inside a hospital or health care facility
+859 as those terms are defined in Section 78B-3-403, inside a clinic of a health care provider,
+860 as that term is defined in Section 78B-3-403, or inside a human services program as that
+861 term is defined in Section 26B-2-101, except for recordings that:
+862 (a) depict the commission of an alleged crime;
+863 (b) record any encounter between a law enforcement officer and a person that results in
+864 death or bodily injury, or includes an instance when an officer fires a weapon;
+865 (c) record any encounter that is the subject of a complaint or a legal proceeding against a
+866 law enforcement officer or law enforcement agency;
+867 (d) contain an officer-involved critical incident as defined in Subsection 76-2-408(1)(f);
+868 or
+869 (e) have been requested for reclassification as a public record by a subject or authorized
+870 agent of a subject featured in the recording;
+871 (65) a record pertaining to the search process for a president of an institution of higher
+872 education described in Section 53H-3-302;
+873 (66) an audio recording that is:
+874 (a) produced by an audio recording device that is used in conjunction with a device or
+875 piece of equipment designed or intended for resuscitating an individual or for treating
+876 an individual with a life-threatening condition;
+877 (b) produced during an emergency event when an individual employed to provide law
+878 enforcement, fire protection, paramedic, emergency medical, or other first responder
+879 service:
+880 (i) is responding to an individual needing resuscitation or with a life-threatening
+- 26 -
+
+12-17 15:04 H.B. 140
+881 condition; and
+882 (ii) uses a device or piece of equipment designed or intended for resuscitating an
+883 individual or for treating an individual with a life-threatening condition; and
+884 (c) intended and used for purposes of training emergency responders how to improve
+885 their response to an emergency situation;
+886 (67) records submitted by or prepared in relation to an applicant seeking a recommendation
+887 by the Research and General Counsel Subcommittee, the Budget Subcommittee, or the
+888 Legislative Audit Subcommittee, established under Section 36-12-8, for an employment
+889 position with the Legislature;
+890 (68) work papers as defined in Section 31A-2-204;
+891 (69) a record made available to Adult Protective Services or a law enforcement agency
+892 under Section 61-1-206;
+893 (70) a record submitted to the Insurance Department in accordance with Section
+894 31A-37-201;
+895 (71) a record described in Section 31A-37-503;
+896 (72) any record created by the Division of Professional Licensing as a result of Subsection
+897 58-37f-304(5) or 58-37f-702(2)(a)(ii);
+898 (73) a record described in Section 72-16-306 that relates to the reporting of an injury
+899 involving an amusement ride;
+900 (74) except as provided in Subsection 63G-2-305.5(1), the signature of an individual on a
+901 political petition, or on a request to withdraw a signature from a political petition,
+902 including a petition or request described in the following titles:
+903 (a) Title 10, Utah Municipal Code;
+904 (b) Title 17, Counties;
+905 (c) Title 17B, Limited Purpose Local Government Entities - Special Districts;
+906 (d) Title 17D, Limited Purpose Local Government Entities - Other Entities; and
+907 (e) Title 20A, Election Code;
+908 (75) except as provided in Subsection 63G-2-305.5(2), the signature of an individual in a
+909 voter registration record;
+910 (76) except as provided in Subsection 63G-2-305.5(3), any signature, other than a signature
+911 described in Subsection (74) or (75), in the custody of the lieutenant governor or a local
+912 political subdivision collected or held under, or in relation to, Title 20A, Election Code;
+913 (77) a Form I-918 Supplement B certification as described in Title 77, Chapter 38, Part 5,
+914 Victims Guidelines for Prosecutors Act;
+- 27 -
+
+H.B. 140 12-17 15:04
+915 (78) a record submitted to the Insurance Department under Section 31A-48-103;
+916 (79) personal information, as defined in Section 63G-26-102, to the extent disclosure is
+917 prohibited under Section 63G-26-103;
+918 (80) an image taken of an individual during the process of booking the individual into jail,
+919 unless:
+920 (a) the individual is convicted of a criminal offense based upon the conduct for which
+921 the individual was incarcerated at the time the image was taken;
+922 (b) a law enforcement agency releases or disseminates the image:
+923 (i) after determining that the individual is a fugitive or an imminent threat to an
+924 individual or to public safety and releasing or disseminating the image will assist
+925 in apprehending the individual or reducing or eliminating the threat; or
+926 (ii) to a potential witness or other individual with direct knowledge of events relevant
+927 to a criminal investigation or criminal proceeding for the purpose of identifying or
+928 locating an individual in connection with the criminal investigation or criminal
+929 proceeding;
+930 (c) a judge orders the release or dissemination of the image based on a finding that the
+931 release or dissemination is in furtherance of a legitimate law enforcement interest; or
+932 (d) the image is displayed to a person who is permitted to view the image under Section
+933 17-72-802;
+934 (81) a record:
+935 (a) concerning an interstate claim to the use of waters in the Colorado River system;
+936 (b) relating to a judicial proceeding, administrative proceeding, or negotiation with a
+937 representative from another state or the federal government as provided in Section
+938 73-35-205; and
+939 (c) the disclosure of which would:
+940 (i) reveal a legal strategy relating to the state's claim to the use of the water in the
+941 Colorado River system;
+942 (ii) harm the ability of the Colorado River Authority of Utah or river commissioner to
+943 negotiate the best terms and conditions regarding the use of water in the Colorado
+944 River system; or
+945 (iii) give an advantage to another state or to the federal government in negotiations
+946 regarding the use of water in the Colorado River system;
+947 (82) any part of an application described in Section 63N-16-201 that the Governor's Office
+948 of Economic Development determines is nonpublic, confidential information that if
+- 28 -
+
+12-17 15:04 H.B. 140
+949 disclosed would result in actual economic harm to the applicant, but this Subsection (82)
+950 may not be used to restrict access to a record evidencing a final contract or approval
+951 decision;
+952 (83) the following records of a drinking water or wastewater facility:
+953 (a) an engineering or architectural drawing of the drinking water or wastewater facility;
+954 (b) except as provided in Section 63G-2-106, a record detailing tools or processes the
+955 drinking water or wastewater facility uses to secure, or prohibit access to, the records
+956 described in Subsection (83)(a); and
+957 (c) any record related to an emergency response plan or incident report described in
+958 Section 19-4-117;
+959 (84) a statement that an employee of a governmental entity provides to the governmental
+960 entity as part of the governmental entity's personnel or administrative investigation into
+961 potential misconduct involving the employee if the governmental entity:
+962 (a) requires the statement under threat of employment disciplinary action, including
+963 possible termination of employment, for the employee's refusal to provide the
+964 statement; and
+965 (b) provides the employee assurance that the statement cannot be used against the
+966 employee in any criminal proceeding;
+967 (85) any part of an application for a Utah Fits All Scholarship account described in Section
+968 53F-6-402 or other information identifying a scholarship student as defined in Section
+969 53F-6-401;
+970 (86) a record:
+971 (a) concerning a claim to the use of waters in the Great Salt Lake;
+972 (b) relating to a judicial proceeding, administrative proceeding, or negotiation with a
+973 person concerning the claim, including a representative from another state or the
+974 federal government; and
+975 (c) the disclosure of which would:
+976 (i) reveal a legal strategy relating to the state's claim to the use of the water in the
+977 Great Salt Lake;
+978 (ii) harm the ability of the Great Salt Lake commissioner to negotiate the best terms
+979 and conditions regarding the use of water in the Great Salt Lake; or
+980 (iii) give an advantage to another person including another state or to the federal
+981 government in negotiations regarding the use of water in the Great Salt Lake;
+982 (87) a consumer complaint described in Section 13-2-112, unless the consumer complaint is
+- 29 -
+
+H.B. 140 12-17 15:04
+983 reclassified as public as described in Subsection 13-2-112(3);
+984 (88) a record of the Utah water agent, appointed under Section 73-10g-702:
+985 (a) concerning a claim to the use of waters;
+986 (b) relating to a judicial proceeding, administrative proceeding, or negotiation with a
+987 representative from another state, a tribe, the federal government, or other
+988 government entity as provided in Title 73, Chapter 10g, Part 7, Utah Water Agent;
+989 and
+990 (c) the disclosure of which would:
+991 (i) reveal a legal strategy relating to the state's claim to the use of the water;
+992 (ii) harm the ability of the Utah water agent to negotiate the best terms and conditions
+993 regarding the use of water; or
+994 (iii) give an advantage to another state, a tribe, the federal government, or other
+995 government entity in negotiations regarding the use of water;
+996 (89) a record created or maintained for an investigation of the Prosecutor Conduct
+997 Commission, created in Section 75E-8-102, that contains any personal identifying
+998 information of a prosecuting attorney, including:
+999 (a) a complaint, or a document that is submitted or created for a complaint, received by
+1000 the Prosecutor Conduct Commission; or
+1001 (b) a finding by the Prosecutor Conduct Commission;
+1002 (90) the identity of an agency title insurance producer that makes a report to the [Insurance
+1003 Commissioner] insurance commissioner in accordance with Subsection
+1004 31A-23a-204(11)(a);
+1005 (91) a record created, submitted, or maintained for an investigation by the Judicial Conduct
+1006 Commission, created in Section 78A-11-101; and
+1007 (92) a report that a participating plan provider submits to the state treasurer's office in
+1008 accordance with Subsection 67-4-23(5).
+1009 Section 11. Section 72-1-212 is amended to read:
+1010 72-1-212 . Special use permitting -- Rulemaking.
+1011 (1) As used in this section:
+1012 (a) "Law enforcement agency" means the same as that term is defined in Section
+1013 53-1-102.
+1014 (b) "Special use permit" means a permit issued:
+1015 (i) for a special use or a special event that takes place on a highway; or
+1016 (ii) to a law enforcement agency to install an automatic license plate reader on a state
+- 30 -
+
+12-17 15:04 H.B. 140
+1017 highway for the purpose of capturing license plate data of vehicles traveling on a
+1018 state highway, regardless of whether the device is installed on property owned by
+1019 the department or the law enforcement agency.
+1020 (2) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, and in
+1021 consultation with representatives of the Utah League of Cities and Towns and the Utah
+1022 Association of Counties, the department shall make rules that are not inconsistent with
+1023 this chapter or the constitution and laws of this state or of the United States governing
+1024 the issuance of a special use permit to maintain public safety and serve the needs of the
+1025 traveling public.
+1026 (3) The rules described in Subsection (2) may:
+1027 (a) establish the highways for which the highest number of special use permits are
+1028 issued;
+1029 (b) develop, in consultation with municipalities, a limit on the number of special use
+1030 permits that may be issued in any calendar year on a particular highway;
+1031 (c) require a person to submit an application designated by the department before the
+1032 department issues a special use permit;
+1033 (d) limit the number of special use permits issued on any one day for any specified
+1034 location based on a first-come, first-served basis for completed applications;
+1035 (e) establish criteria for evaluating completed applications, such as historic use, potential
+1036 economic benefit, or other relevant factors;
+1037 (f) specify conditions that are required to be met before a special use permit may be
+1038 issued;
+1039 (g) establish a penalty for failure to fulfill conditions required by the special use permit,
+1040 including suspension of the special use permit or suspension of a future special use
+1041 permit;
+1042 (h) require an applicant to obtain insurance for certain special uses or special events; or
+1043 (i) provide other requirements to maintain public safety and serve the needs of the
+1044 traveling public.
+1045 (4) The limit on the number of special use permits described in Subsection (3)(b) may not
+1046 include:
+1047 (a) a special use permit issued for a municipality-sponsored special use or special event
+1048 on a highway within the jurisdiction of the municipality; or
+1049 (b) a special use permit issued to a law enforcement agency to install a device as part of
+1050 an automatic license plate reader system authorized by Section [41-6a-2003]
+- 31 -
+
+H.B. 140 12-17 15:04
+1051 77-23g-102.
+1052 (5) The rules described in Subsection (2) shall consider:
+1053 (a) traveler safety and mobility;
+1054 (b) the safety of special use or special event participants;
+1055 (c) emergency access;
+1056 (d) the mobility of residents close to the event or use;
+1057 (e) access and economic impact to businesses affected by changes to the normal
+1058 operation of highway traffic;
+1059 (f) past performance of an applicant's adherence to special use permit requirements; and
+1060 (g) whether a law enforcement agency applying for a special use permit has published a
+1061 policy online as required by Section [41-6a-2003] 77-23g-102.
+1062 (6) Notwithstanding any other provision of this chapter, the department may also require a
+1063 law enforcement agency applying for a special use permit described in this section to
+1064 obtain an encroachment permit.
+1065 (7) The department shall adopt a fee schedule in accordance with Section 63J-1-504 that
+1066 reflects the cost of services provided by the department associated with special use
+1067 permits and with special uses or special events that take place on a highway.
+1068 (8) For a device installed in accordance with Section [41-6a-2003] 77-23g-102, the
+1069 installation, maintenance, data collection, and removal are the responsibility of the law
+1070 enforcement agency that obtains the special use permit.
+1071 (9)(a) The department shall preserve a record of special use permits issued to a law
+1072 enforcement agency, including the stated purpose for each permit.
+1073 (b) The department shall preserve a record identified in Subsection (9)(a) for at least five
+1074 years.
+1075 Section 12. Section 77-23g-101 is enacted to read:
+1076 CHAPTER 23g. Law Enforcement Use of Automatic License Plate Reader Systems
+1077 77-23g-101 . Definitions.
+1078 As used in this chapter:
+1079 (1) "Active criminal investigation" means an investigation in which a law enforcement
+1080 officer:
+1081 (a) has documented reasonable suspicion that a crime is being or has been committed;
+1082 and
+1083 (b) believes that the suspected criminal activity may be connected to a vehicle, a
+1084 registered owner of a vehicle, or an occupant of a vehicle.
+- 32 -
+
+12-17 15:04 H.B. 140
+1085 (2) "Alert" means the same as that term is defined in Section 63A-19-701.
+1086 (3) "Automatic license plate reader data" means the same as that term is defined in Section
+1087 63A-19-701.
+1088 (4) "Automatic license plate reader provider" means the same as that term is defined in
+1089 Section 63A-19-701.
+1090 (5) "Automatic license plate reader system" means the same as that term is defined in
+1091 Section 63A-19-701.
+1092 (6) "Controlling governmental entity" means the governmental entity that owns and
+1093 controls automatic license plate reader data as described in Section 63A-19-703.
+1094 (7) "Disclose" means the same as that term is defined in Section 63A-19-701.
+1095 (8) "Exigent circumstances" means an emergency involving an imminent threat of death or
+1096 serious bodily injury to an individual that requires immediate action before a warrant
+1097 can be obtained.
+1098 (9) "Governmental entity" means the same as that term is defined in Section 63A-19-101.
+1099 (10) "Historical search" means a search, initiated by an individual, of automatic license
+1100 plate reader data that an automatic license plate reader system captured before the search.
+1101 (11) "Hotlist" means the same as that term is defined in Section 63A-19-701.
+1102 (12) "Law enforcement agency" means the same as that term is defined in Section 53-1-102.
+1103 (13) "Multijurisdictional aggregation service" means the same as that term is defined in
+1104 Section 63A-19-701.
+1105 (14) "Out-of-state law enforcement agency" means a law enforcement agency of another
+1106 state or of a political subdivision of another state.
+1107 (15)(a) "Tracking search" means a historical search, or a series of historical searches,
+1108 that is intended to reconstruct, or that reconstructs, the movements of a specific
+1109 vehicle over time in a manner comparable to the information obtainable from an
+1110 electronic or mechanical device attached to the vehicle that permits the tracking of
+1111 the vehicle's movement.
+1112 (b) "Tracking search" includes a historical search, or a series of historical searches, that:
+1113 (i) searches for automatic license plate reader data regarding a specific license plate
+1114 or vehicle captured during a total period longer than 24 hours; or
+1115 (ii) uses software to identify a specific vehicle's travel patterns, the locations the
+1116 vehicle frequently visits, or other vehicles that travel with the vehicle.
+1117 (c) "Tracking search" does not include a historical search, or a series of historical
+1118 searches, that is limited to automatic license plate reader data captured during a total
+- 33 -
+
+H.B. 140 12-17 15:04
+1119 period of 24 hours or less and that is conducted to identify or locate a vehicle in
+1120 connection with a specific incident.
+1121 Section 13. Section 77-23g-102 is enacted to read:
+1122 77-23g-102 . Law enforcement use of automatic license plate reader systems.
+1123 (1) A law enforcement agency may use an automatic license plate reader system, or process
+1124 automatic license plate reader data, only:
+1125 (a) as part of an active criminal investigation;
+1126 (b) to apprehend an individual who is the subject of an outstanding warrant;
+1127 (c) to locate a missing or endangered person;
+1128 (d) to locate a stolen vehicle; or
+1129 (e) to access the Utah Criminal Justice Information System to verify valid vehicle
+1130 registration information, confirm vehicle identification, verify insurance information,
+1131 or identify a stolen vehicle.
+1132 (2) A law enforcement agency may not use an automatic license plate reader system unless:
+1133 (a) the law enforcement agency has a written policy regarding the use, management, and
+1134 auditing of the automatic license plate reader system that designates the individuals
+1135 who may approve a historical search under Subsection (4)(b);
+1136 (b) for a stationary device installed for the purpose of capturing automatic license plate
+1137 reader data of vehicles traveling on a state highway, the law enforcement agency
+1138 obtains a special use permit described in Section 72-1-212 from the Department of
+1139 Transportation before installing the device; and
+1140 (c) the policy described in Subsection (2)(a) and any special use permit described in
+1141 Subsection (2)(b) are posted and publicly available on:
+1142 (i) the appropriate city, county, or state website; or
+1143 (ii) the Utah Public Notice Website created in Section 63A-16-601, if the law
+1144 enforcement agency does not have access to a website described in Subsection
+1145 (2)(c)(i).
+1146 (3)(a) Before a law enforcement officer takes an enforcement action based on an alert,
+1147 including a stop, detention, search, or arrest, the law enforcement officer shall:
+1148 (i) visually compare the image of the license plate that the automatic license plate
+1149 reader system captured with the license plate information on the hotlist, including
+1150 the alphanumeric characters and the state of issuance; and
+1151 (ii) except as provided in Subsection (3)(b), confirm, through the Utah Criminal
+1152 Justice Information System or another reliable source, that the license plate or
+- 34 -
+
+12-17 15:04 H.B. 140
+1153 vehicle remains a license plate or vehicle of interest.
+1154 (b) A law enforcement officer may take an enforcement action without completing the
+1155 confirmation described in Subsection (3)(a)(ii) if the law enforcement officer:
+1156 (i) makes a good faith effort to complete the confirmation but is unable to complete
+1157 the confirmation because of circumstances beyond the law enforcement officer's
+1158 control;
+1159 (ii) documents, in the report of the enforcement action, the reason the law
+1160 enforcement officer was unable to complete the confirmation; and
+1161 (iii) completes the confirmation as soon as reasonably possible after the enforcement
+1162 action.
+1163 (4) A law enforcement agency may not conduct a historical search unless:
+1164 (a) the individual requesting the historical search documents the purpose of the historical
+1165 search, as described in Subsection (1), and the case or incident number and crime
+1166 type associated with the historical search;
+1167 (b) before the historical search is conducted, an individual designated in the policy
+1168 described in Subsection (2)(a), other than the individual requesting the historical
+1169 search, approves the historical search; and
+1170 (c) the historical search is limited to the license plates, vehicles, locations, and time
+1171 periods reasonably necessary for the purpose documented under Subsection (4)(a).
+1172 (5) Except as provided in Subsection (6) or (7), a law enforcement agency may not conduct
+1173 a tracking search unless, before the tracking search is conducted, the law enforcement
+1174 agency obtains a warrant authorizing the tracking search that is issued under the Utah
+1175 Rules of Criminal Procedure, or an equivalent federal warrant.
+1176 (6)(a) A law enforcement agency may conduct a tracking search without the warrant
+1177 described in Subsection (5) if:
+1178 (i) exigent circumstances exist;
+1179 (ii) before the tracking search is conducted, the individual requesting the tracking
+1180 search documents:
+1181 (A) the information described in Subsection (4)(a); and
+1182 (B) the specific facts that establish the exigent circumstances; and
+1183 (iii) the tracking search is limited to the automatic license plate reader data necessary
+1184 to address the exigent circumstances.
+1185 (b) A law enforcement agency that conducts a tracking search under Subsection (6)(a)
+1186 shall apply for a warrant authorizing the tracking search within 48 hours after the
+- 35 -
+
+H.B. 140 12-17 15:04
+1187 tracking search is conducted.
+1188 (c) If the law enforcement agency does not apply for the warrant within 48 hours, or a
+1189 court denies the application, the law enforcement agency:
+1190 (i) shall delete the results of the tracking search; and
+1191 (ii) may not use the results, or any information derived from the results, for any
+1192 purpose.
+1193 (7) A law enforcement agency may conduct a tracking search without the warrant described
+1194 in Subsection (5) if:
+1195 (a) the vehicle that is the subject of the tracking search is reported stolen by the vehicle's
+1196 owner; or
+1197 (b) the registered owner or lawful operator of the vehicle gives informed, affirmative
+1198 consent to the tracking search.
+1199 Section 14. Section 77-23g-103 is enacted to read:
+1200 77-23g-103 . Disclosure -- Preservation.
+1201 (1) Except as provided in Section 77-23g-104, a person other than the controlling
+1202 governmental entity may obtain access to automatic license plate reader data only
+1203 through the controlling governmental entity.
+1204 (2) A controlling governmental entity may disclose automatic license plate reader data only
+1205 as described in Subsection 63A-19-703(4)(b).
+1206 (3) An automatic license plate reader provider may not disclose, or provide access to,
+1207 automatic license plate reader data to a person, including another governmental entity,
+1208 an out-of-state law enforcement agency, or another automatic license plate reader
+1209 provider, unless the controlling governmental entity directs the disclosure in accordance
+1210 with this chapter.
+1211 (4)(a) A governmental entity or a defendant in a criminal case that intends to apply for a
+1212 court order or a warrant for the disclosure of automatic license plate reader data may
+1213 submit a written request to the controlling governmental entity to preserve the
+1214 automatic license plate reader data.
+1215 (b) A request described in Subsection (4)(a) shall:
+1216 (i) identify the camera or cameras, the license plate, or the dates and time frames for
+1217 which automatic license plate reader data is to be preserved; and
+1218 (ii) be submitted before the controlling governmental entity deletes the automatic
+1219 license plate reader data under Section 63A-19-703.
+1220 (c) A controlling governmental entity that receives a request described in Subsection
+- 36 -
+
+12-17 15:04 H.B. 140
+1221 (4)(a) shall preserve the identified automatic license plate reader data, even after the
+1222 21-day period described in Subsection 63A-19-703(10)(b) ends:
+1223 (i) for 14 days after the day on which the controlling governmental entity receives the
+1224 request; and
+1225 (ii) if the requester applies for the court order or warrant within the 14-day period,
+1226 until the controlling governmental entity discloses the automatic license plate
+1227 reader data under the court order or warrant, or the application is denied and any
+1228 appeal is exhausted.
+1229 (5)(a) A governmental entity or a defendant in a criminal case may apply for a court
+1230 order for the disclosure of automatic license plate reader data possessed by a
+1231 controlling governmental entity or a nongovernmental entity.
+1232 (b) A court of competent jurisdiction shall issue a court order requiring the disclosure of
+1233 automatic license plate reader data if the governmental entity or defendant offers
+1234 specific and articulable facts showing that there are reasonable grounds to believe
+1235 that the automatic license plate reader data is relevant and material to:
+1236 (i) an ongoing criminal or missing person investigation; or
+1237 (ii) the prosecution or defense of a criminal case.
+1238 Section 15. Section 77-23g-104 is enacted to read:
+1239 77-23g-104 . Requests from out-of-state law enforcement agencies.
+1240 (1) An out-of-state law enforcement agency may obtain automatic license plate reader data,
+1241 or the results of a historical search, only by submitting a request to:
+1242 (a) the controlling governmental entity; or
+1243 (b) the Department of Public Safety, created in Section 53-1-103, which shall forward
+1244 the request to the controlling governmental entity unless the Department of Public
+1245 Safety is authorized, by written agreement with the controlling governmental entity,
+1246 to conduct the historical search.
+1247 (2) A controlling governmental entity, or the Department of Public Safety acting under
+1248 Subsection (1)(b), may conduct a historical search and disclose the results to an
+1249 out-of-state law enforcement agency only if:
+1250 (a) before the historical search, the controlling governmental entity or the Department of
+1251 Public Safety and the out-of-state law enforcement agency enter into a written
+1252 agreement that:
+1253 (i) requires compliance with this section;
+1254 (ii) permits the controlling governmental entity to obtain, on reciprocal terms,
+- 37 -
+
+H.B. 140 12-17 15:04
+1255 automatic license plate reader data held by the out-of-state law enforcement
+1256 agency; and
+1257 (iii) prohibits the out-of-state law enforcement agency from contributing the results to
+1258 a multijurisdictional aggregation service;
+1259 (b) the out-of-state law enforcement agency certifies in writing that:
+1260 (i) the request relates to the investigation or prosecution of conduct that, if committed
+1261 in this state, would constitute:
+1262 (A) a felony; or
+1263 (B) a class A or class B misdemeanor that involves harm or a risk of harm to a
+1264 person or is part of a pattern of criminal activity; or
+1265 (ii) there is an imminent, ongoing threat to public safety;
+1266 (c) the request is supported by a valid warrant issued by a court of competent
+1267 jurisdiction;
+1268 (d) the controlling governmental entity or the Department of Public Safety determines
+1269 that the historical search complies with this chapter and Title 63A, Chapter 19, Part 7,
+1270 Automatic License Plate Reader Systems; and
+1271 (e) the request and the historical search are recorded in the audit log described in Section
+1272 63A-19-706.
+1273 (3) A governmental entity may not grant an out-of-state law enforcement agency direct,
+1274 bulk, or unrestricted access to automatic license plate reader data.
+1275 (4) A controlling governmental entity or the Department of Public Safety may disclose to
+1276 an out-of-state law enforcement agency under this section only the results of a historical
+1277 search that are responsive to the request.
+1278 Section 16. Section 77-23g-105, which is renumbered from Section 41-6a-2006 is renumbered
+1279 and amended to read:
+1280 [41-6a-2006] 77-23g-105 . Penalties.
+1282 (1) A person who knowingly or intentionally uses, obtains, or discloses [captured
+1283 license plate data] automatic license plate reader data in violation of this [part] chapter or
+1284 Section 63A-19-702 or 63A-19-703 is guilty of a class B misdemeanor.
+1285 (2) If a law enforcement agency determines that a law enforcement officer employed by the
+1286 law enforcement agency knowingly used an automatic license plate reader system or
+1287 automatic license plate reader data in violation of this chapter or Section 63A-19-702 or
+1288 63A-19-703, the law enforcement agency shall:
+1289 (a) take appropriate disciplinary action, which may include action described in Section
+- 38 -
+
+12-17 15:04 H.B. 140
+1290 63A-19-602; and
+1291 (b) if the law enforcement officer is a certified peace officer, report the violation to the
+1292 Peace Officer Standards and Training Division for action under Section 53-6-211.
+1293 (3) Except as provided in Subsection (4), if a law enforcement agency determines that a law
+1294 enforcement officer or other employee of the law enforcement agency knowingly or
+1295 intentionally accessed, used, disclosed, or obtained automatic license plate reader data in
+1296 violation of this chapter or Section 63A-19-702 or 63A-19-703, the law enforcement
+1297 agency shall, within 30 days after the day on which the law enforcement agency makes
+1298 the determination, provide notice to each person whose automatic license plate reader
+1299 data was involved in the violation.
+1300 (4) A law enforcement agency:
+1301 (a) may not provide the notice described in Subsection (3) if a law or court order
+1302 prohibits the notice; and
+1303 (b) may delay the notice described in Subsection (3) while the notice would materially
+1304 jeopardize an active criminal investigation, but shall provide the notice within 30
+1305 days after the day on which the law enforcement agency reasonably determines that
+1306 notice would no longer materially jeopardize the active criminal investigation.
+1307 Section 17. Repealer.
+1308 This bill repeals:
+1309 Section 41-6a-2001, Title.
+1310 Section 41-6a-2002, Definitions.
+1311 Section 41-6a-2003, Automatic license plate reader systems -- Restrictions.
+1312 Section 41-6a-2004, Captured plate data -- Preservation and disclosure.
+1313 Section 41-6a-2005, Preservation request.
+1314 Section 18. Effective Date.
+1315 This bill takes effect on May 5, 2027.
+- 39 -

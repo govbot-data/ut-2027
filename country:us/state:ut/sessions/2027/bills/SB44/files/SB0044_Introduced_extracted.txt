@@ -1,0 +1,227 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-09 11:16 S.B. 44
+1 Offender Sentencing Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Derrin R. Owens
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses offender sentencing.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ clarifies that an entire aggregate sentence for an offender who is sentenced to serve
+9 consecutive sentences in certain circumstances may extend more than 30 years but the
+10 offender may not spend more than 30 years of the consecutive sentences incarcerated;
+1 1 ▸ clarifies that the Board of Pardons and Parole may release an offender before the
+12 offender's minimum term has been served without complying with certain statutory
+13 requirements if the offender:
+14 ● successfully completes an earned time program; and
+15 ● is not convicted of certain offenses under Section 76-3-406; and
+1 6 ▸ makes technical and conforming changes.
+17 Money Appropriated in this Bill:
+18 None
+19 Other Special Clauses:
+20 None
+21 Utah Code Sections Affected:
+22 AMENDS:
+23 76-3-401, as last amended by Laws of Utah 2002, Chapter 129
+24 77-27-8, as last amended by Laws of Utah 2010, Chapter 110
+25 77-27-9, as last amended by Laws of Utah 2026, Chapter 452
+26
+27 Be it enacted by the Legislature of the state of Utah:
+28 Section 1. Section 76-3-401 is amended to read:
+29 76-3-401 . Concurrent or consecutive sentences -- Limitations -- Definition.
+30 (1) As used in this section, "incarceration" means when a defendant is sentenced and
+S.B.
+44
+
+S.B. 44 12-09 11:16
+31 committed to a secure correctional facility as defined in Section 64-13-1, the sentence
+32 has not been terminated or voided, and the person is not on parole, regardless of where
+33 the person is located.
+34 [(1)] (2) A court shall determine, if a defendant has been [adjudged] found guilty of more
+35 than one felony offense, whether to impose concurrent or consecutive sentences for the
+36 offenses[. The court] and shall state on the record and [shall ]indicate in the order of
+37 judgment and commitment:
+38 (a) if the sentences imposed are to run concurrently or consecutively to each other; and
+39 (b) if the sentences before the court are to run concurrently or consecutively with any
+40 other sentences the defendant is already serving.
+41 [(2)] (3) In determining whether state offenses are to run concurrently or consecutively, the
+42 court shall consider the gravity and circumstances of the offenses, the number of
+43 victims, and the history, character, and rehabilitative needs of the defendant.
+44 [(3)] (4) The court shall order that sentences for state offenses run consecutively if the later
+45 offense is committed while the defendant is imprisoned or on parole, unless the court
+46 finds and states on the record that consecutive sentencing would be inappropriate.
+47 [(4)] (5)(a) If a written order of commitment does not clearly state whether the sentences
+48 are to run consecutively or concurrently, the Board of Pardons and Parole shall
+49 request clarification from the court.
+50 (b) [ ]Upon receipt of the request described in Subsection (5)(a), the court shall enter a
+51 clarified order of commitment stating whether the sentences are to run consecutively
+52 or concurrently.
+53 [(5)] (6) A court may impose consecutive sentences for offenses arising out of a single
+54 criminal episode as defined in Section 76-1-401.
+55 [(6)] (7)(a) If a court imposes consecutive sentences, the aggregate maximum of [all]
+56 incarceration under the sentences imposed may not exceed 30 years[ imprisonment],
+57 except as provided under Subsection [(6)(b)] (7)(b).
+58 (b) The limitation under Subsection [(6)(a)] (7)(a) does not apply if:
+59 (i) an offense for which the defendant is sentenced authorizes the death penalty or a
+60 maximum sentence of life imprisonment; or
+61 (ii) the defendant is convicted of an additional offense based on conduct which
+62 occurs after [his] the defendant's initial sentence or sentences are imposed.
+63 [(7)] (8) The limitation in Subsection [(6)(a)] (7)(a) applies if a defendant:
+64 (a) is sentenced at the same time for more than one offense;
+- 2 -
+
+12-09 11:16 S.B. 44
+65 (b) is sentenced at different times for one or more offenses, all of which were committed [
+66 prior to] before imposition of the defendant's initial sentence; or
+67 (c) has already been sentenced by a court of this state other than the present sentencing
+68 court or by a court of another state or federal jurisdiction, and the conduct giving rise
+69 to the present offense did not occur after [his] the defendant's initial sentencing by any
+70 other court.
+71 [(8)] (9) When the limitation of Subsection [(6)(a)] (7)(a) applies, determining the effect of
+72 consecutive sentences and the manner in which they shall be served, the Board of
+73 Pardons and Parole shall treat the defendant as though [he] the defendant has been
+74 committed for a single term that consists of the aggregate of the validly imposed prison
+75 terms as follows:
+76 (a) if the aggregate maximum term exceeds the 30-year limitation, the maximum
+77 sentence is considered to be 30 years; and
+78 (b) when indeterminate sentences run consecutively, the minimum term, if any,
+79 constitutes the aggregate of the validly imposed minimum terms.
+80 [(9)] (10) When a sentence is imposed or sentences are imposed to run concurrently with the
+81 other or with a sentence presently being served, the term that provides the longer
+82 remaining [imprisonment] incarceration constitutes the time to be served.
+83 [(10)] (11) This section may not be construed to restrict the number or length of individual
+84 consecutive sentences that may be imposed or to affect the validity of any sentence so
+85 imposed, but only to limit the length of sentences actually served under the
+86 commitments.
+87 [(11)] (12) This section may not be construed to limit the authority of a court to impose
+88 consecutive sentences in misdemeanor cases.
+89 [(12) As used in this section, "imprisoned" means sentenced and committed to a secure
+90 correctional facility as defined in Section 64-13-1, the sentence has not been terminated
+91 or voided, and the person is not on parole, regardless of where the person is located.]
+92 Section 2. Section 77-27-8 is amended to read:
+93 77-27-8 . Record of hearing.
+94 (1) A verbatim record of proceedings before the Board of Pardons and Parole shall be
+95 maintained by a suitable electronic recording device, except when the board dispenses
+96 with a record in a particular hearing or a portion of the proceedings.
+97 (2)(a) When the hearing involves the commutation of a death sentence, a [certified
+98 shorthand] court reporter, in addition to electronic means, shall record all proceedings
+- 3 -
+
+S.B. 44 12-09 11:16
+99 except when the board dispenses with a record for the purpose of deliberations in
+100 executive session.[ ]
+101 (b) The compensation of the reporter shall be determined by the board.[ ]
+102 (c) The reporter shall immediately file with the board the original record and when
+103 requested shall with reasonable diligence furnish a transcription or copy of the record
+104 upon payment of reasonable fees as determined by the board.
+105 (3) When an inmate or offender affirms by affidavit that [he] the inmate or offender is
+106 unable to pay for a copy of the record, the board may furnish a copy of the record, at the
+107 expense of the state, to the inmate or offender.
+108 Section 3. Section 77-27-9 is amended to read:
+109 77-27-9 . Parole proceedings.
+110 (1)(a) The Board of Pardons and Parole may parole any offender or terminate the
+111 sentence of any offender committed to a penal or correctional facility under the
+112 jurisdiction of the Department of Corrections except as provided in Subsection (2).
+113 (b) [The] Except as provided in Subsection (1)(c), the board may not release any offender
+114 before the minimum term has been served[ unless the board:] .
+115 (c) The board may release an offender before the minimum term has been served if:
+116 (i) the board:
+117 [(i)] (A) finds mitigating circumstances [which] that justify the release;
+118 [(ii)] (B) finds by clear and convincing evidence that the offender is no longer a
+119 threat to public safety; and
+120 [(iii)] (C) holds a full hearing, in open session, after previous notice of the time and
+121 location of the hearing, and recorded the proceedings and decisions of the board[.] ;
+122 or
+123 (ii) the offender:
+124 (A) successfully completes specified programs under Section 77-27-5.4; and
+125 (B) is not convicted of an offense described in Subsection 76-3-406(2).
+126 [(c)] (d) The board may not parole any offender or terminate the sentence of any offender
+127 unless the board has granted a full hearing, in open session, after previous notice of
+128 the time and location of the hearing, and recorded the proceedings and decisions of
+129 the board.
+130 [(d)] (e)(i) [The] Subject to Subsection (1)(e)(ii), the release of an offender [shall be]
+131 is at the initiative of the board, which shall consider each case as the offender
+132 becomes eligible.
+- 4 -
+
+12-09 11:16 S.B. 44
+133 (ii) [ However, a] A prisoner may submit the prisoner's own application for release,
+134 subject to the rules of the board [promulgated] made in accordance with Title 63G,
+135 Chapter 3, Utah Administrative Rulemaking Act.
+136 (2)(a)(i) An individual sentenced to prison before April 29, 1996, for a first degree
+137 felony involving child kidnapping, a violation of Section 76-5-301.1; aggravated
+138 kidnapping, a violation of Section 76-5-302; rape of a child, a violation of Section
+139 76-5-402.1; object rape of a child, a violation of Section 76-5-402.3; sodomy upon
+140 a child, a violation of Section 76-5-403.1; aggravated sexual abuse of a child, a
+141 violation of Section 76-5-404.3; aggravated sexual assault, a violation of Section
+142 76-5-405; or a prior offense as described in Section 76-3-407, may not be eligible
+143 for release on parole by the Board of Pardons and Parole until the offender has
+144 fully completed serving the minimum mandatory sentence imposed by the court.
+145 (ii) [ This ]Subsection [(2)(a)] (2)(a)(i) supersedes any other provision of law.
+146 (b) The board may not parole any offender or commute or terminate the sentence of any
+147 offender before the offender has served the minimum term for the offense, if the
+148 offender was sentenced before April 29, 1996, and if:
+149 (i) the offender was convicted of forcible sexual abuse, forcible sodomy, rape,
+150 aggravated assault, kidnapping, aggravated kidnapping, or aggravated sexual
+151 assault as defined in Title 76, Chapter 5, Offenses Against the Individual; and
+152 (ii) the victim of the offense was under 18 years old at the time the offense was
+153 committed.
+154 (c) For a crime committed on or after April 29, 1996, but before January 1, 2019, the
+155 board may parole any offender under Subsections (2)(b)(i) and (ii) for lifetime parole
+156 as provided in this section.
+157 (d) The board may not pardon or parole any offender or commute or terminate the
+158 sentence of any offender who is sentenced to life in prison without parole except as
+159 provided in Subsection (7).
+160 (e) The board may commute a sentence of death only to a sentence of life in prison
+161 without parole.
+162 (f) The restrictions imposed in Subsections (2)(d) and (e) apply to all cases that come
+163 before the Board of Pardons and Parole on or after April 27, 1992.
+164 (g) The board may not parole any offender convicted of a homicide unless:
+165 (i) the remains of the victim have been recovered; or
+166 (ii) the offender can demonstrate by a preponderance of the evidence that the
+- 5 -
+
+S.B. 44 12-09 11:16
+167 offender has cooperated in good faith in efforts to locate the remains.
+168 (h) Subsection (2)(g) applies to any offender convicted of a homicide after February 25,
+169 2021, or any offender who was incarcerated in a correctional facility on or after
+170 February 25, 2021, for a homicide offense.
+171 (3) The board may rescind:
+172 (a) an inmate's prison release date before the inmate [being] is released from custody; or
+173 (b) an offender's termination date from parole before the offender [being] is terminated
+174 from parole.
+175 (4)(a) The board may issue subpoenas to compel the attendance of witnesses and the
+176 production of evidence, to administer oaths, and to take testimony for the purpose of
+177 any investigation by the board or any of the board's members or by a designated
+178 hearing examiner in the performance of the board's duties.
+179 (b) A person who willfully disobeys a properly served subpoena issued by the board is
+180 guilty of a class B misdemeanor.
+181 (5)(a) The board may adopt rules consistent with law for the board's government,
+182 meetings and hearings, the conduct of proceedings before the board, the parole and
+183 pardon of offenders, the commutation and termination of sentences, and the general
+184 conditions under which parole may be granted and revoked.
+185 (b) The rules shall ensure an adequate opportunity for victims to participate at hearings
+186 held under this chapter, as provided in Section 77-27-9.5.
+187 (c) The rules may allow the board to establish reasonable and equitable time limits on
+188 the presentations by all participants in hearings held under this chapter.
+189 (6) The board does not provide counseling or therapy for victims as a part of their
+190 participation in any hearing under this chapter.
+191 (7) The board may parole [a person] an offender sentenced to life in prison without parole if
+192 the board finds by clear and convincing evidence that the [person] offender is
+193 permanently incapable of being a threat to the safety of society.
+194 Section 4. Effective Date.
+195 This bill takes effect on May 5, 2027.
+- 6 -

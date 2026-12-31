@@ -1,0 +1,356 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-10 16:45 H.B. 92
+1 Victim Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Angela Romero
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses issues related to victims of crime.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ modifies the term, "criminally injurious conduct," in Title 75E, Chapter 5, Office For
+9 Victims Of Crime;
+1 0 ▸ modifies the eligibility requirements for a victim reparations award to allow mental health
+11 counseling for sexual assault that occurred in a prison, jail, or correctional facility while
+12 the individual was incarcerated; and
+1 3 ▸ makes technical and conforming changes.
+14 Money Appropriated in this Bill:
+15 None
+16 Other Special Clauses:
+17 None
+18 Utah Code Sections Affected:
+19 AMENDS:
+20 75E-5-101, as renumbered and amended by Laws of Utah 2026, Chapter 291
+21 75E-5-305, as renumbered and amended by Laws of Utah 2026, Chapter 291
+22 75E-5-306, as renumbered and amended by Laws of Utah 2026, Chapter 291
+23
+24 Be it enacted by the Legislature of the state of Utah:
+25 Section 1. Section 75E-5-101 is amended to read:
+26 75E-5-101 . Definitions for chapter.
+27 As used in this chapter:
+28 (1) "Accomplice" means an individual who has engaged in criminal conduct as described in
+29 Section 76-2-202.
+30 (2) "Advocacy services provider" means the same as that term is defined in Section
+H.B.
+92
+
+H.B. 92 12-10 16:45
+31 77-38-403.
+32 (3) "Bodily injury" means physical pain, illness, or any impairment of physical condition.
+33 (4) "Child" means an unemancipated individual who is under 18 years old.
+34 [(4)] (5) "Claimant" means any of the following claiming compensation under this chapter:
+35 (a) a victim;
+36 (b) a dependent of a deceased victim; or
+37 (c) an individual or representative who files a compensation claim on behalf of a victim.
+38 [(5) "Child" means an unemancipated individual who is under 18 years old.]
+39 (6) "Collateral source" means any source of benefits or advantages for economic loss
+40 otherwise reparable under this chapter that the claimant has received, or that is readily
+41 available to the claimant from:
+42 (a) the offender;
+43 (b) the insurance of the offender or the victim;
+44 (c) the United States government or any agencies of the United States government, a
+45 state or any of the state's political subdivisions, or an instrumentality of two or more
+46 states, except in the case on nonobligatory state-funded programs;
+47 (d) social security, Medicare, and Medicaid;
+48 (e) state-required temporary nonoccupational income replacement insurance or disability
+49 income insurance;
+50 (f) workers' compensation;
+51 (g) wage continuation programs of any employer;
+52 (h) proceeds of a contract of insurance payable to the claimant for the loss the claimant
+53 sustained because of the criminally injurious conduct;
+54 (i) a contract providing prepaid hospital and other health care services or benefits for
+55 disability; or
+56 (j) [veteran's] veteran benefits, including [veteran's] veteran hospitalization benefits.
+57 (7) "Compensation award" means money or other benefits provided to a claimant or to
+58 another on behalf of a claimant after a compensation claim is approved by the office.
+59 (8) "Compensation claim" means a claimant's request or application made to the office for a
+60 compensation award.
+61 (9)(a) "Compensation specialist" means an individual employed by the office to
+62 investigate a claimant's request for compensation and award compensation under this
+63 chapter.
+64 (b) "Compensation specialist" includes the director when the director is acting as a
+- 2 -
+
+12-10 16:45 H.B. 92
+65 compensation specialist.
+66 (10)(a) "Confidential record" means a record in the custody of the office that relates to a
+67 claimant's eligibility for a compensation award.
+68 (b) "Confidential record" includes:
+69 (i) a compensation claim;
+70 (ii) any correspondence regarding:
+71 (A) the approval or denial of a compensation claim; or
+72 (B) the payment of a compensation award;
+73 (iii) a document submitted to the office in support of a compensation award;
+74 (iv) a medical or mental health treatment plan; or
+75 (v) an investigative report provided to the office by a law enforcement agency.
+76 (11) "Criminal justice system victim advocate" means the same as that term is defined in
+77 Section 77-38-403.
+78 (12)(a) "Criminally injurious conduct," other than acts of war declared or not declared,
+79 means conduct that:
+80 (i) is or would be subject to prosecution in this state under Section 76-1-201;
+81 (ii) occurs or is attempted;
+82 (iii) causes, or poses a substantial threat of causing, bodily injury or death;
+83 (iv) is punishable by fine, imprisonment, or death if the individual engaging in the
+84 conduct possessed the capacity to commit the conduct; and
+85 (v) except as provided in Subsection (12)(b)(ii), does not arise out of the ownership,
+86 maintenance, or use of a motor vehicle, aircraft, or water craft.
+87 [(v) does not arise out of the ownership, maintenance, or use of a motor vehicle,
+88 aircraft, or water craft, unless the conduct is:]
+89 [(A) intended to cause bodily injury or death;]
+90 [(B) punishable under Title 76, Chapter 5, Offenses Against the Individual; or]
+91 [(C) chargeable as an offense for driving under the influence of alcohol or drugs.]
+92 (b) "Criminally injurious conduct" includes conduct that:
+93 (i) is a felony violation of Section 76-7-101 and other conduct leading to the
+94 psychological injury of an individual resulting from living in a setting that
+95 involves a bigamous relationship[.] ; or
+96 (ii) arises out of the ownership, maintenance, or use of a motor vehicle, aircraft, or
+97 water craft and is:
+98 (A) intended to cause bodily injury or death;
+- 3 -
+
+H.B. 92 12-10 16:45
+99 (B) punishable under Title 76, Chapter 5, Offenses Against the Individual;
+100 (C) chargeable as an offense for driving under the influence of alcohol or drugs; or
+101 (D) chargeable as an offense for failure to stop and remain at a scene of an
+102 accident involving death as described in Section 41-6a-401.5.
+103 (13)(a) "Dependent" means a natural person to whom the victim is wholly or partially
+104 legally responsible for care or support.
+105 (b) "Dependent" includes a child of the victim born after the victim's death.
+106 (14) "Dependent's economic loss" means loss after the victim's death of contributions of
+107 things of economic value to the victim's dependent, not including services the dependent
+108 would have received from the victim if the victim had not suffered the fatal injury, less
+109 expenses of the dependent avoided by reason of the victim's death.
+110 (15) "Dependent's replacement services loss" means loss reasonably and necessarily
+111 incurred by the dependent after the victim's death in obtaining services in lieu of those
+112 the decedent would have performed for the victim's benefit if the victim had not suffered
+113 the fatal injury, less expenses of the dependent avoided by reason of the victim's death
+114 and not subtracted in calculating the dependent's economic loss.
+115 (16) "Director" means the director of the office.
+116 (17) "Disposition" means the sentencing or determination of penalty or punishment to be
+117 imposed upon an individual:
+118 (a) convicted of a crime;
+119 (b) found delinquent; or
+120 (c) against whom a finding of sufficient facts for conviction or finding of delinquency is
+121 made.
+122 (18)(a) "Economic loss" means economic detriment consisting only of allowable
+123 expense, work loss, replacement services loss, and if injury causes death, dependent's
+124 economic loss and dependent's replacement service loss.
+125 (b) "Economic loss" includes economic detriment even if caused by pain and suffering
+126 or physical impairment.
+127 (c) "Economic loss" does not include noneconomic detriment.
+128 (19) "Elderly victim" means an individual who is:
+129 (a) 60 years old or older; and
+130 (b) a victim.
+131 (20) "Fraudulent claim" means a filed compensation based on material misrepresentation of
+132 fact and intended to deceive the compensation staff for the purpose of obtaining
+- 4 -
+
+12-10 16:45 H.B. 92
+133 compensation funds for which the claimant is not eligible.
+134 (21) "Fund" means the Crime Victim Compensation Fund created in Section 75E-5-302.
+135 (22)(a) "Interpersonal violence" means an act involving violence, physical harm, or a
+136 threat of violence or physical harm, that is committed by an individual who is or has
+137 been in a domestic, dating, sexual, or intimate relationship with the victim.
+138 (b) "Interpersonal violence" includes any attempt, conspiracy, or solicitation of an act
+139 described in Subsection (22)(a).
+140 (23) "Law enforcement agency" means a public or private agency having general police
+141 power and charged with making arrests in connection with enforcement of the criminal
+142 statutes and ordinances of this state or any political subdivision of this state.
+143 (24) "Law enforcement officer" means the same as that term is defined in Section 53-13-103.
+144 (25)(a) "Medical examination" means a physical examination necessary to document
+145 criminally injurious conduct.
+146 (b) "Medical examination" does not include mental health evaluations for the
+147 prosecution and investigation of a crime.
+148 (26) "Mental health counseling" means outpatient and inpatient counseling that:
+149 (a) is necessary as a result of criminally injurious conduct; and
+150 (b) is subject to rules made by the office in accordance with Title 63G, Chapter 3, Utah
+151 Administrative Rulemaking Act.
+152 (27) "Misconduct" means conduct by the victim that was attributable to the injury or death
+153 of the victim as provided by rules made by the office in accordance with Title 63G,
+154 Chapter 3, Utah Administrative Rulemaking Act.
+155 (28) "Noneconomic detriment" means pain, suffering, inconvenience, physical impairment,
+156 and other nonpecuniary damage, except as provided in this chapter.
+157 (29) "Nongovernment organization victim advocate" means the same as that term is defined
+158 in Section 77-38-403.
+159 (30) "Nonpublic restitution record" means a restitution record that contains a claimant's
+160 medical or mental health information.
+161 [(31) "Pecuniary loss" does not include loss attributable to pain and suffering except as
+162 otherwise provided in this chapter.]
+163 [(32)] (31) "Offender" means an individual who has violated Title 76, Criminal Offenses,
+164 through criminally injurious conduct regardless of whether the individual is arrested,
+165 prosecuted, or convicted.
+166 [(33)] (32) "Offense" means a violation of Title 76, Criminal Offenses.
+- 5 -
+
+H.B. 92 12-10 16:45
+167 [(34)] (33) "Office" means the Office for Victims of Crime created in Section 75E-5-102.
+168 (34) "Pecuniary loss" does not include loss attributable to pain and suffering except as
+169 otherwise provided in this chapter.
+170 (35) "Perpetrator" means the individual who actually participated in the criminally injurious
+171 conduct.
+172 (36) "Public restitution record" means a restitution record that does not contain a claimant's
+173 medical or mental health information.
+174 (37) "Replacement service loss" means expenses reasonably and necessarily incurred in
+175 obtaining ordinary and necessary services in lieu of those the injured individual would
+176 have performed, not for income but the benefit of the injured individual or the injured
+177 individual's dependents if the injured individual had not been injured.
+178 (38)(a) "Representative" means the victim, immediate family member, legal guardian,
+179 attorney, conservator, executor, or an heir of an individual.
+180 (b) "Representative" does not include a service provider or collateral source.
+181 (39) "Restitution" means the same as that term is defined in Section 77-38b-102.
+182 (40)(a) "Restitution record" means a record documenting payments made to, or on
+183 behalf of, a claimant by the office that the office relies on to support a restitution
+184 request made in accordance with Section 77-38b-205.
+185 (b) "Restitution record" includes:
+186 (i) a notice of restitution;
+187 (ii) an itemized list of payments;
+188 (iii) an invoice, receipt, or bill submitted to the office for reimbursement; and
+189 (iv) any documentation that the office relies on to establish a nexus between an
+190 offender's criminally injurious conduct and a compensation award made by the
+191 office.
+192 (41) "Secondary victim" means an individual who is traumatically affected by the
+193 criminally injurious conduct subject to rules made by the office in accordance with Title
+194 63G, Chapter 3, Utah Administrative Rulemaking Act.
+195 (42) "Serious bodily injury" means the same as that term is defined in Section 76-1-101.5.
+196 [(42)] (43) "Service provider" means an individual or agency who provides a service to a
+197 claimant for a monetary fee, except attorneys as provided in Section 75E-5-314.
+198 [(43) "Serious bodily injury" means the same as that term is defined in Section 76-1-101.5.]
+199 (44) "Sexual assault" means the same as that term is defined in Section 75E-3-101.
+200 (45) "Strangulation" means any act involving the use of unlawful force or violence that:
+- 6 -
+
+12-10 16:45 H.B. 92
+201 (a) impedes breathing or the circulation of blood; and
+202 (b) is likely to produce a loss of consciousness by:
+203 (i) applying pressure to the neck or throat of an individual; or
+204 (ii) obstructing the nose, mouth, or airway of an individual.
+205 (46) "Substantial bodily injury" means the same as that term is defined in Section
+206 76-1-101.5.
+207 (47)(a) "Victim" means an individual who suffers bodily or psychological injury or
+208 death as a direct result of:
+209 (i) criminally injurious conduct; or
+210 (ii) the production of child sexual abuse material in violation of Section 76-5b-201 or
+211 76-5b-201.1 if the individual is a minor.
+212 (b) "Victim" does not include an individual who participated in or observed the judicial
+213 proceedings against an offender unless otherwise provided by statute or rule made in
+214 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act.
+215 (48) "Work loss" means loss of income from work the injured victim would have performed
+216 if the injured victim had not been injured and expenses reasonably incurred by the
+217 injured victim in obtaining services in lieu of those the injured victim would have
+218 performed for income, reduced by any income from substitute work the injured victim
+219 was capable of performing but unreasonably failed to undertake.
+220 Section 2. Section 75E-5-305 is amended to read:
+221 75E-5-305 . Grounds for eligibility.
+222 (1) A victim is eligible for a compensation award under this chapter if:
+223 (a) the claimant is:
+224 (i) a victim of criminally injurious conduct;
+225 (ii) a dependent of a deceased victim of criminally injurious conduct; or
+226 (iii) a representative acting on behalf of one of the above;
+227 (b)(i) the criminally injurious conduct occurred in Utah; or
+228 (ii) the victim is a Utah resident who suffers injury or death as a result of criminally
+229 injurious conduct inflicted in a state, territory, or country that does not provide a
+230 crime victims' compensation program;
+231 (c) the application is made in writing in a form that conforms substantially to that
+232 prescribed by the office;
+233 (d) the criminally injurious conduct is reported to a law enforcement officer, in the law
+234 enforcement officer's capacity as a law enforcement officer, or another federal or
+- 7 -
+
+H.B. 92 12-10 16:45
+235 state investigative agency;
+236 (e) the claimant or victim cooperates with the appropriate law enforcement agencies and
+237 prosecuting attorneys in efforts to apprehend or convict the perpetrator of the alleged
+238 offense; and
+239 (f) the criminally injurious conduct occurred after December 31, 1986.
+240 (2) A compensation award may be made to a victim regardless of whether any individual is
+241 arrested, prosecuted, or convicted of the criminally injurious conduct giving rise to a
+242 compensation claim.
+243 (3)(a) Notwithstanding the requirements of Subsections (1)(d) and (e), a victim of sexual
+244 assault is not required to report the sexual assault to a law enforcement officer or
+245 another federal or state investigative agency or cooperate with the appropriate law
+246 enforcement agencies and prosecuting attorneys to be eligible for a compensation
+247 award under this section if:
+248 (i) the victim seeks assistance from an advocacy services provider, a criminal justice
+249 system victim advocate, or a nongovernment organization victim advocate; and
+250 (ii) the advocacy services provider, the criminal justice system victim advocate, or
+251 the nongovernment organization victim advocate completes a questionnaire,
+252 provided by the office, regarding the sexual assault.
+253 (b) Notwithstanding the requirement of Subsection (1)(e), a victim who has suffered
+254 strangulation in the course of interpersonal violence is not required to cooperate with
+255 the appropriate law enforcement agencies and prosecuting attorneys to be eligible for
+256 a compensation award under this section if the victim:
+257 (i) reports the strangulation to a law enforcement officer or another federal or state
+258 investigative agency after the strangulation occurs; or
+259 (ii) seeks medical care for the strangulation immediately after the strangulation
+260 occurs.
+261 (4) An individual is eligible to receive a reparations award for mental health counseling
+262 resulting from a sexual assault that occurred in a prison, a jail, or a correctional facility
+263 while the individual was incarcerated if:
+264 (a) the individual is no longer incarcerated; and
+265 (b) the individual meets the eligibility requirements described in Subsection (1).
+266 Section 3. Section 75E-5-306 is amended to read:
+267 75E-5-306 . Ineligible individuals -- Fraudulent compensation claims -- Penalties.
+268 (1) The following individuals are not eligible to receive a compensation award:
+- 8 -
+
+12-10 16:45 H.B. 92
+269 (a) an individual who does not meet all of the provisions set forth in Section 75E-5-305;
+270 (b) the offender;
+271 (c) an accomplice of the offender;
+272 (d) an individual whose receipt of a compensation award would unjustly benefit the
+273 offender, accomplice, or another individual reasonably suspected of participating in
+274 the offense;
+275 (e) the victim of a motor vehicle injury who was the owner or operator of the motor
+276 vehicle and was not at the time of the injury in compliance with the state motor
+277 vehicle insurance laws;
+278 (f) a convicted offender serving a sentence of imprisonment in any prison or jail or
+279 residing in any other correctional facility;
+280 (g) an individual who is on probation or parole if the circumstances surrounding the
+281 offense of which the individual is a victim is a violation of the individual's probation
+282 or parole;
+283 (h) except as provided in Subsection 63M-7-509(4), an individual whose injuries are the
+284 result of criminally injurious conduct that occurred in a prison, jail, or another
+285 correctional facility while the individual was incarcerated; and
+286 (i) an individual who:
+287 (i) submits a fraudulent claim; or
+288 (ii) misrepresents a material fact in requesting a compensation award.
+289 (2)(a) An individual may not knowingly:
+290 (i) submit a fraudulent claim; or
+291 (ii) misrepresent a material fact in requesting a compensation award.
+292 (b) A violation of Subsection (2)(a) is:
+293 (i) a class B misdemeanor if:
+294 (A) the individual who violates Subsection (2)(a) does not receive a compensation
+295 award; or
+296 (B) the value of the compensation award received is less than $500;
+297 (ii) a class A misdemeanor if the value of the compensation award received is or
+298 exceeds $500 but is less than $1,500;
+299 (iii) a third degree felony if the value of the compensation award received is or
+300 exceeds $1,500 but is less than $5,000; and
+301 (iv) a second degree felony if the value of the compensation award received is or
+302 exceeds $5,000.
+- 9 -
+
+H.B. 92 12-10 16:45
+303 (3) The attorney general may prosecute violations under this section or may make
+304 arrangements with county or city attorneys for the prosecution of violations under this
+305 section when the attorney general cannot conveniently prosecute.
+306 (4)(a) A claimant who is not eligible to receive a compensation award under Subsection
+307 (1) but receives a compensation award shall reimburse the fund for the amount of the
+308 compensation award.
+309 (b) The office may bring a civil action against a victim who does not reimburse the fund
+310 for the amount of the compensation award in accordance with Subsection (4)(a).
+311 Section 4. Effective Date.
+312 This bill takes effect on May 5, 2027.
+- 10 -

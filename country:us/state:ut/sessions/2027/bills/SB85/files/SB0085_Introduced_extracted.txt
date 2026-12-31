@@ -1,0 +1,1442 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-22 11:13 S.B. 85
+1 Airspace Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Wayne A. Harper
+House Sponsor: Kay J. Christofferson
+2
+3 LONG TITLE
+4 General Description:
+5 This bill modifies provisions related to aeronautics and airports.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ modifies and removes definitions related to aeronautics;
+9 ▸ modifies the registration requirement and fee for an aircraft;
+1 0 ▸ prohibits an airport from charging certain fees for an aircraft used by the Civil Air Patrol;
+1 1 ▸ authorizes certain airport property to be used for the construction and operation of a hotel
+12 for up to 75 years;
+1 3 ▸ modifies provisions related to airport hazards; and
+1 4 ▸ makes technical changes.
+15 Money Appropriated in this Bill:
+16 None
+17 Other Special Clauses:
+18 None
+19 Utah Code Sections Affected:
+20 AMENDS:
+21 59-12-104 (Effective 05/05/27) (Superseded 01/01/28), as last amended by Laws of Utah
+22 2026, Chapter 482
+23 72-10-102 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 118
+24 72-10-103 (Effective 05/05/27), as last amended by Laws of Utah 2023, Chapter 216
+25 72-10-110 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 118
+26 72-10-131 (Effective 05/05/27) (Repealed 07/01/27), as renumbered and amended by
+27 Laws of Utah 1998, Chapter 270
+28 72-10-207 (Effective 05/05/27), as last amended by Laws of Utah 2020, Chapter 377
+29 72-10-401 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 118
+30 72-10-703 (Effective 05/05/27), as enacted by Laws of Utah 2025, Chapter 423
+S.B.
+85
+
+S.B. 85 12-22 11:13
+31
+32 Be it enacted by the Legislature of the state of Utah:
+33 Section 1. Section 59-12-104 is amended to read:
+34 59-12-104 (Effective 05/05/27) (Superseded 01/01/28). Exemptions.
+35 Exemptions from the taxes imposed by this chapter are as follows:
+36 (1) sales of aviation fuel, motor fuel, and special fuel subject to a Utah state excise tax
+37 under Chapter 13, Motor and Special Fuel Tax Act;
+38 (2) subject to Section 59-12-104.6, sales to the state, the state's institutions, and the state's
+39 political subdivisions, however, this exemption does not apply to sales of:
+40 (a) construction materials except:
+41 (i) construction materials purchased by or on behalf of institutions of the public
+42 education system as defined in Utah Constitution, Article X, Section 2, provided
+43 the construction materials are clearly identified and segregated and installed or
+44 converted to real property which is owned by institutions of the public education
+45 system;
+46 (ii) construction materials purchased by the state, its institutions, or its political
+47 subdivisions which are installed or converted to real property by employees of the
+48 state, its institutions, or its political subdivisions; and
+49 (iii) construction materials purchased by or on behalf of the Department of
+50 Transportation as part of a fixed guideway capital development project for which
+51 the department has oversight and supervision as described in Section 72-1-203; or
+52 (b) tangible personal property in connection with the construction, operation,
+53 maintenance, repair, or replacement of a project, as defined in Section 11-13-103, or
+54 facilities providing additional project capacity, as defined in Section 11-13-103;
+55 (3)(a) sales of an item described in Subsection (3)(b) from a vending machine if:
+56 (i) the proceeds of each sale do not exceed $1; and
+57 (ii) the seller or operator of the vending machine reports an amount equal to 150% of
+58 the cost of the item described in Subsection (3)(b) as goods consumed; and
+59 (b) Subsection (3)(a) applies to:
+60 (i) food and food ingredients; or
+61 (ii) prepared food;
+62 (4)(a) sales of the following to a commercial airline carrier for in-flight consumption:
+63 (i) alcoholic beverages;
+64 (ii) food and food ingredients; or
+- 2 -
+
+12-22 11:13 S.B. 85
+65 (iii) prepared food;
+66 (b) sales of tangible personal property or a product transferred electronically:
+67 (i) to a passenger;
+68 (ii) by a commercial airline carrier; and
+69 (iii) during a flight for in-flight consumption or in-flight use by the passenger; or
+70 (c) services related to Subsection (4)(a) or (b);
+71 (5) sales of parts and equipment for installation in an aircraft operated by a common carrier
+72 in interstate or foreign commerce;
+73 (6) sales of commercials, motion picture films, prerecorded audio program tapes or records,
+74 and prerecorded video tapes by a producer, distributor, or studio to a motion picture
+75 exhibitor, distributor, or commercial television or radio broadcaster;
+76 (7)(a) except as provided in Subsection (85) and subject to Subsection (7)(b), sales of
+77 cleaning or washing of tangible personal property if the cleaning or washing of the
+78 tangible personal property is not assisted cleaning or washing of tangible personal
+79 property;
+80 (b) if a seller that sells at the same business location assisted cleaning or washing of
+81 tangible personal property and cleaning or washing of tangible personal property that
+82 is not assisted cleaning or washing of tangible personal property, the exemption
+83 described in Subsection (7)(a) applies if the seller separately accounts for the sales of
+84 the assisted cleaning or washing of the tangible personal property; and
+85 (c) for purposes of Subsection (7)(b) and in accordance with Title 63G, Chapter 3, Utah
+86 Administrative Rulemaking Act, the commission may make rules:
+87 (i) governing the circumstances under which sales are at the same business location;
+88 and
+89 (ii) establishing the procedures and requirements for a seller to separately account for
+90 sales of assisted cleaning or washing of tangible personal property;
+91 (8) sales made to or by religious or charitable institutions in the conduct of their regular
+92 religious or charitable functions and activities, if the requirements of Section 59-12-104.1
+93 are fulfilled;
+94 (9) sales of a vehicle of a type required to be registered under the motor vehicle laws of this
+95 state if:
+96 (a) the sale is not from the vehicle's lessor to the vehicle's lessee;
+97 (b) the vehicle is not registered in this state; and
+98 (c)(i) the vehicle is not used in this state; or
+- 3 -
+
+S.B. 85 12-22 11:13
+99 (ii) the vehicle is used in this state:
+100 (A) if the vehicle is not used to conduct business, for a time period that does not
+101 exceed the longer of:
+102 (I) 30 days in any calendar year; or
+103 (II) the time period necessary to transport the vehicle to the borders of this
+104 state; or
+105 (B) if the vehicle is used to conduct business, for the time period necessary to
+106 transport the vehicle to the borders of this state;
+107 (10)(a) amounts paid for an item described in Subsection (10)(b) if:
+108 (i) the item is intended for human use; and
+109 (ii)(A) a prescription was issued for the item; or
+110 (B) the item was purchased by a hospital or other medical facility; and
+111 (b)(i) Subsection (10)(a) applies to:
+112 (A) a drug;
+113 (B) a syringe; or
+114 (C) a stoma supply; and
+115 (ii) in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act,
+116 the commission may by rule define the terms:
+117 (A) "syringe"; or
+118 (B) "stoma supply";
+119 (11) purchases or leases exempt under Section 19-12-201;
+120 (12)(a) sales of an item described in Subsection (12)(c) served by:
+121 (i) the following if the item described in Subsection (12)(c) is not available to the
+122 general public:
+123 (A) a church; or
+124 (B) a charitable institution; or
+125 (ii) an institution of higher education if:
+126 (A) the item described in Subsection (12)(c) is not available to the general public;
+127 or
+128 (B) the item described in Subsection (12)(c) is prepaid as part of a student meal
+129 plan offered by the institution of higher education;
+130 (b) sales of an item described in Subsection (12)(c) provided for a patient by:
+131 (i) a medical facility; or
+132 (ii) a nursing facility; and
+- 4 -
+
+12-22 11:13 S.B. 85
+133 (c) Subsections (12)(a) and (b) apply to:
+134 (i) food and food ingredients;
+135 (ii) prepared food; or
+136 (iii) alcoholic beverages;
+137 (13)(a) except as provided in Subsection (13)(b), the sale of tangible personal property
+138 or a product transferred electronically by a person:
+139 (i) regardless of the number of transactions involving the sale of that tangible
+140 personal property or product transferred electronically by that person; and
+141 (ii) not regularly engaged in the business of selling that type of tangible personal
+142 property or product transferred electronically;
+143 (b) this Subsection (13) does not apply if:
+144 (i) the sale is one of a series of sales of a character to indicate that the person is
+145 regularly engaged in the business of selling that type of tangible personal property
+146 or product transferred electronically;
+147 (ii) the person holds that person out as regularly engaged in the business of selling
+148 that type of tangible personal property or product transferred electronically;
+149 (iii) the person sells an item of tangible personal property or product transferred
+150 electronically that the person purchased as a sale that is exempt under Subsection
+151 (25); or
+152 (iv) the sale is of a vehicle or vessel required to be titled or registered under the laws
+153 of this state in which case the tax is based upon:
+154 (A) the bill of sale, lease agreement, or other written evidence of value of the
+155 vehicle or vessel being sold; or
+156 (B) in the absence of a bill of sale, lease agreement, or other written evidence of
+157 value, the fair market value of the vehicle or vessel being sold at the time of the
+158 sale as determined by the commission; and
+159 (c) in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+160 commission shall make rules establishing the circumstances under which:
+161 (i) a person is regularly engaged in the business of selling a type of tangible personal
+162 property or product transferred electronically;
+163 (ii) a sale of tangible personal property or a product transferred electronically is one
+164 of a series of sales of a character to indicate that a person is regularly engaged in
+165 the business of selling that type of tangible personal property or product
+166 transferred electronically; or
+- 5 -
+
+S.B. 85 12-22 11:13
+167 (iii) a person holds that person out as regularly engaged in the business of selling a
+168 type of tangible personal property or product transferred electronically;
+169 (14) amounts paid or charged for a purchase or lease of machinery, equipment, normal
+170 operating repair or replacement parts, or materials, except for office equipment or office
+171 supplies, by:
+172 (a) a manufacturing facility that:
+173 (i) is located in the state; and
+174 (ii) uses or consumes the machinery, equipment, normal operating repair or
+175 replacement parts, or materials:
+176 (A) in the manufacturing process to manufacture an item sold as tangible personal
+177 property, as the commission may define that phrase in accordance with Title
+178 63G, Chapter 3, Utah Administrative Rulemaking Act; or
+179 (B) for a scrap recycler, to process an item sold as tangible personal property, as
+180 the commission may define that phrase in accordance with Title 63G, Chapter 3,
+181 Utah Administrative Rulemaking Act;
+182 (b) an establishment, as the commission defines that term in accordance with Title 63G,
+183 Chapter 3, Utah Administrative Rulemaking Act, that:
+184 (i) is described in NAICS Subsector 212, Mining (except Oil and Gas), or NAICS
+185 Code 213113, Support Activities for Coal Mining, 213114, Support Activities for
+186 Metal Mining, or 213115, Support Activities for Nonmetallic Minerals (except
+187 Fuels) Mining, of the 2002 North American Industry Classification System of the
+188 federal Executive Office of the President, Office of Management and Budget;
+189 (ii) is located in the state; and
+190 (iii) uses or consumes the machinery, equipment, normal operating repair or
+191 replacement parts, or materials in:
+192 (A) the production process to produce an item sold as tangible personal property,
+193 as the commission may define that phrase in accordance with Title 63G,
+194 Chapter 3, Utah Administrative Rulemaking Act;
+195 (B) research and development, as the commission may define that phrase in
+196 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act;
+197 (C) transporting, storing, or managing tailings, overburden, or similar waste
+198 materials produced from mining;
+199 (D) developing or maintaining a road, tunnel, excavation, or similar feature used
+200 in mining; or
+- 6 -
+
+12-22 11:13 S.B. 85
+201 (E) preventing, controlling, or reducing dust or other pollutants from mining; or
+202 (c) an establishment, as the commission defines that term in accordance with Title 63G,
+203 Chapter 3, Utah Administrative Rulemaking Act, that:
+204 (i) is described in NAICS Code 518112, Web Search Portals, of the 2002 North
+205 American Industry Classification System of the federal Executive Office of the
+206 President, Office of Management and Budget;
+207 (ii) is located in the state; and
+208 (iii) uses or consumes the machinery, equipment, normal operating repair or
+209 replacement parts, or materials in the operation of the web search portal;
+210 (15)(a) sales of the following if the requirements of Subsection (15)(b) are met:
+211 (i) tooling;
+212 (ii) special tooling;
+213 (iii) support equipment;
+214 (iv) special test equipment; or
+215 (v) parts used in the repairs or renovations of tooling or equipment described in
+216 Subsections (15)(a)(i) through (iv); and
+217 (b) sales of tooling, equipment, or parts described in Subsection (15)(a) are exempt if:
+218 (i) the tooling, equipment, or parts are used or consumed exclusively in the
+219 performance of any aerospace or electronics industry contract with the United
+220 States government or any subcontract under that contract; and
+221 (ii) under the terms of the contract or subcontract described in Subsection (15)(b)(i),
+222 title to the tooling, equipment, or parts is vested in the United States government
+223 as evidenced by:
+224 (A) a government identification tag placed on the tooling, equipment, or parts; or
+225 (B) listing on a government-approved property record if placing a government
+226 identification tag on the tooling, equipment, or parts is impractical;
+227 (16) sales of newspapers or newspaper subscriptions;
+228 (17)(a) except as provided in Subsection (17)(b), tangible personal property or a product
+229 transferred electronically traded in as full or part payment of the purchase price,
+230 except that for purposes of calculating sales or use tax upon vehicles not sold by a
+231 vehicle dealer, trade-ins are limited to other vehicles only, and the tax is based upon:
+232 (i) the bill of sale or other written evidence of value of the vehicle being sold and the
+233 vehicle being traded in; or
+234 (ii) in the absence of a bill of sale or other written evidence of value, the then existing
+- 7 -
+
+S.B. 85 12-22 11:13
+235 fair market value of the vehicle being sold and the vehicle being traded in, as
+236 determined by the commission; and
+237 (b) Subsection (17)(a) does not apply to the following items of tangible personal
+238 property or products transferred electronically traded in as full or part payment of the
+239 purchase price:
+240 (i) money;
+241 (ii) electricity;
+242 (iii) water;
+243 (iv) gas; or
+244 (v) steam;
+245 (18)(a)(i) except as provided in Subsection (18)(b), sales of tangible personal
+246 property or a product transferred electronically used or consumed primarily and
+247 directly in farming operations, regardless of whether the tangible personal
+248 property or product transferred electronically:
+249 (A) becomes part of real estate; or
+250 (B) is installed by a farmer, contractor, or subcontractor; or
+251 (ii) sales of parts used in the repairs or renovations of tangible personal property or a
+252 product transferred electronically if the tangible personal property or product
+253 transferred electronically is exempt under Subsection (18)(a)(i); and
+254 (b) amounts paid or charged for the following are subject to the taxes imposed by this
+255 chapter:
+256 (i)(A) subject to Subsection (18)(b)(i)(B), machinery, equipment, materials, or
+257 supplies if used in a manner that is incidental to farming; and
+258 (B) tangible personal property that is considered to be used in a manner that is
+259 incidental to farming includes:
+260 (I) hand tools; or
+261 (II) maintenance and janitorial equipment and supplies;
+262 (ii)(A) subject to Subsection (18)(b)(ii)(B), tangible personal property or a product
+263 transferred electronically if the tangible personal property or product
+264 transferred electronically is used in an activity other than farming; and
+265 (B) tangible personal property or a product transferred electronically that is
+266 considered to be used in an activity other than farming includes:
+267 (I) office equipment and supplies; or
+268 (II) equipment and supplies used in:
+- 8 -
+
+12-22 11:13 S.B. 85
+269 (Aa) the sale or distribution of farm products;
+270 (Bb) research; or
+271 (Cc) transportation; or
+272 (iii) a vehicle required to be registered by the laws of this state during the period
+273 ending two years after the date of the vehicle's purchase;
+274 (19) sales of hay;
+275 (20) exclusive sale during the harvest season of seasonal crops, seedling plants, or garden,
+276 farm, or other agricultural produce if the seasonal crops are, seedling plants are, or
+277 garden, farm, or other agricultural produce is sold by:
+278 (a) the producer of the seasonal crops, seedling plants, or garden, farm, or other
+279 agricultural produce;
+280 (b) an employee of the producer described in Subsection (20)(a); or
+281 (c) a member of the immediate family of the producer described in Subsection (20)(a);
+282 (21) purchases made using a coupon as defined in 7 U.S.C. Sec. 2012 that is issued under
+283 the Food Stamp Program, 7 U.S.C. Sec. 2011 et seq.;
+284 (22) sales of nonreturnable containers, nonreturnable labels, nonreturnable bags,
+285 nonreturnable shipping cases, and nonreturnable casings to a manufacturer, processor,
+286 wholesaler, or retailer for use in packaging tangible personal property to be sold by that
+287 manufacturer, processor, wholesaler, or retailer;
+288 (23) a product stored in the state for resale;
+289 (24)(a) purchases of a product if:
+290 (i) the product is:
+291 (A) purchased outside of this state;
+292 (B) brought into this state:
+293 (I) at any time after the purchase described in Subsection (24)(a)(i)(A); and
+294 (II) by a nonresident person who is not living or working in this state at the
+295 time of the purchase;
+296 (C) used for the personal use or enjoyment of the nonresident person described in
+297 Subsection (24)(a)(i)(B)(II) while that nonresident person is within the state;
+298 and
+299 (D) not used in conducting business in this state; and
+300 (ii) for:
+301 (A) a product other than a boat described in Subsection (24)(a)(ii)(B), the first use
+302 of the product for a purpose for which the product is designed occurs outside of
+- 9 -
+
+S.B. 85 12-22 11:13
+303 this state;
+304 (B) a boat, the boat is registered outside of this state; or
+305 (C) a vehicle other than a vehicle sold to an authorized carrier, the vehicle is
+306 registered outside of this state;
+307 (b) the exemption provided for in Subsection (24)(a) does not apply to:
+308 (i) a lease or rental of a product; or
+309 (ii) a sale of a vehicle exempt under Subsection (33); and
+310 (c) in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, for
+311 purposes of Subsection (24)(a), the commission may by rule define what constitutes
+312 the following:
+313 (i) conducting business in this state if that phrase has the same meaning in this
+314 Subsection (24) as in Subsection (63);
+315 (ii) the first use of a product if that phrase has the same meaning in this Subsection
+316 (24) as in Subsection (63); or
+317 (iii) a purpose for which a product is designed if that phrase has the same meaning in
+318 this Subsection (24) as in Subsection (63);
+319 (25) a product purchased for resale in the regular course of business, either in the product's
+320 original form or as an ingredient or component part of a manufactured or compounded
+321 product;
+322 (26) a product upon which a sales or use tax was paid to some other state, or one of another
+323 state's subdivisions, except that the state shall be paid any difference between the tax
+324 paid and the tax imposed by this part and Part 2, Local Sales and Use Tax Act, and no
+325 adjustment is allowed if the tax paid was greater than the tax imposed by this part and
+326 Part 2, Local Sales and Use Tax Act;
+327 (27) any sale of a service described in Subsections 59-12-103(1)(b), (c), and (d) to a person
+328 for use in compounding a service taxable under the subsections;
+329 (28) purchases made in accordance with the special supplemental nutrition program for
+330 women, infants, and children established in 42 U.S.C. Sec. 1786;
+331 (29) sales or leases of rolls, rollers, refractory brick, electric motors, or other replacement
+332 parts used in the furnaces, mills, or ovens of a steel mill described in SIC Code 3312 of
+333 the 1987 Standard Industrial Classification Manual of the federal Executive Office of the
+334 President, Office of Management and Budget;
+335 (30) sales of a boat of a type required to be registered under Title 73, Chapter 18, State
+336 Boating Act, a boat trailer, or an outboard motor if the boat, boat trailer, or outboard
+- 10 -
+
+12-22 11:13 S.B. 85
+337 motor is:
+338 (a) not registered in this state; and
+339 (b)(i) not used in this state; or
+340 (ii) used in this state:
+341 (A) if the boat, boat trailer, or outboard motor is not used to conduct business, for
+342 a time period that does not exceed the longer of:
+343 (I) 30 days in any calendar year; or
+344 (II) the time period necessary to transport the boat, boat trailer, or outboard
+345 motor to the borders of this state; or
+346 (B) if the boat, boat trailer, or outboard motor is used to conduct business, for the
+347 time period necessary to transport the boat, boat trailer, or outboard motor to
+348 the borders of this state;
+349 (31) sales of aircraft manufactured in Utah;
+350 (32) amounts paid for the purchase of telecommunications service for purposes of
+351 providing telecommunications service;
+352 (33) sales, leases, or uses of the following:
+353 (a) a vehicle by an authorized carrier; or
+354 (b) tangible personal property that is installed on a vehicle:
+355 (i) sold or leased to or used by an authorized carrier; and
+356 (ii) before the vehicle is placed in service for the first time;
+357 (34)(a) 45% of the sales price of any new manufactured home; and
+358 (b) 100% of the sales price of any used manufactured home;
+359 (35) sales relating to schools and fundraising sales;
+360 (36) sales or rentals of durable medical equipment if:
+361 (a) a person presents a prescription for the durable medical equipment; and
+362 (b) the durable medical equipment is used for home use only;
+363 (37)(a) sales to a ski resort of electricity to operate a passenger ropeway as defined in
+364 Section 72-11-102; and
+365 (b) the commission shall by rule determine the method for calculating sales exempt
+366 under Subsection (37)(a) that are not separately metered and accounted for in utility
+367 billings;
+368 (38) sales to a ski resort of:
+369 (a) snowmaking equipment;
+370 (b) ski slope grooming equipment;
+- 11 -
+
+S.B. 85 12-22 11:13
+371 (c) passenger ropeways as defined in Section 72-11-102; or
+372 (d) parts used in the repairs or renovations of equipment or passenger ropeways
+373 described in Subsections (38)(a) through (c);
+374 (39) subject to Subsection 59-12-103(2)(j), sales of natural gas, electricity, heat, coal, fuel
+375 oil, or other fuels for industrial use;
+376 (40)(a) subject to Subsection (40)(b), sales or rentals of the right to use or operate for
+377 amusement, entertainment, or recreation an unassisted amusement device as defined
+378 in Section 59-12-102;
+379 (b) if a seller that sells or rents at the same business location the right to use or operate
+380 for amusement, entertainment, or recreation one or more unassisted amusement
+381 devices and one or more assisted amusement devices, the exemption described in
+382 Subsection (40)(a) applies if the seller separately accounts for the sales or rentals of
+383 the right to use or operate for amusement, entertainment, or recreation for the assisted
+384 amusement devices; and
+385 (c) for purposes of Subsection (40)(b) and in accordance with Title 63G, Chapter 3, Utah
+386 Administrative Rulemaking Act, the commission may make rules:
+387 (i) governing the circumstances under which sales are at the same business location;
+388 and
+389 (ii) establishing the procedures and requirements for a seller to separately account for
+390 the sales or rentals of the right to use or operate for amusement, entertainment, or
+391 recreation for assisted amusement devices;
+392 (41)(a) sales of photocopies by:
+393 (i) a governmental entity; or
+394 (ii) an entity within the state system of public education, including:
+395 (A) a school; or
+396 (B) the State Board of Education; or
+397 (b) sales of publications by a governmental entity;
+398 (42) amounts paid for admission to an athletic event at an institution of higher education
+399 that is subject to the provisions of Title IX of the Education Amendments of 1972, 20
+400 U.S.C. Sec. 1681 et seq.;
+401 (43)(a) sales made to or by:
+402 (i) an area agency on aging; or
+403 (ii) a senior citizen center owned by a county, city, or town; or
+404 (b) sales made by a senior citizen center that contracts with an area agency on aging;
+- 12 -
+
+12-22 11:13 S.B. 85
+405 (44) sales or leases of semiconductor fabricating, processing, research, or development
+406 materials regardless of whether the semiconductor fabricating, processing, research, or
+407 development materials:
+408 (a) actually come into contact with a semiconductor; or
+409 (b) ultimately become incorporated into real property;
+410 (45) an amount paid by or charged to a purchaser for accommodations and services
+411 described in Subsection 59-12-103(1)(i) to the extent the amount is exempt under
+412 Section 59-12-104.2;
+413 (46) the lease or use of a vehicle issued a temporary sports event registration certificate in
+414 accordance with Section 41-3-306 for the event period specified on the temporary sports
+415 event registration certificate;
+416 (47)(a) sales or uses of electricity, if the sales or uses are made under a retail tariff
+417 adopted by the Public Service Commission only for purchase of electricity produced
+418 from a new alternative energy source built after January 1, 2016, as designated in the
+419 tariff by the Public Service Commission; and
+420 (b) for a residential use customer only, the exemption under Subsection (47)(a) applies
+421 only to the portion of the tariff rate a customer pays under the tariff described in
+422 Subsection (47)(a) that exceeds the tariff rate under the tariff described in Subsection
+423 (47)(a) that the customer would have paid absent the tariff;
+424 (48) sales or rentals of mobility enhancing equipment if a person presents a prescription for
+425 the mobility enhancing equipment;
+426 (49) sales of water in a:
+427 (a) pipe;
+428 (b) conduit;
+429 (c) ditch; or
+430 (d) reservoir;
+431 (50) sales of currency or coins that constitute legal tender of a state, the United States, or a
+432 foreign nation;
+433 (51)(a) sales of an item described in Subsection (51)(b) if the item:
+434 (i) does not constitute legal tender of a state, the United States, or a foreign nation;
+435 and
+436 (ii) has a gold, silver, or platinum content of 50% or more; and
+437 (b) Subsection (51)(a) applies to a gold, silver, or platinum:
+438 (i) ingot;
+- 13 -
+
+S.B. 85 12-22 11:13
+439 (ii) bar;
+440 (iii) medallion; or
+441 (iv) decorative coin;
+442 (52) amounts paid on a sale-leaseback transaction;
+443 (53) sales of a prosthetic device:
+444 (a) for use on or in a human; and
+445 (b)(i) for which a prescription is required; or
+446 (ii) if the prosthetic device is purchased by a hospital or other medical facility;
+447 (54)(a) except as provided in Subsection (54)(b), purchases, leases, or rentals of
+448 machinery or equipment by an establishment described in Subsection (54)(c) if the
+449 machinery or equipment is primarily used in the production or postproduction of the
+450 following media for commercial distribution:
+451 (i) a motion picture;
+452 (ii) a television program;
+453 (iii) a movie made for television;
+454 (iv) a music video;
+455 (v) a commercial;
+456 (vi) a documentary; or
+457 (vii) a medium similar to Subsections (54)(a)(i) through (vi) as determined by the
+458 commission by administrative rule made in accordance with Subsection (54)(d);
+459 (b) purchases, leases, or rentals of machinery or equipment by an establishment
+460 described in Subsection (54)(c) that is used for the production or postproduction of
+461 the following are subject to the taxes imposed by this chapter:
+462 (i) a live musical performance;
+463 (ii) a live news program; or
+464 (iii) a live sporting event;
+465 (c) the following establishments listed in the 1997 North American Industry
+466 Classification System of the federal Executive Office of the President, Office of
+467 Management and Budget, apply to Subsections (54)(a) and (b):
+468 (i) NAICS Code 512110; or
+469 (ii) NAICS Code 51219; and
+470 (d) in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+471 commission may by rule:
+472 (i) prescribe what constitutes a medium similar to Subsections (54)(a)(i) through (vi);
+- 14 -
+
+12-22 11:13 S.B. 85
+473 or
+474 (ii) define:
+475 (A) "commercial distribution";
+476 (B) "live musical performance";
+477 (C) "live news program"; or
+478 (D) "live sporting event";
+479 (55)(a) leases of seven or more years or purchases made on or after July 1, 2004, but on
+480 or before June 30, 2027, of tangible personal property that:
+481 (i) is leased or purchased for or by a facility that:
+482 (A) is an alternative energy electricity production facility;
+483 (B) is located in the state; and
+484 (C)(I) becomes operational on or after July 1, 2004; or
+485 (II) has its generation capacity increased by one or more megawatts on or after
+486 July 1, 2004, as a result of the use of the tangible personal property;
+487 (ii) has an economic life of five or more years; and
+488 (iii) is used to make the facility or the increase in capacity of the facility described in
+489 Subsection (55)(a)(i) operational up to the point of interconnection with an
+490 existing transmission grid including:
+491 (A) a wind turbine;
+492 (B) generating equipment;
+493 (C) a control and monitoring system;
+494 (D) a power line;
+495 (E) substation equipment;
+496 (F) lighting;
+497 (G) fencing;
+498 (H) pipes; or
+499 (I) other equipment used for locating a power line or pole; and
+500 (b) this Subsection (55) does not apply to:
+501 (i) tangible personal property used in construction of:
+502 (A) a new alternative energy electricity production facility; or
+503 (B) the increase in the capacity of an alternative energy electricity production
+504 facility;
+505 (ii) contracted services required for construction and routine maintenance activities;
+506 and
+- 15 -
+
+S.B. 85 12-22 11:13
+507 (iii) unless the tangible personal property is used or acquired for an increase in
+508 capacity of the facility described in Subsection (55)(a)(i)(C)(II), tangible personal
+509 property used or acquired after:
+510 (A) the alternative energy electricity production facility described in Subsection
+511 (55)(a)(i) is operational as described in Subsection (55)(a)(iii); or
+512 (B) the increased capacity described in Subsection (55)(a)(i) is operational as
+513 described in Subsection (55)(a)(iii);
+514 (56)(a) leases of seven or more years or purchases made on or after July 1, 2004, but on
+515 or before June 30, 2027, of tangible personal property that:
+516 (i) is leased or purchased for or by a facility that:
+517 (A) is a waste energy production facility;
+518 (B) is located in the state; and
+519 (C)(I) becomes operational on or after July 1, 2004; or
+520 (II) has its generation capacity increased by one or more megawatts on or after
+521 July 1, 2004, as a result of the use of the tangible personal property;
+522 (ii) has an economic life of five or more years; and
+523 (iii) is used to make the facility or the increase in capacity of the facility described in
+524 Subsection (56)(a)(i) operational up to the point of interconnection with an
+525 existing transmission grid including:
+526 (A) generating equipment;
+527 (B) a control and monitoring system;
+528 (C) a power line;
+529 (D) substation equipment;
+530 (E) lighting;
+531 (F) fencing;
+532 (G) pipes; or
+533 (H) other equipment used for locating a power line or pole; and
+534 (b) this Subsection (56) does not apply to:
+535 (i) tangible personal property used in construction of:
+536 (A) a new waste energy facility; or
+537 (B) the increase in the capacity of a waste energy facility;
+538 (ii) contracted services required for construction and routine maintenance activities;
+539 and
+540 (iii) unless the tangible personal property is used or acquired for an increase in
+- 16 -
+
+12-22 11:13 S.B. 85
+541 capacity described in Subsection (56)(a)(i)(C)(II), tangible personal property used
+542 or acquired after:
+543 (A) the waste energy facility described in Subsection (56)(a)(i) is operational as
+544 described in Subsection (56)(a)(iii); or
+545 (B) the increased capacity described in Subsection (56)(a)(i) is operational as
+546 described in Subsection (56)(a)(iii);
+547 (57)(a) leases of five or more years or purchases made on or after July 1, 2004, but on or
+548 before June 30, 2027, of tangible personal property that:
+549 (i) is leased or purchased for or by a facility that:
+550 (A) is located in the state;
+551 (B) produces fuel from alternative energy, including:
+552 (I) methanol; or
+553 (II) ethanol; and
+554 (C)(I) becomes operational on or after July 1, 2004; or
+555 (II) has its capacity to produce fuel increase by 25% or more on or after July 1,
+556 2004, as a result of the installation of the tangible personal property;
+557 (ii) has an economic life of five or more years; and
+558 (iii) is installed on the facility described in Subsection (57)(a)(i); and
+559 (b) this Subsection (57) does not apply to:
+560 (i) tangible personal property used in construction of:
+561 (A) a new facility described in Subsection (57)(a)(i); or
+562 (B) the increase in capacity of the facility described in Subsection (57)(a)(i);
+563 (ii) contracted services required for construction and routine maintenance activities;
+564 and
+565 (iii) unless the tangible personal property is used or acquired for an increase in
+566 capacity described in Subsection (57)(a)(i)(C)(II), tangible personal property used
+567 or acquired after:
+568 (A) the facility described in Subsection (57)(a)(i) is operational; or
+569 (B) the increased capacity described in Subsection (57)(a)(i) is operational;
+570 (58)(a) subject to Subsection (58)(b), sales of tangible personal property or a product
+571 transferred electronically to a person within this state if that tangible personal
+572 property or product transferred electronically is subsequently shipped outside the
+573 state and incorporated in accordance with contract into and becomes a part of real
+574 property located outside of this state; and
+- 17 -
+
+S.B. 85 12-22 11:13
+575 (b) the exemption under Subsection (58)(a) is not allowed to the extent that the other
+576 state or political entity to which the tangible personal property is shipped imposes a
+577 sales, use, gross receipts, or other similar transaction excise tax on the transaction
+578 against which the other state or political entity allows a credit for sales and use taxes
+579 imposed by this chapter;
+580 (59) purchases:
+581 (a) of one or more of the following items in printed or electronic format:
+582 (i) a list containing information that includes one or more:
+583 (A) names; or
+584 (B) addresses; or
+585 (ii) a database containing information that includes one or more:
+586 (A) names; or
+587 (B) addresses; and
+588 (b) used to send direct mail;
+589 (60) redemptions or repurchases of a product by a person if that product was:
+590 (a) delivered to a pawnbroker as part of a pawn transaction; and
+591 (b) redeemed or repurchased within the time period established in a written agreement
+592 between the person and the pawnbroker for redeeming or repurchasing the product;
+593 (61)(a) purchases or leases of an item described in Subsection (61)(b) if the item:
+594 (i) is purchased or leased by, or on behalf of, a telecommunications service provider;
+595 and
+596 (ii) has a useful economic life of one or more years; and
+597 (b) the following apply to Subsection (61)(a):
+598 (i) telecommunications enabling or facilitating equipment, machinery, or software;
+599 (ii) telecommunications equipment, machinery, or software required for 911 service;
+600 (iii) telecommunications maintenance or repair equipment, machinery, or software;
+601 (iv) telecommunications switching or routing equipment, machinery, or software; or
+602 (v) telecommunications transmission equipment, machinery, or software;
+603 (62)(a) beginning on July 1, 2006, and ending on June 30, 2027, purchases of tangible
+604 personal property or a product transferred electronically that are used in the research
+605 and development of alternative energy technology; and
+606 (b) in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+607 commission may, for purposes of Subsection (62)(a), make rules defining what
+608 constitutes purchases of tangible personal property or a product transferred
+- 18 -
+
+12-22 11:13 S.B. 85
+609 electronically that are used in the research and development of alternative energy
+610 technology;
+611 (63)(a) purchases of tangible personal property or a product transferred electronically if:
+612 (i) the tangible personal property or product transferred electronically is:
+613 (A) purchased outside of this state;
+614 (B) brought into this state at any time after the purchase described in Subsection
+615 (63)(a)(i)(A); and
+616 (C) used in conducting business in this state; and
+617 (ii) for:
+618 (A) tangible personal property or a product transferred electronically other than
+619 the tangible personal property described in Subsection (63)(a)(ii)(B), the first
+620 use of the property for a purpose for which the property is designed occurs
+621 outside of this state; or
+622 (B) a vehicle other than a vehicle sold to an authorized carrier, the vehicle is
+623 registered outside of this state and not required to be registered in this state
+624 under Section 41-1a-202 or 73-18-9 based on residency;
+625 (b) the exemption provided for in Subsection (63)(a) does not apply to:
+626 (i) a lease or rental of tangible personal property or a product transferred
+627 electronically; or
+628 (ii) a sale of a vehicle exempt under Subsection (33); and
+629 (c) in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, for
+630 purposes of Subsection (63)(a), the commission may by rule define what constitutes
+631 the following:
+632 (i) conducting business in this state if that phrase has the same meaning in this
+633 Subsection (63) as in Subsection (24);
+634 (ii) the first use of tangible personal property or a product transferred electronically if
+635 that phrase has the same meaning in this Subsection (63) as in Subsection (24); or
+636 (iii) a purpose for which tangible personal property or a product transferred
+637 electronically is designed if that phrase has the same meaning in this Subsection
+638 (63) as in Subsection (24);
+639 (64) sales of disposable home medical equipment or supplies if:
+640 (a) a person presents a prescription for the disposable home medical equipment or
+641 supplies;
+642 (b) the disposable home medical equipment or supplies are used exclusively by the
+- 19 -
+
+S.B. 85 12-22 11:13
+643 person to whom the prescription described in Subsection (64)(a) is issued; and
+644 (c) the disposable home medical equipment and supplies are listed as eligible for
+645 payment under:
+646 (i) Title XVIII, federal Social Security Act; or
+647 (ii) the state plan for medical assistance under Title XIX, federal Social Security Act;
+648 (65) sales:
+649 (a) to a public transit district under Title 17B, Chapter 2a, Part 8, Public Transit District
+650 Act; or
+651 (b) of tangible personal property to a subcontractor of a public transit district, if the
+652 tangible personal property is:
+653 (i) clearly identified; and
+654 (ii) installed or converted to real property owned by the public transit district;
+655 (66) sales of construction materials:
+656 (a) purchased on or after July 1, 2010;
+657 (b) purchased by, on behalf of, or for the benefit of an international airport:
+658 (i) located within a county of the first class; and
+659 (ii) that has a United States customs office on its premises; and
+660 (c) if the construction materials are:
+661 (i) clearly identified;
+662 (ii) segregated; and
+663 (iii) installed or converted to real property:
+664 (A) owned or operated by the international airport described in Subsection (66)(b);
+665 and
+666 (B) located at the international airport described in Subsection (66)(b);
+667 (67) sales of construction materials:
+668 (a) purchased on or after July 1, 2008;
+669 (b) purchased by, on behalf of, or for the benefit of a new airport:
+670 (i) located within a county of the second or third class, as classified in Section
+671 17-60-104; and
+672 (ii) that is owned or operated by a city in which an airline as defined in Section
+673 59-2-102 is headquartered; and
+674 (c) if the construction materials are:
+675 (i) clearly identified;
+676 (ii) segregated; and
+- 20 -
+
+12-22 11:13 S.B. 85
+677 (iii) installed or converted to real property:
+678 (A) owned or operated by the new airport described in Subsection (67)(b);
+679 (B) located at the new airport described in Subsection (67)(b); and
+680 (C) as part of the construction of the new airport described in Subsection (67)(b);
+681 (68) except for the tax imposed by Subsection 59-12-103(2)(d), sales of fuel to a common
+682 carrier that is a railroad for use in a locomotive engine;
+683 (69) purchases and sales described in Section 63H-4-111;
+684 (70)(a) sales of tangible personal property to an aircraft maintenance, repair, and
+685 overhaul provider for use in the maintenance, repair, overhaul, or refurbishment in
+686 this state of a fixed wing [turbine powered ]aircraft if that fixed wing [turbine
+687 powered ]aircraft's registration lists a state or country other than this state as the
+688 location of registry of the fixed wing [turbine powered ]aircraft; or
+689 (b) sales of tangible personal property by an aircraft maintenance, repair, and overhaul
+690 provider in connection with the maintenance, repair, overhaul, or refurbishment in
+691 this state of a fixed wing [turbine powered ]aircraft if that fixed wing [turbine
+692 powered ]aircraft's registration lists a state or country other than this state as the
+693 location of registry of the fixed wing [turbine powered ]aircraft;
+694 (71) subject to Section 59-12-104.4, sales of a textbook for a higher education course:
+695 (a) to a person admitted to an institution of higher education; and
+696 (b) by a seller, other than a bookstore owned by an institution of higher education, if
+697 51% or more of that seller's sales revenue for the previous calendar quarter are sales
+698 of a textbook for a higher education course;
+699 (72) a license fee or tax a municipality imposes in accordance with Subsection 10-1-203(5)
+700 on a purchaser from a business for which the municipality provides an enhanced level of
+701 municipal services;
+702 (73) amounts paid or charged for construction materials used in the construction of a new or
+703 expanding life science research and development facility in the state, if the construction
+704 materials are:
+705 (a) clearly identified;
+706 (b) segregated; and
+707 (c) installed or converted to real property;
+708 (74) amounts paid or charged for:
+709 (a) a purchase or lease of machinery and equipment that:
+710 (i) are used in performing qualified research:
+- 21 -
+
+S.B. 85 12-22 11:13
+711 (A) as defined in Section 41(d), Internal Revenue Code; and
+712 (B) in the state; and
+713 (ii) have an economic life of three or more years; and
+714 (b) normal operating repair or replacement parts:
+715 (i) for the machinery and equipment described in Subsection (74)(a); and
+716 (ii) that have an economic life of three or more years;
+717 (75) a sale or lease of tangible personal property used in the preparation of prepared food if:
+718 (a) for a sale:
+719 (i) the ownership of the seller and the ownership of the purchaser are identical; and
+720 (ii) the seller or the purchaser paid a tax under this chapter on the purchase of that
+721 tangible personal property before making the sale; or
+722 (b) for a lease:
+723 (i) the ownership of the lessor and the ownership of the lessee are identical; and
+724 (ii) the lessor or the lessee paid a tax under this chapter on the purchase of that
+725 tangible personal property before making the lease;
+726 (76)(a) purchases of machinery or equipment if:
+727 (i) the purchaser is an establishment described in NAICS Subsector 713, Amusement,
+728 Gambling, and Recreation Industries, of the 2012 North American Industry
+729 Classification System of the federal Executive Office of the President, Office of
+730 Management and Budget;
+731 (ii) the machinery or equipment:
+732 (A) has an economic life of three or more years; and
+733 (B) is used by one or more persons who pay admission or user fees described in
+734 Subsection 59-12-103(1)(f) to the purchaser of the machinery and equipment;
+735 and
+736 (iii) 51% or more of the purchaser's sales revenue for the previous calendar quarter is:
+737 (A) amounts paid or charged as admission or user fees described in Subsection
+738 59-12-103(1)(f); and
+739 (B) subject to taxation under this chapter; and
+740 (b) in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+741 commission may make rules for verifying that 51% of a purchaser's sales revenue for
+742 the previous calendar quarter is:
+743 (i) amounts paid or charged as admission or user fees described in Subsection
+744 59-12-103(1)(f); and
+- 22 -
+
+12-22 11:13 S.B. 85
+745 (ii) subject to taxation under this chapter;
+746 (77) purchases of a short-term lodging consumable by a business that provides
+747 accommodations and services described in Subsection 59-12-103(1)(i);
+748 (78) amounts paid or charged to access a database:
+749 (a) if the primary purpose for accessing the database is to view or retrieve information
+750 from the database; and
+751 (b) not including amounts paid or charged for a:
+752 (i) digital audio work;
+753 (ii) digital audio-visual work; or
+754 (iii) digital book;
+755 (79) amounts paid or charged for a purchase or lease made by an electronic financial
+756 payment service, of:
+757 (a) machinery and equipment that:
+758 (i) are used in the operation of the electronic financial payment service; and
+759 (ii) have an economic life of three or more years; and
+760 (b) normal operating repair or replacement parts that:
+761 (i) are used in the operation of the electronic financial payment service; and
+762 (ii) have an economic life of three or more years;
+763 (80) sales of a fuel cell as defined in Section 54-15-102;
+764 (81) amounts paid or charged for a purchase or lease of tangible personal property or a
+765 product transferred electronically if the tangible personal property or product transferred
+766 electronically:
+767 (a) is stored, used, or consumed in the state; and
+768 (b) is temporarily brought into the state from another state:
+769 (i) during a disaster period as defined in Section 53-2a-1202;
+770 (ii) by an out-of-state business as defined in Section 53-2a-1202;
+771 (iii) for a declared state disaster or emergency as defined in Section 53-2a-1202; and
+772 (iv) for disaster- or emergency-related work as defined in Section 53-2a-1202;
+773 (82) sales of goods and services at a morale, welfare, and recreation facility, as defined in
+774 Section 39A-7-102, made in accordance with Title 39A, Chapter 7, Morale, Welfare,
+775 and Recreation Program;
+776 (83) amounts paid or charged for a purchase or lease of molten magnesium;
+777 (84) amounts paid or charged for a purchase or lease made by a qualifying data center or an
+778 occupant of a qualifying data center of machinery, equipment, or normal operating
+- 23 -
+
+S.B. 85 12-22 11:13
+779 repair or replacement parts, if the machinery, equipment, or normal operating repair or
+780 replacement parts:
+781 (a) are used in:
+782 (i) the operation of the qualifying data center; or
+783 (ii) the occupant's operations in the qualifying data center; and
+784 (b) have an economic life of one or more years;
+785 (85) sales of cleaning or washing of a vehicle, except for cleaning or washing of a vehicle
+786 that includes cleaning or washing of the interior of the vehicle;
+787 (86) amounts paid or charged for a purchase or lease of machinery, equipment, normal
+788 operating repair or replacement parts, catalysts, chemicals, reagents, solutions, or
+789 supplies used or consumed:
+790 (a) by a refiner who owns, leases, operates, controls, or supervises a refinery as defined
+791 in Section 79-6-701 located in the state;
+792 (b) if the machinery, equipment, normal operating repair or replacement parts, catalysts,
+793 chemicals, reagents, solutions, or supplies are used or consumed in:
+794 (i) the production process to produce gasoline or diesel fuel, or at which blendstock is
+795 added to gasoline or diesel fuel;
+796 (ii) research and development;
+797 (iii) transporting, storing, or managing raw materials, work in process, finished
+798 products, and waste materials produced from refining gasoline or diesel fuel, or
+799 adding blendstock to gasoline or diesel fuel;
+800 (iv) developing or maintaining a road, tunnel, excavation, or similar feature used in
+801 refining; or
+802 (v) preventing, controlling, or reducing pollutants from refining; and
+803 (c) if the person holds a valid refiner tax exemption certification as defined in Section
+804 79-6-701;
+805 (87) amounts paid to or charged by a proprietor for accommodations and services, as
+806 defined in Section 63H-1-205, if the proprietor is subject to the MIDA accommodations
+807 tax imposed under Section 63H-1-205;
+808 (88) amounts paid or charged for a purchase or lease of machinery, equipment, normal
+809 operating repair or replacement parts, or materials, except for office equipment or office
+810 supplies, by an establishment, as the commission defines that term in accordance with
+811 Title 63G, Chapter 3, Utah Administrative Rulemaking Act, that:
+812 (a) is described in NAICS Code 621511, Medical Laboratories, of the 2017 North
+- 24 -
+
+12-22 11:13 S.B. 85
+813 American Industry Classification System of the federal Executive Office of the
+814 President, Office of Management and Budget;
+815 (b) is located in this state; and
+816 (c) uses the machinery, equipment, normal operating repair or replacement parts, or
+817 materials in the operation of the establishment;
+818 (89) amounts paid or charged for an item exempt under Section 59-12-104.10;
+819 (90) sales of a note, leaf, foil, or film, if the item:
+820 (a) is used as currency;
+821 (b) does not constitute legal tender of a state, the United States, or a foreign nation; and
+822 (c) has a gold, silver, or platinum metallic content of 50% or more, exclusive of any
+823 transparent polymer holder, coating, or encasement;
+824 (91) amounts paid or charged for admission to an indoor skydiving, rock climbing, or
+825 surfing facility, if a trained instructor:
+826 (a) is present with the participant, in person or by video, for the duration of the activity;
+827 and
+828 (b) actively instructs the participant, including providing observation or feedback;
+829 (92) amounts paid or charged in connection with the construction, operation, maintenance,
+830 repair, or replacement of facilities owned by or constructed for:
+831 (a) a distribution electrical cooperative, as defined in Section 54-2-1; or
+832 (b) a wholesale electrical cooperative, as defined in Section 54-2-1;
+833 (93) amounts paid by the service provider for tangible personal property, other than
+834 machinery, equipment, parts, office supplies, electricity, gas, heat, steam, or other fuels,
+835 that:
+836 (a) is consumed in the performance of a service that is subject to tax under Subsection
+837 59-12-103(1)(b), (f), (g), (h), (i), or (j);
+838 (b) has to be consumed for the service provider to provide the service described in
+839 Subsection (93)(a); and
+840 (c) will be consumed in the performance of the service described in Subsection (93)(a),
+841 to one or more customers, to the point that the tangible personal property disappears
+842 or cannot be used for any other purpose;
+843 (94) sales of rail rolling stock manufactured in Utah;
+844 (95) amounts paid or charged for sales of sand, gravel, rock aggregate, cement products, or
+845 construction materials between establishments, as the commission defines that term in
+846 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, if:
+- 25 -
+
+S.B. 85 12-22 11:13
+847 (a) the establishments are related directly or indirectly through 100% common
+848 ownership or control; and
+849 (b) each establishment is described in one of the following subsectors of the 2022 North
+850 American Industry Classification System of the federal Executive Office of the
+851 President, Office of Management and Budget:
+852 (i) NAICS Subsector 237, Heavy and Civil Engineering Construction; or
+853 (ii) NAICS Subsector 327, Nonmetallic Mineral Product Manufacturing;
+854 (96) sales of construction materials used for the construction of a qualified stadium, as
+855 defined in Section 11-70-101;
+856 (97) amounts paid or charged by an operator of a qualifying energy storage manufacturing
+857 facility for:
+858 (a) a purchase of tangible personal property if the tangible personal property is
+859 incorporated into equipment or a device that stores and discharges energy at the
+860 qualifying energy storage manufacturing facility; and
+861 (b) a purchase or lease of machinery, equipment, or normal operating repair or
+862 replacement parts if the machinery, equipment, or normal operating repair or
+863 replacement parts are used exclusively in the operation of the qualifying energy
+864 storage manufacturing facility;
+865 (98) amounts paid or charged for sales of adaptive driving equipment if the adaptive driving
+866 equipment is not yet installed in a motor vehicle;
+867 (99) amounts paid or charged for sales of adaptive driving equipment if the adaptive driving
+868 equipment is installed in a motor vehicle by a previous owner and the requirements of
+869 Section 59-12-104.11 are met;
+870 (100) sales of construction materials used for the construction, remodeling, or refurbishing
+871 of a major sporting event venue, as defined in Section 63N-3-1701, within an approved
+872 major sporting event venue zone;
+873 (101) amounts paid or charged for a transaction subject to a tax under Chapter 26,
+874 Multi-Channel Video or Audio Service Tax Act; and
+875 (102) sales of food and food ingredients or prepared food by a home cook.
+876 Section 2. Section 72-10-102 is amended to read:
+877 72-10-102 (Effective 05/05/27). Definitions.
+878 As used in this chapter:
+879 [(1) "Acrobatics" means the intentional maneuvers of an aircraft not necessary to air
+880 navigation.]
+- 26 -
+
+12-22 11:13 S.B. 85
+881 [(2)] (1)(a) "Advanced air mobility system" means a system that transports individuals
+882 and property using piloted and unpiloted aircraft, including electric aircraft and
+883 electric vertical takeoff and landing aircraft, in controlled or uncontrolled airspace.
+884 (b) "Advanced air mobility system" includes each component of a system described in [
+885 Subsection (2)(a)] Subsection (1)(a), including:
+886 (i) the aircraft, including payload;
+887 (ii) communications equipment;
+888 (iii) navigation equipment;
+889 (iv) controllers;
+890 (v) support equipment;
+891 (vi) an authoritative supplemental data service provider;
+892 (vii) flight information exchange; and
+893 (viii) remote and autonomous functions.
+894 [(3)] (2) "Aerial transit corridor" means an airspace volume defining a three-dimensional
+895 route segment with performance requirements to operate within or to cross where
+896 tactical air traffic control separation services are not provided.
+897 [(4) "Aeronautics" means transportation by aircraft, air instruction, the operation, repair, or
+898 maintenance of aircraft, and the design, operation, repair, or maintenance of airports, or
+899 other air navigation facilities.]
+900 (3) "Aeronautics" means an activity that:
+901 (a) involves, makes possible, or is required for the operation of an aircraft, a launch
+902 vehicle, or a reentry vehicle; or
+903 (b) contributes to or is required for the safe operation of an aircraft, a launch vehicle, or
+904 a reentry vehicle.
+905 [(5) "Aeronautics instructor" means an individual engaged in giving or offering to give
+906 instruction in aeronautics, flying, or ground subjects, either with or without:]
+907 [(a) compensation or other reward;]
+908 [(b) advertising the occupation;]
+909 [(c) calling the instructor's facilities an air school, or an equivalent term; or]
+910 [(d) employing or using other instructors.]
+911 [(6)] (4) "Aircraft" means a contrivance now known or in the future invented, used, or
+912 designed for navigation of or flight in the air.
+913 [(7) "Air instruction" means the imparting of aeronautical information by an aviation
+914 instructor or in an air school or flying club.]
+- 27 -
+
+S.B. 85 12-22 11:13
+915 [(8)] (5)(a) "Airport" means an area of land or water that:
+916 (i) is used or is made available for landing and takeoff of aircraft; and
+917 (ii) is open or available for public use.
+918 (b) "Airport" includes:
+919 (i) appurtenant areas used for buildings, right of way, or other facilities used to
+920 support the airport; and
+921 (ii) a vertiport if the vertiport is open or available for public use.
+922 [(9)] (6) "Airport authority" means a political subdivision of the state, other than a county or
+923 municipality, that is authorized by statute to operate an airport.
+924 [(10)] (7) "Airport operator" means a municipality, county, or airport authority that owns or
+925 operates a commercial airport.
+926 [(11)] (8)(a) "Airport revenue" means all fees, charges, rents, or other payments received
+927 by or accruing to an airport operator for any of the following reasons:
+928 (i) revenue from air carriers, tenants, lessees, purchasers of airport properties, airport
+929 permittees making use of airport property and services, and other parties;
+930 (ii) revenue received from the activities of others or the transfer of rights to others
+931 relating to the airport, including revenue received:
+932 (A) for the right to conduct an activity on the airport or to use or occupy airport
+933 property;
+934 (B) for the sale, transfer, or disposition of airport real or personal property, or an
+935 interest in that property, including transfer through a condemnation proceeding;
+936 (C) for the sale of, or the sale or lease of rights in, mineral, natural, or agricultural
+937 products or water owned by the airport operator to be taken from the airport;
+938 and
+939 (D) for the right to conduct an activity on, or for the use or disposition of, real or
+940 personal property or an interest in real or personal property owned or
+941 controlled by the airport operator and used for an airport-related purpose but
+942 not located on the airport; or
+943 (iii) revenue received from activities conducted by the airport operator whether on or
+944 off the airport, which is directly connected to the airport operator's ownership or
+945 operation of the airport.
+946 (b) "Airport revenue" includes state and local taxes on aviation fuel.
+947 (c) "Airport revenue" does not include amounts received by an airport operator as
+948 passenger facility fees in accordance with 49 U.S.C. Sec. 40117.
+- 28 -
+
+12-22 11:13 S.B. 85
+949 [(12) "Air school" means a person engaged in giving, offering to give, advertising,
+950 representing, or a person holding itself out as giving, with or without compensation or
+951 other reward, instruction in aeronautics, flying, or ground subjects, or in more than one
+952 of these subjects.]
+953 [(13)] (9) "Airworthiness" means conformity with requirements prescribed by the Federal
+954 Aviation Administration regarding the structure or functioning of aircraft, engine, parts,
+955 or accessories.
+956 [(14)] (10) "Authoritative supplemental data service provider" means a third party provider
+957 of unmanned aircraft system traffic management services that is approved by the
+958 department and supplies specialized data to an unmanned aircraft system service
+959 supplier or to an unmanned aircraft system operator for a variety of uses.
+960 [(15)] (11) "Civil aircraft" means an aircraft other than a public aircraft.
+961 [(16)] (12) "Commercial aircraft" means aircraft used for commercial purposes.
+962 [(17)] (13) "Commercial airport" means a landing area, landing strip, or airport that may be
+963 used for commercial operations.
+964 [(18)] (14) "Commercial flight operator" means a person who conducts commercial
+965 operations.
+966 [(19)] (15) "Commercial operations" means:
+967 (a) the operation of an aircraft for compensation or hire or services performed incidental
+968 to the operation of an aircraft for which a fee is charged or compensation is received,
+969 including the servicing, maintaining, and repairing of aircraft, the rental or charter of
+970 aircraft, the operation of flight or ground schools, the operation of aircraft for the
+971 application or distribution of chemicals or other substances, and the operation of
+972 aircraft for hunting and fishing; or
+973 (b) the brokering or selling of any of these services; but
+974 (c) does not include any operations of aircraft as common carriers certificated by the
+975 federal government or the services incidental to those operations.
+976 [(20)] (16) "Correctional facility" means the same as that term is defined in Section
+977 77-16b-102.
+978 [(21)] (17) "Dealer" means a person who is actively engaged in the business of flying for
+979 demonstration purposes, or selling or exchanging aircraft, and who has an established
+980 place of business.
+981 [(22)] (18) "Experimental aircraft" means:
+982 (a) an aircraft designated by the Federal Aviation Administration or the military as
+- 29 -
+
+S.B. 85 12-22 11:13
+983 experimental and used solely for the purpose of experiments, or tests regarding the
+984 structure or functioning of aircraft, engines, or their accessories; and
+985 (b) an aircraft designated by the Federal Aviation Administration as:
+986 (i) being custom or amateur built; and
+987 (ii) used for recreational, educational, or display purposes.
+988 [(23)] (19) "Flight" means a kind of locomotion by aircraft while in the air.
+989 [(24)] (20) "Flight information exchange" means a model or system that allows for the
+990 consistent exchange of flying data between an unmanned aircraft system traffic
+991 management system and an unmanned aircraft system operator or aircraft to facilitate
+992 the coordination of flights.
+993 [(25) "Flying club" means five or more persons who for neither profit nor reward own,
+994 lease, or use one or more aircraft for the purpose of instruction, pleasure, or both.]
+995 [(26) "Glider" means an aircraft heavier than air, similar to an airplane, but without a power
+996 plant.]
+997 (21) "Launch vehicle" means a vehicle designed to:
+998 (a) operate in outer space; or
+999 (b) transport a payload or an individual into outer space.
+1000 [(27)] (22) "Mechanic" means a person who constructs, repairs, adjusts, inspects, or
+1001 overhauls aircraft, engines, or accessories.
+1002 [(28)] (23) "Navigable airspace" means the same as that term is defined in 49 U.S.C. Sec.
+1003 40102.
+1004 [(29) "Parachute jumper" means an individual who has passed the required test for jumping
+1005 with a parachute from an aircraft, and has passed an examination showing that the
+1006 jumper possesses the required physical and mental qualifications for the jumping.]
+1007 [(30) "Parachute rigger" means any person who has passed the required test for packing,
+1008 repairing, and maintaining parachutes.]
+1009 [(31)] (24) "Passenger aircraft" means aircraft used for transporting persons, in addition to
+1010 the pilot or crew, with or without their necessary personal belongings.
+1011 [(32)] (25) "Person" means an individual, corporation, limited liability company, or
+1012 association of individuals.
+1013 [(33)] (26) "Pilot" means a person who operates the controls of an aircraft while in-flight.
+1014 [(34) "Primary glider" means a glider that has a gliding angle of less than 10 to one.]
+1015 [(35)] (27) "Private airport" means an airport that is not open or available for public use.
+1016 [(36)] (28) "Public aircraft" means an aircraft used exclusively in the service of a
+- 30 -
+
+12-22 11:13 S.B. 85
+1017 government or of a political subdivision, including the government of the United States,
+1018 of the District of Columbia, and of a state, territory, or insular possession of the United
+1019 States, but not including a government-owned aircraft engaged in carrying persons or
+1020 goods for commercial purposes.
+1021 [(37)] (29) "Reckless flying" means the operation or piloting of an aircraft recklessly, or in a
+1022 manner as to endanger the property, life, or body of a person, due regard being given to
+1023 the prevailing weather conditions, field conditions, and to the territory being flown over.
+1024 (30) "Reentry vehicle" means a vehicle, including a reusable launch vehicle, designed to
+1025 return substantially intact to the surface of the earth from orbit around the earth or from
+1026 outer space.
+1027 [(38)] (31) "Registration number" means the number assigned by the Federal Aviation
+1028 Administration to an aircraft, whether the number includes a letter or letters.
+1029 [(39)] (32) "Roadable aircraft" means an aircraft capable of taking off and landing from a
+1030 suitable airfield and is also designed to be driven on a highway as a conveyance.
+1031 [(40) "Secondary glider" means a glider that has a gliding angle between 10 to one and 16
+1032 to one, inclusive.]
+1033 [(41)] (33) "Significant private airport" means a private airport that is designated by the
+1034 department as a significant private airport as described in Section 72-10-416.
+1035 [(42) "Soaring glider" means any glider that has a gliding angle of more than 16 to one.]
+1036 [(43)] (34) "Unmanned aircraft system service supplier" means a service supplier that:
+1037 (a) relays flight information between an unmanned aircraft system operator and a flight
+1038 management system; and
+1039 (b) provides information that supports unmanned aircraft system operations and assists
+1040 with strategic deconfliction by an unmanned aircraft system traffic management
+1041 system.
+1042 [(44)] (35) "Unmanned aircraft" means an aircraft that is:
+1043 (a) capable of sustaining flight; and
+1044 (b) operated with no possible direct human intervention from on or within the aircraft.
+1045 [(45)] (36) "Unmanned aircraft system" means the entire system used to operate an
+1046 unmanned aircraft, including:
+1047 (a) the unmanned aircraft, including payload;
+1048 (b) communications equipment;
+1049 (c) navigation equipment;
+1050 (d) controllers;
+- 31 -
+
+S.B. 85 12-22 11:13
+1051 (e) support equipment; and
+1052 (f) autopilot functionality.
+1053 [(46)] (37) "Unmanned aircraft system traffic management" means a traffic management
+1054 ecosystem for uncontrolled operations, including unmanned aircraft systems, that is
+1055 separate from, but complementary to, the Federal Aviation Administration's air traffic
+1056 management system.
+1057 [(47)] (38) "Vertiport" means an area of land, or a structure, used or intended to be used for
+1058 electric, hydrogen, and hybrid vertical aircraft landings and takeoffs, including
+1059 associated buildings and facilities.
+1060 Section 3. Section 72-10-103 is amended to read:
+1061 72-10-103 (Effective 05/05/27). Rulemaking requirement.
+1062 (1) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+1063 department shall make rules:
+1064 (a) governing the establishment, location, and use of air navigation facilities;
+1065 (b) regulating the use, licensing, and supervision of all airports and vertiports in this
+1066 state;
+1067 (c) establishing minimum standards with which all air navigation facilities, [flying clubs, ]
+1068 aircraft, [gliders, ]pilots, and airports must comply; and
+1069 (d) safeguarding from accident and protecting the safety of persons operating or using
+1070 aircraft and persons and property on the ground.
+1071 (2) The rules may:
+1072 (a) require that any device or accessory that forms part of any aircraft or its equipment
+1073 be certified as complying with this chapter;
+1074 (b) limit the use of any device or accessory as necessary for safety; and
+1075 (c) develop and promote aeronautics within this state.
+1076 (3)(a) To avoid the danger of accident incident to confusion arising from conflicting
+1077 rules governing aeronautics, the rules shall conform as nearly as possible with federal
+1078 legislation, rules, regulations, and orders on aeronautics.
+1079 (b) The rules may not be inconsistent with paramount federal legislation, rules,
+1080 regulations, and orders on the subject.
+1081 [(4) The department may not require any pilot, aircraft, or mechanic who has procured a
+1082 license under the Civil Aeronautics Authority of the United States to obtain a license
+1083 from this state, other than required by this chapter.]
+1084 [(5) The department may not make rules that conflict with the regulations of:]
+- 32 -
+
+12-22 11:13 S.B. 85
+1085 [(a) the Civil Aeronautics Authority; or]
+1086 [(b) other federal agencies authorized to regulate the particular activity.]
+1087 (4) The department may not make rules that conflict with the regulations of a federal
+1088 agency authorized to regulate the particular activity.
+1089 [(6)] (5) The department shall comply with the procedures and requirements of Title 63G,
+1090 Chapter 4, Administrative Procedures Act, in its adjudicative proceedings.
+1091 Section 4. Section 72-10-110 is amended to read:
+1092 72-10-110 (Effective 05/05/27). Aircraft registration information requirements --
+1093 Registration fee -- Administration.
+1094 (1) [All applications ] An application for aircraft registration shall contain:
+1095 (a) a description of the aircraft, including:
+1096 (i) the manufacturer or builder;
+1097 (ii) the Federal Aviation Administration aircraft registration number, type, year of
+1098 manufacture, or if an experimental aircraft, the year the aircraft was completed
+1099 and certified for airworthiness by an inspector of the Federal Aviation
+1100 Administration; and
+1101 (iii) gross weight;
+1102 (b) the name and address of the owner of the aircraft; and
+1103 [(c) where the aircraft is located, or the address where the aircraft is usually used or
+1104 based.]
+1105 (c) the location of the aircraft or the address at which the aircraft is usually used or based.
+1106 (2)(a) Except as provided in Subsection (3) or (4),[ at the time application is made for
+1107 registration or renewal of registration of an aircraft under this chapter,] an owner
+1108 shall pay an annual registration fee of:
+1109 (i) 0.4% of the average wholesale value of the aircraft[ shall be paid]; or
+1110 (ii) for a roadable aircraft, 0.2% of the average wholesale value of the roadable
+1111 aircraft[ shall be paid].
+1112 (b) For purposes of calculating the average wholesale value of an aircraft under
+1113 Subsection (2)(a) or (3)(d), the department shall use the average wholesale value as
+1114 stated in the Aircraft Bluebook Price Digest.
+1115 (c) For an aircraft not listed in the Aircraft Bluebook Price Digest, the department shall
+1116 calculate the average wholesale value of the aircraft using common industry
+1117 standards.
+1118 (d)(i) An owner of an aircraft may challenge the department's calculation of the
+- 33 -
+
+S.B. 85 12-22 11:13
+1119 average wholesale value of the aircraft.
+1120 (ii) The department shall make rules in accordance with Title 63G, Chapter 3, Utah
+1121 Administrative Rulemaking Act, to establish a process for challenging the
+1122 department's calculation under Subsection (2)(d)(i).
+1123 (e) An owner of an aircraft shall pay the applicable annual registration fee:
+1124 (i) for an initial registration, when the owner submits an application for registration;
+1125 or
+1126 (ii) for a registration renewal, on or before the last day of the month in which the
+1127 aircraft's registration expires.
+1128 (f) If an aircraft owner transfers ownership of the aircraft, the aircraft registration does
+1129 not transfer.
+1130 (3)(a) An annual registration fee of $100 is imposed on an aircraft that is used:
+1131 (i) exclusively by an entity that is exempt from federal income taxation under Section
+1132 501(c)(3), Internal Revenue Code, and exempt from property taxation under Title
+1133 59, Chapter 2, Property Tax Act; and
+1134 (ii) for the emergency transportation of medical patients for at least 95% of the
+1135 aircraft's flight time.
+1136 (b) An annual registration fee is imposed on an aircraft 60 years or older equal to the
+1137 lesser of:
+1138 (i) $100; or
+1139 (ii) the annual registration fee described in Subsection (2)(a).
+1140 (c)(i) Except as provided in Subsection (3)(c)(iii), an owner of an aircraft shall apply
+1141 for a certificate of registration described in Section 72-10-109, if the aircraft:
+1142 (A) is in the manufacture, construction, fabrication, assembly, or repair process;
+1143 (B) is not complete; and
+1144 (C) does not have a valid airworthiness certificate.
+1145 (ii) An aircraft described in Subsection (3)(c)(i) is exempt from the annual
+1146 registration fee described in Subsection (2)(a).
+1147 (iii) The registration requirement described in Subsection (3)(c)(i) does not apply to
+1148 an aircraft that, in accordance with Section 59-12-104, is exempt from the taxes
+1149 imposed under Title 59, Chapter 12, Sales and Use Tax Act.
+1150 (d) An annual registration fee of 0.25% of the average wholesale value of the aircraft is
+1151 imposed on an aircraft if the aircraft is[:] operated under a certificate issued under 14
+1152 C.F.R. Part 135.
+- 34 -
+
+12-22 11:13 S.B. 85
+1153 [(i) used by an air charter service for air charter; and]
+1154 [(ii) owned by a person other than the air charter service.]
+1155 [(e) The annual registration fee required in this section is due on December 31 of each
+1156 year.]
+1157 (4)(a) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act,
+1158 the department shall make rules to establish and administer a registration fee for an
+1159 unmanned aircraft system or an advanced air mobility system registered in
+1160 accordance with Subsection 72-10-109(3).
+1161 (b) The rules made in accordance with Subsection (4)(a) regarding registration and
+1162 applicable fees for an unmanned aircraft system or an advanced air mobility system
+1163 may include:
+1164 (i) a system for classifying unmanned aircraft systems or [an ]advanced air mobility
+1165 systems;
+1166 (ii) technical guidance for complying with state and federal law;
+1167 (iii) criteria under which the department may suspend or revoke registration;
+1168 (iv) criteria under which the department may waive registration requirements for an
+1169 applicant who holds a valid license or permit to operate unmanned aircraft
+1170 systems issued by another state or territory of the United States, the District of
+1171 Columbia, or the United States; and
+1172 (v) other rules regarding operation as determined by the department.
+1173 [(c)(i) Registration fees for an unmanned aircraft system shall be deposited into the
+1174 Aeronautics Restricted Account created in Section 72-2-126.]
+1175 [(ii) The registration fee imposed under Subsection (2)(a)(ii) for a roadable aircraft
+1176 shall be deposited in the aeronautics restricted account created in Section 72-2-126.]
+1177 (5)(a) The department shall provide a registration card to an owner of an aircraft if:
+1178 (i) the owner complies with the registration requirements of this section; and
+1179 (ii) the owner of the aircraft states that the aircraft has a valid airworthiness certificate.
+1180 (b) An owner of an aircraft shall carry the registration card in the registered aircraft.
+1181 (6) The department shall collect registration fees assessed under this chapter and distribute
+1182 the fees as provided in Subsection (7).
+1183 (7)(a) [After] Except as provided in Subsection (7)(b), after deducting the costs of
+1184 administering all aircraft registrations under this chapter, the department shall deposit
+1185 all remaining aircraft registration fees into the Aeronautics Restricted Account
+1186 created by Section 72-2-126.
+- 35 -
+
+S.B. 85 12-22 11:13
+1187 (b) The department shall deposit all registration fees for an unmanned aircraft system
+1188 into the Aeronautics Restricted Account created in Section 72-2-126.
+1189 [(8) Aircraft which are initially registered under this chapter for less than a full calendar
+1190 year shall be charged a registration fee which is reduced in proportion to the fraction of
+1191 the calendar year during which the aircraft is registered in this state.]
+1192 [(9)] (8)(a) For purposes of this section, an aircraft based at the owner's airport means an
+1193 aircraft that is hangared, tied down, or parked at an owner's airport for 90 or more
+1194 days within any consecutive 12-month period.
+1195 (b) Semi-annually, an owner or operator of an airport open to public use, or of an airport
+1196 that receives grant funding from the state, shall provide a list of all aircraft based at
+1197 the owner's airport to the department.
+1198 [(10)] (9) The department shall maintain a statewide database of all aircraft based within the
+1199 state.
+1200 [(11)] (10) The department may suspend or revoke a registration if the department
+1201 determines that the required fee has not been paid and the fee is not paid upon
+1202 reasonable notice and demand.
+1203 Section 5. Section 72-10-131 is amended to read:
+1204 72-10-131 (Effective 05/05/27) (Repealed 07/01/27). Tax-exempt status of Civil
+1205 Air Patrol equipment.
+11220067 (1) Equipment, aircraft, and vehicles owned by the [civil air patrol] Civil Air Patrol and
+1208 used for the emergency service needs of the state of Utah are given tax-exempt status.
+1209 (2) An airport may not charge a landing fee or another fee imposed for landing of an
+1210 aircraft used by the Civil Air Patrol for an emergency service or other official duty.
+1211 Section 6. Section 72-10-207 is amended to read:
+1212 72-10-207 (Effective 05/05/27). Powers of department and political subdivisions
+1213 over an airport -- Security unit.
+1214 (1) [The department, and counties, municipalities, or other political subdivisions of this
+1215 state that have established or may establish airports or that acquire, lease, or set apart
+1216 real property for those purposes, may:] If the department, a county, a municipality, or a
+1217 political subdivision of this state has established an airport, may establish an airport, or
+1218 may acquire, lease, or set apart real property for an airport, the department, county,
+1219 municipality, or political subdivision may:
+1220 (a) construct, equip, improve, maintain, and operate [the airports] the airport or may vest
+1221 the authority for [their] the airport's construction, equipment, improvement,
+- 36 -
+
+12-22 11:13 S.B. 85
+1222 maintenance, and operation in an officer of the department or in an officer, board, or
+1223 body of the political subdivision;
+1224 (b) adopt rules, establish charges, fees, and tolls for the use of [airports] an airport and a
+1225 landing [fields] field, fix penalties for the violation of the rules, and establish liens to
+1226 enforce payment of the charges, fees, and tolls, subject to approval by the
+1227 commission;
+1228 (c) lease the [airports] airport to private parties for operation for a term not exceeding 50
+1229 years, as long as the public is not deprived of its rightful, equal, and uniform use of
+1230 the facility;
+1231 (d) lease or assign space, area, improvements, equipment, buildings, and facilities on the [
+1232 airports] airport to private parties for operation for a term not exceeding 50 years;
+1233 (e) lease or assign real property comprising all or a part of the airport to a private party
+1234 for the construction and operation of a hotel for a term not exceeding 75 years, if the
+1235 airport:
+1236 (i) is an international airport;
+1237 (ii) is located within a county of the first class; and
+1238 (iii) is owned or operated by a municipality;
+1239 [(e)] (f) lease or assign real property comprising all or any part of the [airports] airport to
+1240 private parties for the construction and operation of hangars, shop buildings, or office
+1241 buildings for a term not exceeding 50 years, if the projected construction cost of the
+1242 hangar, shop building, or office building is $100,000 or more; and
+1243 [(f)] (g) establish, maintain, operate, and staff a security unit for the purpose of enforcing
+1244 state and local laws at [any airport that ] the airport if the airport is subject to federal
+1245 airport security regulations.
+1246 (2) The department or political subdivision shall pay the construction, equipment,
+1247 improvement, maintenance, and operations expenses of any airport established by them
+1248 under Subsection (1).
+1249 (3)(a) If the department or political subdivision establishes a security unit under [
+1250 Subsection (1)(f)] Subsection (1)(g), the department head or the governing body of
+1251 the political subdivision shall appoint persons qualified as peace officers under Title
+1252 53, Chapter 13, Peace Officer Classifications, to staff the security unit.
+1253 (b) A security unit appointed by the department or political subdivision is exempt from
+1254 civil service regulations.
+1255 (c) If the department or political subdivision establishes a security unit under [
+- 37 -
+
+S.B. 85 12-22 11:13
+1256 Subsection (1)(f)] Subsection (1)(g), the department head or the governing body of
+1257 the political subdivision:
+1258 (i) may allow peace officers or other workers to assist with airport operations and
+1259 vehicle and traffic flow; and
+1260 (ii) may not allow peace officers or other workers to:
+1261 (A) unreasonably impede or obstruct traffic;
+1262 (B) create unsafe traffic situations; or
+1263 (C) intimidate vehicle drivers or airport passengers.
+1264 Section 7. Section 72-10-401 is amended to read:
+1265 72-10-401 (Effective 05/05/27). Definitions.
+1266 As used in this part:
+1267 (1) "Airport hazard" means a structure, [tree, ]object of natural growth, or use of land that
+1268 potentially obstructs or otherwise impacts the safe and efficient utilization of the
+1269 navigable airspace required for the flight of aircraft in landing or[ take-off] takeoff at an
+1270 airport.
+1271 (2) "Airport influence area" means land located:
+1272 (a) within 5,000 feet of an airport runway; or
+1273 (b) within 500 feet of a vertiport that is open for public use.
+1274 (3) "Airport overlay zone" means a secondary zoning district designed to protect the public
+1275 health, safety, and welfare near an airport that:
+1276 (a) applies land use regulation in addition to the primary zoning district land use
+1277 regulation of property used as an airport and property within an airport influence area;
+1278 (b) may extend beyond the airport influence area;
+1279 (c) ensures airport utility as a public asset;
+1280 (d) protects property owner land values near an airport through compatible land use
+1281 regulations as recommended by the Federal Aviation Administration; and
+1282 (e) protects aircraft occupant safety through protection of navigable airspace.
+1283 (4) "Avigation easement" means an easement permitting unimpeded aircraft flights over
+1284 property subject to the easement and includes the right:
+1285 (a) to create or increase noise or other effects that may result from the lawful operation
+1286 of aircraft; and
+1287 (b) to prohibit or remove an obstruction to such overflight.
+1288 (5) "Land use regulation" means the same as that term is defined in Sections 10-20-102 and
+1289 17-79-102.
+- 38 -
+
+12-22 11:13 S.B. 85
+1290 (6) "Political subdivision" means a municipality, city, town, or county.
+1291 (7) "Structure" means an object constructed or installed by man, including buildings,
+1292 towers, smokestacks, and overhead transmission lines.
+1293 [(8) "Tree" means an object of natural growth.]
+1294 Section 8. Section 72-10-703 is amended to read:
+1295 72-10-703 (Effective 05/05/27). Advanced air mobility toolkit.
+1296 (1) As used in this section, "political subdivision" means the same as that term is defined in
+1297 Section 72-10-401.
+1298 (2) [On or before July 1, 2026, the ] The department shall:
+1299 (a) develop a toolkit for a political subdivision to address advanced air mobility,
+1300 including:
+1301 (i) model ordinances governing advanced air mobility;
+1302 (ii) best practices;[ and]
+1303 (iii) available resources that can assist the political subdivision in developing and
+1304 implementing advanced air mobility policy; and
+1305 (iv) best practices and resources relating to the use of advanced air mobility for
+1306 emergency services;
+1307 (b) regularly maintain and update the toolkit; and
+1308 (c) make the toolkit publicly available on the department's website.
+1309 (3) The department may not require a political subdivision to adopt or implement any
+1310 portion of the advanced air mobility toolkit.
+1311 Section 9. Effective Date.
+1312 This bill takes effect on May 5, 2027.
+- 39 -

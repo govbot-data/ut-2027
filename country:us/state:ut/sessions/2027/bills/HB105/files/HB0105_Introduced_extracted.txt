@@ -1,0 +1,443 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-11 14:33 H.B. 105
+1 State-chartered Credit Union Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Verona Mauga
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions relating to meetings of a credit union's board of directors and
+6 voting by members.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ authorizes a state-chartered credit union's bylaws to authorize electronic voting and
+10 remote participation in member meetings;
+1 1 ▸ establishes requirements for electronic ballots and participation by remote participation;
+1 2 ▸ allows a credit union's board of directors to meet less frequently than monthly, subject to
+13 minimum meeting and financial rating requirements;
+1 4 ▸ authorizes the commissioner of the Department of Financial Institutions to require more
+15 frequent meetings of a board of directors and to make rules regarding electronic voting
+16 and remote participation; and
+1 7 ▸ makes technical and conforming changes.
+18 Money Appropriated in this Bill:
+19 None
+20 Other Special Clauses:
+21 None
+22 Utah Code Sections Affected:
+23 AMENDS:
+24 7-9-17, as enacted by Laws of Utah 1981, Chapter 16
+25 7-9-20, as last amended by Laws of Utah 2014, Chapter 97
+26 7-9-39, as last amended by Laws of Utah 2014, Chapter 97
+27 ENACTS:
+28 7-9-14.1, Utah Code Annotated 1953
+29
+30 Be it enacted by the Legislature of the state of Utah:
+H.B.
+105
+
+H.B. 105 12-11 14:33
+31 Section 1. Section 7-9-14.1 is enacted to read:
+32 7-9-14.1 . Electronic voting -- Remote participation in meetings of members.
+33 (1) As used in this section:
+34 (a) "Electronic ballot" means a ballot that a member casts by electronic means in a
+35 manner the credit union's bylaws permit, including through:
+36 (i) a secure website;
+37 (ii) an online or mobile banking platform; or
+38 (iii) an electronic voting service.
+39 (b) "Remote communication" means audio conference, video conference, or other
+40 electronic means by which a member who is not physically present at a meeting of
+41 the members may:
+42 (i) hear the proceedings simultaneously as the proceedings occur; and
+43 (ii) vote on matters submitted to the members.
+44 (2) Subject to Subsection (4), a credit union's bylaws may provide that members may
+45 conduct a vote on any matter on which the members are entitled to vote under this
+46 chapter or the bylaws by:
+47 (a) electronic ballot;
+48 (b) mail;
+49 (c) ballot box; or
+50 (d) a combination of the methods described in Subsections (2)(a) through (c).
+51 (3) A vote cast by electronic ballot in accordance with this section satisfies any requirement
+52 of this chapter that a member vote by mail, by ballot box, or by a written or signed ballot
+53 or statement.
+54 (4) A credit union that permits voting by electronic ballot in accordance with Subsection (2)
+55 shall use a voting system or procedure that is reasonably designed to:
+56 (a) verify that each person casting an electronic ballot is a member who is eligible to
+57 vote;
+58 (b) ensure that each eligible member casts no more than one vote on each matter;
+59 (c) protect the confidentiality of each member's ballot to the same extent as a ballot cast
+60 by mail or ballot box;
+61 (d) create a record of the votes cast that the credit union retains with the credit union's
+62 records in accordance with Section 7-9-42; and
+63 (e) if a member requests a physical ballot, provide the member a physical ballot to cast
+64 by mail or by ballot box.
+- 2 -
+
+12-11 14:33 H.B. 105
+65 (5)(a) A credit union's bylaws may permit members to attend and vote at an annual or
+66 special meeting of the members conducted by remote communication if the credit
+67 union implements reasonable measures to:
+68 (i) verify that each person attending by remote communication is a member; and
+69 (ii) provide each member attending by remote communication a reasonable
+70 opportunity to:
+71 (A) participate in the meeting; and
+72 (B) vote on matters submitted to the members.
+73 (b) If a credit union complies with Subsection (5)(a), a member who attends a meeting
+74 of the members by remote communication in accordance with the bylaws is
+75 considered present at the meeting for all purposes of this chapter, including
+76 determining:
+77 (i) a quorum; and
+78 (ii) the members present and voting.
+79 (6) Nothing in this section authorizes voting by proxy.
+80 (7) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+81 commissioner may make rules establishing standards for voting by electronic ballot and
+82 for attendance by remote communication under this section.
+83 Section 2. Section 7-9-17 is amended to read:
+84 7-9-17 . Membership officer -- Appointment -- Eligibility -- Function -- Appeals.
+85 (1) As used in this section, "meeting" means a meeting of the board of directors that
+86 complies with Subsection 7-9-20(5).
+87 [(1)] (2) [One] The board of directors may appoint one or more membership officers[ may be
+88 appointed by the board of directors].
+89 [(2)] (3) A membership officer may approve applications for membership under conditions
+90 prescribed by the board of directors and the bylaws.
+91 [(3)] (4) [A ] The board of directors shall appoint a membership officer [shall be appointed ]
+92 from among the members of the credit union.
+93 [(4)] (5) A president, vice president, or loan officer may not serve as a membership officer.
+94 [(5)] (6) The membership officer authorized to approve membership shall submit to the
+95 board of directors at each [monthly] meeting a list of approved or pending applications
+96 for membership received since the previous [monthly] meeting, and other related
+97 information as the board or the bylaws may require.
+98 [(6)] (7) [A person denied membership by ] If a membership officer denies a person
+- 3 -
+
+H.B. 105 12-11 14:33
+99 membership, the person may appeal the denial to the board of directors.
+100 Section 3. Section 7-9-20 is amended to read:
+101 7-9-20 . Board of directors -- Powers and duties -- Loan limitations.
+102 (1) At annual meetings the members shall elect from [their number] among the members a
+103 board of directors consisting of an odd number of [not less than] at least five members.
+104 (2) The bylaws may provide balloting by:
+105 (a) mail;
+106 (b) ballot box;[ or]
+107 (c) [both mail and ballot box.] electronic ballot in accordance with Section 7-9-14.1; or
+108 (d) a combination of the methods described in Subsections (2)(a) through (c).
+109 (3) Voting may not be by proxy.
+110 (4) A member of the board of directors shall hold office for the term[ prescribed in] the
+111 bylaws prescribe.
+112 [(5) The board of directors shall meet at least monthly.]
+113 (5)(a) As used in this Subsection (5), "rating" means the most recent rating that the
+114 commissioner or the National Credit Union Administration assigns to the credit union.
+115 (b) Except as provided in Subsections (5)(c) and (d), a board of directors shall meet at
+116 least monthly.
+117 (c) Subject to Subsection (5)(d), after the first five years of the existence of the credit
+118 union, a credit union's board of directors may meet less frequently than monthly if:
+119 (i) the credit union's board of directors meets at least six times annually, with at least
+120 one meeting held during each fiscal quarter; and
+121 (ii) the credit union has:
+122 (A) a composite rating of either 1 or 2 under the Uniform Financial Institutions
+123 Rating System or an equivalent rating under a comparable rating system; and
+124 (B) a capability of management rating of 1 or 2 under the composite rating
+125 described in Subsection (5)(c)(ii)(A).
+126 (d) By written order, the commissioner may require a credit union's board of directors to
+127 meet more frequently than required under Subsections (5)(b) and (c) if the
+128 commissioner determines that more frequent meetings are necessary for the safe and
+129 sound operation of the credit union.
+130 (6) The board of directors shall[ ] :
+131 (a) have the general management of the affairs, funds, and records of the credit union[.
+132 In particular, the board of directors shall:] ;
+- 4 -
+
+12-11 14:33 H.B. 105
+133 [(a)] (b) act upon an application for membership;
+134 [(b)] (c) act upon expulsion of a member;
+135 [(c)] (d) fix the amount of surety bond required of each officer or employee having
+136 custody of funds;
+137 [(d)] (e) determine the rate of interest or dividend allowed on shares and deposits;
+138 [(e)] (f) determine the terms and conditions of credit granted to members;
+139 [(f)] (g) lend money, borrow money, and pledge security for any borrowing;
+140 [(g)] (h) fill a vacancy in the board of directors or in the credit committee, if applicable,
+141 or in the supervisory committee until the election and qualification of a person to fill
+142 the vacancy;
+143 [(h)] (i) appoint up to two alternate directors as provided in the bylaws;
+144 [(i)] (j) fix the amount of the entrance fee;
+145 [(j)] (k) declare dividends and [their] the amount of the dividends;
+146 [(k)] (l) make recommendations to meetings of the members relative to amendments to
+147 the articles of incorporation, and transact any other business of the credit union; and
+148 [(l)] (m) fix the maximum amount of credit, secured and unsecured, that may be
+149 extended to any one member, up to the limitations described in Subsections (7) and
+150 (8).
+151 (7)(a) The credit that may be outstanding or available by a credit union at any one time
+152 is subject to the limitations described in this Subsection (7):
+153 (i) except as provided in Subsection (8); and
+154 (ii) except that the board of directors may:
+155 (A) set a lower limit than the limit in Subsection (7)(b)(i) or (7)(b)(ii)(A)(II); or
+156 (B) require that a person described in Subsection (7)(b)(ii)(A)(I) be a member of
+157 the credit union for more than six months before the date a member-business
+158 loan is extended.
+159 (b)(i) A credit union may not extend credit that is not a member-business loan to a
+160 member if as a result of that extension of credit the total credit that is not a
+161 member-business loan that the credit union has issued to that member exceeds at
+162 any one time:
+163 (A) for a credit union with less than $2,000,000 in capital and surplus, the greater
+164 of:
+165 (I) $1,000; or
+166 (II) 15% of capital and surplus up to a total of $25,000; or
+- 5 -
+
+H.B. 105 12-11 14:33
+167 (B) for a credit union with $2,000,000 or more in capital and surplus, the greater
+168 of:
+169 (I) $25,000;
+170 (II) 4% of capital and surplus; or
+171 (III) 25% of the regular reserve.
+172 (ii)(A) Beginning March 24, 1999, a credit union may not extend a
+173 member-business loan to a person:
+174 (I) if the credit union is a successor to or was a credit union described in
+175 Subsection 7-9-53(2)(c) as of May 3, 1999:
+176 (Aa) if the person is a business entity, unless at least one individual having a
+177 controlling interest in that business entity has been a member of the
+178 credit union for at least six months prior to the date of the extension of
+179 the member-business loan; or
+180 (Bb) if the person is an individual, unless the individual is a member of the
+181 credit union for at least six months prior to the date of the extension of
+182 the member-business loan; or
+183 (II) if as a result of the extension of the member-business loan, the total amount
+184 outstanding for all member-business loans that the credit union has
+185 extended to that person at any one time exceeds the lesser of:
+186 (Aa) 10% of the credit union's capital and surplus; or
+187 (Bb) $250,000 adjusted as provided in Subsection (7)(b)(ii)(B).
+188 (B) [The] The commissioner shall calculate the adjustment described in Subsection
+189 (7)(b)(ii)(A)(II)(Bb)[ shall be calculated by the commissioner] as follows:
+190 (I) beginning May 5, 2008 with the adjustment for calendar year 2008 and for a
+191 calendar year beginning on or after January 1, 2009, the commissioner shall
+192 increase the dollar amount in Subsection (7)(b)(ii)(A)(II)(Bb) by a
+193 percentage equal to the percentage difference between the consumer price
+194 index for the preceding calendar year and the consumer price index for
+195 calendar year 2006;
+196 (II) after the commissioner increases the dollar amount listed in Subsection
+197 (7)(b)(ii)(B)(I), the commissioner shall round the dollar amount to the
+198 nearest whole dollar;
+199 (III) if the percentage difference under Subsection (7)(b)(ii)(B)(I) is zero or a
+200 negative percentage, the consumer price index increase for the year is zero;
+- 6 -
+
+12-11 14:33 H.B. 105
+201 and
+202 (IV) for purposes of this Subsection (7)(b)(ii)(B), the commissioner shall
+203 calculate the consumer price index as provided in Sections 1(f)(4) and
+204 1(f)(5), Internal Revenue Code.
+205 (c)(i) Beginning March 24, 1999, a credit union may not extend a member-business
+206 loan if as a result of that member-business loan the credit union's aggregate
+207 member-business loan amount calculated under Subsection (7)(c)(ii) at any one
+208 time exceeds 1.25 times the sum of:
+209 (A) the actual undivided earnings; and
+210 (B) the actual reserves other than the regular reserves.
+211 (ii) For purposes of Subsection (7)(c)(i), the aggregate member-business loan amount
+212 of a credit union equals:
+213 (A) the sum of the total amount financed under all member-business loans
+214 outstanding at the credit union; minus
+215 (B) the amount of the member-business loans described in Subsection (7)(c)(ii)(A):
+216 (I) that is secured by share or deposit savings in the credit union; or
+217 (II) for which the repayment is insured or guaranteed by, or there is an advance
+218 commitment to purchase by an agency of the federal government, a state, or
+219 a political subdivision of the state.
+220 (d)(i) A credit union service organization may extend credit to a member of a credit
+221 union holding an ownership interest in the credit union service organization only
+222 if the credit union in which the person is a member is not prohibited from
+223 extending that credit to that member under:
+224 (A) this Subsection (7) and Subsection (8); or
+225 (B) Section 7-9-58.
+226 (ii) For purposes of determining whether under this Subsection (7) and Subsection (8)
+227 a credit union may extend credit, the total amount outstanding of credit extended
+228 by a credit union service organization to a person shall be treated as if the credit
+229 was extended by the credit union in which the person is a member.
+230 (iii) If a person seeking an extension of credit from a credit union service
+231 organization is a member of more than one credit union holding an ownership
+232 interest in the credit union service organization, the person shall specify the credit
+233 union to which the extension of credit is attributed under Subsection (7)(d)(ii).
+234 (iv) This Subsection (7)(d) [effects] affects only an extension of credit:
+- 7 -
+
+H.B. 105 12-11 14:33
+235 (A) that is extended on or after May 5, 2003; and
+236 (B) by:
+237 (I) a credit union service organization; or
+238 (II) a credit union organized under this chapter.
+239 (e) Notwithstanding the other provisions of this section, a nonexempt credit union may
+240 not extend credit that the nonexempt credit union is prohibited from extending under
+241 Section 7-9-58.
+242 (8)(a) A credit union may extend credit that is not a member-business loan in an amount
+243 that exceeds the limits described in Subsection (7)(b)(i) only if the excess portion is
+244 fully secured by share or deposit savings in the credit union.
+245 (b)(i) Except as provided in Subsection (8)(b)(ii), a credit union may extend a
+246 member-business loan in an amount that exceeds the limits described in
+247 Subsection (7)(b)(ii)(A)(II) only if:
+248 (A) that portion that is in excess of the limits described in Subsection
+249 (7)(b)(ii)(A)(II) is secured by share or deposit savings in the credit union; or
+250 (B) the repayment of that portion that is in excess of the limits described in
+251 Subsection (7)(b)(ii)(A)(II) is insured or guaranteed by, or there is an advance
+252 commitment to purchase that excess portion by, an agency of:
+253 (I) the federal government;
+254 (II) a state; or
+255 (III) a political subdivision of the state.
+256 (ii) Notwithstanding Subsection (8)(b)(i), a credit union may not extend a
+257 member-business loan if the total amount financed by the credit union exceeds
+258 $1,000,000.
+259 (c) For a member-business loan that is extended through a loan participation
+260 arrangement in accordance with Subsection 7-9-5(12):
+261 (i) in applying the limitation of Subsection (8)(b), each credit union participating in
+262 the member-business loan may extend up to $1,000,000 of the amount financed;
+263 and
+264 (ii) the requirement of Subsection (7)(b)(ii)(A)(I) applies to membership in a credit
+265 union that:
+266 (A) participates in the loan participation arrangement for the member-business
+267 loan;
+268 (B) is organized under this chapter; and
+- 8 -
+
+12-11 14:33 H.B. 105
+269 (C) is a successor to or was a credit union described in Subsection 7-9-53(2)(c) as
+270 of May 3, 1999.
+271 (9) As provided in this chapter or in the credit union bylaws, the board of directors:
+272 (a) within 30 days [following the annual meeting of the members] after the day on which
+273 the annual meeting of the members is held, shall appoint a supervisory committee
+274 consisting of not less than three members;
+275 (b) within 30 days after [the annual meeting of the members] the day on which the
+276 annual meeting of the members is held, shall appoint:
+277 (i) a credit committee consisting of not less than three members; or
+278 (ii) a credit manager in lieu of a credit committee;
+279 (c) shall appoint a president to serve as general manager;
+280 (d) shall have an executive committee;
+281 (e) may appoint an investment officer;
+282 (f) shall elect a secretary;
+283 (g) may appoint other officers and committees that it considers necessary;
+284 (h) shall establish written credit policies, loan security requirements, loan investment,
+285 personnel, and collection policies; and
+286 (i) on or before January 31 of each year, shall provide for:
+287 (i) share insurance for the shares and deposits of the credit union from the National
+288 Credit Union Administration or successor federal agency; or
+289 (ii) security expressly pledged for the payment of the shares and deposits in
+290 accordance with Section 7-9-45.
+291 (10) A person may not be a member of more than one committee except as otherwise
+292 provided in this chapter or in the credit union bylaws.
+293 (11) The president and secretary may not be the same person.
+294 Section 4. Section 7-9-39 is amended to read:
+295 7-9-39 . Voluntary merger.
+296 (1) A credit union may merge with another credit union under the existing charter of the
+297 other credit union when all of the following have occurred:
+298 (a) the majority of the directors of each merging credit union votes in favor of the
+299 merger plan;
+300 (b) the commissioner approves the merger plan;
+301 (c) subject to Subsection (7):
+302 (i) the majority of the members of each merging credit union present at a meeting
+- 9 -
+
+H.B. 105 12-11 14:33
+303 called for the purpose of considering the merger plan votes to approve the merger
+304 plan; or
+305 (ii) the majority of the members of each merging credit union votes to approve the
+306 merger plan by[ means of United States Postal Service ] :
+307 (A) mail;
+308 (B) electronic ballot in accordance with Section 7-9-14.1; or
+309 (C) a combination of the methods described in Subsections (1)(c)(ii)(A) and (B);
+310 and
+311 (d)(i) the National Credit Union Administration or [its] the National Credit Union
+312 Administration's successor federal deposit insurance agency approves the merger
+313 plan and commits to insure deposits of the surviving credit union; or
+314 (ii) the commissioner approves the surviving credit union to operate without federal
+315 deposit insurance in accordance with Section 7-9-45.
+316 (2) Upon merger, the chair of the board and secretary of each credit union shall execute[,]
+317 and file with the department[,] a certificate of merger setting forth:
+318 (a) the time and place of the meeting of the board of directors at which the board of
+319 directors approved the plan[ was approved];
+320 (b) the vote by which the directors approved the plan;
+321 (c) a copy of the resolution or other action by which the plan was approved;
+322 (d) the time and place of the meeting of the members at which the members approved
+323 the plan[ was approved];
+324 (e) the vote by which the members approved the plan; and
+325 (f) the effective date of the merger, which shall be:
+326 (i) the date on which the last approval or vote required under Subsection (1) was
+327 obtained; or
+328 (ii) a later date specified in the merger plan.
+329 (3) On the effective date of a merger:
+330 (a) the property, property rights, and interests of the merged credit union shall vest in the
+331 surviving credit union without deed, endorsement, or other instrument of transfer; and
+332 (b) the debts, obligations, and liabilities of the merged credit union are considered to
+333 have been assumed by the surviving credit union.
+334 (4) Except as provided in Subsection (5)(b), if the surviving credit union is chartered under
+335 this chapter, the residents of a county in the field of membership of the merging credit
+336 union may not be added to the field of membership of the surviving credit union, except
+- 10 -
+
+12-11 14:33 H.B. 105
+337 that the surviving credit union:
+338 (a) may admit as a member any member of the merging credit union that is not in the
+339 field of membership of the surviving credit union if the member of the merging credit
+340 union was a member of that credit union at the time of merger; and
+341 (b) may service any member-business loan of the merging credit union until the
+342 member-business loan is paid in full.
+343 (5)(a) This section shall be interpreted, whenever possible, to permit a credit union
+344 chartered under this chapter to merge with a credit union chartered under any other
+345 law if the preservation of membership interest is concerned.
+346 (b) The commissioner may under Subsection (1)(b) approve a merger plan that includes
+347 the addition of the residents of a county in the field of membership of the merging
+348 credit union to the field of membership of the surviving credit union if the
+349 commissioner finds that:
+350 (i) the expansion of the field of membership of the surviving credit union is necessary
+351 for that credit union's safety and soundness; and
+352 (ii) the expanded field of membership of the surviving credit union meets the criteria
+353 stated in Subsection 7-9-52(3)(c).
+354 (6) If the commissioner approves a merger plan under Subsection (5)(b) under which the
+355 surviving credit union's field of membership after the merger will include residents of
+356 more than one county, Subsections (6)(a) through (e) apply to the surviving credit union.
+357 (a) The domicile-county of the surviving credit union is:
+358 (i) if the credit union does not have a field of membership under Subsection
+359 7-9-53(2)(c), the county in which the credit union has located the greatest number
+360 of branches as of the date the merger is effective; or
+361 (ii) if the credit union has a field of membership under Subsection 7-9-53(2)(c), the
+362 county that is the domicile-county of the surviving credit union under Section
+363 7-9-53[;] .
+364 (b) Within the surviving credit union's domicile-county, the surviving credit union may
+365 establish, relocate, or otherwise change the physical location of the credit union's:
+366 (i) main office; or
+367 (ii) branch.
+368 (c) Within a county other than the domicile-county that is in the field of membership of
+369 the surviving credit union after the merger, the surviving credit union may not:
+370 (i) establish a main office or branch if the main office or branch was not located in
+- 11 -
+
+H.B. 105 12-11 14:33
+371 the county as of the date that the merger is effective;
+372 (ii) participate in a service center in which [it] the surviving credit union does not
+373 participate as of the date that the merger is effective; or
+374 (iii) relocate the surviving credit union's main office or a branch located in the county
+375 as of the date that the merger is effective unless the commissioner finds that the
+376 main office or branch is being relocated within a three-mile radius of the original
+377 location of the main office or branch.
+378 (d) After the merger, the surviving credit union may admit as a member:
+379 (i) a person in the surviving credit union's field of membership after the date that the
+380 merger is effective; or
+381 (ii) a person belonging to an association that:
+382 (A) is added to the field of membership of the credit union; and
+383 (B) resides in the domicile-county of the surviving credit union, as defined in
+384 Section 7-9-53.
+385 (e) In addition to any requirement under this Subsection (6), a surviving credit union
+386 shall comply with any requirement under this title for the establishment, relocation,
+387 or change in the physical location of a main office or branch of a credit union.
+388 (7) A vote of the membership of the surviving credit union is not required under Subsection
+389 (1)(c) if [its] the surviving credit union's board of directors determines that the merger
+390 will not have a significant effect on the organization, membership, or financial condition
+391 of the credit union.
+392 Section 5. Effective Date.
+393 This bill takes effect on May 5, 2027.
+- 12 -

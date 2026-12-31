@@ -1,0 +1,396 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-10 16:31 H.B. 89
+1 Domestic Violence Prevention Public Awareness
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Joseph Elison
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses public awareness of domestic violence prevention.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ requires the Department of Public Safety (the department) to create a public awareness
+9 campaign to provide information to the public regarding:
+10 ● how the public may access publicly available court records related to domestic
+11 violence offenses committed in the state; and
+12 ● any other information the department determines would assist the public in reducing
+13 the risks of domestic violence;
+1 4 ▸ requires the department to:
+15 ● coordinate with the Administrative Office of the Courts in developing the campaign;
+16 ● coordinate with the Utah Board of Higher Education to ensure students of institutions
+17 of higher education are presented with, or informed about, the campaign; and
+18 ● coordinate with the State Board of Education to provide age appropriate material
+19 related to the campaign to students 16 years old or older in secondary school; and
+2 0 ▸ makes technical and conforming changes.
+21 Money Appropriated in this Bill:
+22 None
+23 Other Special Clauses:
+24 None
+25 Utah Code Sections Affected:
+26 AMENDS:
+27 53G-9-207, as last amended by Laws of Utah 2026, Chapter 330
+28 53H-1-203, as last amended by Laws of Utah 2026, Chapter 211
+29 ENACTS:
+30 53-1-124, Utah Code Annotated 1953
+H.B.
+89
+
+H.B. 89 12-10 16:31
+31
+32 Be it enacted by the Legislature of the state of Utah:
+33 Section 1. Section 53-1-124 is enacted to read:
+34 53-1-124 . Domestic violence prevention public awareness campaign.
+35 (1) As used in this section:
+36 (a) "Court records website" means the website described in Section 78A-1-204 that
+37 allows the public to search and access public court records.
+38 (b) "Domestic violence offense" means the same as that term is defined in Section
+39 77-36-1.
+40 (2) Subject to Subsection (3), the department shall develop a public awareness campaign to
+41 provide information to the public about:
+42 (a) the ability of the public to access the court records website; and
+43 (b) how to access and use the court records website to obtain publicly available
+44 information regarding domestic violence offenses committed in this state.
+45 (3) The department shall:
+46 (a) include in the campaign information regarding:
+47 (i) how an individual may identify relevant information in court records; and
+48 (ii) limitations on the use of court records and the importance of relying on accurate
+49 and complete information;
+50 (b) include in the campaign a statement that:
+51 (i) the information on the court records website may be redacted or otherwise
+52 incomplete, subject to change, or limited by law;
+53 (ii) individuals should not rely solely on information from the court records website
+54 when making decisions related to personal safety; and
+55 (iii) members of the public may not use information obtained as a result of the
+56 campaign to harass or threaten any individual;
+57 (c) coordinate with the Administrative Office of the Courts in developing the campaign;
+58 (d) coordinate with the Utah Board of Higher Education to ensure students of
+59 institutions of higher education are presented with, or informed about, the campaign;
+60 and
+61 (e) coordinate with the State Board of Education to provide age appropriate material
+62 related to the campaign to students 16 years old or older in secondary school under
+63 Section 53G-9-207.
+64 (4) The department may provide additional outreach or educational resources as part of the
+- 2 -
+
+12-10 16:31 H.B. 89
+65 campaign that the department determines will assist the public in reducing the risks of
+66 becoming a victim of a domestic violence offense.
+67 Section 2. Section 53G-9-207 is amended to read:
+68 53G-9-207 . Violence and Exploitation Prevention Education.
+69 (1) As used in this section:
+70 (a)(i) "Age-appropriate instructional material" means materials that provide
+71 instruction on:
+72 (A) the responsibility of adults for the safety of children;
+73 (B) how to recognize uncomfortable inner feelings;
+74 (C) how to say no and leave an uncomfortable situation;
+75 (D) how to set clear boundaries;
+76 (E) the risks of sharing intimate images or personal information through electronic
+77 means; and
+78 (F) the importance of discussing uncomfortable situations with parents and other
+79 trusted adults.
+80 (ii) "Age-appropriate instructional material" does not include materials that:
+81 (A) invites a student to share personal experiences about abuse during instruction;
+82 (B) gives instruction regarding consent as described in Section 76-5-406; or
+83 (C) includes sexually explicit language or depictions.
+84 (b) "Alternative provider" means a provider other than the provider selected by the state
+85 board under Subsection [(8)] (9) that provides the training and instruction described in
+86 Subsection (4) with instructional materials approved under Subsection [(2)] (2)(a).
+87 (c) "School personnel" means the same as that term is defined in Section 53G-9-203.
+88 (d) "Sexual extortion" means a criminal offense described in Section 76-5b-204 or
+89 76-5b-204.1.
+90 (2) The state board shall:
+91 (a) [ ]approve, in partnership with the Department of Health and Human Services,
+92 age-appropriate instructional materials for the training and instruction described in
+93 Subsections (3)(a) and (4)[.] ; and
+94 (b) approve, in partnership with the Department of Public Safety, information from the
+95 domestic violence prevention public awareness campaign created by the Department
+96 of Public Safety under Section 53-1-124 that will be appropriate for the age group
+97 described in Subsection (5).
+98 (3)(a) An LEA shall provide, once every three years, training and instruction on child
+- 3 -
+
+H.B. 89 12-10 16:31
+99 sexual abuse and human trafficking prevention and awareness to:
+100 (i) school personnel in elementary and secondary schools on:
+101 (A) responding to a disclosure of child sexual abuse in a supportive, appropriate
+102 manner;
+103 (B) identifying children who are victims or may be at risk of becoming victims of
+104 human trafficking or commercial sexual exploitation;
+105 (C) the mandatory reporting requirements described in Sections 53E-6-701 and
+106 80-2-602; and
+107 (D) appropriate responses to incidents of sexual extortion, including connecting
+108 victims with support services; and
+109 (ii) parents of elementary school students on:
+110 (A) recognizing warning signs of a child who is being sexually abused or who is a
+111 victim or may be at risk of becoming a victim of human trafficking or
+112 commercial sexual exploitation;
+113 (B) effective, age-appropriate methods for discussing the topic of child sexual
+114 abuse with a child; and
+115 (C) resources available for victims of sexual extortion.
+116 (b) An LEA:
+117 (i) shall use the instructional materials approved by the state board under Subsection
+118 (2) to provide the training and instruction under Subsections (3)(a) and (4); or
+119 (ii) may use instructional materials the LEA creates to provide the instruction and
+120 training described in Subsections (3)(a) and (4), if the LEA's instructional
+121 materials are approved by the state board under Subsection [(2).] (2)(a).
+122 (4)(a) In accordance with Subsections (4)(b) and [(5)] (6), an LEA may provide
+123 instruction on child sexual abuse and human trafficking prevention and awareness to
+124 elementary school students using age-appropriate curriculum.
+125 (b) An LEA that provides the instruction described in Subsection (4)(a) shall use the
+126 instructional materials approved by the state board under Subsection [(2)] (2)(a) to
+127 provide the instruction.
+128 (5) An LEA shall ensure that students 16 years old or older in secondary school are
+129 presented with, or informed about, information approved under Subsection (2)(b) related
+130 to the domestic violence prevention public awareness campaign created by the
+131 Department of Public Safety under Section 53-1-124.
+132 [(5)] (6)(a) An elementary school student may not be given the instruction described in
+- 4 -
+
+12-10 16:31 H.B. 89
+133 Subsection (4) unless the parent of the student is:
+134 (i) notified in advance of the:
+135 (A) instruction and the content of the instruction; and
+136 (B) parent's right to have the student excused from the instruction;
+137 (ii) given an opportunity to review the instructional materials before the instruction
+138 occurs; and
+139 (iii) allowed to be present when the instruction is delivered.
+140 (b) Upon the written request of the parent of an elementary school student, the student
+141 shall be excused from the instruction described in Subsection (4).
+142 (c) Participation of a student requires compliance with Sections 53E-9-202 and
+143 53E-9-203.
+144 [(6)] (7) An LEA may determine the mode of delivery for the training and instruction
+145 described in Subsections (3) and (4).
+146 [(7)] (8) Upon request of the state board, an LEA shall provide evidence of compliance with
+147 this section.
+148 [(8)] (9) The state board shall select a provider to provide the training and instruction
+149 described in Subsection (4), including requiring the provider selected to:
+150 (a) engage in outreach efforts to support more schools to participate in the training and
+151 instruction;
+152 (b) provide materials for the instruction involving students in accordance with
+153 Subsection (4);
+154 (c) provide an outline of how many LEAs, schools, and students the provider could
+155 service; and
+156 (d) submit a report to the state board that includes:
+157 (i) information on the LEAs the provider engaged with in the outreach efforts,
+158 including:
+159 (A) how many schools within an LEA increased instructional offerings for
+160 training and instruction; and
+161 (B) the reasons why an LEA chose to participate or not in the offered training or
+162 instruction;
+163 (ii) the number of schools and students that received the training and instruction;
+164 (iii) budgetary information regarding how the provider utilized any funds the state
+165 board allocated; and
+166 (iv) additional information the state board requests.
+- 5 -
+
+H.B. 89 12-10 16:31
+167 [(9)] (10) Subject to legislative appropriation, there is created a grant program to support an
+168 LEA that chooses to use an alternative provider other than the provider selected by the
+169 state board under Subsection (8) to provide the training and instruction described in
+170 Subsection (4).
+171 [(10)] (11) The state board shall:
+172 (a) establish a process to select alternative providers for an LEA to use, including:
+173 (i) an application process for a provider to become an alternative provider;
+174 (ii) required criteria for a provider to become an alternative provider; and
+175 (iii) relevant timelines;
+176 (b) create a process for an LEA to receive a grant award described in Subsection [(9)]
+177 (10), including:
+178 (i) an application process;
+179 (ii) relevant timelines; and
+180 (iii) a scoring rubric and corresponding formula for determining a grant amount; and
+181 (c) make grant awards on a first come first served basis until the state board distributes
+182 all appropriated funds.
+183 [(11)] (12) An LEA that receives a grant award described in Subsection [(10)(b)] (11)(b)
+184 shall:
+185 (a) use the grant award to cover the costs needed for implementation of the training or
+186 instruction described in Subsection (4); and
+187 (b) upon request of the state board, provide an itemized list of the uses of the grant
+188 award.
+189 Section 3. Section 53H-1-203 is amended to read:
+190 53H-1-203 . Establishment of board -- Powers, duties, and authority -- Reports.
+191 (1)(a) There is established the Utah Board of Higher Education, which:
+192 (i) is the governing board for the institutions of higher education; and
+193 (ii) controls, oversees, and regulates the Utah System of Higher Education in a
+194 manner consistent with the purpose of this title and the specific powers and
+195 responsibilities granted to the board.
+196 (b)(i) The University of Utah shall provide administrative support for the board.
+197 (ii) Notwithstanding Subsection (1)(b)(i), the board shall maintain the board's
+198 independence, including in relation to the powers and responsibilities granted to
+199 the board.
+200 (2) The board shall:
+- 6 -
+
+12-10 16:31 H.B. 89
+201 (a) establish and promote a state-level vision and goals for higher education that
+202 emphasize data-driven retrospective and prospective system priorities, including:
+203 (i) quality;
+204 (ii) affordability;
+205 (iii) access and equity;
+206 (iv) completion;
+207 (v) workforce alignment and preparation for high-quality jobs; and
+208 (vi) economic growth;
+209 (b) establish system policies and practices that advance the vision and goals;
+210 (c) establish metrics to demonstrate and monitor:
+211 (i) performance related to the goals; and
+212 (ii) performance on measures of operational efficiency;
+213 (d) collect and analyze data including economic data, demographic data, and data related
+214 to the metrics;
+215 (e) govern data quality and collection across institutions;
+216 (f) establish, approve, and oversee each institution's mission and role in accordance with
+217 Section 53H-3-602;
+218 (g) assess an institution's performance in accomplishing the institution's mission and role;
+219 (h) participate in the establishment and review of programs of instruction in accordance
+220 with Section 53H-3-603;
+221 (i) perform the following duties related to an institution of higher education president,
+222 including:
+223 (i) hiring an institution of higher education president in accordance with Section
+224 53H-3-302;
+225 (ii) through the commissioner and the board's executive committee:
+226 (A) providing support and guidance to an institution of higher education president;
+227 and
+228 (B) evaluating an institution of higher education president based on institution
+229 performance and progress toward systemwide priorities;
+230 (iii) setting the terms of employment for an institution of higher education president,
+231 including performance-based compensation, through an employment contract or
+232 another method of establishing employment; and
+233 (iv) establishing, through a confidential process, a statewide succession plan to
+234 develop potential institution presidents from within the system;
+- 7 -
+
+H.B. 89 12-10 16:31
+235 (j) create and implement a strategic finance plan for higher education, including by:
+236 (i) establishing comprehensive budget and finance priorities for academic education
+237 and technical education;
+238 (ii) allocating statewide resources to institutions;
+239 (iii) setting tuition for each institution;
+240 (iv) administering state financial aid programs;
+241 (v) administering performance funding in accordance with Chapter 8, Part 3,
+242 Performance Funding; and
+243 (vi) developing a strategic capital facility plan and prioritization process in
+244 accordance with Chapter 9, Part 5, General Capital Developments, and Sections
+245 53H-9-604 and 53H-9-605;
+246 (k) create and annually report to the Higher Education Appropriations Subcommittee on
+247 a seamless articulated education system for Utah students that responds to changing
+248 demographics and workforce, including by:
+249 (i) providing for statewide prior learning assessment, in accordance with Section
+250 53H-3-702;
+251 (ii) establishing and maintaining, in accordance with Section 53H-3-604, clear
+252 pathways for articulation and transfer, including identifying strategies that
+253 promote transfer from an institution external to the Utah System of Higher
+254 Education;
+255 (iii) establishing degree program requirement guidelines, including credit hour limits;
+256 (iv) aligning general education requirements across degree-granting institutions;
+257 (v) coordinating and incentivizing collaboration and partnerships between institutions
+258 in delivering programs;
+259 (vi) coordinating distance delivery of programs;
+260 (vii) coordinating work-based learning; and
+261 (viii) emphasizing the system priorities and metrics described in Subsections (2)(a)
+262 and (c);
+263 (l) coordinate with the public education system:
+264 (i) regarding public education programs that provide postsecondary credit or
+265 certificates; and
+266 (ii) to ensure that an institution of higher education providing technical education
+267 serves secondary students in the public education system;
+268 (m) delegate to an institution board of trustees certain duties related to institution
+- 8 -
+
+12-10 16:31 H.B. 89
+269 governance including:
+270 (i) guidance and support for the institution president;
+271 (ii) effective administration;
+272 (iii) the institution's responsibility for contributing to progress toward achieving
+273 systemwide goals; and
+274 (iv) other responsibilities determined by the board;
+275 (n) delegate to an institution of higher education president management of the institution
+276 of higher education;
+277 (o) consult with an institution of higher education board of trustees or institution of
+278 higher education president before acting on matters pertaining to the institution of
+279 higher education;
+280 (p) maximize efficiency throughout the Utah System of Higher Education by identifying
+281 and establishing shared administrative services, beginning with:
+282 (i) commercialization;
+283 (ii) services for compliance with Title IX of the Education Amendments of 1972, 20
+284 U.S.C. Sec. 1681 et seq.;
+285 (iii) information technology services; and
+286 (iv) human resources, payroll, and benefits administration;
+287 (q) develop strategies for providing higher education, including career and technical
+288 education, in rural areas;
+289 (r) manage and facilitate a process for initiating, prioritizing, and implementing
+290 education reform initiatives, beginning with common applications and direct
+291 admissions;
+292 (s) provide ongoing quality review of programs;
+293 (t) before each annual legislative general session, provide to the Higher Education
+294 Appropriations Subcommittee a prioritization of all projects and proposals for which
+295 the board or an institution of higher education seeks an appropriation;
+296 (u) coordinate with the Department of Corrections to establish educational programs for
+297 inmates as described in Section 64-13-6;[ and]
+298 (v) require that institutions provide information to international students regarding
+299 transnational repression and how to report instances of transnational repression to law
+300 enforcement[ as described in Section 53-10-1103.] ; and
+301 (w) ensure students are presented with, or informed about, the domestic violence
+302 prevention public awareness campaign created by the Department of Public Safety
+- 9 -
+
+H.B. 89 12-10 16:31
+303 under Section 53-1-124.
+304 (3) The board shall submit an annual report of the board's activities and performance
+305 against the board's goals and metrics to:
+306 (a) the Education Interim Committee;
+307 (b) the Higher Education Appropriations Subcommittee;
+308 (c) the governor; and
+309 (d) each institution of higher education.
+310 (4) The board shall prepare and submit an annual report detailing the board's progress and
+311 recommendations on workforce related issues, including career and technical education,
+312 to the governor and to the Education Interim Committee by December 1 of each year,
+313 including information detailing:
+314 (a) how institutions of higher education are meeting the career and technical education
+315 needs of secondary students;
+316 (b) how the system emphasized high demand, high wage, and high skill jobs in business
+317 and industry;
+318 (c) performance outcomes, including:
+319 (i) entered employment;
+320 (ii) job retention; and
+321 (iii) earnings;
+322 (d) an analysis of workforce needs and efforts to meet workforce needs; and
+323 (e) student tuition and fees.
+324 (5) The board may modify the name of an institution of higher education to reflect the role
+325 and general course of study of the institution.
+326 (6) The board may not take action relating to merging a technical college with another
+327 institution of higher education without legislative approval.
+328 (7) This section does not affect the power and authority vested in the State Board of
+329 Education to apply for, accept, and manage federal appropriations for the establishment
+330 and maintenance of career and technical education.
+331 (8) The board shall ensure that any training or certification that an employee of the higher
+332 education system is required to complete under this title or by board rule complies with
+333 Title 63G, Chapter 22, State Training and Certification Requirements.
+334 (9) The board shall demonstrate compliance with Subsection (2)(p) by providing to the
+335 Higher Education Appropriations Subcommittee:
+336 (a) on or before October 1, 2024, evidence of implementation of at least one shared
+- 10 -
+
+12-10 16:31 H.B. 89
+337 administrative service;
+338 (b) on or before October 1, 2025, evidence of implementation of at least two shared
+339 administrative services; and
+340 (c) on or before October 1, 2026, evidence of implementation of at least three shared
+341 administrative services.
+342 (10) If the Higher Education Appropriations Subcommittee finds the board to be out of
+343 compliance with Subsection (9), the Legislature shall:
+344 (a) deduct 10% of the appropriation described in Section 53H-8-302 for the following
+345 fiscal year; and
+346 (b) deduct an additional 10% of the appropriation described in Section 53H-8-302 for
+347 each subsequent year of noncompliance up to a maximum deduction of 30%.
+348 Section 4. Effective Date.
+349 This bill takes effect on May 5, 2027.
+- 11 -

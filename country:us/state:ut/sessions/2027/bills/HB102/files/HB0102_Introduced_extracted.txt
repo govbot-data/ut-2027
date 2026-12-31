@@ -1,0 +1,215 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-11 14:01 H.B. 102
+1 Charter School System Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Tracy J. Miller
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions regarding charter schools.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ removes a nomination provision regarding certain members of the State Charter School
+9 Board;
+1 0 ▸ in the event of a closure of a charter school, requires the return of liquidation proceeds to
+11 the Uniform School Fund; and
+1 2 ▸ makes technical changes.
+13 Money Appropriated in this Bill:
+14 None
+15 Other Special Clauses:
+16 None
+17 Utah Code Sections Affected:
+18 AMENDS:
+19 53G-5-201, as last amended by Laws of Utah 2024, Chapter 63
+20 53G-5-504, as last amended by Laws of Utah 2024, Chapter 63
+21
+22 Be it enacted by the Legislature of the state of Utah:
+23 Section 1. Section 53G-5-201 is amended to read:
+24 53G-5-201 . State Charter School Board created.
+25 (1) As used in this section, "organization that represents Utah's charter schools" means an
+26 organization, except a governmental entity, that advocates for charter schools, charter
+27 school parents, or charter school students.
+28 (2)(a) This section creates the State Charter School Board.
+29 (b) With the advice and consent of the Senate, the governor shall appoint seven
+30 individuals to serve on the State Charter School Board to consist of:
+H.B.
+102
+
+H.B. 102 12-11 14:01
+31 (i) one member who has expertise in finance, small business management, law, or
+32 public policy;
+33 (ii) three members who[:]
+34 [(A) are nominated by an organization that represents Utah's charter schools; and]
+35 [(B)] have expertise or experience in developing or administering a charter school;
+36 (iii) one member who is nominated by the state board; and
+37 (iv) two members who have expertise in innovation in education.
+38 (c) Each appointee shall demonstrate support and dedication to the purposes of charter
+39 schools as described in Section 53G-5-104.
+40 (d) At least two candidates shall be nominated for each appointment made under
+41 Subsection (2)(b)(ii).
+42 (e) The governor may seek nominations for a prospective appointment under Subsection
+43 (2)(b)(ii) from one or more organizations that represent Utah's charter schools.
+44 (3)(a) State Charter School Board members shall serve four-year terms.
+45 (b) If a vacancy occurs, the governor shall, with the advice and consent of the Senate,
+46 appoint a replacement for the unexpired term, in accordance with Title 63G, Chapter
+47 24, Part 2, Vacancies.
+48 (4) The governor may remove a member at any time for official misconduct, habitual or
+49 willful neglect of duty, or for other good and sufficient cause.
+50 (5)(a) The State Charter School Board shall create bylaws to govern the State Charter
+51 School Board operations.
+52 (b) Four members of the State Charter School Board shall constitute a quorum.
+53 (c) Meetings may be called by the chair or upon request of three members of the State
+54 Charter School Board.
+55 (6) A member may not receive compensation or benefits for the member's service, but may
+56 receive per diem and travel expenses in accordance with:
+57 (a) Section 63A-3-106 and Section 63A-3-107; and
+58 (b) rules that the Division of Finance makes in accordance with Sections 63A-3-106 and
+59 63A-3-107.
+60 Section 2. Section 53G-5-504 is amended to read:
+61 53G-5-504 . Charter school closure.
+62 (1) As used in this section, "receiving charter school" means a charter school that an
+63 authorizer permits under Subsection (12)(a), to accept enrollment applications from
+64 students of a closing charter school.
+- 2 -
+
+12-11 14:01 H.B. 102
+65 (2) If a charter school is closed for any reason, including the termination of a charter
+66 agreement in accordance with Section 53G-5-503 or the conversion of a charter school
+67 to a private school, the provisions of this section apply.
+68 (3) A decision to close a charter school is made:
+69 (a) when a charter school authorizer approves a motion to terminate described in Section
+70 53G-5-503;
+71 (b) when the state board takes final action described in Section 53G-5-503; or
+72 (c) when a charter school provides notice to the charter school's authorizer that the
+73 charter school is relinquishing the charter school's charter.
+74 (4)(a) No later than 10 days after the day on which a decision to close a charter school is
+75 made, the charter school shall:
+76 (i) provide notice to the following, in writing, of the decision:
+77 (A) if the charter school made the decision to close, the charter school's authorizer;
+78 (B) if the state board did not make the decision to close, the state board;
+79 (C) parents of students enrolled at the charter school;
+80 (D) the charter school's creditors;
+81 (E) the charter school's lease holders;
+82 (F) the charter school's bond issuers;
+83 (G) other entities that may have a claim to the charter school's assets;
+84 (H) the school district in which the charter school is located and other charter
+85 schools located in that school district; and
+86 (I) any other person that the charter school determines to be appropriate; and
+87 (ii) publish notice of the decision for the school district in which the charter school is
+88 located, as a class A notice under Section 63G-30-102, for at least 30 days.
+89 (b) The notice described in Subsection (4)(a) shall include:
+90 (i) the proposed date of the charter school closure;
+91 (ii) the charter school's plans to help students identify and transition into a new
+92 school; and
+93 (iii) contact information for the charter school during the transition.
+94 (5) No later than 10 days after the day on which a decision to close a charter school is
+95 made, the closing charter school shall:
+96 (a) designate a custodian for the protection of student files and school business records;
+97 (b) designate a base of operation that will be maintained throughout the charter school
+98 closing, including:
+- 3 -
+
+H.B. 102 12-11 14:01
+99 (i) an office;
+100 (ii) hours of operation;
+101 (iii) operational telephone service with voice messaging stating the hours of
+102 operation; and
+103 (iv) a designated individual to respond to questions or requests during the hours of
+104 operation;
+105 (c) assure that the charter school will maintain private insurance coverage or risk
+106 management coverage for covered claims that arise before closure, throughout the
+107 transition to closure and for a period following closure of the charter school as
+108 specified by the charter school's authorizer;
+109 (d) assure that the charter school will complete by the set deadlines for all fiscal years in
+110 which funds are received or expended by the charter school a financial audit and any
+111 other procedure required by state board rule;
+112 (e) inventory all assets of the charter school; and
+113 (f) list all creditors of the charter school and specifically identify secured creditors and
+114 assets that are security interests.
+115 (6) The closing charter school's authorizer shall oversee the closing charter school's
+116 compliance with Subsection (5).
+117 (7)(a) Unless a different order is determined by a bankruptcy court under 11 U.S.C. Sec.
+118 1001 et seq., a closing charter school shall distribute the assets of the closing charter
+119 school in the following order:
+120 (i) return assets donated by a private donor to the private donor if:
+121 (A) the assets were donated for a specific purpose;
+122 (B) the private donor restricted use of the assets to only that specific purpose; and
+123 (C) the closing charter school has assets that have not been used for the specific
+124 purpose;
+125 (ii) distribute assets to satisfy outstanding payroll obligations for employees of the
+126 closing charter school;
+127 (iii) distribute assets to creditors of the closing charter school; and
+128 (iv) distribute assets to satisfy any outstanding liability or obligation to the state
+129 board, state, or federal government.
+130 (b) A closing charter school shall return any assets remaining, after all liabilities and
+131 obligations of the closing charter school are paid or discharged consistent with
+132 Subsection (7)(a), to the closing charter school's authorizer.
+- 4 -
+
+12-11 14:01 H.B. 102
+133 (c) Upon receipt of the assets under Subsection (7)(b), the closing charter school's
+134 authorizer shall:
+135 (i) liquidate assets at fair market value; [or] and
+136 (ii) [assign the assets to another public school] remit liquidation proceeds to the state
+137 board as a return to the Uniform School Fund.
+138 (d) The closing charter school's authorizer shall oversee liquidation of assets and
+139 payment of liabilities and obligations in accordance with this section, Sections
+140 53F-9-307 and 53G-5-501, and state board rule.
+141 (8) The closing charter school shall:
+142 (a) comply with all state and federal reporting requirements; and
+143 (b) submit all documentation and complete all state and federal reports required by the
+144 closing charter school's authorizer or the state board, including documents to verify
+145 the closing charter school's compliance with procedural requirements and satisfaction
+146 of all financial issues.
+147 (9) When the closing charter school's financial affairs are closed out and dissolution is
+148 complete, the authorizer shall ensure that a final audit of the charter school is completed.
+149 (10) The state board shall, in accordance with Title 63G, Chapter 3, Utah Administrative
+150 Rulemaking Act, and after considering suggestions from charter school authorizers,
+151 make rules that:
+152 (a) provide additional closure procedures for charter schools; and
+153 (b) establish a charter school closure process.
+154 (11)(a) Upon termination of the charter school's charter agreement:
+155 (i) notwithstanding provisions of Title 16, Chapter 6a, Part 14, Dissolution, the
+156 nonprofit corporation under which the charter school is organized and managed
+157 may be unilaterally dissolved by the authorizer; and
+158 (ii) the net assets of the charter school shall revert to the authorizer as described in
+159 Subsection (7).
+160 (b) The charter school and the authorizer shall mutually agree in writing on the effective
+161 date and time of the dissolution described in Subsection (11)(a).
+162 (c) The effective date and time of dissolution described in Subsection (11)(b) may not
+163 exceed five years after the date of the termination of the charter agreement.
+164 (12) Notwithstanding the provisions of Chapter 6, Part 5, Charter School Enrollment:
+165 (a) an authorizer may permit a specified number of students from a closing charter
+166 school to be enrolled in another charter school, if the receiving charter school:
+- 5 -
+
+H.B. 102 12-11 14:01
+167 (i)(A) is authorized by the same authorizer as the closing charter school; or
+168 (B) is authorized by a different authorizer and the authorizer of the receiving
+169 charter school approves the increase in enrollment; and
+170 (ii) agrees to accept enrollment applications from students of the closing charter
+171 school;
+172 (b) a receiving charter school shall give new enrollment preference to applications from
+173 students of the closing charter school in the first school year in which the closing
+174 charter school is not operational; and
+175 (c) a receiving charter school's enrollment capacity is increased by the number of
+176 students enrolled in the receiving charter school from the closing charter school
+177 under this Subsection (12).
+178 (13) A member of the governing board or staff of the receiving charter school that is also a
+179 member of the governing board of the receiving charter school's authorizer, shall recuse
+180 oneself from a decision regarding the enrollment of students from a closing charter
+181 school as described in Subsection (12).
+182 Section 3. Effective Date.
+183 This bill takes effect on May 5, 2027.
+- 6 -

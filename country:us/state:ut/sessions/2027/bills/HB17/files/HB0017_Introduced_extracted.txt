@@ -1,0 +1,107 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-03 14:14 H.B. 17
+1 Off-highway Vehicle Modifications
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Kay J. Christofferson
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Transportation Interim Committee recommended this bill.
+6 Legislative Vote: 11 voting for 0 voting against 7 absent
+7 General Description:
+8 This bill modifies provisions related to off-highway vehicles.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ removes statutory limits on off-highway vehicle registration fees;
+1 2 ▸ requires the Division of Outdoor Recreation to provide certain information to the
+13 off-highway vehicle advisory council; and
+1 4 ▸ extends the sunset date for provisions relating to the off-highway vehicle advisory council
+15 to July 1, 2037.
+16 Money Appropriated in this Bill:
+17 None
+18 Other Special Clauses:
+19 None
+20 Utah Code Sections Affected:
+21 AMENDS:
+22 41-22-8 (Effective 05/05/27) (Partially Repealed 07/01/29), as last amended by Laws of
+23 Utah 2025, Chapter 279
+24 41-22-10 (Effective 05/05/27) (Partially Repealed 07/01/27), as last amended by Laws of
+25 Utah 2022, Chapter 68
+26 63I-1-241 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 334
+27
+28 Be it enacted by the Legislature of the state of Utah:
+29 Section 1. Section 41-22-8 is amended to read:
+30 41-22-8 (Effective 05/05/27) (Partially Repealed 07/01/29). Registration fees.
+H.B.
+17
+
+H.B. 17 12-03 14:14
+31 (1) Subject to Subsection (4), the division, after notifying the commission, shall establish
+32 the fees that shall be paid in accordance with this chapter[, subject to the following:] .
+33 [(a)(i) Except as provided in Subsection (1)(a)(ii) or (iii), the fee for each
+34 off-highway vehicle registration may not exceed $35.]
+35 [(ii) The fee for each snowmobile registration may not exceed $26.]
+36 [(iii) The fee for each street-legal all-terrain vehicle may not exceed $72.]
+37 [(b) The fee for each duplicate registration card may not exceed $3.]
+38 [(c) The fee for each duplicate registration sticker may not exceed $5.]
+39 (2) A fee may not be charged for an off-highway vehicle that is owned and operated by the
+40 United States Government, this state, or its political subdivisions.
+41 (3)(a) In addition to the fees under this section, Section 41-22-33, and Section 41-22-34,
+42 the Motor Vehicle Division shall require a person to pay one dollar to register an
+43 off-highway vehicle under Section 41-22-3.
+44 (b) The Motor Vehicle Division shall deposit the fees the Motor Vehicle Division
+45 collects under Subsection (3)(a) into the Brain and Spinal Cord Injury Fund described
+46 in Section 26B-1-318.
+47 (4) For a vehicle registered for a 24-month period as provided in Section 41-1a-215.5, the
+48 fee amounts are double the amounts due for the same vehicle registered for a 12-month
+49 period.
+50 Section 2. Section 41-22-10 is amended to read:
+51 41-22-10 (Effective 05/05/27) (Partially Repealed 07/01/27). Powers of division
+52 relating to off-highway vehicles.
+54 (1) The division shall:
+55 (a) provide the advisory council with:
+56 (i) financial statements and other information regarding revenues, expenditures,
+57 balances, and proposed fee changes relating to the off-highway vehicle program;
+58 and
+59 (ii) other information reasonably necessary for the advisory council to perform the
+60 advisory council's duties; and
+61 (b) present proposed policies, rules, fee changes, and significant program decisions to
+62 the advisory council and allow the advisory council an opportunity to review and
+63 provide recommendations before implementation.
+64 (2) The division may:
+65 [(1)] (a) appoint and seek recommendations from the advisory council representing the
+- 2 -
+
+12-03 14:14 H.B. 17
+66 various off-highway vehicle, conservation, and other appropriate interests; and
+67 [(2)] (b) adopt a uniform marker and sign system for use by agents of appropriate federal,
+68 state, county, and city agencies in areas of off-highway vehicle use.
+69 Section 3. Section 63I-1-241 is amended to read:
+70 63I-1-241 (Effective 05/05/27). Repeal dates: Title 41.
+71 (1) Subsection 41-1a-1201(8), regarding the Brain and Spinal Cord Injury Fund, is repealed
+72 July 1, 2029.
+73 (2) Subsection 41-6a-102(39), regarding lane filtering, is repealed July 1, 2027.
+74 (3) Subsection 41-6a-704(6), regarding lane filtering, is repealed July 1, 2027.
+75 (4) Subsection 41-6a-710(1)(c), regarding lane filtering, is repealed July 1, 2027.
+76 (5) Subsection 41-6a-1406(7)(b)(iii), regarding the Brain and Spinal Cord Injury Fund, is
+77 repealed July 1, 2029.
+78 (6) Subsection 41-22-2(1), regarding an advisory council addressing off-highway vehicle
+79 issues, is repealed [July 1, 2027] July 1, 2037.
+80 (7) [Subsection] Subsections 41-22-10(1) and (2)(a), regarding an advisory council
+81 addressing off-highway vehicle issues, is repealed [July 1, 2027] July 1, 2037.
+82 (8) Subsection 41-22-8(3)(b), regarding the Brain and Spinal Cord Injury Fund, is repealed
+83 July 1, 2029.
+84 Section 4. Effective Date.
+85 This bill takes effect on May 5, 2027.
+- 3 -

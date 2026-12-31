@@ -1,0 +1,47 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-11 14:48 H.B. 108
+1 National Guard Active Duty Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Drew Howells
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions related to National Guard active duty.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ allows orders for state active duty to include participation in or support of certain
+9 commemorative and community events; and
+1 0 ▸ makes technical and conforming changes.
+11 Money Appropriated in this Bill:
+12 None
+13 Other Special Clauses:
+14 None
+15 Utah Code Sections Affected:
+16 AMENDS:
+17 39A-3-106, as enacted by Laws of Utah 2022, Chapter 373
+18
+19 Be it enacted by the Legislature of the state of Utah:
+20 Section 1. Section 39A-3-106 is amended to read:
+21 39A-3-106 . State active duty orders.
+22 (1)(a) Orders for state duty may be oral or written.
+23 [(2)] (b) Written orders shall be issued by the governor or the adjutant general.
+24 [(3)] (c) An oral order may be delivered by an officer or noncommissioned officer.
+25 (2) Orders for state duty under Subsection (1)(a) may include orders for members of the
+26 National Guard to participate in or support:
+27 (a) events to commemorate Veterans Day, Memorial Day, and Armed Forces Day; and
+28 (b) other community events as determined by the governor or the adjutant general.
+29 Section 2. Effective Date.
+30 This bill takes effect on May 5, 2027.
+H.B.
+108

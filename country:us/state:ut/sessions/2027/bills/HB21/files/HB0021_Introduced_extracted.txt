@@ -1,0 +1,934 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-03 16:41 H.B. 21
+1 Commercial Driver Licenses Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Candice B. Pierucci
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Transportation Interim Committee recommended this bill.
+6 Legislative Vote: 10 voting for 1 voting against 7 absent
+7 General Description:
+8 This bill addresses a category of commercial driver license.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ eliminates the limited-term commercial driver license program, which allows certain
+12 individuals not domiciled in the United States to obtain a commercial driver license;
+1 3 ▸ modifies the requirements for obtaining a commercial driver license to address the
+14 elimination of the limited-term commercial driver license program;
+1 5 ▸ addresses the treatment of a limited-term commercial driver license issued before the
+16 bill's effective date; and
+1 7 ▸ makes technical changes.
+18 Money Appropriated in this Bill:
+19 None
+20 Other Special Clauses:
+21 None
+22 Utah Code Sections Affected:
+23 AMENDS:
+24 53-3-102, as last amended by Laws of Utah 2025, Chapter 471
+25 53-3-204, as last amended by Laws of Utah 2026, Chapter 454
+26 53-3-214, as last amended by Laws of Utah 2026, Chapter 332
+27 53-3-402, as last amended by Laws of Utah 2025, Chapter 296
+28 53-3-407, as last amended by Laws of Utah 2026, Chapter 454
+29 53-3-410, as last amended by Laws of Utah 2026, Chapter 454
+30 53-3-413, as last amended by Laws of Utah 2019, Chapter 382
+H.B.
+21
+
+H.B. 21 12-03 16:41
+31 53-3-414, as last amended by Laws of Utah 2026, Chapter 337
+32
+33 Be it enacted by the Legislature of the state of Utah:
+34 Section 1. Section 53-3-102 is amended to read:
+35 53-3-102 . Definitions.
+36 As used in this chapter:
+37 (1) "Autocycle" means a motor vehicle that:
+38 (a) is designed to travel with three or fewer wheels in contact with the ground; and
+39 (b) is equipped with:
+40 (i) a steering mechanism;
+41 (ii) seat belts; and
+42 (iii) seating that does not require the operator to straddle or sit astride the motor
+43 vehicle.
+44 (2) "Cancellation" means the termination by the division of a license issued through error or
+45 fraud or for which consent under Section 53-3-211 has been withdrawn.
+46 (3) "Class D license" means the class of license issued to drive motor vehicles not defined
+47 as commercial motor vehicles or motorcycles under this chapter.
+48 (4) "Commercial driver instruction permit" or "CDIP" means a commercial learner permit:
+49 (a) issued under Section 53-3-408; or
+50 (b) issued by a state or other jurisdiction of domicile in compliance with the standards
+51 contained in 49 C.F.R. Part 383.
+52 (5) "Commercial driver license" or "CDL" means a license:
+53 (a) issued substantially in accordance with the requirements of Title XII, Pub. L. 99-570,
+54 the Commercial Motor Vehicle Safety Act of 1986, and in accordance with Part 4,
+55 Uniform Commercial Driver License Act, which authorizes the holder to drive a class
+56 of commercial motor vehicle; and
+57 (b) [that was obtained by providing evidence of lawful presence] issued upon evidence of
+58 lawful presence in the United States [with one of the document requirements ] as
+59 described in Subsection [53-3-410(1)(i)(i)] 53-3-410(1)(i).
+60 (6)(a) "Commercial driver license motor vehicle record" or "CDL MVR" means a
+61 driving record that:
+62 (i) applies to [a person] an individual who holds or is required to hold a commercial
+63 driver instruction permit or a CDL[ license]; and
+64 (ii) contains the following:
+- 2 -
+
+12-03 16:41 H.B. 21
+65 (A) information contained in the driver history, including convictions, pleas held
+66 in abeyance, disqualifications, and other licensing actions for violations of any
+67 state or local law relating to motor vehicle traffic control, committed in any
+68 type of vehicle;
+69 (B) driver self-certification status information under Section 53-3-410.1; and
+70 (C) information from medical certification record keeping in accordance with 49
+71 C.F.R. Sec. 383.73(o).
+72 (b) "Commercial driver license motor vehicle record" or "CDL MVR" does not mean a
+73 motor vehicle record described in [Subsection (32)] Subsection (31).
+74 (7)(a) "Commercial motor vehicle" means a motor vehicle or combination of motor
+75 vehicles designed or used to transport passengers or property if the motor vehicle:
+76 (i) has a gross vehicle weight rating or gross vehicle weight of 26,001 or more
+77 pounds, [or ]gross combination weight rating or gross combination weight of
+78 26,001 or more pounds, or a lesser rating as determined by federal regulation;
+79 (ii) is designed to transport 16 or more passengers, including the driver; or
+80 (iii) is transporting hazardous materials and is required to be placarded in accordance
+81 with 49 C.F.R. Part 172, Subpart F.
+82 (b) The following vehicles are not considered a commercial motor vehicle for purposes
+83 of Part 4, Uniform Commercial Driver License Act:
+84 (i) equipment owned and operated by the United States Department of Defense when
+85 driven by any active duty military personnel and members of the reserves and
+86 national guard on active duty including personnel on full-time national guard duty,
+87 personnel on part-time training, and national guard military technicians and
+88 civilians who are required to wear military uniforms and are subject to the code of
+89 military justice;
+90 (ii) vehicles controlled and driven by a farmer to transport agricultural products, farm
+91 machinery, or farm supplies to or from a farm within 150 miles of [his] the farm
+92 but not in operation as a motor carrier for hire;
+93 (iii) firefighting and emergency vehicles;
+94 (iv) recreational vehicles that are not used in commerce and are driven solely as
+95 family or personal conveyances for recreational purposes; and
+96 (v) vehicles used to provide transportation network services, as defined in Section
+97 13-51-102.
+98 (8) "Conviction" means[ any of the following]:
+- 3 -
+
+H.B. 21 12-03 16:41
+99 (a) an unvacated adjudication of guilt or a determination that [a person] an individual has
+100 violated or failed to comply with the law in a court of original jurisdiction or an
+101 administrative proceeding;
+102 (b) an unvacated forfeiture of bail or collateral deposited to secure [a person's] an
+103 individual's appearance in court;
+104 (c) a plea of guilty or nolo contendere accepted by the court;
+105 (d) the payment of a fine or court costs; or
+106 (e) a violation of a condition of release without bail, regardless of whether the penalty is
+107 rebated, suspended, or probated.
+108 (9) "Denial" or "denied" means the withdrawal of a driving privilege by the division to
+109 which the provisions of Title 41, Chapter 12a, Part 4, Proof of Owner's or Operator's
+110 Security, do not apply.
+111 (10) "Director" means the division director appointed under Section 53-3-103.
+112 (11) "Disqualification" means[ either]:
+113 (a) the suspension, revocation, cancellation, denial, or any other withdrawal by a state of [
+114 a person's] an individual's privileges to drive a commercial motor vehicle;
+115 (b) a determination by the Federal Highway Administration, under 49 C.F.R. Part 386,
+116 that [a person] an individual is no longer qualified to drive a commercial motor
+117 vehicle under 49 C.F.R. Part 391; or
+118 (c) the loss of qualification that automatically follows conviction of an offense listed in
+119 49 C.F.R. Part 383.51.
+120 (12) "Division" means the Driver License Division of the department created in Section
+121 53-3-103.
+122 (13) "Downgrade" means to obtain a lower license class than what was originally issued
+123 during an existing license cycle.
+124 (14) "Drive" means:
+125 (a) to operate or be in physical control of a motor vehicle upon a highway; and
+126 (b) in Subsections 53-3-414(1) through (3), Subsection 53-3-414(5), and Sections
+127 53-3-417 and 53-3-418, the operation or physical control of a motor vehicle at any
+128 place within the state.
+129 (15)(a) "Driver" means an individual who drives[,] or is in actual physical control of a
+130 motor vehicle in any location open to the general public for purposes of vehicular
+131 traffic.
+132 (b) In Part 4, Uniform Commercial Driver License Act, "driver" includes any [person
+- 4 -
+
+12-03 16:41 H.B. 21
+133 who is] individual required to hold a CDL under Part 4, Uniform Commercial Driver
+134 License Act, or federal law.
+135 (16) "Driving privilege card" means the evidence of the privilege granted and issued under
+136 this chapter to drive a motor vehicle to [a person] an individual whose privilege was
+137 obtained without providing evidence of lawful presence in the United States.
+138 (17) "Electronic license certificate" means the evidence, in an electronic format as
+139 described in Section 53-3-235, of a privilege granted under this chapter to drive a motor
+140 vehicle.
+141 (18) "Extension" means a renewal completed in a manner specified by the division.
+142 (19) "Farm tractor" means every motor vehicle designed and used primarily as a farm
+143 implement for drawing plows, mowing machines, and other implements of husbandry.
+144 (20) "Highway" means the entire width between property lines of every way or place of any
+145 nature when any part of it is open to the use of the public, as a matter of right, for traffic.
+146 (21) "Human driver" means the same as that term is defined in Section 41-26-102.1.
+147 (22) "Identification card" means a card issued under Part 8, Identification Card Act, to [a
+148 person] an individual for identification purposes.
+149 (23) "Indigent" means that [a person's] an individual's income falls below the federal
+150 poverty guideline issued annually by the United States Department of Health and
+151 Human Services in the Federal Register.
+152 (24) "Interdicted person" means the same as that term is defined in Section 32B-1-102.
+153 (25) "Interdicted person identifier" means language and other security features on a license
+154 certificate or identification card indicating that the person is an interdicted person, which
+155 features include:
+156 (a) the language "No Alcohol Sale"; and
+157 (b) other security features identifying the individual as being restricted from purchasing
+158 alcohol, including a prominent red stripe on the front of the license or identification
+159 card.
+160 (26) "License" means the privilege to drive a motor vehicle.
+161 (27)(a) "License certificate" means the evidence of the privilege issued under this
+162 chapter to drive a motor vehicle.
+163 (b) "License certificate" [evidence ]includes:
+164 (i) a regular license certificate;
+165 (ii) a limited-term license certificate;
+166 (iii) a driving privilege card;
+- 5 -
+
+H.B. 21 12-03 16:41
+167 (iv) a CDL [license ]certificate;
+168 [(v) a limited-term CDL license certificate;]
+169 [(vi)] (v) a temporary regular license certificate;
+170 [(vii)] (vi) a temporary limited-term license certificate; and
+171 [(viii)] (vii) an electronic license certificate created in Section 53-3-235.
+172 [(28) "Limited-term commercial driver license" or "limited-term CDL" means a license:]
+173 [(a) issued substantially in accordance with the requirements of Title XII, Pub. L. No.
+174 99-570, the Commercial Motor Vehicle Safety Act of 1986, and in accordance with
+175 Part 4, Uniform Commercial Driver License Act, which authorizes the holder to drive
+176 a class of commercial motor vehicle; and]
+177 [(b) that was obtained by providing evidence of lawful presence in the United States
+178 with one of the document requirements described in Subsection 53-3-410(1)(i)(ii).]
+179 [(29)] (28) "Limited-term identification card" means an identification card issued under this
+180 chapter to [a person] an individual whose card was obtained by providing evidence of
+181 lawful presence in the United States with one of the document requirements described in
+182 Subsection 53-3-804(2)(i)(ii).
+183 [(30)] (29) "Limited-term license certificate" means the evidence of the privilege granted
+184 and issued under this chapter to drive a motor vehicle to [a person] an individual whose
+185 privilege was obtained by providing evidence of lawful presence in the United States
+186 with one of the document requirements described in Subsection 53-3-205(8)(a)(ii)(B).
+187 [(31)] (30) "Motor vehicle" means the same as that term is defined in Section 41-1a-102.
+188 [(32)] (31) "Motor vehicle record" or "MVR" means a driving record under Subsection
+189 53-3-109(7)(a).
+190 [(33)] (32) "Motorboat" means the same as that term is defined in Section 73-18-2.
+191 [(34)] (33) "Motorcycle" means every motor vehicle, other than a tractor, having a seat or
+192 saddle for the use of the rider and designed to travel with not more than three wheels in
+193 contact with the ground.
+194 [(35)] (34) "Office of Recovery Services" means the Office of Recovery Services[,] created
+195 in Section 26B-9-103.
+196 [(36)] (35) "Operate" means the same as that term is defined in Section 41-1a-102.
+197 [(37)] (36)(a) "Owner" means a person other than a [lien holder] lienholder having an
+198 interest in the property or title to a vehicle.
+199 (b) "Owner" includes a person entitled to the use and possession of a vehicle subject to a
+200 security interest in another person but excludes a lessee under a lease not intended as
+- 6 -
+
+12-03 16:41 H.B. 21
+201 security.
+202 [(38)] (37) "Penalty accounts receivable" means a fine, restitution, forfeiture, fee, surcharge,
+203 or other financial penalty imposed on an individual by a court or other government
+204 entity.
+205 [(39)] (38)(a) "Private passenger carrier" means [any] a motor vehicle for hire that is:
+206 (i) designed to transport 15 or fewer passengers, including the driver; and
+207 (ii) operated to transport an employee of the person that hires the motor vehicle.
+208 (b) "Private passenger carrier" does not include:
+209 (i) a taxicab;
+210 (ii) a motor vehicle driven by a transportation network driver as defined in Section
+211 13-51-102;
+212 (iii) a motor vehicle driven for transportation network services as defined in Section
+213 13-51-102; and
+214 (iv) a motor vehicle driven for a transportation network company as defined in
+215 Section 13-51-102 and registered with the Division of Consumer Protection as
+216 described in Section 13-51-104.
+217 [(40)] (39) "Regular identification card" means an identification card issued under this
+218 chapter to [a person] an individual whose card was obtained by providing evidence of
+219 lawful presence in the United States with one of the document requirements described in
+220 Subsection 53-3-804(2)(i)(i).
+221 [(41)] (40) "Regular license certificate" means the evidence of the privilege issued under
+222 this chapter to drive a motor vehicle whose privilege was obtained by providing
+223 evidence of lawful presence in the United States with one of the document requirements
+224 described in Subsection 53-3-205(8)(a)(ii)(A).
+225 [(42)] (41) "Renewal" means to validate a license certificate so that [it] the license certificate
+226 expires at a later date.
+227 [(43)] (42) "Reportable violation" means an offense required to be reported to the division
+228 as determined by the division and includes those offenses against which points are
+229 assessed under Section 53-3-221.
+230 [(44)] (43)(a) "Resident" means an individual who:
+231 (i) has established a domicile in this state, as defined in Section 41-1a-202, or
+232 regardless of domicile, remains in this state for an aggregate period of six months
+233 or more during any calendar year;
+234 (ii) engages in a trade, profession, or occupation in this state, or who accepts
+- 7 -
+
+H.B. 21 12-03 16:41
+235 employment in other than seasonal work in this state, and who does not commute
+236 into the state;
+237 (iii) declares [himself to be ] to be a resident of this state by obtaining a valid Utah
+238 driver license certificate or motor vehicle registration; or
+239 (iv) declares [himself ] to be a resident of this state to obtain privileges not ordinarily
+240 extended to nonresidents, including going to school, or placing children in school
+241 without paying nonresident tuition or fees.
+242 (b) "Resident" does not include any of the following:
+243 (i) a member of the military, temporarily stationed in this state;
+244 (ii) an out-of-state student, as classified by an institution of higher education,
+245 regardless of whether the student engages in any type of employment in this state;
+246 (iii) [a person ] an individual domiciled in another state or country, who is temporarily
+247 assigned in this state, assigned by or representing an employer, religious or private
+248 organization, or a governmental entity; or
+249 (iv) an immediate family member who resides with or a household member of [a
+250 person] an individual listed in [Subsections (44)(b)(i) through (iii)] Subsections
+251 (43)(b)(i) through (iii).
+252 [(45)] (44) "Revocation" means the termination by action of the division of a licensee's
+253 privilege to drive a motor vehicle.
+254 [(46)] (45)(a) "School bus" means a commercial motor vehicle used to transport
+255 pre-primary, primary, or secondary school students to and from home and school, or
+256 to and from school sponsored events.
+257 (b) "School bus" does not include a bus used as a common carrier as defined in Section
+258 59-12-102.
+259 [(47)] (46) "Suspension" means the temporary withdrawal by action of the division of a
+260 licensee's privilege to drive a motor vehicle.
+261 [(48)] (47) "Taxicab" means any class D motor vehicle transporting any number of
+262 passengers for hire and that is subject to state or federal regulation as a taxi.
+263 Section 2. Section 53-3-204 is amended to read:
+264 53-3-204 . Individuals who may not be licensed.
+265 (1)(a) The division may not license [a person] an individual who:
+266 (i) is younger than 16 years old;
+267 (ii) [if the person ]is 18 years old or younger[,] and has not completed a course in
+268 driver training approved by the commissioner;
+- 8 -
+
+12-03 16:41 H.B. 21
+269 (iii) [if the person ]is 19 years old or older and has not completed:
+270 (A) a course in driver training approved by the commissioner; or
+271 (B) the requirements described in Subsection 53-3-210.5(7)(c);
+272 (iv) [if the person ]is a minor as defined in Section 53-3-211[,] and has not completed
+273 the driving requirement described in Section 53-3-211;
+274 (v) is not a resident of the state[, unless the person qualifies for a non domiciled CDL
+275 as defined in 49 C.F.R. Part 383];
+276 (vi) [if the person ]is 17 years old or younger[,] and has not held a learner permit
+277 issued under Section 53-3-210.5 or an equivalent by another state or branch of the
+278 United States Armed Forces for six months; or
+279 (vii) is younger than 18 years old and applying for a CDL under 49 C.F.R. Part 383.
+280 (b) Subsections (1)(a)(i), (ii), (iii), (iv), and (vi) do not apply to an individual:
+281 (i) who has been licensed before July 1, 1967; or
+282 (ii) 16 years old or older applying for a license who has been licensed in another state
+283 or country.
+284 (2) The division may not issue a license certificate to an individual:
+285 (a) whose license has been suspended, denied, cancelled, or disqualified during the
+286 period of suspension, denial, cancellation, or disqualification;
+287 (b) whose privilege has been revoked, except as provided in Section 53-3-225;
+288 (c) who has previously been adjudged mentally incompetent and who has not at the time
+289 of application been restored to competency as provided by law;
+290 (d) who is required under this chapter to take an examination unless the individual
+291 successfully passes the examination;
+292 (e) whose driving privileges are denied or suspended under:
+293 (i) Section 80-6-707 by an order of the juvenile court; or
+294 (ii) Section 53-3-231; or
+295 (f) [beginning on or after July 1, 2012, ]who holds an unexpired Utah identification card
+296 issued under Part 8, Identification Card Act, unless:
+297 (i) the Utah identification card is canceled; and
+298 (ii) if the Utah identification card is in the [person's] individual's possession, the Utah
+299 identification card is surrendered to the division.
+300 (3)(a) Except as provided in Subsection (3)(b)[ or (c)], the division may not grant a
+301 motorcycle endorsement to an individual who:
+302 (i) does not hold an original or provisional class D license, a CDL, or an out-of-state
+- 9 -
+
+H.B. 21 12-03 16:41
+303 equivalent to an original or provisional class D license or a CDL; or
+304 (ii) if the individual is under 19 years old, has not held a motorcycle learner permit
+305 for two months.
+306 (b) The division may waive the two-month motorcycle learner permit holding period
+307 requirement described in Subsection (3)(a)(ii) if the individual proves to the
+308 satisfaction of the division that the individual has completed a motorcycle rider
+309 education program that meets the requirements described in Section 53-3-903.
+310 [(c) The division may grant a motorcycle endorsement to an individual under 19 years
+311 old who has not held a motorcycle learner permit for two months if the individual
+312 was issued a motorcycle endorsement before July 1, 2008.]
+313 (4) The division may grant a class D license to an individual whose commercial license is
+314 disqualified under Part 4, Uniform Commercial Driver License Act, if the [person]
+315 individual is not otherwise sanctioned under this chapter.
+316 Section 3. Section 53-3-214 is amended to read:
+317 53-3-214 . Renewal -- Fees required -- Extension without examination.
+318 (1)(a) The holder of a valid license may renew the holder's license and any endorsement
+319 to the license by applying:
+320 (i) at any time within six months before the license expires; or
+321 (ii) more than six months prior to the expiration date if the applicant furnishes proof
+322 that the applicant will be absent from the state during the six-month period prior to
+323 the expiration of the license.
+324 (b) The application for a renewal of, extension of, or any endorsement to a license shall [
+325 be accompanied by a fee under] include the fee required under Section 53-3-105.
+326 (2)(a) Except as provided under Subsections (2)(b) and (3), upon application for renewal
+327 of a regular license certificate, provisional license, and any endorsement to a regular
+328 license certificate, the division shall reexamine each applicant as if for an original
+329 license and endorsement to the license, if applicable.
+330 (b) Except as provided under Subsection (2)(c), upon application for renewal of a
+331 limited-term license certificate, limited-term provisional license certificate, and any
+332 endorsement to a limited-term license certificate, the division shall:
+333 (i) reexamine each applicant as if for an original limited-term license certificate and
+334 endorsement to the limited-term license certificate, if applicable; and
+335 (ii) verify through valid documentary evidence that the status by which the individual
+336 originally qualified for the limited-term license certificate has been extended by
+- 10 -
+
+12-03 16:41 H.B. 21
+337 the United States Citizenship and Immigration Services or other authorized
+338 agency of the United States Department of Homeland Security.
+339 (c) The division may waive any or all portions of the test designed to demonstrate the
+340 applicant's ability to exercise ordinary and reasonable control driving a motor vehicle.
+341 (3)(a)(i) Except as provided under Subsections (3)(b) and (c), the division may renew
+342 or extend a regular license certificate or any endorsement to the regular license
+343 certificate for eight years without examination for licensees whose driving records
+344 for the eight years immediately preceding the determination of eligibility for
+345 extension show:
+346 (A) no suspensions;
+347 (B) no revocations;
+348 (C) no conviction for reckless driving under Section 41-6a-528; and
+349 (D) no more than six reportable violations[ in the preceding eight years].
+350 (ii) Except as provided under Subsections (3)(b) and (c), the division may renew or
+351 extend a provisional license and any endorsement to a provisional license for eight
+352 years without examination for licensees whose driving records for the five years
+353 immediately preceding the determination of eligibility for extension show:
+354 (A) no suspensions;
+355 (B) no revocations;
+356 (C) no conviction for reckless driving under Section 41-6a-528; and
+357 (D) no more than four reportable violations[ in the preceding five years].
+358 (iii) Except as provided under Subsections (3)(b) and (c), the division may renew or
+359 extend a [limited term] limited-term license and any endorsement to a [limited term]
+360 limited-term license for five years without examination for licensees whose
+361 driving records for the five years immediately preceding the determination of
+362 eligibility for extension show:
+363 (A) no suspensions;
+364 (B) no revocations;
+365 (C) no conviction for reckless driving under Section 41-6a-528; and
+366 (D) no more than four reportable violations[ in the preceding five years].
+367 (b) Except as provided in Subsection (3)(g), after the expiration of a regular license
+368 certificate, a new regular license certificate and any endorsement to a regular license
+369 certificate may not be issued until the [person] individual has again passed the tests
+370 under Section 53-3-206 and paid the required fee.
+- 11 -
+
+H.B. 21 12-03 16:41
+371 (c) After the expiration of a limited-term license certificate, a new limited-term license
+372 certificate and any endorsement to a limited-term license certificate may not be
+373 issued until the [person] individual has:
+374 (i) again passed the tests under Section 53-3-206 and paid the required fee; and
+375 (ii) presented documentary evidence that the status by which the individual originally
+376 qualified for the limited-term license certificate has been extended by the United
+377 States Citizenship and Immigration Services or other authorized agency of the
+378 United States Department of Homeland Security.
+379 (d) [A person ] An individual 65 years old or older shall take and pass the eye
+380 examination specified in Section 53-3-206.
+381 (e) An extension may not be granted to [any person] an individual:
+382 (i) [who is ]identified by the division as having a medical impairment that may
+383 represent a hazard to public safety;
+384 (ii) holding a CDL [or limited-term CDL ]issued under Part 4, Uniform Commercial
+385 Driver License Act;
+386 (iii) [who is ]holding a limited-term license certificate; or
+387 (iv) [who is ]holding a driving privilege card issued in accordance with Section
+388 53-3-207.
+389 (f) The division shall allow extensions:
+390 (i) by mail, electronic means, or other means as determined by the division at the
+391 appropriate extension fee rate under Section 53-3-105;
+392 (ii) only if the applicant qualifies under this section; and
+393 (iii) for only one extension.
+394 (g) The division may waive any or all portions of the test designed to demonstrate the
+395 applicant's ability to exercise ordinary and reasonable control driving a motor vehicle.
+396 (4) In accordance with this section, the division shall coordinate with:
+397 (a) the Department of Corrections in providing an inmate with access to a driver license
+398 certificate as described in Section 64-13-10.6; and
+399 (b) a county jail in providing a county inmate with access to a driver license certificate
+400 as described in Section 17-72-411.
+401 Section 4. Section 53-3-402 is amended to read:
+402 53-3-402 . Definitions.
+403 As used in this part:
+404 (1) "Alcohol" means any substance containing any form of alcohol, including ethanol,
+- 12 -
+
+12-03 16:41 H.B. 21
+405 methanol, propanol, and isopropanol.
+406 (2) "Alcohol concentration" means the number of grams of alcohol per:
+407 (a) 100 milliliters of blood;
+408 (b) 210 liters of breath; or
+409 (c) 67 milliliters of urine.
+410 (3) "Commercial driver license information system" or "CDLIS" means the information
+411 system established under Title XII, Pub. L. 99-570, the Commercial Motor Vehicle
+412 Safety Act of 1986, as a clearinghouse for information related to the licensing and
+413 identification of commercial motor vehicle drivers.
+414 (4) "Controlled substance" means any substance so classified under Section 102(6) of the
+415 Controlled Substance Act, 21 U.S.C. Sec. 802(6), and includes all substances listed on
+416 the current Schedules I through V of 21 C.F.R., Part 1308 as they may be revised from
+417 time to time.
+418 (5) "Drug and Alcohol Clearinghouse" means the database established under 49 C.F.R. Sec.
+419 382, that requires an employer and service agent to report information to and to query
+420 regarding a driver who is subject to the United States Department of Transportation
+421 controlled substance and alcohol testing regulations.
+422 (6) "Employee" means any driver of a commercial motor vehicle, including:
+423 (a) full-time, regularly employed drivers;
+424 (b) casual, intermittent, or occasional drivers;
+425 (c) leased drivers; and
+426 (d) independent, owner-operator contractors while in the course of driving a commercial
+427 motor vehicle who are either directly employed by or under lease to an employer.
+428 (7) "Employer" means any individual or person including the United States, a state, or a
+429 political subdivision of a state, who owns or leases a commercial motor vehicle, or
+430 assigns an individual to drive a commercial motor vehicle.
+431 (8) "Felony" means any offense under state or federal law that is punishable by death or
+432 imprisonment for a term of more than one year.
+433 (9) "Foreign jurisdiction" means any jurisdiction other than the United States or a state of
+434 the United States.
+435 (10) "Gross vehicle weight rating" or "GVWR" means the value specified by the
+436 manufacturer as the maximum loaded weight of a single vehicle or GVWR of a
+437 combination or articulated vehicle, and includes the GVWR of the power unit plus the
+438 total weight of all towed units and the loads on those units.
+- 13 -
+
+H.B. 21 12-03 16:41
+439 (11) "Hazardous material" has the same meaning as defined under 49 C.F.R. Sec. 383.5.
+440 (12) "Imminent hazard" means the existence of a condition, practice, or violation that
+441 presents a substantial likelihood that death, serious illness, severe personal injury, or a
+442 substantial endangerment to health, property, or the environment is expected to occur
+443 immediately, or before the condition, practice, or violation can be abated.
+444 (13) "Medical certification status" means the medical certification of a commercial driver
+445 license holder or commercial motor vehicle operator in any of the following categories:
+446 (a) Non-excepted interstate. An individual shall certify that the individual:
+447 (i) operates or expects to operate in interstate commerce;
+448 (ii) is both subject to and meets the qualification requirements under 49 C.F.R. Part
+449 391; and
+450 (iii) is required to obtain a medical examiner's certificate under 49 C.F.R. Sec. 391.45.
+451 (b) Excepted interstate. An individual shall certify that the individual:
+452 (i) operates or expects to operate in interstate commerce, but engages exclusively in
+453 transportation or operations excepted under 49 C.F.R. Sec. 390.3(f), 391.2,
+454 391.68, or 398.3 from all or parts of the qualification requirements of 49 C.F.R.
+455 Part 391; and
+456 (ii) is not required to obtain a medical examiner's certificate under 49 C.F.R. Sec.
+457 391.45.
+458 (c) Non-excepted intrastate. An individual shall certify that the individual:
+459 (i) operates only in intrastate commerce; and
+460 (ii) is subject to state driver qualification requirements under Sections 53-3-303.5,
+461 53-3-304, and 53-3-414.
+462 (d) Excepted intrastate. An individual shall certify that the individual:
+463 (i) operates in intrastate commerce; and
+464 (ii) engages exclusively in transportation or operations excepted from all parts of the
+465 state driver qualification requirements.
+466 (14) "NDR" means the National Driver Register.
+467 [(15) "Nonresident CDL" means a commercial driver license issued by a state to an
+468 individual who resides in a foreign jurisdiction.]
+469 [(16)] (15) "Out-of-service order" means a temporary prohibition against driving a
+470 commercial motor vehicle.
+471 [(17)] (16) "Port-of-entry agent" has the same meaning as provided in Section 72-1-102.
+472 [(18)] (17) "Serious traffic violation" means a conviction of any of the following:
+- 14 -
+
+12-03 16:41 H.B. 21
+473 (a) speeding 15 or more miles per hour above the posted speed limit;
+474 (b) reckless driving as defined by state or local law;
+475 (c) improper or erratic traffic lane changes;
+476 (d) following the vehicle ahead too closely;
+477 (e) any other motor vehicle traffic law which arises in connection with a fatal traffic
+478 accident;
+479 (f) operating a commercial motor vehicle without a CDL or a CDIP;
+480 (g) operating a commercial motor vehicle without the proper class of CDL or CDL
+481 endorsement for the type of vehicle group being operated or for the passengers or
+482 cargo being transported;
+483 (h) operating a commercial motor vehicle without a CDL or CDIP license certificate in
+484 the driver's possession in violation of Section 53-3-404;
+485 (i) using a wireless communication device in violation of Section 41-6a-1716 while
+486 operating a commercial motor vehicle; or
+487 (j) using a hand-held mobile telephone while operating a commercial motor vehicle in
+488 violation of 49 C.F.R. Sec. 392.82.
+489 [(19)] (18) "State" means a state of the United States, the District of Columbia, any province
+490 or territory of Canada, or Mexico.
+491 [(20)] (19) "United States" means the 50 states and the District of Columbia.
+492 Section 5. Section 53-3-407 is amended to read:
+493 53-3-407 . Qualifications for commercial driver license -- Fee -- Third parties
+494 may administer skills test.
+495 (1)(a) As used in this section, "CDL driver training school" means a business enterprise
+496 conducted by an individual, association, partnership, or corporation that:
+497 (i) educates and trains persons, either practically or theoretically, or both, to drive
+498 commercial motor vehicles; and
+499 (ii) prepares an applicant for an examination under Subsection (2)(a)(iii).
+500 (b) A CDL driver training school may charge a consideration or tuition for the services
+501 provided under Subsection (1)(a).
+502 (2)(a) Except as provided in Subsection (2)(c), a CDL may be issued only to [a person]
+503 an individual who:
+504 (i) is a resident of this state[ or is an out-of-state resident if the person qualifies for a
+505 non-domiciled CDL as defined in 49 C.F.R. Part 383];
+506 (ii) has held a CDIP for a minimum of 14 days prior to taking the skills test under 49
+- 15 -
+
+H.B. 21 12-03 16:41
+507 C.F.R. Part 383, including [a person] an individual who is upgrading a CDL class
+508 or endorsement requiring a skills test under 49 C.F.R. Part 383;
+509 (iii) [has passed a test of knowledge and skills for driving a commercial motor vehicle]
+510 has passed the knowledge and skills test for operating a commercial motor vehicle[,]
+511 that complies with minimum standards established [by federal regulation ]in 49
+512 C.F.R. Part 383, Subparts G and H; and
+513 (iv) has complied with all requirements of 49 C.F.R. Part 383 and other applicable
+514 state laws and federal regulations.
+515 (b) [A person ] An individual who applies for a CDL is exempt from the requirement to
+516 pass a skills test to be eligible for the license if the [person] individual:
+517 (i) is a resident of the state of Utah;
+518 (ii) has successfully completed a skills test administered by a state or a party
+519 authorized by a state or jurisdiction that is compliant with 49 C.F.R. Part 383; and
+520 (iii) held a valid Utah CDIP at the time the test was administered.
+521 (c) The department shall waive any tests specified in this section for a commercial driver
+522 license applicant who, subject to the limitations and requirements of 49 C.F.R. Sec.
+523 383.77, meets all certifications required for a waiver under 49 C.F.R. Sec. 383.77 and
+524 certifies that the applicant:
+525 (i) is a member of the active or reserve components of any branch or unit of the
+526 armed forces or a veteran who received an honorable or general discharge from
+527 any branch or unit of the active or reserve components of the United States Armed
+528 Forces;
+529 (ii) is or was regularly employed in a position in the armed forces requiring operation
+530 of a commercial motor vehicle; and
+531 (iii) has legally operated, while on active duty for at least two years immediately
+532 preceding application for a commercial driver license, a vehicle representative of
+533 the commercial motor vehicle the driver applicant operates or expects to operate.
+534 (d) An applicant who requests a waiver under Subsection (2)(c) shall present a
+535 completed application for a military skills test waiver at the time of the request.
+536 (3) Tests required under this section shall be prescribed and administered by the division.
+537 (4) The division shall maintain a record of:
+538 (a) [applicants who fail ] each applicant who fails a commercial driver license skills test
+539 or [fail] fails to take a commercial driver license skills test due to the applicant's
+540 English language proficiency; and
+- 16 -
+
+12-03 16:41 H.B. 21
+541 (b) the CDL driver training school attended by an applicant described in Subsection
+542 (4)(a).
+543 (5) The division shall authorize a person, an agency of this state, an employer, a private
+544 driver training facility or other private institution, or a department, agency, or entity of
+545 local government to administer the skills test required under this section if:
+546 (a) the test is the same test as prescribed by the division, and is administered in the same
+547 manner; and
+548 (b) the party authorized under this section to administer the test has entered into an
+549 agreement with the state that complies with the requirements of 49 C.F.R. Sec.
+550 383.75.
+551 (6)(a) An out-of-state resident who holds a valid CDIP issued by a state or jurisdiction
+552 that is compliant with 49 C.F.R. Part 383 may take a skills test administered by a
+553 party authorized under this section.
+554 (b) A person authorized under this section to administer the skills test may charge a fee
+555 for administration of the skills test.
+556 (c) A person authorized under this section to administer the skills test shall:
+557 (i) electronically transmit skills test results for an out-of-state resident to the licensing
+558 agency in the state or jurisdiction in which the [person ] individual has obtained a
+559 valid CDIP; and
+560 (ii) provide the out-of-state resident with documentary evidence upon successful
+561 completion of the skills test.
+562 (7) [A person ] An individual who has an appointment with the division for testing and fails
+563 to keep the appointment or to cancel at least 48 hours in advance of the appointment
+564 shall pay the fee under Section 53-3-105.
+565 (8) A person authorized under this section to administer the skills test is not criminally or
+566 civilly liable for the administration of the test unless the person administers the test in a
+567 grossly negligent manner.
+568 (9) The division may waive the skills test required under this section if it determines that
+569 the applicant meets the requirements of 49 C.F.R. Sec. 383.77.
+570 Section 6. Section 53-3-410 is amended to read:
+571 53-3-410 . Applicant information required for CDIP and CDL -- State resident to
+572 have state CDL.
+573 (1) The application for a CDL[, limited-term CDL,] or CDIP shall include the following
+574 information regarding the applicant:
+- 17 -
+
+H.B. 21 12-03 16:41
+575 (a) full legal name;
+576 (b) current mailing address;
+577 (c) Utah residential address;
+578 (d) physical description, including sex, height, weight, and eye color;
+579 (e) date of birth;
+580 (f) documentary evidence of the applicant's valid social security number;
+581 (g) a complete list of all states in which the applicant was issued a driver license in the
+582 previous 10 years upon:
+583 (i) initial issuance of a Utah license;
+584 (ii) renewal of a CDL for the first time after September 30, 2002; or
+585 (iii) transfer of a CDL from another state;
+586 (h) the applicant's signature;
+587 (i) evidence of the applicant's lawful presence in the United States by providing
+588 documentary evidence[:]
+589 [(i)] that [a person] the applicant is:
+590 [(A)] (i) a United States [Citizen] citizen;
+591 [(B)] (ii) a United States national; or
+592 [(C)] (iii) a legal permanent resident alien; [or] and
+593 [(ii) of the applicant's:]
+594 [(A) unexpired immigrant or nonimmigrant visa status for admission into the
+595 United States;]
+596 [(B) pending or approved application for asylum in the United States;]
+597 [(C) admission into the United States as a refugee;]
+598 [(D) pending or approved application for temporary protected status in the United
+599 States;]
+600 [(E) approved deferred action status;]
+601 [(F) pending application for adjustment of status to legal permanent resident or
+602 conditional resident; or]
+603 [(G) conditional permanent resident alien status; and]
+604 (j) [beginning on January 30, 2012, ]a medical certification status.
+605 (2) An application under this section shall also include all certifications required by 49
+606 C.F.R.[,] Part 383.71.
+607 (3) When the holder of a license under this part changes the holder's name, mailing address,
+608 or residence, the holder shall make application for a duplicate license within 30 days of
+- 18 -
+
+12-03 16:41 H.B. 21
+609 the change.
+610 (4) [A person ] An individual who has been a resident of this state for 30 consecutive days
+611 may not drive a commercial motor vehicle under the authority of a commercial driver
+612 license issued by another jurisdiction.
+613 Section 7. Section 53-3-413 is amended to read:
+614 53-3-413 . Issuance of CDL by division -- Driving record -- Expiration date --
+615 Renewal -- Hazardous materials provision.
+616 (1) Before the division may grant a CDL, the division shall obtain the driving record
+617 information regarding the applicant through the CDLIS, the NDR, and from each state
+618 where the applicant has been licensed.
+619 (2) The division shall notify the CDLIS and provide all information [required to ensure
+620 identification of ] necessary to identify the CDL holder within 10 days after:
+621 (a) issuing a CDL following application for an original, renewal, transfer, or upgrade of
+622 the CDL; or
+623 (b) any change is made to the identifying information of a CDL holder.
+624 (3)[(a) The expiration date for a CDL is the birth date of the holder in the fifth year
+625 following the year of issuance of the CDL.]
+626 [(b) A limited-term CDL expires on:]
+627 [(i) the expiration date of the period of time of the individual's authorized stay in the
+628 United States or on the date provided in Subsection (3)(a), whichever is sooner; or]
+629 [(ii) on the birth date of the applicant in the first year following the year that the
+630 limited-term CDL was issued if there is no definite end to the individual's period
+631 of authorized stay.]
+632 (a) The expiration date for a CDL is the applicant's birth date in the fifth year after the
+633 year the CDL is issued.
+634 (b) The expiration date for a non-domiciled CDL as described in 49 C.F.R. Sec.
+635 383.71(f) issued before May 5, 2027, is the expiration date of the individual's
+636 authorized stay in the United States.
+637 (c) A CDL held by an individual ordered to active duty and stationed outside Utah in
+638 any of the armed forces of the United States, which expires [during the time period
+639 the individual is stationed outside of the state] while the individual is stationed outside
+640 the state, is valid until 90 days after the individual [has been] is discharged or [has left]
+641 leaves the service, unless:
+642 (i) the license is suspended, disqualified, denied, or has been cancelled or revoked by
+- 19 -
+
+H.B. 21 12-03 16:41
+643 the division; or
+644 (ii) the licensee updates the information or photograph on the license certificate.
+645 (4)[(a) The ] An applicant [for a renewal of] renewing a CDL shall complete the
+646 application form required by Section 53-3-410 and provide updated information and
+647 required certification.
+648 [(b) In addition to the requirements under Subsection (4)(a), the applicant for a renewal
+649 of a limited-term CDL shall present documentary evidence that the status by which
+650 the individual originally qualified for the limited-term CDL has been extended by the
+651 United States Citizenship and Immigration Services or other authorized agency of the
+652 United States Department of Homeland Security.]
+653 [(5) The division shall distinguish a limited-term CDL by clearly indicating on the
+654 document:]
+655 [(a) that it is temporary; and]
+656 [(b) its expiration date.]
+657 [(6)] (5)(a) The division may not issue a hazardous materials endorsement on a CDL
+658 unless the applicant [meets the security threat assessment standards of the federal
+659 Transportation Security Administration] has met the Transportation Security
+660 Administration's security threat assessment requirements.
+661 (b) The division shall revoke the hazardous materials endorsement on a CDL upon
+662 receiving notice from the [federal ]Transportation Security Administration that the
+663 individual holding a hazardous materials endorsement does not meet Transportation
+664 Security Administration security threat assessment standards.
+665 (c) To obtain an original hazardous materials endorsement or retain a hazardous
+666 materials endorsement upon CDL renewal or transfer, the applicant [must take and ]
+667 shall pass the knowledge test for hazardous materials endorsement in addition to any
+668 other testing required by the division.
+669 [(7) Unless otherwise provided, the provisions, requirements, classes, endorsements, fees,
+670 restrictions, and sanctions under this code apply to a limited-term CDL in the same way
+671 as a CDL issued under this chapter.]
+672 Section 8. Section 53-3-414 is amended to read:
+673 53-3-414 . CDL disqualification or suspension -- Grounds and duration --
+674 Procedure.
+675 (1)(a) An individual who holds or is required to hold a CDL is disqualified from driving
+676 a commercial motor vehicle for a period of not less than one year effective seven
+- 20 -
+
+12-03 16:41 H.B. 21
+677 days from the date of notice to the driver if convicted of a first offense of:
+678 (i) driving a motor vehicle while impaired or under the influence of alcohol, drugs, a
+679 controlled substance, or more than one of these;
+680 (ii) driving a commercial motor vehicle while the concentration of alcohol in the
+681 individual's blood, breath, or urine is .04 grams or more;
+682 (iii) leaving the scene of an accident involving a motor vehicle the individual was
+683 driving;
+684 (iv) failing to provide reasonable assistance or identification when involved in an
+685 accident resulting in personal injury or death in accordance with Section
+686 41-6a-401.3;
+687 (v) using a motor vehicle in the commission of a felony;
+688 (vi) refusal to submit to a test to determine the concentration of alcohol in the
+689 individual's blood, breath, or urine;
+690 (vii) driving a commercial motor vehicle while the individual's commercial driver
+691 license is disqualified in accordance with the provisions of this section for
+692 violating an offense described in this section; or
+693 (viii) operating a commercial motor vehicle in a negligent manner causing the death
+694 of another including the offenses of manslaughter under Section 76-5-205,
+695 negligent homicide under Section 76-5-206, or automobile homicide under
+696 Section 76-5-207.
+697 (b) The division shall subtract from any disqualification period under Subsection (1)(a)(i)
+698 the number of days for which a license was previously disqualified under Subsection
+699 (1)(a)(ii) or (14) if the previous disqualification was based on the same occurrence
+700 upon which the record of conviction is based.
+701 (2) If any of the violations under Subsection (1) occur while the driver is transporting a
+702 hazardous material required to be placarded, the driver is disqualified for not less than
+703 three years.
+704 (3)(a) Except as provided under Subsection (4), a driver of a motor vehicle who holds or
+705 is required to hold a CDL is disqualified for life from driving a commercial motor
+706 vehicle if convicted of or administrative action is taken for two or more of any of the
+707 offenses under Subsection (1) or (14) arising from two or more separate incidents.
+708 (b) An individual who is convicted of or administrative action is taken for an offense
+709 under Subsection (5):
+710 (i) is disqualified for life from driving a commercial motor vehicle; and
+- 21 -
+
+H.B. 21 12-03 16:41
+711 (ii) may not be reinstated under Subsection (4).
+712 (c) Subsection (3)(a) applies only to those offenses committed after July 1, 1989.
+713 (4)(a) Any driver disqualified for life from driving a commercial motor vehicle under
+714 this section may apply to the division for reinstatement of the driver's CDL if the
+715 driver:
+716 (i) has both voluntarily enrolled in and successfully completed an appropriate
+717 rehabilitation program that:
+718 (A) meets the standards of the division; and
+719 (B) complies with 49 C.F.R. Sec. 383.51;
+720 (ii) has served a minimum disqualification period of 10 years; and
+721 (iii) has fully met the standards for reinstatement of commercial motor vehicle
+722 driving privileges established by rule of the division.
+723 (b) If a reinstated driver is subsequently convicted of another disqualifying offense
+724 under this section, the driver is permanently disqualified for life and is ineligible to
+725 again apply for a reduction of the lifetime disqualification.
+726 (5) A driver of a motor vehicle who holds or is required to hold a CDL is disqualified for
+727 life from driving a commercial motor vehicle if the driver uses a motor vehicle in the
+728 commission of any felony involving:
+729 (a) the manufacturing, distributing, or dispensing of a controlled substance; or
+730 (b) an act or practice of severe forms of trafficking in persons as defined and described
+731 in 22 U.S.C. Sec. 7102(11).
+732 (6)(a) Subject to Subsection (6)(b), a driver of a commercial motor vehicle who holds or
+733 is required to hold a CDL is disqualified for not less than:
+734 (i) 60 days from driving a commercial motor vehicle if the driver is convicted of two
+735 serious traffic violations; and
+736 (ii) 120 days if the driver is convicted of three or more serious traffic violations.
+737 (b) The disqualifications under Subsection (6)(a) are effective only if the serious traffic
+738 violations:
+739 (i) occur within three years of each other;
+740 (ii) arise from separate incidents; and
+741 (iii) involve the use or operation of a commercial motor vehicle.
+742 (c) If a driver of a commercial motor vehicle who holds or is required to hold a CDL is
+743 disqualified from driving a commercial motor vehicle and the division receives notice
+744 of a subsequent conviction for a serious traffic violation that results in an additional
+- 22 -
+
+12-03 16:41 H.B. 21
+745 disqualification period under this Subsection (6), the subsequent disqualification
+746 period is effective beginning on the ending date of the current serious traffic violation
+747 disqualification period.
+748 (7)(a) A driver of a commercial motor vehicle who is convicted of violating an
+749 out-of-service order while driving a commercial motor vehicle is disqualified from
+750 driving a commercial motor vehicle for a period not less than:
+751 (i) 180 days if the driver is convicted of a first violation;
+752 (ii) two years if, during any 10 year period, the driver is convicted of two violations
+753 of out-of-service orders in separate incidents;
+754 (iii) three years but not more than five years if, during any 10 year period, the driver
+755 is convicted of three or more violations of out-of-service orders in separate
+756 incidents;
+757 (iv) 180 days but not more than two years if the driver is convicted of a first violation
+758 of an out-of-service order while transporting hazardous materials required to be
+759 placarded or while operating a motor vehicle designed to transport 16 or more
+760 passengers, including the driver; or
+761 (v) three years but not more than five years if, during any 10 year period, the driver is
+762 convicted of two or more violations, in separate incidents, of an out-of-service
+763 order while transporting hazardous materials required to be placarded or while
+764 operating a motor vehicle designed to transport 16 or more passengers, including
+765 the driver.
+766 (b) A driver of a commercial motor vehicle who is convicted of a first violation of an
+767 out-of-service order is subject to a civil penalty of not less than $2,500.
+768 (c) A driver of a commercial motor vehicle who is convicted of a second or subsequent
+769 violation of an out-of-service order is subject to a civil penalty of not less than $5,000.
+770 (8) A driver of a commercial motor vehicle who holds or is required to hold a CDL is
+771 disqualified for not less than 60 days if the division determines, in its check of the
+772 driver's driver license status, application, and record prior to issuing a CDL or at any
+773 time after the CDL is issued, that the driver has falsified information required to apply
+774 for a CDL in this state.
+775 (9) A driver of a commercial motor vehicle who is convicted of violating a
+776 railroad-highway grade crossing provision under Section 41-6a-1205, while driving a
+777 commercial motor vehicle is disqualified from driving a commercial motor vehicle for a
+778 period not less than:
+- 23 -
+
+H.B. 21 12-03 16:41
+779 (a) 60 days if the driver is convicted of a first violation;
+780 (b) 120 days if, during any three-year period, the driver is convicted of a second
+781 violation in separate incidents; or
+782 (c) one year if, during any three-year period, the driver is convicted of three or more
+783 violations in separate incidents.
+784 (10)(a) The division shall update its records and notify the CDLIS within 10 days of
+785 suspending, revoking, disqualifying, denying, or cancelling a CDL to reflect the
+786 action taken.
+787 (b) When the division suspends, revokes, cancels, or disqualifies a [nonresident ]CDL
+788 issued by another state or jurisdiction, the division shall notify the licensing authority
+789 of the issuing state or other jurisdiction and the CDLIS within 10 days after the action
+790 is taken.
+791 (c) When the division suspends, revokes, cancels, or disqualifies a CDL issued by this
+792 state, the division shall notify the CDLIS within 10 days after the action is taken.
+793 (11)(a) The division may immediately suspend or disqualify the CDL of a driver without
+794 a hearing or receiving a record of the driver's conviction when the division has reason
+795 to believe that the:
+796 (i) CDL was issued by the division through error or fraud;
+797 (ii) applicant provided incorrect or incomplete information to the division;
+798 (iii) applicant cheated on any part of a CDL examination;
+799 (iv) driver no longer meets the fitness standards required to obtain a CDL; or
+800 (v) driver poses an imminent hazard.
+801 (b) Suspension of a CDL under this Subsection (11) shall be in accordance with Section
+802 53-3-221.
+803 (c) If a hearing is held under Section 53-3-221, the division shall then rescind the
+804 suspension order or cancel the CDL.
+805 (12)(a) Subject to Subsection (12)(b), a driver of a motor vehicle who holds or is
+806 required to hold a CDL is disqualified for not less than:
+807 (i) 60 days from driving a commercial motor vehicle if the driver is convicted of two
+808 serious traffic violations; and
+809 (ii) 120 days if the driver is convicted of three or more serious traffic violations.
+810 (b) The disqualifications under Subsection (12)(a) are effective only if the serious traffic
+811 violations:
+812 (i) occur within three years of each other;
+- 24 -
+
+12-03 16:41 H.B. 21
+813 (ii) arise from separate incidents; and
+814 (iii) result in a denial, suspension, cancellation, or revocation of the non-CDL driving
+815 privilege from at least one of the violations.
+816 (c) If a driver of a motor vehicle who holds or is required to hold a CDL is disqualified
+817 from driving a commercial motor vehicle and the division receives notice of a
+818 subsequent conviction for a serious traffic violation that results in an additional
+819 disqualification period under this Subsection (12), the subsequent disqualification
+820 period is effective beginning on the ending date of the current serious traffic violation
+821 disqualification period.
+822 (13)(a) Upon receiving a notice that an individual has entered into a plea of guilty or no
+823 contest to a violation of a disqualifying offense described in this section which plea is
+824 held in abeyance pursuant to a plea in abeyance agreement, the division shall
+825 disqualify, suspend, cancel, or revoke the individual's CDL for the period required
+826 under this section for a conviction of that disqualifying offense, even if the charge
+827 has been subsequently reduced or dismissed in accordance with the plea in abeyance
+828 agreement.
+829 (b) The division shall report the plea in abeyance to the CDLIS within 10 days of taking
+830 the action under Subsection (13)(a).
+831 (c) A plea which is held in abeyance may not be removed from an individual's driving
+832 record for 10 years from the date of the plea in abeyance agreement, even if the
+833 charge is:
+834 (i) reduced or dismissed in accordance with the plea in abeyance agreement; or
+835 (ii) expunged under Title 77, Chapter 40a, Expungement of Criminal Records.
+836 (14) The division shall disqualify the CDL of a driver for an arrest of a violation of Section
+837 41-6a-502 when administrative action is taken against the operator's driving privilege
+838 pursuant to Section 53-3-223 for a period of:
+839 (a) one year; or
+840 (b) three years if the violation occurred while transporting hazardous materials.
+841 (15) The division may concurrently impose any disqualification periods that arise under this
+842 section while a driver is disqualified by the Secretary of the United States Department of
+843 Transportation under 49 C.F.R. Sec. 383.52 for posing an imminent hazard.
+844 Section 9. Effective Date.
+845 This bill takes effect on May 5, 2027.
+- 25 -

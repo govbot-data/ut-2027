@@ -1,0 +1,506 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-04 13:17 H.B. 32
+1 Animal Depredation Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Rex P. Shipp
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Natural Resources, Agriculture, and Environment Interim Committee recommended
+6 this bill.
+7 Legislative Vote: 12 voting for 1 voting against 6 absent
+8 General Description:
+9 This bill addresses provisions related to agricultural and wildlife damage from animal
+1 0 depredation.
+11 Highlighted Provisions:
+12 This bill:
+1 3 ▸ defines and modifies terms;
+1 4 ▸ provides that the Department of Agriculture and Food (department) may issue an aerial
+15 hunting permit and aerial hunting license for the taking of a coyote from an aircraft;
+1 6 ▸ authorizes the Agricultural and Wildlife Damage Prevention Board (board) to make rules
+17 related to an aerial hunting permit and aerial hunting license;
+1 8 ▸ establishes that an aerial hunting permittee or licensee assumes all liability for an
+19 accident, injury, or damage arising from the aerial hunting activity;
+2 0 ▸ modifies how the department reviews the accounts of an organization that receives funds
+21 from the Agricultural and Wildlife Damage Prevention Account;
+2 2 ▸ grants authority to the board to set an annual predator control fee on certain sheep, goats,
+23 cattle, and turkey;
+2 4 ▸ modifies criminal penalties related to feral swine;
+2 5 ▸ provides for the seizure and forfeiture of a vehicle used in the commission of a crime
+26 related to feral swine; and
+2 7 ▸ makes technical and conforming changes.
+28 Money Appropriated in this Bill:
+29 None
+30 Other Special Clauses:
+H.B.
+32
+
+H.B. 32 12-04 13:17
+31 None
+32 Utah Code Sections Affected:
+33 AMENDS:
+34 4-23-103 (Effective 05/05/27), as renumbered and amended by Laws of Utah 2017,
+35 Chapter 345
+36 4-23-105 (Effective 05/05/27) (Repealed 07/01/34), as renumbered and amended by
+37 Laws of Utah 2017, Chapter 345
+38 4-23-106 (Effective 05/05/27), as last amended by Laws of Utah 2023, Chapter 34
+39 4-23-107 (Effective 05/05/27), as last amended by Laws of Utah 2025, Chapter 91
+40 4-23-109 (Effective 05/05/27), as renumbered and amended by Laws of Utah 2017,
+41 Chapter 345
+42 4-23-111 (Effective 05/05/27), as last amended by Laws of Utah 2018, Chapter 433
+43 4-25-102 (Effective 05/05/27), as renumbered and amended by Laws of Utah 2017,
+44 Chapter 345
+45 4-25-301 (Effective 05/05/27), as renumbered and amended by Laws of Utah 2017,
+46 Chapter 345
+47 4-25-302 (Effective 05/05/27), as renumbered and amended by Laws of Utah 2017,
+48 Chapter 345
+49 4-25-303 (Effective 05/05/27), as last amended by Laws of Utah 2025, Chapter 173
+50 23A-1-204 (Effective 05/05/27), as last amended by Laws of Utah 2025, Chapter 116
+51 63I-1-204 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 19
+52 REPEALS:
+53 4-23-101 (Effective 05/05/27), as repealed by Laws of Utah 2026, Chapter 492 and
+54 renumbered and amended by Laws of Utah 2017, Chapter 345
+55 4-25-101 (Effective 05/05/27), as repealed by Laws of Utah 2026, Chapter 492 and
+56 enacted by Laws of Utah 2017, Chapter 345
+57
+58 Be it enacted by the Legislature of the state of Utah:
+59 Section 1. Section 4-23-103 is amended to read:
+60 4-23-103 (Effective 05/05/27). Definitions.
+61 As used in this chapter:
+62 [(1) "Agricultural crops" means any product of cultivation;]
+63 (1) "Agricultural production" means the raising, cultivation, harvesting, or processing of
+64 livestock, poultry, or crops:
+- 2 -
+
+12-04 13:17 H.B. 32
+65 (a) for commercial purposes; and
+66 (b) on land primarily dedicated to the raising, cultivation, harvesting, or processing of
+67 livestock, poultry, or crops.
+68 (2) "Board" means the Agricultural and Wildlife Damage Prevention Board[;] .
+69 (3) "Bounty" means the monetary compensation paid to [persons] a person for the harvest of [
+70 predatory or depredating animals;] a depredating animal.
+71 (4) "Damage" means any injury or loss to [livestock, poultry, agricultural crops,]
+72 agricultural production or wildlife inflicted by [predatory or depredating animals or
+73 depredating birds;] a depredating animal.
+74 (5) "Depredating animal" means [a field mouse, gopher, ground squirrel, jack rabbit,
+75 raccoon, or prairie dog;] an animal that causes damage to agricultural production or
+76 wildlife.
+77 [(6) "Depredating bird" means a Brewer's blackbird or starling;]
+78 [(7) "Livestock" means cattle, horses, mules, sheep, goats, and swine;]
+79 [(8) "Predatory animal" means any coyote; and]
+80 (6) "Take" means to:
+81 (a) hunt, pursue, harass, catch, capture, possess, gather, angle, seine, trap, or kill; or
+82 (b) attempt an action described in Subsection (6)(a).
+83 [(9)] (7) "Wildlife" means [any form of animal life generally living in a state of nature,
+84 except a predatory animal or a depredating animal or bird.] the same as that term is
+85 defined in Section 23A-1-101.
+86 Section 2. Section 4-23-105 is amended to read:
+87 4-23-105 (Effective 05/05/27) (Repealed 07/01/34). Board responsibilities --
+88 Damage prevention policy -- Rules -- Methods to control depredating animals.
+89 (1) The board is responsible for the formulation of the agricultural and wildlife damage
+90 prevention policy of the state and may, consistent with Title 63G, Chapter 3, Utah
+91 Administrative Rulemaking Act, [adopt] make rules to implement the agricultural and
+92 wildlife damage prevention policy which [shall be] is administered by the department.
+93 (2) In the board's policy deliberations the board shall:
+94 (a) specify programs designed to prevent damage to [livestock, poultry, and agricultural
+95 crops] agricultural production; and
+96 (b) [specify] approve methods for the prevention of damage and [for the selective ]
+97 control of [predators and depredating birds and animals including hunting, trapping,
+98 chemical toxicants, and the use of aircraft] depredating animals.
+- 3 -
+
+H.B. 32 12-04 13:17
+99 (3) The board may[ also]:
+100 (a) specify bounties on [designated predatory animals and] species of depredating
+101 animals, not including protected wildlife;
+102 (b) recommend:
+103 (i) procedures for the payment of bounty claims[,] ;
+104 (ii) [recommend ]bounty districts[,] ;
+105 (iii) [recommend ]persons not authorized to receive bounty[,] ; and
+106 (iv) [recommend ]to the department other actions the board considers advisable for
+107 the enforcement of the board's policies; and
+108 [(b)] (c) cooperate with federal, state, and local governments, educational institutions,
+109 and private persons or organizations, through agreement or otherwise, to effectuate
+110 the board's policies.
+111 Section 3. Section 4-23-106 is amended to read:
+112 4-23-106 (Effective 05/05/27). Department to issue licenses and permits --
+113 License and permit fees -- Aerial hunting -- Rulemaking.
+114 [(1) The department is responsible for the issuance of permits and licenses for the purposes
+115 of the federal Fish and Wildlife Act of 1956.]
+116 [(2) A private person may not use an aircraft for the prevention of damage without first
+117 obtaining a use permit from the department.]
+118 [(3) The department may issue an annual permit for aerial hunting to a private person for
+119 the protection of land, water, wildlife, livestock, domesticated animals, human life, or
+120 crops, if the person shows that the person or the person's designated pilot, along with the
+121 aircraft to be used in the aerial hunting, are licensed and qualified in accordance with the
+122 requirements of the department set by rule.]
+123 [(4) The department may predicate the issuance or retention of a permit for aerial hunting
+124 upon the permittee's full and prompt disclosure of information as the department may
+125 request for submission pursuant to rules made by the department.]
+126 (1) The department may issue an aerial hunting permit to a landowner and an aerial hunting
+127 license to a pilot for the taking of a coyote from an aircraft to prevent damage to
+128 agricultural production, in accordance with the Airborne Hunting Act, 16 U.S.C. Sec.
+129 742j-1.
+130 [(5)] (2) The department shall collect an annual fee, set in accordance with Section
+131 63J-1-504, [from a person who has an aircraft for which a permit is issued or renewed
+132 under this section] for an aerial hunting permit and aerial hunting license described in
+- 4 -
+
+12-04 13:17 H.B. 32
+133 Subsection (1).
+134 [(6)] (3) Aerial hunting activity under [a] an aerial hunting permit issued by the department
+135 is restricted to taking a coyote:
+136 (a)(i) on private lands that are owned or managed by the permittee;
+137 (ii) on state grazing allotments where the permittee is permitted by the state or the [
+138 State] School and Institutional Trust Lands Administration to graze livestock; or
+139 (iii) on federal grazing allotments where the permittee is permitted by the United
+140 States Bureau of Land Management or United States Forest Service to graze
+141 livestock; and
+142 (b) only during the time period for which the private land owner has provided written
+143 permission for the aerial hunting.
+144 [(7)] (4) The [department] board shall make rules, in accordance with Title 63G, Chapter 3,
+145 Utah Administrative Rulemaking Act, that are necessary to carry out the purpose of this
+146 section[.] and establish:
+147 (a) qualifications for a pilot to obtain an aerial hunting license;
+148 (b) requirements for an aircraft used in aerial hunting; and
+149 (c) any reporting information required from a permittee or licensee.
+150 (5) As a condition to obtaining a permit or license under this section, a permittee or licensee
+151 shall assume all liability for an accident, injury, or damage arising from the permittee's
+152 or licensee's aerial hunting activity.
+153 [(8)] (6) [The issuance of an aerial hunting] A permit or license issued under this section
+154 does not authorize the [holder] permittee or licensee to use aircraft to [hunt, pursue,
+155 shoot, wound, kill, trap, capture, or collect protected wildlife, as defined in Section
+156 23A-1-101] take or locate wildlife other than a coyote, unless [also ]authorized by the
+157 Division of Wildlife Resources under Section 23A-5-315.
+158 (7) The department may suspend or revoke a permit or license issued under this section if
+159 the department determines that the permittee or licensee:
+160 (a) provided false information in submitting an application for a permit or license;
+161 (b) violated a requirement of this chapter or rules made by the board; or
+162 (c) engaged in willful conduct that is detrimental to the interests of agricultural
+163 production.
+164 Section 4. Section 4-23-107 is amended to read:
+165 4-23-107 (Effective 05/05/27). Annual fees on sheep, goats, cattle, and turkeys --
+166 Fee determined by board -- Collection methods.
+- 5 -
+
+H.B. 32 12-04 13:17
+167 [(1) To assist the department in meeting the annual expense of administering this chapter, the
+168 following annual predator control fees are imposed upon animals owned by persons whose
+169 interests this chapter is designed to protect: Sheep and goats (except on farm dairy
+170 goats or feeder lambs)...............................................................................at least $.70 but
+171 not
+172 more than $1 per head
+173 Cattle (except on farm dairy cattle)..........................................................at least $.15 but
+174 not
+175 more than $.50 per head
+176 Turkeys (breeding stock only)..................................................................at least $.05 but
+177 not
+178 more than $.10 per head]
+179 (1) The department shall impose an annual predator control fee on the following animals to
+180 assist the department in covering the annual cost of administering the provisions of this
+181 chapter:
+182 (a) sheep and goats, excluding on farm dairy goats or feeder lambs;
+183 (b) cattle, excluding on farm dairy cattle; and
+184 (c) turkeys used for breeding stock.
+185 (2) The amount of the fees imposed upon each category of animals specified in this section
+186 shall be:
+187 (a) determined by the board annually on or before July 1 of each year[.] ; and
+188 (b) included in the annual fee schedule submitted to the Legislature in accordance with
+189 Section 63J-1-504.
+190 (3)(a) Fee brand inspected cattle are subject to a predator control fee upon change of
+191 ownership or slaughter.
+192 (b) The fee shall be collected by the local brand inspector at the time of the inspection of
+193 cattle, or withheld and paid by the market from proceeds derived from the sale of the
+194 cattle.
+195 (c) Cattle that are fee brand inspected prior to confinement to a feedlot are not subject to
+196 any subsequent predator control fee.
+197 (4)(a) Fleece of sheared sheep is subject to a predator control fee upon sale of the fleece.
+198 (b)(i) The fee shall be withheld and paid by the marketing agency or purchaser of
+199 wool from proceeds derived from the sale of the fleece.
+200 (ii) The department shall enter into cooperative agreements with in-state and
+- 6 -
+
+12-04 13:17 H.B. 32
+201 out-of-state wool warehouses and wool processing facilities for the collection of
+202 predator control fees on the fleece of sheep that graze on private or public range in
+203 the state.
+204 (c) The fee shall be based on the number of pounds of wool divided by 10 pounds for
+205 white face sheep and five pounds for black face sheep.
+206 (5) Predator control fees on turkey breeding stock shall be paid by the turkey cooperative.
+207 (6)(a) Livestock owners shall pay a predator control fee on any livestock that uses public
+208 or private range in the state that is not otherwise subject to the fee under Subsection
+209 (3) or (4).
+210 (b) By September 1 of each year, the commissioner shall mail to each owner of livestock
+211 specified in Subsection (6)(a) a reporting form requiring sufficient information on the
+212 type and number of livestock grazed in the state and indicating the fee imposed for
+213 each category of livestock.
+214 (c) An owner shall file the completed form and the appropriate fee with the
+215 commissioner before December 31 of each year.
+216 (d) If any person who receives the reporting form fails to return the completed form and
+217 the imposed fee as required, the commissioner is authorized to commence suit
+218 through the office of the attorney general, in a court with jurisdiction, to collect the
+219 imposed fee, the amount of which shall be as determined by the commissioner.
+220 (7) A fee collected under this section shall be remitted to the department and deposited in
+221 the Agricultural and Wildlife Damage Prevention Account.
+222 Section 5. Section 4-23-109 is amended to read:
+223 4-23-109 (Effective 05/05/27). Proceeds of sheep fee -- Refund of sheep fees --
+224 Annual review of books, records, and accounts.
+225 (1)(a) Subject to the other provisions of this Subsection (1), the commissioner may
+226 spend an amount each year from the proceeds collected from the fee imposed on
+227 sheep for the promotion, advancement, and protection of the sheep interests of the
+228 state.
+229 (b) The amount described in Subsection (1)(a) shall be the equivalent to an amount that:
+230 (i) equals or exceeds 18 cents per head; and
+231 (ii) equals or is less than 25 cents per head.
+232 (c) The commissioner shall set the amount described in Subsection (1)(a):
+233 (i) on or before January 1 of each year; and
+234 (ii) in consultation with one or more statewide organizations that represent persons
+- 7 -
+
+H.B. 32 12-04 13:17
+235 who grow wool.
+236 (d) A sheep fee is refundable in an amount equal to that part of the fee used to promote,
+237 advance, or protect sheep interests.
+238 (e) A refund claim shall be filed with the department on or before January 1 of the year
+239 immediately succeeding the year for which the fee was paid.
+240 (f) A refund claim shall be certified by the department to the state treasurer for payment
+241 from the Agricultural and Wildlife Damage Prevention Account created in Section
+242 4-23-108.
+243 (2) Any expense incurred by the department in administering refunds shall be paid from
+244 funds allocated for the promotion, advancement, and protection of the sheep interests of
+245 the state.
+246 (3) An accountant approved by the commissioner shall:
+247 (a) annually review the books, records, and accounts of any organization that receives
+248 money from the Agricultural and Wildlife Damage Prevention Account, created in
+249 Section 4-23-108, for the purpose of promoting, advancing, or protecting the sheep
+250 interests of the state; and
+251 (b) submit the results of the annual review to the commissioner.
+252 [(3)(a) The books, records, and accounts of the Utah Woolgrowers Association, or any
+253 other organization which receives funds from the agricultural and wildlife damage
+254 prevention account, for the purpose of promoting, advancing, or protecting the sheep
+255 interests of the state, shall be audited at least once annually by a licensed accountant.]
+256 [(b) The results of this audit shall be submitted to the commissioner.]
+257 Section 6. Section 4-23-111 is amended to read:
+258 4-23-111 (Effective 05/05/27). Holding a raccoon or coyote in captivity
+259 prohibited -- Penalty.
+260 (1) [No individual may] A person may not hold in captivity a raccoon or coyote, except as
+261 provided by [rules] a rule of the Agricultural and Wildlife Damage Prevention Board.
+262 (2) The department shall enforce this section in cooperation with:
+263 (a) the Division of Law Enforcement created in Section 79-2-702; and
+264 (b) the Department of Health and Human Services created in Section 26B-1-201.
+265 [(2) The Division of Wildlife Resources, with the cooperation of the department and the
+266 Department of Health, shall enforce this section.]
+267 (3) [Any] A violation of this section is an infraction.
+268 Section 7. Section 4-25-102 is amended to read:
+- 8 -
+
+12-04 13:17 H.B. 32
+269 4-25-102 (Effective 05/05/27). Definitions.
+270 [ For the purpose of] As used in this chapter:
+271 [(1)(a) "Estray" means:]
+272 [(i) an unbranded sheep, cow, horse, mule, or ass found running at large;]
+273 [(ii) a branded sheep, cow, horse, mule, or ass found running at large whose owner
+274 cannot be found after reasonable search; or]
+275 [(iii) a swine found running at large whose owner cannot be found after reasonable
+276 search.]
+277 [(b) "Estray" does not mean any unweaned animal specified in this section that is
+278 running with its mother.]
+279 [(2) "Feral swine" means any species, or hybrid species:]
+280 [(a) of the family Suidae, including the European boar, the Eurasian boar, the Russian
+281 boar, a feral hog, or a domestic pig;]
+282 [(b) that is not conspicuously identified by an ear tag or other form of visual
+283 identification; and]
+284 [(c) that is roaming freely upon public land or private land.]
+285 (1)(a) "Estray" means livestock, as that term is defined in Section 4-7-103, found
+286 running at large.
+287 (b) "Estray" does not include an unweaned animal that is running with the unweaned
+288 animal's mother.
+289 (2) "Feral swine" means an animal that is a member of the family:
+290 (a) Tayassuidae, including Javalina and Peccary; or
+291 (b) Suidae if:
+292 (i) the animal exhibits the phenotypic characteristics of a Eurasian or Russian boar; or
+293 (ii)(A) the animal roams freely upon public land or private land not belonging to
+294 the animal's owner; and
+295 (B) the animal's owner cannot be found after a reasonable search.
+296 (3) "Peace officer" means an officer certified in accordance with Title 53, Chapter 13,
+297 Peace Officer Classifications.
+298 [(3)] (4) "Swine" means any domesticated species of the family Suidae that is [
+299 conspicuously identified by an ear tag or other form of visible identification.] raised for
+300 an agricultural, commercial, or personal purpose.
+301 Section 8. Section 4-25-301 is amended to read:
+302 4-25-301 (Effective 05/05/27). Unlawful actions -- Criminal penalty -- Civil
+- 9 -
+
+H.B. 32 12-04 13:17
+303 liability.
+304 (1) [A person] An individual is guilty of a class B misdemeanor if the [person] individual:
+305 (a) is in control of a swine; and
+306 (b) allows the swine to run at large.
+307 (2) [A person] An individual described in Subsection (1) is liable for damage caused by the
+308 swine running at large.
+309 (3) Except as provided in Section 4-25-302, an individual is guilty of a third degree felony
+310 if the individual:
+311 (a) releases a swine on public or private property for hunting;
+312 (b) releases a feral swine on public or private property for any purpose;
+313 (c) hunts, traps, captures, kills, or attempts to hunt, trap, capture, or kill a feral swine; or
+314 (d) imports, transports, or possesses a live feral swine in the state.
+315 Section 9. Section 4-25-302 is amended to read:
+316 4-25-302 (Effective 05/05/27). Exclusive authority for removal of feral swine --
+317 Exception.
+318 [ A person is guilty of a third degree felony if the person releases a:]
+319 [(1) swine on public or private property for hunting purposes; or]
+320 [(2) feral swine on public or private property for any purpose].
+321 (1) Feral swine may be seized, captured, destroyed, or depopulated at any time, in any
+322 place, and in any manner by:
+323 (a) the department or an authorized agent of the department;
+324 (b) the Department of Natural Resources or an authorized agent of the Department of
+325 Natural Resources; and
+326 (c) a peace officer.
+327 (2) Notwithstanding Subsection 4-25-301(3), an individual may kill or destroy a feral swine
+328 if the feral swine:
+329 (a) presents an immediate threat of death or serious bodily injury to an individual; or
+330 (b) is a threat of harm to private land or personal property.
+331 Section 10. Section 4-25-303 is amended to read:
+332 4-25-303 (Effective 05/05/27). Vehicle forfeiture -- Public sale -- Notification
+333 required.
+334 [(1) Feral swine are detrimental to the state's interests in agriculture and wildlife.]
+335 [(2) Feral swine may be seized, captured, or destroyed at any time, in any place, and in any
+336 manner by:]
+- 10 -
+
+12-04 13:17 H.B. 32
+337 [(a) the department and the department's authorized agents;]
+338 [(b) the Division of Wildlife Resources and the Division of Wildlife Resources'
+339 authorized agents; or]
+340 [(c) a certified peace officer.]
+341 [(3)(a) Notwithstanding Section 76-13-202, 76-13-203, or 76-13-204, and subject to the
+342 requirements of this section, an individual may kill a feral swine roaming on private
+343 or public land.]
+344 [(b) An individual shall obtain the consent of the landowner before killing a feral swine
+345 on private land.]
+346 [(c) Feral swine may be killed:]
+347 [(i) year-round;]
+348 [(ii) in any number; and]
+349 [(iii) with a firearm, bow and arrow, or crossbow.]
+350 [(4) Feral swine may not be hunted or killed under Subsection (3)(c):]
+351 [(a) with the use of artificial light or night vision equipment, except as authorized by
+352 county ordinance; or]
+353 [(b) from or with any airborne vehicle or device, except as provided in Section 4-23-106.]
+354 [(5) An individual may not receive compensation, or attempt to receive compensation, from
+355 hunting feral swine.]
+356 [(6) An authorized individual who kills a swine under this section is not liable to the owner
+357 for the loss of the swine, unless:]
+358 [(a) the swine is conspicuously identified by an ear tag or other form of visual
+359 identification; and]
+360 [(b) the individual who killed the swine knew the swine was identified by an ear tag or
+361 other form of usual identification.]
+362 (1) A peace officer may seize and impound a vehicle if the peace officer has probable cause
+363 to believe that the vehicle was used in the commission of an offense under Section
+364 4-25-301, in accordance with:
+365 (a) Title 77, Chapter 11a, Seizure of Property and Contraband; and
+366 (b) Title 77, Chapter 11b, Forfeiture of Seized Property.
+367 (2) A vehicle seized under this section is subject to forfeiture through a public sale
+368 conducted by the sheriff of the county where the seizure occurred.
+369 (3) A sheriff in possession of a vehicle seized under Subsection (1) shall:
+370 (a) provide written notice to the vehicle owner of the proposed public sale described in
+- 11 -
+
+H.B. 32 12-04 13:17
+371 Subsection (2) no later than 30 days before the day on which the public sale occurs;
+372 and
+373 (b) inform the vehicle owner of the legal and administrative process for contesting the
+374 proposed public sale of the vehicle.
+375 Section 11. Section 23A-1-204 is amended to read:
+376 23A-1-204 (Effective 05/05/27). Night hunting of nonprotected wildlife -- County
+377 ordinances -- Permits.
+378 [(1)(a) For purposes of a county ordinance enacted pursuant to this section, "motor
+379 vehicle" means the same as that term is defined in Section 41-6a-102.]
+380 [(b) For purposes of this section, "nonprotected wildlife" means the wildlife that is
+381 excluded from the definition of protected wildlife under Section 23A-1-101.]
+382 (1) As used in this section:
+383 (a) "Motor vehicle" means the same as that term is defined in Section 41-6a-102.
+384 (b)(i) "Nonprotected wildlife" means wildlife excluded from the definition of
+385 protected wildlife under Section 23A-1-101.
+386 (ii) "Nonprotected wildlife" does not include feral swine as that term is defined in
+387 Section 4-25-102.
+388 (2) A person may engage in night hunting of nonprotected wildlife when allowed by a
+389 county ordinance enacted pursuant to this section.
+390 (3) The county ordinance shall provide that:
+391 (a) a hunter shall carry a light enhancement device used to locate nonprotected wildlife;
+392 (b) a motor vehicle headlight or light attached to or powered by a motor vehicle may not
+393 be used to locate nonprotected wildlife; and
+394 (c) while hunting with the use of a light enhancement device, the hunter may not occupy
+395 or operate a motor vehicle.
+396 (4) The county ordinance may specify:
+397 (a) the time of day and seasons when night hunting is permitted;
+398 (b) areas closed or open to night hunting within the unincorporated area of the county;
+399 (c) safety zones within which night hunting is prohibited;
+400 (d) the weapons permitted; and
+401 (e) penalties for violation of the county ordinance.
+402 (5)(a) A county may restrict the number of hunters engaging in night hunting by
+403 requiring a permit to night hunt and issuing a limited number of permits.
+404 (b)(i) A county may charge a fee for a night hunting permit.
+- 12 -
+
+12-04 13:17 H.B. 32
+405 (ii) A county ordinance shall establish the permit fee.
+406 (iii) A county shall remit revenue generated by the permit fee to the division for
+407 deposit into the Wildlife Resources Account, except the Wildlife Board may allow
+408 a county that enacts an ordinance pursuant to this section to retain a reasonable
+409 amount to pay for the costs of administering and enforcing the county ordinance if
+410 the use of the permit revenues does not affect federal funds received by the state
+411 under Wildlife Restoration Act, 16 U.S.C. Sec. 669 et seq., and Sport Fish
+412 Restoration Act, 16 U.S.C. Sec. 777 et seq.
+413 (6) A county may require a hunter to notify the county sheriff of the time and place the
+414 hunter will be engaged in night hunting.
+415 (7) The requirement that a county enact an ordinance before a person may engage in night
+416 hunting to hunt nonprotected wildlife does not apply to:
+417 (a) a person or the person's agent who is lawfully acting to protect the person's crops or
+418 domestic animals from predation by those animals; or
+419 (b) an animal damage control agent acting in the agent's official capacity under a
+420 memorandum of agreement with the division.
+421 Section 12. Section 63I-1-204 is amended to read:
+422 63I-1-204 (Effective 05/05/27). Repeal dates: Title 4.
+423 (1) Section 4-2-108, Agricultural Advisory Board created -- Composition -- Responsibility
+424 -- Terms of office -- Compensation -- Executive committee, is repealed July 1, 2028.
+425 (2) Section 4-17-104, Creation of State Weed Committee -- Membership -- Powers and
+426 duties -- Expenses, is repealed July 1, 2036.
+427 (3) Title 4, Chapter 18, Part 3, Utah Soil Health Program, is repealed July 1, 2036.
+428 (4) Section 4-20-103, Utah Grazing Improvement Program Advisory Board -- Duties, is
+429 repealed July 1, 2032.
+430 (5) Section 4-23-104, Agricultural and Wildlife Damage Prevention Board created --
+431 Composition -- Appointment -- Terms -- Vacancies -- Compensation, is repealed July 1,
+432 2034.
+433 (6) Section 4-23-105, Board responsibilities -- Damage prevention policy -- Rules --
+434 Methods to control [predators and depredating birds and animals] depredating animals, is
+435 repealed July 1, 2034.
+436 (7) Section 4-24-104, Livestock Brand Board created -- Composition -- Terms -- Removal
+437 -- Quorum for transaction of business -- Compensation -- Duties, is repealed July 1,
+438 2035.
+- 13 -
+
+H.B. 32 12-04 13:17
+439 (8) Section 4-39-104, Domesticated Elk Act advisory council, is repealed July 1, 2027.
+440 (9) Title 4, Chapter 46, Part 2, Land Conservation Board, is repealed July 1, 2027.
+441 (10) Subsection 4-46-304(2)(d), regarding the Land Conservation Board, is repealed July 1,
+442 2027.
+443 (11) Subsection 4-46-401(3)(a), regarding the Land Conservation Board, is repealed July 1,
+444 2027.
+445 Section 13. Repealer.
+446 This bill repeals:
+447 Section 4-23-101, Title.
+448 Section 4-25-101, Title.
+449 Section 14. Effective Date.
+450 This bill takes effect on May 5, 2027.
+- 14 -

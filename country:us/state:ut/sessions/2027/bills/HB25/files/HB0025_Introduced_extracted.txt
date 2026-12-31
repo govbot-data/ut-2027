@@ -1,0 +1,251 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-04 11:31 H.B. 25
+1 Transfer of Water Interests
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Doug Owens
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Legislative Water Development Commission recommended this bill.
+6 Legislative Vote: 8 voting for 0 voting against 6 absent
+7 General Description:
+8 This bill addresses water rights, shares in water companies, and their relationship to land
+9 conveyances.
+10 Highlighted Provisions:
+11 This bill:
+1 2 ▸ modifies provisions related to the transfer of shares in water companies;
+1 3 ▸ addresses that ownership of a share of stock is not maintained on the records of the state
+14 engineer;
+1 5 ▸ addresses the nature of water company shares and the relationship to water companies;
+1 6 ▸ clarifies exemption from collection of personal property by affidavit; and
+1 7 ▸ makes technical and conforming amendments.
+18 Money Appropriated in this Bill:
+19 None
+20 Other Special Clauses:
+21 None
+22 Utah Code Sections Affected:
+23 AMENDS:
+24 16-6a-606, as last amended by Laws of Utah 2017, Chapter 358
+25 73-1-10, as last amended by Laws of Utah 2013, Chapter 363
+26 73-1-11, as last amended by Laws of Utah 2025, First Special Session, Chapter 17
+27 75-3-1201, as last amended by Laws of Utah 2025, Chapter 123
+28
+29 Be it enacted by the Legislature of the state of Utah:
+30 Section 1. Section 16-6a-606 is amended to read:
+H.B.
+25
+
+H.B. 25 12-04 11:31
+31 16-6a-606 . Transfers.
+32 (1) Except as provided in Subsection (3), and unless otherwise provided in the articles of
+33 incorporation or the bylaws, a member of a nonprofit corporation may not transfer:
+34 (a) a membership; or
+35 (b) any right arising from a membership.
+36 (2) Except as provided in Subsection (3), where transfer rights have been provided in the
+37 articles of incorporation or the bylaws of a nonprofit corporation, a restriction on
+38 transfer rights may not be binding with respect to a member holding a membership
+39 issued before the adoption of the restriction, unless the restriction is approved by the
+40 affected member.
+41 (3)(a) For a water company, unless otherwise provided by the articles of incorporation or
+42 bylaws[,] :
+43 (i) [ ]ownership of [shares] a share is transferrable[.] ; and
+44 (ii) notwithstanding Subsection (3)(a)(i):
+45 (A) a shareholder may not transfer a share on or after May 14, 2013, except in
+46 accordance with Title 70A, Chapter 8, Uniform Commercial Code - Investment
+47 Securities; and
+48 (B) a share is not appurtenant to land.
+49 (b) [Any ] A restriction on the transfer of ownership under Subsection [(3)(a)] (3)(a)(i):
+50 (i) shall be reasonable;
+51 (ii) shall be adopted in good faith and for a legitimate purpose;
+52 (iii) shall be adopted in the best interest of the water company and [its] the water
+53 company's shareholders; and
+54 (iv) may not discriminate against [any] an individual shareholder or class of
+55 shareholders, but in a water company where there are classes or divisions of stock,
+56 restrictions may differ between the classes or divisions.
+57 (c) A person who receives a water company share transferred under this section assumes
+58 the obligation for any unpaid assessment related to the share.
+59 (d) When a water company's articles of incorporation or bylaws authorize the water
+60 company to designate a specific unit of land or location on the unit of land to which
+61 the water company will deliver water, the designation obligates the water company to
+62 deliver water only to the unit of land or location so designated unless the water
+63 company consents in writing for the water to be delivered to a different unit of land
+64 or a different location.
+- 2 -
+
+12-04 11:31 H.B. 25
+65 [(c)] (e) Nothing in this section is intended to alter any right or remedy a shareholder
+66 may have under Sections 16-6a-612, 16-6a-808, 16-6a-809, 16-6a-822, 16-6a-824,
+67 and 16-6a-825, or any other applicable law.
+68 Section 2. Section 73-1-10 is amended to read:
+69 73-1-10 . Conveyance of water rights -- Deed -- Exceptions -- Filing and
+70 recording of deed -- Report of water right conveyance.
+71 (1)(a) A [water right] person shall transfer a water right by deed in substantially the same
+72 manner as real estate, whether the water right is evidenced by:
+73 (i) [ ]a decree[,] ;
+74 (ii) [ ]a certificate of appropriation[,] ;
+75 (iii) [ ]a diligence claim to the use of surface or underground water[,] ; or
+76 (iv) a water user's claim filed in general determination proceedings[, shall be
+77 transferred by deed in substantially the same manner as is real estate].
+78 (b) [The deed must be recorded ] A person shall record the deed described in Subsection
+79 (1)(a) in the office of the recorder of:
+80 (i) [ ]the county where the point of diversion of the water is located; and[ in ]
+81 (ii) the county where the water is used.
+82 (c) A recorded deed of a water right shall from the time of [its] the deed's recording in
+83 the office of the county recorder constitute notice of [its] the recorded deed's contents
+84 to all persons.
+85 (d)(i) Beginning July 1, 2011, a deed under Subsection (1)(a) may include a water
+86 rights addendum as provided in Section 57-3-109.
+87 (ii) The state engineer shall consider a water rights addendum that is recorded and
+88 forwarded to the state engineer by a county recorder, in accordance with Section
+89 57-3-109, as a submitted report of water right conveyance under Subsection (3).
+90 (2)(a) A transfer of ownership of a share of stock in a water company, as defined in
+91 Section 16-4-102, is accomplished only in accordance with Section 16-6a-606.
+92 (b) The records of a water company, and not the records of the state engineer, determine
+93 a person's ownership of a share of stock in the water company.
+94 [(2) The right to the use of water evidenced by shares of stock in a corporation shall be
+95 transferred in accordance with the procedures applicable to securities set forth in Title
+96 70A, Chapter 8, Uniform Commercial Code - Investment Securities.]
+97 (3)(a) To update water right ownership on the records of the state engineer, a water right
+98 owner shall submit a report of water right conveyance to the state engineer.
+- 3 -
+
+H.B. 25 12-04 11:31
+99 (b) The report of water right conveyance shall be on forms provided by the state
+100 engineer.
+101 (c) The report shall be prepared by:
+102 (i) or prepared under the direction of and certified by, any of the following persons
+103 licensed in Utah:
+104 (A) an attorney;
+105 (B) a professional engineer;
+106 (C) a title insurance producer; or
+107 (D) a professional land surveyor; or
+108 (ii) the water right owner as authorized by rule of the state engineer.
+109 (d) The filing and processing of a report of water right conveyance with the state
+110 engineer is neither an adjudication of water right ownership nor an opinion as to title
+111 or validity of the water right.
+112 (e) The state engineer shall [adopt] make rules, in accordance with Title 63G, Chapter 3,
+113 Utah Administrative Rulemaking Act, that specify:
+114 (i) the information required in a report of water right conveyance; and
+115 (ii) the procedures for processing [the reports] a report of water right conveyance.
+116 Section 3. Section 73-1-11 is amended to read:
+117 73-1-11 . Appurtenant water rights pass to grantee of land -- Exceptions --
+118 Conveyance of a portion of irrigated land -- Right to the use of water evidenced by shares
+119 of stock -- Appurtenant water rights -- Evidence -- Where appurtenant -- Partial
+120 conveyances of water and land.
+121 (1)(a) A water right appurtenant to land [shall pass] passes to the grantee of the land
+122 unless the grantor:
+123 (i) specifically reserves the water right or any part of the water right in the land
+124 conveyance document;
+125 (ii) conveys a part of the water right in the land conveyance document; or
+126 (iii) conveys the water right in a separate conveyance document [prior to] before or
+127 contemporaneously with the execution of the land conveyance document.
+128 (b) If a county recorder records a document that conveys a water right appurtenant to
+129 land as described in Subsection (1)(a) and relies on the document to maintain a tract
+130 index described in Section 17-71-302, the state engineer shall rely on the document
+131 as an effective conveyance of a water right appurtenant to land.
+132 (2)(a) If the water right has been [exercised] beneficially used in irrigating different
+- 4 -
+
+12-04 11:31 H.B. 25
+133 parcels of land at different times, it shall pass to the grantee of a parcel of land on
+134 which the water right was [exercised] beneficially used next preceding the time the
+135 land conveyance was executed.
+136 (b) Subsection (2)(a) applies only to land conveyances executed before May 4, 1998.
+137 (3) In any conveyance, the grantee assumes the obligation for any unpaid assessment
+138 described in Subsection 73-5-1(3).
+139 (4)(a) [The right to the use of water evidenced by shares of stock in a corporation ] A
+140 share of stock in a water company, as defined in Section 16-4-102:
+141 (i) is not a water right;
+142 (ii) is not appurtenant to land[.] ; and
+143 (iii) is transferred only as provided in Section 16-6a-606.
+144 (b) A person may not use a share of stock in a water company, as defined in Section
+145 16-4-102, for which the water company designates a specific unit of land or a
+146 location on a specific unit of land where the water company delivers water in
+147 accordance with Section 16-6a-606 as the basis for transferring ownership of or
+148 changing title to a water right belonging to the water company.
+149 [(b) On or after May 14, 2013, unless provided otherwise in a corporation's articles of
+150 incorporation or bylaws, the right to the use of water evidenced by shares of stock in
+151 a corporation shall transfer only as provided in Subsection 73-1-10(2).]
+152 (5)(a) This Subsection (5) governs land conveyances executed on or after May 4, 1998,
+153 and has no retrospective operation.
+154 (b) For purposes of land conveyances only, a water right evidenced by any of the
+155 following documents is appurtenant to land:
+156 (i) a decree entered by a court;
+157 (ii) a certificate issued under Section 73-3-17;
+158 (iii) a diligence claim for surface or underground water filed [pursuant to] in
+159 accordance with Section 73-5-13;
+160 (iv) a water user's claim executed for general determination of water rights
+161 proceedings conducted [pursuant to] in accordance with Title 73, Chapter 4,
+162 Determination of Water Rights, or [pursuant to] Section 73-3-16;
+163 (v) an approval for an application to appropriate water issued under Section 73-3-10;
+164 (vi) an approval for an application to permanently change the place of use of water
+165 issued under Section 73-3-10; or
+166 (vii) an approval for an application to exchange water issued under Section 73-3-20.
+- 5 -
+
+H.B. 25 12-04 11:31
+167 (c) For purposes of land conveyances only, the land to which a water right is appurtenant
+168 is the authorized place of use of water as described in the:
+169 (i) decree;
+170 (ii) certificate;
+171 (iii) diligence claim;
+172 (iv) water user's claim;
+173 (v) approved application to appropriate water;
+174 (vi) approved application to permanently change the place of use of water; or
+175 (vii) approved exchange application.
+176 (d) If a grantor conveys part of the water right in a land conveyance document [pursuant
+177 to] in accordance with Subsection (1)(b), the portion of the water right not conveyed
+178 is presumed to be reserved by the grantor.
+179 (e) If the land conveyed constitutes only a portion of the authorized place of use for the
+180 water right, the amount of the appurtenant water right that passes to the grantee shall
+181 be proportionate to the conveyed portion of the authorized place of use.
+182 (6) Beginning July 1, 2011, a deed conveying fee simple title to land may include a water
+183 rights addendum as provided in Section 57-3-109.
+184 Section 4. Section 75-3-1201 is amended to read:
+185 75-3-1201 . Collection of personal property by affidavit -- Vehicles -- Water
+186 shares excluded.
+187 (1) Thirty days after the death of a decedent, any person indebted to the decedent or having
+188 possession of tangible personal property, including an instrument evidencing a debt,
+189 obligation, stock, or chose in action, belonging to the decedent shall pay the
+190 indebtedness or deliver the tangible personal property, or instrument evidencing a debt,
+191 obligation, stock, or chose in action to a person claiming to be the successor of the
+192 decedent, upon being presented with an affidavit made by or on behalf of the successor
+193 stating that:
+194 (a) the value of the entire estate subject to administration, wherever located, less liens
+195 and encumbrances, does not exceed $100,000;
+196 (b) 30 days have elapsed since the death of the decedent;
+197 (c) no application or petition for the appointment of a personal representative is pending
+198 or has been granted in any jurisdiction; and
+199 (d) the claiming successor is entitled to payment or delivery of the property.
+200 (2) Consistent with the requirements of this section, a transfer agent of any security shall
+- 6 -
+
+12-04 11:31 H.B. 25
+201 change the registered ownership on the books of a corporation from the decedent to the
+202 successor or successors upon the presentation of an affidavit and the security as
+203 provided in Subsection (1).
+204 (3) The Motor Vehicle Division of the State Tax Commission shall transfer title of not more
+205 than four boats, motor vehicles, trailers, or semitrailers, registered under Title 41, Motor
+206 Vehicles, or Title 73, Chapter 18, State Boating Act, from the decedent to the successor
+207 or successors upon presentation of an affidavit as provided in Subsection (1) and upon
+208 payment of the necessary fees, except that in lieu of that language in Subsection (1)(a),
+209 the affidavit shall state that the value of the entire estate subject to administration,
+210 wherever located, other than those motor vehicles, trailers, or semitrailers, less liens and
+211 encumbrances, does not exceed $100,000.
+212 (4) [Shares ] A share of stock in a water company that [are transferred under Section 73-1-10
+213 or Title 70A, Chapter 8, Uniform Commercial Code - Investment Securities, are] is
+214 transferred as provided in Section 16-6a-606 is not eligible for transfer under this part.
+215 Section 5. Effective Date.
+216 This bill takes effect on May 5, 2027.
+- 7 -

@@ -1,0 +1,412 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-04 13:39 H.B. 33
+1 Water Related Advisory Councils Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Doug Owens
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Natural Resources, Agriculture, and Environment Interim Committee recommended
+6 this bill.
+7 Legislative Vote: 10 voting for 0 voting against 9 absent
+8 General Description:
+9 This bill addresses advisory councils related to water including the Great Salt Lake.
+10 Highlighted Provisions:
+11 This bill:
+1 2 ▸ removes the Great Salt Lake Advisory Council (council) from the Legislative Oversight
+13 and Sunset Act;
+1 4 ▸ designates the council as the Great Salt Lake local watershed council;
+1 5 ▸ addresses the relationship between the council and other local watershed councils;
+1 6 ▸ modifies powers of the state and local watershed councils;
+1 7 ▸ clarifies that the council has both the powers and responsibilities of the council and of a
+18 local watershed council;
+1 9 ▸ modifies the membership of the council and provides for liaisons;
+2 0 ▸ amends the duties of the council;
+2 1 ▸ removes the criminal penalty related to disclosure of a conflict of interest for council
+22 members; and
+2 3 ▸ makes technical and conforming changes.
+24 Money Appropriated in this Bill:
+25 None
+26 Other Special Clauses:
+27 None
+28 Utah Code Sections Affected:
+29 AMENDS:
+30 63I-1-273 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 317
+H.B.
+33
+
+H.B. 33 12-04 13:39
+31 73-10g-306 (Effective 05/05/27), as last amended by Laws of Utah 2024, Chapter 335
+32 73-10g-308 (Effective 05/05/27), as enacted by Laws of Utah 2020, Chapter 309
+33 73-32-202 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 317
+34 73-32-302 (Effective 05/05/27) (Repealed 07/01/27), as last amended by Laws of Utah
+35 2025, First Special Session, Chapter 17
+36 73-32-303 (Effective 05/05/27) (Repealed 07/01/27), as last amended by Laws of Utah
+37 2026, Chapter 492
+38
+39 Be it enacted by the Legislature of the state of Utah:
+40 Section 1. Section 63I-1-273 is amended to read:
+41 63I-1-273 (Effective 05/05/27). Repeal dates: Title 73.
+42 (1) Subsection 73-1-4(2)(e)(xi), regarding a water right subject to an approved change
+43 application for use within a water bank that has been authorized but not dissolved, is
+44 repealed December 31, 2030.
+45 (2) Subsection 73-10-4(1)(i), regarding management of an application to create a water
+46 bank, is repealed December 31, 2030.
+47 (3) Section 73-10-39, Study and recommendations related to the financing of water
+48 infrastructure, is repealed July 1, 2027.
+49 (4) Title 73, Chapter 10g, Part 2, Agricultural Water Optimization, is repealed July 1, 2028.
+50 (5) Title 73, Chapter 10g, Part 7, Utah Water Agent, is repealed July 1, 2034.
+51 (6) Section 73-18-3.5, Advisory council, is repealed July 1, 2029.
+52 (7) Title 73, Chapter 27, Legislative Water Development Commission, is repealed January
+53 1, 2031.
+54 (8) Title 73, Chapter 31, Water Banking Act, is repealed December 31, 2030.
+55 [(9) Section 73-32-302, Advisory council created -- Staffing -- Per diem and travel
+56 expenses -- Annual conflict of interest disclosure statement -- Exception -- Penalties, is
+57 repealed July 1, 2027.]
+58 [(10) Section 73-32-303, Duties of the council, is repealed July 1, 2027.]
+59 [(11)] (9) Title 73, Chapter 34, Great Salt Lake Preservation Program, is repealed July 1,
+60 2030.
+61 Section 2. Section 73-10g-306 is amended to read:
+62 73-10g-306 (Effective 05/05/27). Local councils -- Creation.
+63 (1) [A] Except as provided in Subsection (3), a proposed local council may be certified by
+64 the Utah Watersheds Council under Subsection 73-10g-305(1)(c) if:
+- 2 -
+
+12-04 13:39 H.B. 33
+65 (a) the organizing documents and policies of the proposed local council:
+66 (i) provide for an open and equitable system of governance;
+67 (ii) encourage participation by a water user or group of water users, other watershed
+68 groups, mutual irrigation companies, distribution system committees, and other
+69 stakeholders within the watershed; and
+70 (iii) require that:
+71 (A) a majority of the members of the local council constitutes a quorum; and
+72 (B) an action of the local council be approved by no less than a majority of the
+73 members of the local council; and
+74 (b) in a balance appropriate for the watershed, the proposed local council membership
+75 includes watershed stakeholders who reside or work within the watershed or own or
+76 control the right to divert or use water within the watershed and is representative,
+77 where feasible, of at least these interests:
+78 (i) agriculture;
+79 (ii) industry;
+80 (iii) Indian tribes;
+81 (iv) public water suppliers, as defined in Section 73-1-4;
+82 (v) water planning and research institutions;
+83 (vi) water quality;
+84 (vii) fish and wildlife;
+85 (viii) water dependent habitat and environments;
+86 (ix) watershed management, such as distribution system committees functioning
+87 within the watershed;
+88 (x) mutual irrigation companies;
+89 (xi) land use planning agencies; and
+90 (xii) local sponsors of United States Bureau of Reclamation projects[;] .
+91 [(c) for each of the five watersheds that drain into Great Salt Lake, the proposed local
+92 council includes a person designated by the Great Salt Lake local watershed council,
+93 if the Great Salt Lake local council is certified; and]
+94 [(d) for the Great Salt Lake watershed, the proposed local council includes a person
+95 designated by each of the five watersheds that drain into Great Salt Lake that has a
+96 certified local watershed council.]
+97 (2) A local council may invite state and federal agencies to name representatives as liaisons
+98 to the local council.
+- 3 -
+
+H.B. 33 12-04 13:39
+99 (3) The local council for the Great Salt Lake watershed is the Great Salt Lake Advisory
+100 Council created in Section 73-32-202.
+101 Section 3. Section 73-10g-308 is amended to read:
+102 73-10g-308 (Effective 05/05/27). Conditions applicable to all watershed councils.
+103 (1) A council:
+104 (a) is a public body as defined in Section 52-4-103 and shall comply with Title 52,
+105 Chapter 4, Open and Public Meetings Act; and
+106 (b) shall comply with Title 63G, Chapter 2, Government Records Access and
+107 Management Act.
+108 (2) A member of a council may not receive compensation or benefits for the member's
+109 service, but may receive per diem and travel expenses in accordance with:
+110 (a) Section 63A-3-106;
+111 (b) Section 63A-3-107; and
+112 (c) rules made by the Division of Finance [pursuant to] in accordance with Sections
+113 63A-3-106 and 63A-3-107.
+114 (3) Creation of the state council or a local council does not:
+115 (a) supersede, usurp, or replace any other watershed oriented organization within the
+116 relevant watershed unless otherwise agreed upon by the watershed oriented
+117 organization; or
+118 (b) create a stakeholder for purposes of compliance with any state or federal law,
+119 including the National Environmental Policy Act, 42 U.S.C. Sec. 4321 et seq.
+120 (4)(a) A council does not have separate or inherent adjudicative, regulatory,
+121 infrastructure development, infrastructure financing, enforcement, or other powers or
+122 responsibilities beyond those stated in this part.
+123 (b) Notwithstanding Subsection (4)(a):
+124 (i) the state council or a local council may engage with another agency or entity to
+125 plan, facilitate, or advocate for:
+126 (A) a water conservation, demand management, and optimization project;
+127 (B) water quality and supply enhancement forestry management and watershed
+128 improvement;
+129 (C) flood control;
+130 (D) regional land use planning;
+131 (E) infrastructure planning; and
+132 (F) public education on local water needs and activities;
+- 4 -
+
+12-04 13:39 H.B. 33
+133 (ii) the state council or a local council may coordinate with and support a soil
+134 conservation district regarding an activity, function, or purpose listed in
+135 Subsection (4)(b)(i); and
+136 (iii) the Great Salt Lake local watershed council under Subsection 73-10g-306(3) has
+137 the powers and responsibilities provided in this part and Section 73-32-303.
+138 Section 4. Section 73-32-202 is amended to read:
+139 73-32-202 (Effective 05/05/27). Duties and authorizations of the commissioner.
+140 (1) The commissioner, under the administrative oversight of the executive director, shall:
+141 (a) subject to Section 73-32-204, prepare an approved strategic plan for the long-term
+142 health of the Great Salt Lake and update the strategic plan regularly;
+143 (b) oversee the execution of the strategic plan by other state agencies as provided in
+144 Section 73-32-203;
+145 (c) maintain information that measures Great Salt Lake levels, salinity, and overall
+146 health;
+147 (d) meet regularly with the executive director and with the executive director of the
+148 Department of Environmental Quality;
+149 (e) consult with the Division of Forestry, Fire, and State Lands regarding Title 65A,
+150 Chapter 16, Great Salt Lake Watershed Enhancement Program;
+151 (f) monitor the integrated water assessment conducted under Chapter 10g, Part 4, Great
+152 Salt Lake Watershed Integrated Water Assessment;
+153 (g) inform the governor, the president of the Senate, and the speaker of the House of
+154 Representatives, at least annually, about the status of the strategic plan and the
+155 progress regarding implementation of the strategic plan;
+156 (h) at least annually, by no later than October 1, report to the Executive Appropriations
+157 Committee regarding the expenditure of money under this chapter;
+158 (i) work cooperatively with and receive input and recommendations from the Great Salt
+159 Lake Trust Council created under Section 65A-16-301 in accordance with Section
+160 65A-16-302;
+161 (j) coordinate and work collaboratively with water conservancy districts that serve water
+162 users within the Great Salt Lake watershed;
+163 (k) consult on projects funded by state appropriations that are designed to acquire or
+164 lease water or water rights for the Great Salt Lake to ensure the project is consistent
+165 with the strategic plan;
+166 (l) facilitate leasing under Chapter 34, Great Salt Lake Preservation Program; and
+- 5 -
+
+H.B. 33 12-04 13:39
+167 (m) annually report, by no later than October 1, to the Natural Resources, Agriculture,
+168 and Environment Interim Committee regarding the activities of the commissioner.
+169 (2) The commissioner may:
+170 (a) access information from other state or federal agencies related to the Great Salt Lake;
+171 (b) develop cooperative agreements between the state, political subdivisions, and
+172 agencies of the federal government for involvement in the strategic plan;
+173 (c) produce research, documents, maps, studies, analysis, or other information that
+174 supports the strategic plan for the Great Salt Lake;
+175 (d) facilitate and coordinate the exchange of information, comments, and
+176 recommendations on Great Salt Lake policies between and among:
+177 (i) state agencies;
+178 (ii) political subdivisions;
+179 (iii) institutions of higher education that conduct research relevant to the Great Salt
+180 Lake;
+181 (iv) nonprofit entities; and
+182 (v) private business;
+183 (e) communicate with the Great Salt Lake [Watershed Council created] local watershed
+184 council designated under Chapter 10g, Part 3, Watershed Councils Act;
+185 (f) subject to Subsection (4), negotiate agreements, leases, or other means to acquire or
+186 lease water or water rights for the Great Salt Lake [pursuant to] in accordance with the
+187 exemption under Subsection 63G-6a-107.6(2);
+188 (g) accept money from public and private sources for the purpose of funding the leasing
+189 of water or water rights for the Great Salt Lake, including leases under Chapter 34,
+190 Great Salt Lake Preservation Program; and
+191 (h) perform other duties that the commissioner considers necessary or expedient to carry
+192 out the purposes of this chapter.
+193 (3)(a) The commissioner may not expend money for the purpose of acquiring or leasing
+194 water or water rights without first obtaining a review and recommendations regarding
+195 the expenditure from the Great Salt Lake Trust Council created in accordance with
+196 Section 65A-16-301.
+197 (b) The Great Salt Lake Trust Council shall review an expenditure described in
+198 Subsection (3)(a) and may make a favorable recommendation if the Great Salt Lake
+199 Trust Council finds that the expenditure is consistent with:
+200 (i) the strategic plan; and
+- 6 -
+
+12-04 13:39 H.B. 33
+201 (ii) activities of the water trust created in Title 65A, Chapter 16, Great Salt Lake
+202 Watershed Enhancement Program.
+203 (4)(a) A change application for a water right acquired or leased under Subsection (2)(f)
+204 for use on sovereign lands in the Great Salt Lake shall be administered in accordance
+205 with Section 73-3-30.
+206 (b) The commissioner shall consult with the commissioner of the Department of
+207 Agriculture and Food regarding terms and conditions for leasing agricultural water
+208 for the Great Salt Lake.
+209 (5) In fulfilling the duties under this chapter, the commissioner shall consult and coordinate,
+210 as necessary, with:
+211 (a) divisions within the department;
+212 (b) the Department of Agriculture and Food;
+213 (c) the Department of Environmental Quality;
+214 (d) other applicable state agencies;
+215 (e) political subdivisions of the state;
+216 (f) federal agencies;
+217 (g) elected officials; and
+218 (h) local tribal officials.
+219 Section 5. Section 73-32-302 is amended to read:
+220 73-32-302 (Effective 05/05/27) (Repealed 07/01/27). Advisory council created --
+221 Staffing -- Per diem and travel expenses -- Annual conflict of interest disclosure
+222 statement -- Exception -- Penalties.
+223 (1) There is created an advisory council known as the "Great Salt Lake Advisory Council"
+224 consisting of [11] 19 members listed in Subsection (2).
+225 (2)(a) The governor shall appoint the following members, with the advice and consent of
+226 the Senate:
+227 (i) one representative of industry representing the extractive industry;
+228 (ii) one representative of industry representing aquaculture;
+229 (iii) one representative of conservation interests;
+230 (iv) one representative of a migratory bird protection area as defined in Section
+231 23A-13-101;
+232 (v) one representative who is an elected official from municipal government, or the
+233 elected official's designee;
+234 (vi) five representatives who are elected officials from county government, or the
+- 7 -
+
+H.B. 33 12-04 13:39
+235 elected official's designee, one each representing:
+236 (A) Box Elder County;
+237 (B) Davis County;
+238 (C) Salt Lake County;
+239 (D) Tooele County; and
+240 (E) Weber County;[ and]
+241 (vii) one representative of a publicly owned treatment works[.] ;
+242 (viii) one representative of agriculture;
+243 (ix) one representative of Native American tribes; and
+244 (x) one representative of public water suppliers, as defined in Section 73-1-4.
+245 (b) Each of the five certified local watershed councils under Chapter 10g, Part 3,
+246 Watershed Councils Act, that represent watersheds that drain into the Great Salt Lake
+247 shall designate a representative to the council.
+248 (c)(i) The governor shall appoint the members of the council under Subsections
+249 (2)(a)(viii) through (x) by no later than July 1, 2027, subject to the advice and
+250 consent of the Senate. When appointing a member under this Subsection (2)(c)(i),
+251 the governor shall prioritize an individual serving as a liaison to the council in the
+252 category listed in Subsections (2)(a)(viii) through (x) as of May 5, 2027.
+253 (ii) The five certified local watershed councils described in Subsection (2)(b) shall
+254 designate a representative by no later than July 1, 2027. When designating a
+255 representative under this Subsection (2)(c)(ii), the certified local watershed
+256 council shall prioritize an individual serving as a liaison to the council as the
+257 representative of the certified local watershed council as of May 5, 2027.
+258 (3)(a) Except as required by Subsection (3)(b), each member appointed under
+259 Subsection (2)(a) shall serve a four-year term.
+260 (b) Notwithstanding Subsection (3)(a), at the time of appointment or reappointment, the
+261 governor shall adjust the length of terms of [voting ]members appointed under
+262 Subsection (2)(a) to ensure that the terms of council members are staggered so that
+263 approximately half of the council is appointed every two years.
+264 (c) When a vacancy occurs in the membership for any reason[,] :
+265 (i) [ ]the governor shall appoint a replacement for a member appointed under
+266 Subsection (2)(a) for the unexpired term with the advice and consent of the Senate[.]
+267 ; and
+268 (ii) the designating certified local watershed council shall designate a replacement for
+- 8 -
+
+12-04 13:39 H.B. 33
+269 a member designated under Subsection (2)(b).
+270 (d) A member shall hold office until the member's successor is [appointed] selected and
+271 qualified.
+272 (4) The council shall determine:
+273 (a) the time and place of meetings; and
+274 (b) any other procedural matter not specified in this chapter.
+275 (5)(a) Attendance of [six] 10 members at a meeting of the council constitutes a quorum.
+276 (b) A vote of the majority of the members present at a meeting when a quorum is present
+277 constitutes an action of the council.
+278 (6) A member may not receive compensation or benefits for the member's service, but may
+279 receive per diem and travel expenses in accordance with:
+280 (a) Section 63A-3-106;
+281 (b) Section 63A-3-107; and
+282 (c) rules made by the Division of Finance [pursuant to] in accordance with Sections
+283 63A-3-106 and 63A-3-107.
+284 (7) The department and the Department of Environmental Quality shall coordinate and
+285 provide necessary staff assistance to the council.
+286 (8) Except as provided in Subsection (14), a council member shall, no sooner than January
+287 1 and no later than January 31 of each year during which the council member holds
+288 office on the council:
+289 (a) prepare a written conflict of interest disclosure statement that contains a response to
+290 each item of information described in Subsection 20A-11-1604(6); and
+291 (b) submit the written disclosure statement to the administrator or clerk of the council.
+292 (9)(a) No later than 10 business days after the date on which the council member
+293 submits the written disclosure statement described in Subsection (8) to the
+294 administrator or clerk of the council, the administrator or clerk shall:
+295 (i) post an electronic copy of the written disclosure statement on the council's
+296 website; and
+297 (ii) provide the lieutenant governor with a link to the electronic posting described in
+298 Subsection (9)(a)(i).
+299 (b) The administrator or clerk of the council shall ensure that the council member's
+300 written disclosure statement remains posted on the council's website until the council
+301 member leaves office.
+302 (10) The administrator or clerk of the council shall take the action described in Subsection
+- 9 -
+
+H.B. 33 12-04 13:39
+303 (11) if:
+304 (a) a council member fails to timely file the written disclosure statement described in
+305 Subsection (8); or
+306 (b) a submitted written disclosure statement does not comply with the requirements of
+307 Subsection 20A-11-1604(6).
+308 (11) If a circumstance described in Subsection (10) occurs, the administrator or clerk of the
+309 council shall, within five days after the day on which the administrator or clerk
+310 determines that a violation occurred, notify the council member of the violation and
+311 direct the council member to submit an amended written disclosure statement correcting
+312 the problem.
+313 (12)[(a) It is unlawful for a council member to fail to submit or amend a written
+314 disclosure statement within seven days after the day on which the council member
+315 receives the notice described in Subsection (11).]
+316 [(b) A council member who violates Subsection (12)(a) is guilty of a class B
+317 misdemeanor.]
+318 [(c) The administrator or clerk of the council shall report a violation of Subsection
+319 (12)(a) to the attorney general.]
+320 [(d) In addition to the criminal penalty described in Subsection (12)(b), the ] The
+321 administrator or clerk of the council shall impose a civil fine of $100 against a
+322 council member who violates Subsection [(12)(a)] (11).
+323 (13) The administrator or clerk of the council shall deposit a fine collected under this
+324 section into the council's account to pay for the costs of administering this section.
+325 (14) For an individual appointed to the council under Subsection (2)(a)(v) or (vi):
+326 (a) Subsection (8) does not apply; and
+327 (b) the administrator or clerk of the council shall, instead:
+328 (i) post an electronic link on the council's website to the written disclosure statement
+329 the council member made in the council member's capacity as an elected officer of:
+330 (A) a county, under Section 17-70-509; or
+331 (B) a municipality, under Section 10-3-1313; and
+332 (ii) provide the lieutenant governor with a link to the electronic posting described in
+333 Subsection (14)(b)(i).
+334 (15) The council may invite state and federal agencies to name representatives as nonvoting
+335 liaisons to the council.
+336 Section 6. Section 73-32-303 is amended to read:
+- 10 -
+
+12-04 13:39 H.B. 33
+337 73-32-303 (Effective 05/05/27) (Repealed 07/01/27). Duties of the council.
+338 (1)(a) The council shall advise the persons listed in Subsection (1)(b) on the sustainable
+339 use, protection, and development of the Great Salt Lake in terms of balancing:
+340 (i) sustainable use;
+341 (ii) environmental health; and
+342 (iii) reasonable access for existing and future development.
+343 (b) The council shall advise, as provided in Subsection (1)(a):
+344 (i) the governor;
+345 (ii) the department;
+346 (iii) the Department of Environmental Quality; and
+347 (iv) the commissioner.
+348 (2) The council shall assist the Division of Forestry, Fire, and State Lands in the Division of
+349 Forestry, Fire, and State Land's responsibilities for the Great Salt Lake described in
+350 Sections 65A-17-201 and 65A-17-202.
+351 (3) The council:
+352 (a) may recommend appointments to the Great Salt Lake technical team created by the
+353 Division of Forestry, Fire, and State Lands; and
+354 (b) shall receive and use technical support from the Great Salt Lake technical team.
+355 (4) The council shall assist the department, the Department of Environmental Quality, and
+356 their applicable boards in accomplishing their responsibilities for the Great Salt Lake.
+357 (5) The council shall function as the Great Salt Lake local watershed council in accordance
+358 with Chapter 10g, Part 3, Watershed Councils Act.
+359 (6) The council shall, in accordance with Section 65A-5-1, direct the Division of Forestry,
+360 Fire, and State Land's expenditure of $125,000 for the benefit of the Great Salt Lake.
+361 [(5)] (7) The council shall report annually, by no later than October 1, to the Natural
+362 Resources, Agriculture, and Environmental Quality Appropriations Subcommittee on
+363 the council's activities.
+364 Section 7. Effective Date.
+365 This bill takes effect on May 5, 2027.
+- 11 -

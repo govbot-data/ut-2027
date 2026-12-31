@@ -1,0 +1,360 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-17 13:54 H.B. 136
+1 Disaster Recovery Funding Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Carl R. Albrecht
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions related to disaster recovery funding.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ expands the definition of "emergency disaster services" to include the procurement and
+9 deployment of equipment and materials;
+1 0 ▸ provides that the Division of Finance shall deposit interest or other earnings derived from
+11 the investment of money in the State Disaster Recovery Restricted Account into the
+12 account rather than the general fund;
+1 3 ▸ amends requirements for loans out of the Local Government Emergency Response Loan
+14 Fund;
+1 5 ▸ amends provisions related to the payback period and interest rates for loans provided
+16 under the Local Government Emergency Response Loan Fund; and
+1 7 ▸ makes technical and conforming changes.
+18 Money Appropriated in this Bill:
+19 None
+20 Other Special Clauses:
+21 None
+22 Utah Code Sections Affected:
+23 AMENDS:
+24 53-2a-602, as last amended by Laws of Utah 2025, Chapter 113
+25 53-2a-603, as last amended by Laws of Utah 2025, Chapter 113
+26 53-2a-606, as last amended by Laws of Utah 2025, Chapters 89, 271
+27 53-2a-607, as enacted by Laws of Utah 2016, Chapter 134
+28 53-2a-608, as enacted by Laws of Utah 2016, Chapter 134
+29
+30 Be it enacted by the Legislature of the state of Utah:
+H.B.
+136
+
+H.B. 136 12-17 13:54
+31 Section 1. Section 53-2a-602 is amended to read:
+32 53-2a-602 . Definitions.
+33 (1) Unless otherwise defined in this section, the terms that are used in this part mean the
+34 same as those terms are defined in Part 1, Emergency Management Act.
+35 (2) As used in this part:
+36 (a) "Agent of the state" means any representative of a state agency, local agency, or
+37 non-profit entity that agrees to provide support to a requesting intrastate or interstate
+38 government entity that has declared an emergency or disaster and has requested
+39 assistance through the division.
+40 (b) "Declared disaster" means one or more events:
+41 (i) within the state;
+42 (ii) that occur within a limited period of time;
+43 (iii) that involve:
+44 (A) a significant number of persons being at risk of bodily harm, sickness, or
+45 death; or
+46 (B) a significant portion of real property at risk of loss;
+47 (iv) that are sudden in nature and generally occur less frequently than every three
+48 years; and
+49 (v) that results in:
+50 (A) the president of the United States declaring an emergency or major disaster in
+51 the state;
+52 (B) the governor declaring a state of emergency under Part 2 Disaster Response
+53 and Recovery Act; or
+54 (C) the chief executive officer of a local government declaring a local emergency
+55 under Part 2, Disaster Response and Recovery Act.
+56 (c) "Disaster recovery account" means the State Disaster Recovery Restricted Account
+57 created in Section 53-2a-603.
+58 (d)(i) "Emergency disaster services" means:
+59 (A) evacuation;
+60 (B) shelter;
+61 (C) medical triage;
+62 (D) emergency transportation;
+63 (E) repair of infrastructure;
+64 (F) safety services, including fencing or roadblocks;
+- 2 -
+
+12-17 13:54 H.B. 136
+65 (G) sandbagging;
+66 (H) debris removal;
+67 (I) temporary bridges;
+68 (J) procurement and distribution of food, water, or ice;
+69 (K) procurement and deployment of generators;
+70 (L) procurement and deployment of equipment and materials;
+71 [(L)] (M) rescue or recovery;
+72 [(M)] (N) emergency protective measures; or
+73 [(N)] (O) services similar to those described in Subsections (2)(d)(i)(A) through [
+74 (M)] (N), as defined by the division by rule, that are generally required in
+75 response to a declared disaster.
+76 (ii) "Emergency disaster services" does not include:
+77 (A) emergency preparedness; or
+78 (B) notwithstanding whether a county participates in the Utah Wildfire Fund
+79 created in Section 65A-8-217, any fire suppression or presuppression costs that
+80 may be paid for from the Utah Wildfire Fund if the county participates in the
+81 Utah Wildfire Fund.
+82 (e) "Emergency preparedness" means the following done for the purpose of being
+83 prepared for an emergency as defined by the division by rule made in accordance
+84 with Title 63G, Chapter 3, Utah Administrative Rulemaking Act:
+85 (i) the purchase of equipment;
+86 (ii) the training of personnel; or
+87 (iii) the obtaining of a certification.
+88 (f) "Governing body" means:
+89 (i) for a county, city, or town, the legislative body of the county, city, or town;
+90 (ii) for a special district, the board of trustees of the special district; and
+91 (iii) for a special service district:
+92 (A) the legislative body of the county, city, or town that established the special
+93 service district, if no administrative control board has been appointed under
+94 Section 17D-1-301; or
+95 (B) the administrative control board of the special service district, if an
+96 administrative control board has been appointed under Section 17D-1-301.
+97 (g) "Local fund" means a local government disaster fund created in accordance with
+98 Section 53-2a-605.
+- 3 -
+
+H.B. 136 12-17 13:54
+99 (h) "Local government" means:
+100 (i) a county;
+101 (ii) a city or town; or
+102 (iii) a special district or special service district that:
+103 (A) operates a water system;
+104 (B) provides transportation service;
+105 (C) provides, operates, and maintains correctional and rehabilitative facilities and
+106 programs for municipal, state, and other detainees and prisoners;
+107 (D) provides consolidated 911 and emergency dispatch service;
+108 (E) operates an airport; or
+109 (F) operates a sewage system.
+110 (i) "Special district" means the same as that term is defined in Section 17B-1-102.
+111 (j) "Special fund" means a fund other than a general fund of a local government that is
+112 created for a special purpose established under the uniform system of budgeting,
+113 accounting, and reporting.
+114 (k) "Special service district" means the same as that term is defined in Section 17D-1-102.
+115 [(l) "State's prime interest rate" means the average interest rate paid by the state on
+116 general obligation bonds issued during the most recent fiscal year in which bonds
+117 were sold.]
+118 Section 2. Section 53-2a-603 is amended to read:
+119 53-2a-603 . State Disaster Recovery Restricted Account.
+120 (1)(a) There is created a restricted account in the General Fund known as the "State
+121 Disaster Recovery Restricted Account."
+122 (b) The disaster recovery account consists of:
+123 (i) money deposited into the disaster recovery account in accordance with Section
+124 63J-1-314;
+125 (ii) money appropriated to the disaster recovery account by the Legislature; and
+126 (iii) any other public or private money received by the division that is:
+127 (A) given to the division for purposes consistent with this section; and
+128 (B) deposited into the disaster recovery account at the request of:
+129 (I) the division; or
+130 (II) the person or entity giving the money.
+131 (c) The Division of Finance shall deposit interest or other earnings derived from
+132 investment of account money into the [General Fund] disaster recovery account.
+- 4 -
+
+12-17 13:54 H.B. 136
+133 (2) Money in the disaster recovery account may only be expended or committed to be
+134 expended as follows:
+135 (a)(i) subject to Section 53-2a-606, in any fiscal year the division may expend or
+136 commit to expend an amount that does not exceed $3,000,000, in accordance with
+137 Section 53-2a-604, to fund costs to the state of emergency disaster services in
+138 response to a declared disaster;
+139 (ii) subject to Section 53-2a-606, in any fiscal year the division may expend or
+140 commit to expend an amount that exceeds $3,000,000, but does not exceed
+141 $10,000,000, in accordance with Section 53-2a-604, to fund costs to the state of
+142 emergency disaster services in response to a declared disaster if the division:
+143 (A) before making the expenditure or commitment to expend, obtains approval for
+144 the expenditure or commitment to expend from the governor;
+145 (B) subject to Subsection (5), provides written notice of the expenditure or
+146 commitment to expend to the speaker of the House of Representatives, the
+147 president of the Senate, the Division of Finance, the Criminal Justice
+148 Appropriations Subcommittee, the Legislative Management Committee, and
+149 the Office of the Legislative Fiscal Analyst no later than 72 hours after making
+150 the expenditure or commitment to expend; and
+151 (C) makes the report required by Subsection 53-2a-606(2);
+152 (iii) subject to Section 53-2a-606, in any fiscal year the division may expend or
+153 commit to expend an amount that exceeds $10,000,000, in accordance with
+154 Section 53-2a-604, to fund costs to the state of emergency disaster services in
+155 response to a declared disaster if, before making the expenditure or commitment
+156 to expend, the division:
+157 (A) obtains approval for the expenditure or commitment to expend from the
+158 governor; and
+159 (B) submits the expenditure or commitment to expend to the Executive
+160 Appropriations Committee in accordance with Subsection 53-2a-606(3);
+161 (iv) in any fiscal year the division may expend or commit to expend an amount that
+162 does not exceed $500,000 to fund expenses incurred by the National Guard if:
+163 (A) in accordance with Section 39A-3-103, the governor orders into active service
+164 the National Guard in response to a declared disaster; and
+165 (B) the money is not used for expenses that qualify for payment as emergency
+166 disaster services; and
+- 5 -
+
+H.B. 136 12-17 13:54
+167 (v) in any fiscal year, the division may expend an amount that does not exceed
+168 $750,000 to fund expenses incurred to develop or enhance emergency
+169 management capabilities if:
+170 (A) the money is used for personnel, equipment, supplies, contracts, training,
+171 exercises, or other expenses deemed reasonable and necessary to:
+172 (I) promote and strengthen the state's level of resiliency through mitigation,
+173 preparedness, response, or recovery activities; or
+174 (II) meet federal grant matching requirements; and
+175 (B) the disaster recovery account has a balance of funds available to be utilized
+176 while maintaining a minimum balance of $5,000,000;
+177 (b) money not described in Subsections (2)(a)(i), (ii), and (iii) may be expended or
+178 committed to be expended to fund costs to the state directly related to a declared
+179 disaster that are not costs related to:
+180 (i) emergency disaster services;
+181 (ii) emergency preparedness; or
+182 (iii) notwithstanding whether a county participates in the Utah Wildfire Fund created
+183 in Section 65A-8-217, any fire suppression or presuppression costs that may be
+184 paid for from the Utah Wildfire Fund if the county participates in the Utah
+185 Wildfire Fund;
+186 (c) to fund:
+187 (i) the Local Government Emergency Response Loan Fund created in Section
+188 53-2a-607; and
+189 (ii) the Disaster Response, Recovery, and Mitigation Restricted Account created in
+190 Section 53-2a-1302;
+191 (d) the division may provide advanced funding from the disaster recovery account to
+192 recognized agents of the state when:
+193 (i) Utah has agreed, through the division, to enact the Emergency Management
+194 Assistance Compact with another member state that has requested assistance
+195 during a declared disaster;
+196 (ii) Utah agrees to provide resources to the requesting member state;
+197 (iii) the agent of the state who represents the requested resource has no other funding
+198 source available at the time of the Emergency Management Assistance Compact
+199 request; and
+200 (iv) the disaster recovery account has a balance of funds available to be utilized while
+- 6 -
+
+12-17 13:54 H.B. 136
+201 maintaining a minimum balance of $5,000,000;
+202 (e) to fund up to $500,000 for the governor's emergency appropriations described in
+203 Subsection 63J-1-217(4); and
+204 (f) to pay the state's deductible in the event of an earthquake.
+205 (3) All funding provided in advance to an agent of the state and subsequently reimbursed
+206 shall be credited to the account.
+207 (4) The state treasurer shall invest money in the disaster recovery account according to Title
+208 51, Chapter 7, State Money Management Act.
+209 (5)(a) Except as provided in Subsections (1) and (2), the money in the disaster recovery
+210 account may not be diverted, appropriated, expended, or committed to be expended
+211 for a purpose that is not listed in this section.
+212 (b) Notwithstanding Section 63J-1-410, the Legislature may not appropriate money from
+213 the disaster recovery account to eliminate or otherwise reduce an operating deficit if
+214 the money appropriated from the disaster recovery account is expended or committed
+215 to be expended for a purpose other than one listed in this section.
+216 (c) The Legislature may not amend the purposes for which money in the disaster
+217 recovery account may be expended or committed to be expended except by the
+218 affirmative vote of two-thirds of all the members elected to each house.
+219 (6) The division:
+220 (a) shall provide the notice required by Subsection (2)(a)(ii) using the best available
+221 method under the circumstances as determined by the division; and
+222 (b) may provide the notice required by Subsection (2)(a)(ii) in electronic format.
+223 Section 3. Section 53-2a-606 is amended to read:
+224 53-2a-606 . Reporting.
+225 (1) By no later than December 31 of each year, the division shall provide a written report to
+226 the governor and the Criminal Justice Appropriations Subcommittee of:
+227 (a) the division's activities under this part;
+228 (b) money expended or committed to be expended in accordance with this part;
+229 (c) the balances in the disaster recovery [fund] account; and
+230 (d) any unexpended balance of appropriations from the disaster recovery [fund] account.
+231 (2)(a) The governor and the Department of Public Safety shall report to the Legislative
+232 Management Committee an expenditure or commitment to expend made in
+233 accordance with Subsection 53-2a-603(2)(a)(ii), 53-2a-1302(6)(b), or 53-2a-1302(7).
+234 (b) The governor and the Department of Public Safety shall make the report required by
+- 7 -
+
+H.B. 136 12-17 13:54
+235 this Subsection (2) on or before the sooner of:
+236 (i) the day on which the governor calls the Legislature into session; or
+237 (ii) 15 days after the division makes the expenditure or commitment to expend
+238 described in Subsection 53-2a-603(2)(a)(ii), 53-2a-1302(6)(b), or 53-2a-1302(7).
+239 (3)(a) Subject to Subsection (3)(b), before the division makes an expenditure or
+240 commitment to expend described in Subsection 53-2a-603(2)(a)(iii) or
+241 53-2a-1302(6)(c), the governor and the Department of Public Safety shall submit the
+242 expenditure or commitment to expend to the Executive Appropriations Committee
+243 for the Executive Appropriations Committee's review and recommendations.
+244 (b) The Executive Appropriations Committee shall review the expenditure or
+245 commitment to expend and may:
+246 (i) recommend that the division make the expenditure or commitment to expend;
+247 (ii) recommend that the division not make the expenditure or commitment to expend;
+248 or
+249 (iii) recommend to the governor that the governor call a special session of the
+250 Legislature to review and approve or reject the expenditure or commitment to
+251 expend.
+252 Section 4. Section 53-2a-607 is amended to read:
+253 53-2a-607 . Creation and administration.
+254 (1)(a) There is created an enterprise fund known as the Local Government Emergency
+255 Response Loan Fund.
+256 (b) The division [as defined in Section 53-2a-103 ]is the administrator of the fund.
+257 (2) The fund consists of:
+258 (a) money appropriated to the fund by the Legislature;
+259 (b) money received for the repayment of loans made from the fund;
+260 (c) interest earned on the fund; and
+261 (d) money deposited into the fund in accordance with Section 63J-1-314.
+262 (3) The money in the fund shall be invested by the state treasurer according to the
+263 procedures and requirements of Title 51, Chapter 7, State Money Management Act,
+264 except that all interest or other earnings derived from money in the fund shall be
+265 deposited into the fund.
+266 (4) Local government entities may apply through the division for a short-term loan from the
+267 fund for the purposes provided in Section 53-2a-608, provided that the local government
+268 entity:
+- 8 -
+
+12-17 13:54 H.B. 136
+269 (a) agrees to the terms of the loan; and
+270 (b) is not in default on any other state loans administered by the Division of Finance or
+271 any other state agency.
+272 (5) The division [may not loan out:]
+273 [(a) more than 50% of the total account balance available at the time that a loan request
+274 is made by a local government entity; or]
+275 [(b) an amount that will leave the fund balance at less than $10,000,000.] may not make a
+276 loan that will leave the fund balance at less than $3,000,000 at the close of the fiscal
+277 year unless the division obtains approval from the governor before making the loan.
+278 Section 5. Section 53-2a-608 is amended to read:
+279 53-2a-608 . Purposes and criteria for loans.
+280 (1) Money in the [fund] Local Government Emergency Response Loan Fund shall be used
+281 by the division, as prioritized by the director, only to:
+282 (a) provide loans to local government entities for:
+283 (i) the costs incurred by a local government entity for providing emergency disaster
+284 services as defined in Section 53-2a-602; or
+285 (ii) providing [any state or local ]matching funds to secure federal funds or grants
+286 related to a declared disaster, as defined in Section 53-2a-602;
+287 (b) [pay] reimburse the Division of Finance for the costs of administering the [fund]
+288 Local Government Emergency Response Loan Fund, providing loans, and obtaining
+289 repayments of loans; and
+290 (c) provide funds to state agencies for the costs of responding to a declared disaster.
+291 [(2) The division shall establish the terms and conditions of the loans and the repayment
+292 schedule consistent with the following criteria:]
+293 [(a) the interest rate charged and the maximum payback period on all loans shall be:]
+294 [(i) the state's prime interest rate at the time of loan closing, plus zero percent, with a
+295 maximum payback period of 10 years if the applicant has reserved an average of
+296 90% to 100% of the amount authorized in Section 53-2a-605 over the previous
+297 five fiscal years;]
+298 [(ii) the state's prime interest rate at the time of loan closing, plus 2%, with a
+299 maximum payback period of five years if the applicant has reserved an average of
+300 70% up to 90% of the amount authorized in Section 53-2a-605 over the previous
+301 five fiscal years; or]
+302 [(iii) the state's prime interest rate at the time of loan closing, plus 4%, with a
+- 9 -
+
+H.B. 136 12-17 13:54
+303 maximum payback period of three years if the applicant has reserved an average
+304 of 50% up to 70% of the amount authorized in Section 53-2a-605 over the
+305 previous five fiscal years; and]
+306 [(b) the division may not authorize a loan from this fund on any terms or conditions to
+307 local government entities that have reserved an average of less than 50% of the
+308 amount authorized in Section 53-2a-605 over the previous five fiscal years.]
+309 [(3) If the division receives multiple loan applications concurrently, priority shall be given
+310 to applicants based on the extent of their participation in the reserve account authorized
+311 in Section 53-2a-605.]
+312 (2) A loan provided under this part:
+313 (a) may not be charged an interest rate; and
+314 (b) shall have a maximum payback period of three years.
+315 Section 6. Effective Date.
+316 This bill takes effect on May 5, 2027.
+- 10 -

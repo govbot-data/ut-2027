@@ -1,0 +1,242 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-10 13:45 H.B. 79
+1 Transportation Network Company Registration Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Grant Amjad Miller
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses when a transportation network company may arrange or facilitate an
+6 app-enabled taxicab ride between a passenger and a taxicab.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ defines terms;
+1 0 ▸ provides that a transportation network company driver may not operate a vehicle that is a
+11 taxicab, limousine, or other commercial passenger vehicle;
+1 2 ▸ provides that a transportation network company may arrange or facilitate an app-enabled
+13 taxicab ride between a taxicab and a passenger;
+1 4 ▸ provides that a transportation network company that arranges or facilitates an app-enabled
+15 taxicab ride between a taxicab and a passenger is not a taxicab, a taxicab company, or an
+16 operator of a taxicab service;
+1 7 ▸ provides that a taxicab or a taxicab company that provides an app-enabled taxicab ride
+18 that a transportation network company arranges or facilitates is not considered a
+19 transportation network company;
+2 0 ▸ provides that an app-enabled taxicab ride is not subject to laws and regulations that
+21 govern transportation network companies, drivers, and services;
+2 2 ▸ provides that a transportation network company may determine the fare for an
+23 app-enabled taxicab ride if the transportation network company provides an estimated
+24 fare to the passenger; and
+2 5 ▸ makes technical and conforming changes.
+26 Money Appropriated in this Bill:
+27 None
+28 Other Special Clauses:
+29 None
+30 Utah Code Sections Affected:
+H.B.
+79
+
+H.B. 79 12-10 13:45
+31 AMENDS:
+32 13-51-102, as last amended by Laws of Utah 2026, Chapter 95
+33 13-51-105, as last amended by Laws of Utah 2026, Chapter 95
+34 ENACTS:
+35 13-51-105.1, Utah Code Annotated 1953
+36
+37 Be it enacted by the Legislature of the state of Utah:
+38 Section 1. Section 13-51-102 is amended to read:
+39 13-51-102 . Definitions.
+40 (1) "App-enabled taxicab ride" means a ride that:
+41 (a) a taxicab driver provides in a taxicab; and
+42 (b) a transportation network company facilitates through the transportation network
+43 company's software application.
+44 [(1)] (2) "Division" means the Division of Consumer Protection established in Section
+45 13-2-102.
+46 [(2)] (3) "Prearranged ride" means a period of time that:
+47 (a) begins when the transportation network driver accepts a passenger's request for a ride
+48 through the transportation network company's software application; and
+49 (b) ends when the passenger exits the transportation network driver's vehicle.
+50 [(3)] (4) "Software application" means an internet-connected software platform, including a
+51 mobile application, that a transportation network company uses to:
+52 (a) connect a transportation network driver to a passenger; and
+53 (b) process passenger requests.
+54 (5) "Taxicab" means a class D motor vehicle that:
+55 (a) transports any number of passengers for hire; and
+56 (b) is subject to state or federal regulation as a taxi.
+57 (6) "Taxicab company" means a person that owns, controls, operates, or dispatches one or
+58 more taxicabs.
+59 (7) "Taxicab driver" means an individual who:
+60 (a) operates a taxicab to provide transportation for compensation; and
+61 (b) is authorized to operate a taxicab under state or local law.
+62 [(4)] (8) "Transportation network company" means an entity that:
+63 (a) uses a software application to connect a passenger to a transportation network driver
+64 providing transportation network services;
+- 2 -
+
+12-10 13:45 H.B. 79
+65 (b) is not:
+66 (i) [a taxicab, as that term is defined in Section 53-3-102] a taxicab company;
+67 (ii) a taxicab; or
+68 [(ii)] (iii) a motor carrier, as that term is defined in Section 72-9-102; and
+69 (c) except in certain cases involving a motor vehicle with a level four or five automated
+70 driving system, as that term is defined in Section 41-26-102.1, does not own, control,
+71 operate, or manage the vehicle used to provide the transportation network services.
+72 [(5)] (9) "Transportation network driver" means:
+73 (a) an individual who:
+74 (i) pays a fee to a transportation network company, and, in exchange, receives a
+75 connection to a potential passenger from the transportation network company;
+76 (ii) operates a motor vehicle that:
+77 (A) the individual owns, leases, or is authorized to use;[ and]
+78 (B) the individual uses to provide transportation network services; and
+79 (C) is not a taxicab, limousine, or other commercial passenger vehicle; and
+80 (iii) receives, in exchange for providing a passenger a ride, compensation that
+81 exceeds the individual's cost to provide the ride; or
+82 (b) a level four or five automated driving system, as that term is defined in Section
+83 41-26-102.1, when the automated driving system operates the vehicle and is used to
+84 provide a passenger a ride in exchange for compensation.
+85 [(6)] (10) "Transportation network services" means, for a transportation network driver
+86 providing services through a transportation network company:
+87 (a) providing a prearranged ride; or
+88 (b) being engaged in a waiting period.
+89 [(7)] (11) "Waiting period" means a period of time when:
+90 (a) a transportation network driver is logged into a transportation network company's
+91 software application; and
+92 (b) the transportation network driver is not engaged in a prearranged ride.
+93 Section 2. Section 13-51-105 is amended to read:
+94 13-51-105 . Operating requirements.
+95 (1) A transportation network company shall maintain an agent for service of process in the
+96 state in accordance with Subsection 13-51-104(2).
+97 (2) A transportation network company may collect, on behalf of a transportation network
+98 driver, a fare for a prearranged ride if the transportation network company:
+- 3 -
+
+H.B. 79 12-10 13:45
+99 (a) posts the method for calculating the fare on the transportation network company's
+100 software application;
+101 (b) provides a passenger the rate the transportation network company uses to calculate
+102 the fare for a prearranged ride; and
+103 (c) allows a passenger the option to obtain an estimated fare for a prearranged ride
+104 before the passenger enters a transportation network driver's vehicle.
+105 (3) For a prearranged ride, a transportation network company shall:
+106 (a) before a passenger enters a transportation network driver's vehicle, display on the
+107 transportation network company's software application a picture of the transportation
+108 network driver;
+109 (b) shortly after the prearranged ride is complete, transmit an electronic receipt to the
+110 passenger that lists:
+111 (i) the prearranged ride's origin and destination;
+112 (ii) the prearranged ride's total time and distance; and
+113 (iii) an itemization of the total fare the passenger pays, if any; and
+114 (c) allow a passenger to notify a transportation network driver if a passenger has skis, a
+115 snowboard, other oversize luggage, or a child restraint device.
+116 (4) A transportation network driver may not, while providing transportation network
+117 services:
+118 (a) provide a ride to an individual who requests the ride by a means other than a
+119 transportation network company's software application;
+120 (b) solicit or accept cash payments from a passenger; or
+121 (c) accept a means of payment other than payment through a transportation network
+122 company's software application.
+123 (5) A transportation network company shall maintain a record of:
+124 (a) all trips, for a minimum of five years after the day on which the trip occurs; and
+125 (b) all information in a transportation network company's possession regarding a
+126 transportation network driver, for a minimum of five years after the day on which the
+127 transportation network driver last provided transportation network services using the
+128 transportation network company's software application.
+129 (6) A transportation network company shall adopt a policy that prohibits unlawful
+130 discrimination with respect to a passenger and shall:
+131 (a) provide a copy of the policy to each transportation network driver; or
+132 (b) post the policy on the transportation network company's website.
+- 4 -
+
+12-10 13:45 H.B. 79
+133 (7)(a) A transportation network driver shall accommodate:
+134 (i) a service animal; or
+135 (ii) an individual with a physical disability.
+136 (b) A transportation network driver or transportation network company may not impose
+137 an additional charge to provide the accommodations described in Subsections (7)(a)
+138 and (8).
+139 (8) A transportation network company shall:
+140 (a) allow a passenger to request a prearranged ride in a wheelchair-accessible vehicle;
+141 and
+142 (b) if a wheelchair-accessible vehicle is not available to a passenger who requests a
+143 wheelchair-accessible vehicle under Subsection (8)(a), direct the passenger to a
+144 transportation service that provides wheelchair-accessible service, if available.
+145 (9) A transportation network company shall disclose to a transportation network driver:
+146 (a) a description of the insurance coverage the transportation network company provides
+147 the transportation network driver while the transportation network driver is providing
+148 transportation network services, including the insurance coverage's liability limit;
+149 (b) that the transportation network company's automobile insurance policy may not
+150 provide coverage to the transportation network driver during a waiting period or a
+151 prearranged ride;
+152 (c) that if the vehicle the transportation network driver uses to provide transportation
+153 network services has a lien against the vehicle, the transportation network driver is
+154 required to notify the lienholder that the transportation network driver is using the
+155 vehicle to provide transportation network services; and
+156 (d) that using a vehicle with a lien against the vehicle to provide transportation network
+157 services may violate the transportation network driver's contract with the lienholder.
+158 (10) A transportation network company and the transportation network company's insurer
+159 shall, for an incident that occurs while a transportation network driver is providing
+160 transportation network services:
+161 (a) cooperate with a liability insurer that insures the vehicle the transportation network
+162 driver uses to provide the transportation network services;
+163 (b) provide, to the liability insurer, the precise date and time that an incident occurred,
+164 including the precise time when a driver logged in or out of the transportation
+165 network company's software application; and
+166 (c) provide the information described in Subsection (10)(b) to a liability insurer no later
+- 5 -
+
+H.B. 79 12-10 13:45
+167 than 10 business days after the day on which the liability insurer requests the
+168 information from the transportation network company.
+169 (11) If a transportation network company's insurer insures a vehicle with a lien against the
+170 vehicle, and the transportation network company's insurer covers a claim regarding the
+171 vehicle under comprehensive or collision coverage, the transportation network company
+172 shall direct the transportation network company's insurer to issue the payment for the
+173 claim:
+174 (a) directly to the person that conducts the repair on the vehicle; or
+175 (b) jointly to the owner of the vehicle and the primary lienholder.
+176 (12) Nothing in this section prohibits a transportation network company from arranging or
+177 facilitating an app-enabled taxicab ride between a taxicab and a passenger in accordance
+178 with Section 13-51-105.1.
+179 Section 3. Section 13-51-105.1 is enacted to read:
+180 13-51-105.1 . Operating requirements for an app-enabled taxicab ride.
+181 (1) A transportation network company may arrange or facilitate an app-enabled taxicab ride
+182 for a passenger with a taxicab or a taxicab company that is otherwise authorized to
+183 operate under state or local law.
+184 (2) A transportation network company that arranges or facilitates an app-enabled taxicab
+185 ride under Subsection (1) is not, solely by arranging or facilitating the app-enabled
+186 taxicab ride, considered:
+187 (a) a taxicab;
+188 (b) a taxicab company; or
+189 (c) an operator of a taxicab service.
+190 (3) A taxicab or a taxicab company that provides an app-enabled taxicab ride that a
+191 transportation network company arranges or facilitates in accordance with Subsection (1):
+192 (a) solely because the transportation network company arranges or facilitates the
+193 app-enabled taxicab ride, is not a transportation network company or a transportation
+194 network driver; and
+195 (b) remains subject to all applicable state and local laws and regulations governing
+196 taxicabs and taxicab companies.
+197 (4) An app-enabled taxicab ride that a transportation network company arranges or
+198 facilitates is not:
+199 (a) considered transportation network services or a prearranged ride; and
+200 (b) subject to the laws and regulations governing transportation network companies,
+- 6 -
+
+12-10 13:45 H.B. 79
+201 transportation network drivers, or transportation network services.
+202 (5) A local law or regulation may not prohibit a transportation network company from
+203 determining the fare for an app-enabled taxicab ride, if the transportation network
+204 company discloses an estimated fare for the app-enabled taxicab ride to the passenger
+205 before the app-enabled taxicab ride begins.
+206 Section 4. Effective Date.
+207 This bill takes effect on May 5, 2027.
+- 7 -

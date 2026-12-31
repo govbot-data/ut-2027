@@ -1,0 +1,76 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-10 14:04 S.B. 54
+1 School District Staffing
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Lincoln Fillmore
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill modifies provisions related to school district employment practices regarding staff
+6 reductions and employee reassignment.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ clarifies that a school district may reduce staff due to employee reassignment between
+10 schools or programs;
+1 1 ▸ provides that a staff reduction may be accomplished through employee reassignment;
+1 2 ▸ provides a school district discretion to determine the factors considered in reassignment
+13 decisions; and
+1 4 ▸ makes conforming changes.
+15 Money Appropriated in this Bill:
+16 None
+17 Other Special Clauses:
+18 None
+19 Utah Code Sections Affected:
+20 AMENDS:
+21 53G-11-516, as renumbered and amended by Laws of Utah 2018, Chapter 3
+22
+23 Be it enacted by the Legislature of the state of Utah:
+24 Section 1. Section 53G-11-516 is amended to read:
+25 53G-11-516 . Necessary staff reduction not precluded -- Last-hired, first-fired
+26 layoffs prohibited -- Other considerations.
+27 (1) Nothing in this part prevents staff reduction if necessary to reduce the number of
+28 employees because of the following:
+29 (a) declining student enrollments in the district;
+30 (b) the discontinuance or substantial reduction of a particular service or program;
+S.B.
+54
+
+S.B. 54 12-10 14:04
+31 (c) the shortage of anticipated revenue after the budget has been adopted; [or]
+32 (d) school consolidation[.] ; or
+33 (e) employee reassignment as described in Subsection (4).
+34 (2) A school district may not utilize a last-hired, first-fired layoff policy when terminating
+35 school district employees.
+36 (3) A school district may consider the following factors when terminating a school district
+37 employee:
+38 (a) the results of an employee's performance evaluation; and
+39 (b) a school's personnel needs.
+40 (4) A staff reduction under this section may be accomplished through the reassignment of
+41 an employee between schools or programs within the district if:
+42 (a) the school or program from which the employee is reassigned has more staff than is
+43 necessary to meet the personnel needs of the school or program; and
+44 (b) the receiving school or program has a need for the employee's services.
+45 (5) Notwithstanding any contrary school district policy or agreement, in making a
+46 reassignment decision under Subsection (4), a school district has sole discretion to
+47 determine the factors considered and the weight assigned to each factor, including:
+48 (a) employee seniority;
+49 (b) experience;
+50 (c) qualifications;
+51 (d) certifications;
+52 (e) endorsements;
+53 (f) performance; and
+54 (g) personnel or programmatic needs.
+55 Section 2. Effective Date.
+56 This bill takes effect on May 5, 2027.
+- 2 -

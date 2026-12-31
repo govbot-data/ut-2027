@@ -1,0 +1,98 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-15 11:20 H.B. 130
+1 Pregnancy Medicaid Coverage Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Rosemary Lesser
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill extends eligibility for pregnant women under Medicaid.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ authorizes the Medicaid program to extend coverage to pregnant women with a household
+9 income at or below certain income levels;
+1 0 ▸ requires that only funds appropriated from the Medicaid ACA Fund be expended to pay
+11 for costs to extend coverage to pregnant women with a household income at or below
+12 certain income levels; and
+1 3 ▸ makes technical and conforming changes.
+14 Money Appropriated in this Bill:
+15 None
+16 Other Special Clauses:
+17 None
+18 Utah Code Sections Affected:
+19 AMENDS:
+20 26B-1-315 (Effective 05/05/27) (Repealed 07/01/34), as last amended by Laws of Utah
+21 2026, Chapter 402
+22 ENACTS:
+23 26B-3-233 (Effective 05/05/27), Utah Code Annotated 1953
+24
+25 Be it enacted by the Legislature of the state of Utah:
+26 Section 1. Section 26B-1-315 is amended to read:
+27 26B-1-315 (Effective 05/05/27) (Repealed 07/01/34). Medicaid ACA Fund.
+28 (1) There is created an expendable special revenue fund known as the "Medicaid ACA
+29 Fund."
+30 (2) The fund consists of:
+H.B.
+130
+
+H.B. 130 12-15 11:20
+31 (a) assessments collected under Chapter 3, Part 5, Inpatient Hospital Assessment;
+32 (b) intergovernmental transfers under Section 26B-3-508;
+33 (c) savings attributable to the health coverage improvement program, as defined in
+34 Section 26B-3-501, as determined by the department;
+35 (d) savings attributable to the enhancement waiver program, as defined in Section
+36 26B-3-501, as determined by the department;
+37 (e) savings attributable to the Medicaid waiver expansion, as defined in Section
+38 26B-3-501, as determined by the department;
+39 (f) revenues collected from the sales tax described in Subsection 59-12-103(6);
+40 (g) gifts, grants, donations, or any other conveyance of money that may be made to the
+41 fund from private sources; and
+42 (h) additional amounts as appropriated by the Legislature.
+43 (3)(a) The fund shall earn interest.
+44 (b) All interest earned on fund money in a fiscal year beginning on or after July 1, 2025,
+45 shall be deposited into the General Fund.
+46 (4)(a) A state agency administering the provisions of Chapter 3, Part 5, Inpatient
+47 Hospital Assessment, may use money from the fund to pay the costs, not otherwise
+48 paid for with federal funds or other revenue sources, of:
+49 (i) the health coverage improvement program as defined in Section 26B-3-501;
+50 (ii) the enhancement waiver program as defined in Section 26B-3-501;
+51 (iii) a Medicaid waiver expansion as defined in Section 26B-3-501;[ and]
+52 (iv) the outpatient upper payment limit supplemental payments under Section
+53 26B-3-511[.] ; and
+54 (v) the Medicaid coverage for pregnant women described in Section 26B-3-233.
+55 (b) A state agency administering the provisions of Chapter 3, Part 5, Inpatient Hospital
+56 Assessment, may not use:
+57 (i) funds described in Subsection (2)(b) to pay the cost of private outpatient upper
+58 payment limit supplemental payments; or
+59 (ii) money in the fund for any purpose not described in Subsection (4)(a).
+60 Section 2. Section 26B-3-233 is enacted to read:
+61 26B-3-233 (Effective 05/05/27). Medicaid coverage for pregnant women.
+62 (1)(a) On or before July 1, 2027, the division shall apply to CMS for a Medicaid waiver
+63 or state plan amendment to provide Medicaid coverage to pregnant women with a
+64 household income less than or equal to 185% of the federal poverty level.
+- 2 -
+
+12-15 11:20 H.B. 130
+65 (b) On or before July 1, 2028, the division shall apply to CMS for a Medicaid waiver or
+66 state plan amendment to provide Medicaid coverage to pregnant women with a
+67 household income less than or equal to 200% of the federal poverty level.
+68 (2) If a waiver or state plan amendment described in Subsection (1) is approved, the
+69 department shall implement the coverage as soon as practicable to the extent the waiver
+70 or state plan amendment is approved by CMS.
+71 (3) If the coverage described in Subsection (1) is implemented, the department may only
+72 pay the state portion of costs for the coverage under this section with appropriations
+73 from the Medicaid ACA Fund created in Section 26B-1-315.
+74 Section 3. Effective Date.
+75 This bill takes effect on May 5, 2027.
+- 3 -

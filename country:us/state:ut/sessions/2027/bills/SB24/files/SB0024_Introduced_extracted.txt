@@ -1,0 +1,347 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-04 15:29 S.B. 24
+1 Judiciary Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Brady Brammer
+House Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Judiciary Interim Committee recommended this bill.
+6 Legislative Vote: 10 voting for 0 voting against 6 absent
+7 General Description:
+8 This bill makes changes related to the judicial branch.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ requires a court to specify, in writing, certain information regarding the adult sentencing
+12 and supervision length guidelines upon imposing a sentence for a conviction;
+1 3 ▸ creates a reporting requirement for the Judicial Council and repeals the reporting
+14 requirement on January 1, 2028;
+1 5 ▸ modifies the data reporting requirements from the Administrative Office of the Courts to
+16 the Department of Criminal Justice; and
+1 7 ▸ makes technical and conforming changes.
+18 Money Appropriated in this Bill:
+19 None
+20 Other Special Clauses:
+21 None
+22 Utah Code Sections Affected:
+23 AMENDS:
+24 63I-2-278 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 243
+25 76-3-201 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 350
+26 78A-2-104 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 135
+27 78A-2-109.5 (Effective 05/05/27) (Partially Repealed 01/01/28), as last amended by
+28 Laws of Utah 2026, Chapter 291
+29
+30 Be it enacted by the Legislature of the state of Utah:
+S.B.
+24
+
+S.B. 24 12-04 15:29
+31 Section 1. Section 63I-2-278 is amended to read:
+32 63I-2-278 (Effective 05/05/27). Repeal dates: Titles 78A through 78B.
+34 (1) Subsection 78A-2-104(16), regarding a report from the Judicial Council to the Judiciary
+35 Interim Committee, is repealed January 1, 2028.
+36 (2) Subsection 78A-2-109.5(6), regarding a report from the Administrative Office of the
+37 Courts to the Law Enforcement and Criminal Justice Interim Committee, is repealed
+38 January 1, 2028.
+39 Section 2. Section 76-3-201 is amended to read:
+40 76-3-201 (Effective 05/05/27). Sentences or combination of sentences allowed --
+41 Restitution and other costs -- Civil penalties.
+42 (1) As used in this section:
+43 (a) "Adult sentencing and supervision length guidelines" means the same as that term is
+44 defined in Section 75E-4-101.
+45 [(a)] (b)(i) "Convicted" means:
+46 (A) having entered a plea of guilty, a plea of no contest, or a plea of guilty with a
+47 mental condition; or
+48 (B) having received a judgment of guilty or a judgment of guilty with a mental
+49 condition.
+50 (ii) "Convicted" does not include an adjudication of an offense under Section
+51 80-6-701.
+52 [(b)] (c) "Restitution" means the same as that term is defined in Section 77-38b-102.
+53 (d) "Sexual offense" means the same as that term is defined in Section 76-3-407.
+54 (e) "Violent felony" means the same as that term is defined in Section 76-3-203.5.
+55 (2)(a) Within the limits provided by this chapter, a court may sentence an individual
+56 convicted of an offense to any one of the following sentences, or combination of the
+57 following sentences:
+58 (i) to pay a fine;
+59 (ii) to removal or disqualification from public or private office;
+60 (iii) except as otherwise provided by law, to probation in accordance with Section
+61 77-18-105;
+62 (iv) in accordance with Subsection 77-18-111(4), to imprisonment;
+63 (v) on or after April 27, 1992, to life in prison without parole; or
+64 (vi) to death.
+65 (b) In determining the appropriate sentence for an individual convicted of an offense, the
+- 2 -
+
+12-04 15:29 S.B. 24
+66 court shall consider:
+67 (i) the nature and circumstances of the offense, including the nature and gravity of the
+68 harm caused by the individual's criminal conduct;
+69 (ii) the history and characteristics of the individual, including the acceptance or lack
+70 of acceptance of accountability by the individual;
+71 (iii) whether the sentence to be imposed:
+72 (A) reflects the seriousness of the offense, promotes respect for the law, and
+73 provides just punishment for the offense;
+74 (B) affords adequate deterrence of criminal conduct;
+75 (C) protects the public from future offenses by the individual; and
+76 (D) provides for the rehabilitative needs of the individual;
+77 (iv) the adult sentencing and supervision length guidelines[ as defined in Section
+78 75E-4-101];
+79 (v) the presentence investigation report described in Section 77-18-103 if a
+80 presentence investigation report has been prepared for the individual;
+81 (vi) any aggravating factor that the court may, or is required to, consider by law for
+82 the offense;
+83 (vii) any aggravating or mitigating circumstances; and
+84 (viii) the desires and interests of any victim of the offense.
+85 (c) In determining the appropriate sentence for an individual convicted of a violent
+86 felony[, as defined in Section 76-3-203.5,] or a sexual offense[, as defined in Section
+87 76-3-407], the [sentencing ]court shall prioritize the factors described in Subsections
+88 (2)(b)(i), (2)(b)(iii)(A), (2)(b)(iii)(B), and (2)(b)(iii)(C) over any interest of the
+89 defendant.
+90 (d) Upon imposing a sentence on an individual convicted of an offense, the court shall
+91 specify, in writing:
+92 (i) whether the court used the adult sentencing and supervision length guidelines in
+93 determining the individual's sentence; and
+94 (ii) if the court used the adult sentencing and supervision length guidelines to
+95 determine the individual's sentence:
+96 (A) whether the court imposed the recommended sentence in the adult sentencing
+97 and supervision length guidelines; and
+98 (B) if the court did not impose the recommended sentence, the reason for
+99 departing from the recommended sentence in the adult sentencing and
+- 3 -
+
+S.B. 24 12-04 15:29
+100 supervision length guidelines.
+101 (3)(a) This chapter does not deprive a court of authority conferred by law:
+102 (i) to forfeit property;
+103 (ii) to dissolve a corporation;
+104 (iii) to suspend or cancel a license;
+105 (iv) to permit removal of an individual from office;
+106 (v) to cite for contempt; or
+107 (vi) to impose any other civil penalty.
+108 (b) A court may include a civil penalty in a sentence.
+109 (4) In addition to any other sentence that a [sentencing ]court may impose, the court shall
+110 order an individual to:
+111 (a) pay restitution in accordance with Title 77, Chapter 38b, Crime Victims Restitution
+112 Act;
+113 (b) subject to Section 77-32b-104, pay the cost expended by an appropriate
+114 governmental entity under Section 77-30-24 for the extradition of the individual if
+115 the individual:
+116 (i) was extradited to this state, under Title 77, Chapter 30, Extradition, to resolve
+117 pending criminal charges; and
+118 (ii) is convicted of an offense in the county for which the individual is returned;
+119 (c) subject to Subsection (5) and Subsections 77-32b-104(2), (3), and (4), pay the cost of
+120 medical care, treatment, hospitalization, and related transportation, as described in
+121 Section 17-63-706, that is provided by a county to the individual while the individual
+122 is in a county correctional facility before and after sentencing if:
+123 (i) the individual is convicted of an offense that results in incarceration in the county
+124 correctional facility; and
+125 (ii)(A) the individual is not a state prisoner housed in the county correctional
+126 facility through a contract with the Department of Corrections; or
+127 (B) the reimbursement does not duplicate the reimbursement under Section
+128 64-13e-104 if the individual is a state probationary inmate or a state parole
+129 inmate; and
+130 (d) pay any other cost that the court determines is appropriate under Section 77-32b-104.
+131 (5) The cost of medical care under Subsection (4)(c) does not include expenses incurred by
+132 the county correctional facility in providing reasonable accommodation for an inmate
+133 qualifying as an individual with a disability as defined and covered by the Americans
+- 4 -
+
+12-04 15:29 S.B. 24
+134 with Disabilities Act, 42 U.S.C. Secs. 12101 through 12213, including medical and
+135 mental health treatment for the inmate's disability.
+136 Section 3. Section 78A-2-104 is amended to read:
+137 78A-2-104 (Effective 05/05/27). Judicial Council -- Creation -- Members --
+138 Terms and election -- Responsibilities -- Reports.
+139 (1) The Judicial Council is composed of:
+140 (a) the chief justice of the Supreme Court;
+141 (b) one member elected by the justices of the Supreme Court;
+142 (c) one member elected by the judges of the Court of Appeals;
+143 (d) one member elected by the judges of the Business and Chancery Court;
+144 (e) one member elected by the judges of the Constitutional Court if Chapter 5b,
+145 Constitutional Court, takes effect as described in Section 78A-5b-102;
+146 (f) six members elected by the judges of the district courts;
+147 (g) three members elected by the judges of the juvenile courts;
+148 (h) three members elected by the justice court judges; and
+149 (i) a member or ex officio member of the Board of Commissioners of the Utah State Bar
+150 who is an active member of the Utah State Bar in good standing at the time of
+151 election by the Board of Commissioners.
+152 (2) The Judicial Council shall have a seal.
+153 (3)(a) The chief justice of the Supreme Court shall act as presiding officer of the Judicial
+154 Council and chief administrative officer for the courts.
+155 (b) The chief justice shall vote only in the case of a tie.
+156 (4)(a) All members of the Judicial Council shall serve for three-year terms.
+157 (b) If a Judicial Council member should die, resign, retire, or otherwise fail to complete
+158 a term of office, the appropriate constituent group shall elect a member to complete
+159 the term of office.
+160 (c) In courts having more than one member, the members shall be elected to staggered
+161 terms.
+162 (d) The individual elected by the Board of Commissioners under Subsection (1)(i) may
+163 complete a three-year term of office on the Judicial Council even though the
+164 individual ceases to be a member or ex officio member of the Board of
+165 Commissioners.
+166 (e) The individual elected by the Board of Commissioners under Subsection (1)(i) shall
+167 be an active member of the Utah State Bar in good standing for the entire term of the
+- 5 -
+
+S.B. 24 12-04 15:29
+168 Judicial Council.
+169 (f) Elections are held under rules made by the Judicial Council.
+170 (5)(a) The Judicial Council is responsible for the development of uniform administrative
+171 policy for the courts throughout the state.
+172 (b) The presiding officer of the Judicial Council is responsible for the implementation of
+173 the policies developed by the Judicial Council and for the general management of the
+174 courts, with the aid of the state court administrator.
+175 (c) The Judicial Council has authority and responsibility to:
+176 (i) establish and assure compliance with policies for the operation of the courts,
+177 including uniform rules and forms; and
+178 (ii) publish and submit to the governor, the chief justice of the Supreme Court, and
+179 the Legislature an annual report of the operations of the courts, which shall
+180 include financial and statistical data and may include suggestions and
+181 recommendations for legislation.
+182 (6) The Judicial Council shall establish standards for the operation of the courts of the state,
+183 including facilities, court security, support services, and staff levels for judicial and
+184 support personnel.
+185 (7) The Judicial Council shall by rule:
+186 (a) establish the time and manner for destroying court records, including computer
+187 records; and
+188 (b) establish retention periods for court records.
+189 (8)(a) Consistent with the requirements of judicial office and security policies, the
+190 Judicial Council shall establish procedures to govern the assignment of state vehicles
+191 to public officers of the judicial branch.
+192 (b) The vehicles shall be marked in a manner consistent with Section 41-1a-407 and may
+193 be assigned for unlimited use, within the state only.
+194 (9)(a) The Judicial Council shall:
+195 (i) advise judicial officers and employees concerning ethical issues; and
+196 (ii) establish procedures for issuing informal and formal advisory opinions on ethical
+197 issues.
+198 (b) Compliance with an informal opinion is evidence of good faith compliance with the
+199 Code of Judicial Conduct.
+200 (c) A formal opinion constitutes a binding interpretation of the Code of Judicial Conduct.
+201 (10)(a) The Judicial Council shall establish written procedures authorizing the presiding
+- 6 -
+
+12-04 15:29 S.B. 24
+202 officer of the Judicial Council to appoint judges of courts of record by special or
+203 general assignment to serve temporarily in another level of court in a specific court or
+204 generally within that level.
+205 (b) The appointment under Subsection (10)(a) shall be:
+206 (i) for a specific period of time; and
+207 (ii) reported to the Judicial Council.
+208 (c) The Judicial Council shall develop the procedures described in this Subsection (10)
+209 in accordance with Subsection 78A-2-107(2) regarding the temporary appointment of
+210 judges.
+211 (11)(a) The Judicial Council may by rule designate municipalities in addition to those
+212 designated by statute as a location of a trial court of record.
+213 (b) There shall be at least one court clerk's office open during regular court hours in each
+214 county.
+215 (c) Any trial court of record may hold court in any municipality designated as a location
+216 of a court of record.
+217 (12) The Judicial Council shall by rule determine whether the administration of a court is
+218 the obligation of the Administrative Office of the Courts or whether the Administrative
+219 Office of the Courts should contract with local government for court support services.
+220 (13) The Judicial Council may by rule direct that a district court location be administered
+221 from another court location within the county.
+222 (14) The Judicial Council shall:
+223 (a) establish the Office of Guardian ad Litem in accordance with Chapter 2, Part 8,
+224 Guardian Ad Litem; and
+225 (b) establish and supervise a Guardian ad Litem Oversight Committee, in accordance
+226 with Section 78A-2-104.5.
+227 (15) The Judicial Council shall establish and maintain, in cooperation with the Office of
+228 Recovery Services within the Department of Health and Human Services, the part of the
+229 state case registry that contains records of each support order established or modified in
+230 the state on or after October 1, 1998, as is necessary to comply with the Social Security
+231 Act, 42 U.S.C. Sec. 654a.
+232 (16) No later than November 1, 2027, the Judicial Council shall report to the Judiciary
+233 Interim Committee:
+234 (a) whether the composition of and representation on the Judicial Council meets the
+235 needs of the judicial branch;
+- 7 -
+
+S.B. 24 12-04 15:29
+236 (b) whether the membership of the Judicial Council should be modified to improve
+237 governance of the judicial branch; and
+238 (c) any recommendations to the Legislature on the composition of the Judicial Council.
+239 Section 4. Section 78A-2-109.5 is amended to read:
+240 78A-2-109.5 (Effective 05/05/27) (Partially Repealed 01/01/28). Court data
+241 collection and reporting.
+242 (1) As used in this section, "department" means the Department of Criminal Justice created
+243 in Section 75E-2-102.
+244 (2) The Administrative Office of the Courts shall submit the following information to the
+245 department for each criminal case filed with the court:
+246 (a) case number;
+247 (b) the judicial district in which the criminal case was filed;
+248 [(b)] (c) the defendant's:
+249 (i) full name;
+250 (ii) offense tracking number; and
+251 (iii) date of birth;
+252 [(c)] (d) charges filed;
+253 [(d)] (e) if applicable, all enhancements to the charges against the defendant;
+254 [(e)] (f) initial appearance date;
+255 [(f)] (g) bail amount set by the court, if any;
+256 [(g)] (h) whether the defendant was represented by a public defender, private counsel, or
+257 pro se;
+258 [(h)] (i) whether the defendant has previously been convicted of an offense;
+259 [(i)] (j) final disposition of the charges; and
+260 [(j)] (k) if the defendant is convicted[,] :
+261 (i) the defendant's total score for any pretrial risk assessment used by a magistrate or
+262 judge in making a determination about pretrial release as described in Section
+263 77-20-205[.] ;
+264 (ii) the sentence that the court imposed for the conviction;
+265 (iii) the name of the judge who imposed the sentence; and
+266 (iv) the information described in Subsection 76-3-201(2)(d) regarding the adult
+267 sentencing and supervision length guidelines.
+268 (3)(a) The Administrative Office of the Courts shall submit the information described in
+269 Subsection (2) to the department on the 15th day of July and January of each year for
+- 8 -
+
+12-04 15:29 S.B. 24
+270 the previous six-month period ending the last day of June and December of each year
+271 in the form and manner selected by the department.
+272 (b) If the last day of the month is a Saturday, Sunday, or state holiday, the
+273 Administrative Office of the Courts shall submit the information described in
+274 Subsection (2) to the department on the next working day.
+275 (4) Before July 1 of each year, the Administrative Office of the Courts shall submit the
+276 following data on cases involving individuals charged with class A misdemeanors and
+277 felonies, broken down by judicial district, to the department for each preceding calendar
+278 year:
+279 (a) the number of cases in which a preliminary hearing is set and placed on the court
+280 calendar;
+281 (b) the median and range of the number of times that a preliminary hearing is continued
+282 in cases in which a preliminary hearing is set and placed on the court calendar;
+283 (c) the number of cases, and the average time to disposition for those cases, in which
+284 only written statements from witnesses are submitted as probable cause at the
+285 preliminary hearing;
+286 (d) the number of cases, and the average time to disposition for those cases, in which
+287 written statements and witness testimony are submitted as probable cause at the
+288 preliminary hearing;
+289 (e) the number of cases, and the average time to disposition for those cases, in which
+290 only witness testimony is submitted as probable cause at the preliminary hearing; and
+291 (f) the number of cases in which a preliminary hearing is held and the defendant is
+292 bound over for trial.
+293 (5) The department shall include the data collected under Subsection (4) in the department's
+294 annual report described in Section 75E-2-204.
+295 (6) No later than November 1, 2027, the Administrative Office of the Courts shall provide
+296 the Law Enforcement and Criminal Justice Interim Committee with a written report on,
+297 for each fiscal year that begins on and after July 1, 2024:
+298 (a) the total number of offenses, including the level of each offense, for which an
+299 enhancement was sought under Section 76-3-203.17;
+300 (b) the total number of offenses, including the level of each offense, that were enhanced
+301 under Section 76-3-203.17; and
+302 (c) the total amount of fines that were imposed under Section 76-3-203.17.
+303 Section 5. Effective Date.
+- 9 -
+
+S.B. 24 12-04 15:29
+304 This bill takes effect on May 5, 2027.
+- 10 -

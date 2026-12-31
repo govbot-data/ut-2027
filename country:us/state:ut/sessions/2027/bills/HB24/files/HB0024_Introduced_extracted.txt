@@ -1,0 +1,96 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-03 16:56 H.B. 24
+1 Resource Development Coordinating Committee Sunset Extension
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Carl R. Albrecht
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Natural Resources, Agriculture, and Environment Interim Committee recommended
+6 this bill.
+7 Legislative Vote: 14 voting for 0 voting against 5 absent
+8 General Description:
+9 This bill addresses the sunset repeal of the Resource Development Coordinating Committee.
+10 Highlighted Provisions:
+11 This bill:
+1 2 ▸ extends the sunset date for the Resource Development Coordinating Committee to July 1,
+13 2037.
+14 Money Appropriated in this Bill:
+15 None
+16 Other Special Clauses:
+17 None
+18 Utah Code Sections Affected:
+19 AMENDS:
+20 63I-1-263, as last amended by Laws of Utah 2026, Chapter 168
+21
+22 Be it enacted by the Legislature of the state of Utah:
+23 Section 1. Section 63I-1-263 is amended to read:
+24 63I-1-263 . Repeal dates: Titles 63A to 63O.
+25 (1) Subsection 63A-13-102(2), defining the term "advisory board," is repealed July 1, 2029.
+26 (2) Subsection 63A-13-201(7)(b)(ii), regarding reports to the Office of Inspector General of
+27 Medicaid Services Advisory Board, is repealed July 1, 2029.
+28 (3) Subsection 63A-13-201(8)(c)(ii), regarding reports to the Office of Inspector General of
+29 Medicaid Services Advisory Board, is repealed July 1, 2029.
+30 (4) Title 63A, Chapter 13, Part 7, Office of Inspector General of Medicaid Services
+H.B.
+24
+
+H.B. 24 12-03 16:56
+31 Advisory Board, is repealed July 1, 2029.
+32 (5) Title 63C, Chapter 4a, Constitutional and Federalism Defense Act, is repealed July 1,
+33 2028.
+34 (6) Title 63C, Chapter 18, Behavioral Health Crisis Response Committee, is repealed July
+35 1, 2029.
+36 (7) Title 63C, Chapter 25, State Finance Review Commission, is repealed July 1, 2027.
+37 (8) Title 63C, Chapter 27, Cybersecurity Commission, is repealed July 1, 2032.
+38 (9) Title 63C, Chapter 28, Ethnic Studies Commission, is repealed July 1, 2026.
+39 (10) Title 63C, Chapter 31, State Employee Benefits Advisory Commission, is repealed
+40 July 1, 2028.
+41 (11) Section 63G-6a-805, Purchase from community rehabilitation programs, is repealed
+42 July 1, 2036.
+43 (12) Section 63G-6b-402, Outcome-based Investment Grant Pilot Framework, is repealed
+44 July 1, 2031.
+45 (13) Title 63G, Chapter 21, Agreements to Provide State Services, is repealed July 1, 2028.
+46 (14) Title 63H, Chapter 4, Heber Valley Historic Railroad Authority, is repealed July 1,
+47 2029.
+48 (15) Subsection 63J-1-602.2(16), related to the Communication Habits to reduce
+49 Adolescent Threats (CHAT) Pilot Program, is repealed July 1, 2029.
+50 (16) Section 63L-11-204, Canyon resource management plan, is repealed July 1, 2027.
+51 (17) Title 63L, Chapter 11, Part 4, Resource Development Coordinating Committee, is
+52 repealed July 1, [2027] 2037.
+53 (18) Title 63M, Chapter 11, Utah Commission on Aging, is repealed July 1, 2031.
+54 (19) Title 63N, Chapter 2, Part 2, Enterprise Zone Act, is repealed July 1, 2028.
+55 (20) Subsection 63N-2-511(1)(b), regarding the Board of Tourism Development, is
+56 repealed July 1, 2030.
+57 (21) Section 63N-2-512, Hotel Impact Mitigation Fund, is repealed July 1, 2028.
+58 (22) Title 63N, Chapter 3, Part 9, Strategic Innovation Grant Pilot Program, is repealed July
+59 1, 2027.
+60 (23) Title 63N, Chapter 3, Part 11, Manufacturing Modernization Grant Program, is
+61 repealed July 1, 2028.
+62 (24) Title 63N, Chapter 4, Part 4, Rural Employment Expansion Program, is repealed July
+63 1, 2028.
+64 (25) Section 63N-4-804, Rural Opportunity Advisory Committee, is repealed July 1, 2027.
+- 2 -
+
+12-03 16:56 H.B. 24
+65 (26) Subsection 63N-4-805(5)(b), regarding the Rural Employment Expansion Program, is
+66 repealed July 1, 2028.
+67 (27) Subsection 63N-7-101(1), regarding the Board of Tourism Development, is repealed
+68 July 1, 2030.
+69 (28) Subsection 63N-7-102(3)(c), regarding a requirement for the Utah Office of Tourism
+70 to receive approval from the Board of Tourism Development, is repealed July 1, 2030.
+71 (29) Title 63N, Chapter 7, Part 2, Board of Tourism Development, is repealed July 1, 2030.
+72 Section 2. Effective Date.
+73 This bill takes effect on May 5, 2027.
+- 3 -

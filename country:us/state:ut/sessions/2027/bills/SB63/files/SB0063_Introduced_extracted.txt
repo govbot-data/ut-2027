@@ -1,0 +1,133 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-11 09:38 S.B. 63
+1 Outcome-based Investment Grant Pilot Framework Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Calvin R. Musselman
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends the Outcome-based Investment Grant Pilot Framework.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ corrects the name of an office within certain definitions in relation to the Outcome-based
+9 Investment Grant Pilot Framework.
+10 Money Appropriated in this Bill:
+11 None
+12 Other Special Clauses:
+13 None
+14 Utah Code Sections Affected:
+15 AMENDS:
+16 63G-6b-402, as enacted by Laws of Utah 2026, Chapter 168
+17
+18 Be it enacted by the Legislature of the state of Utah:
+19 Section 1. Section 63G-6b-402 is amended to read:
+20 63G-6b-402 . Outcome-based Investment Grant Pilot Framework.
+21 (1) As used in this section:
+22 (a) "Independent evaluator" means an individual or entity that:
+23 (i) is not involved in implementing a project receiving grant funding under the pilot
+24 framework; and
+25 (ii) meets the evaluation standards that the Office of the Legislative [Auditor General
+26 establishes] Fiscal Analyst and Governor's Office of Planning and Budget establish
+27 under this section.
+28 (b) "Evaluation framework" means the evaluation framework the Office of the
+29 Legislative [Auditor General establishes] Fiscal Analyst and Governor's Office of
+30 Planning and Budget establish in accordance with Subsection (5).
+S.B.
+63
+
+S.B. 63 12-11 09:38
+31 (c) "Pilot framework" means the Outcome-based Investment Grant Pilot Framework that
+32 this section establishes.
+33 (d) "Pre-analysis plan" means a written plan that:
+34 (i) a grant applicant submits during the grant application process and before
+35 beginning project implementation;
+36 (ii) identifies the specific outcomes the applicant intends the proposed project to
+37 achieve;
+38 (iii) specifies the metrics for measuring each intended outcome of the proposed
+39 project;
+40 (iv) describes the evaluation methodology that will apply to the proposed project,
+41 including any comparison to control data or counterfactual approach; and
+42 (v) complies with the standards that the Office of the Legislative [Auditor General
+43 establishes] Fiscal Analyst and Governor's Office of Planning and Budget establish
+44 under this section.
+45 (2)(a) This section creates a pilot framework governing the administration of certain
+46 competitive grant programs using measurable outcomes known as the
+47 Outcome-based Investment Grant Pilot Framework.
+48 (b) This section only applies to a grant that receives funding from an appropriation in
+49 which the Legislature expressly declares the intent for the administering agency to
+50 administer the grant under the pilot framework.
+51 (3) Upon an expression of legislative intent for an agency to administer a grant under the
+52 pilot framework in a legislative appropriation, the administering agency shall:
+53 (a) administer a grant program in accordance with the pilot framework; and
+54 (b) only award grants under the pilot framework for projects that comply with the
+55 evaluation framework described in Subsection (5).
+56 (4)(a) An applicant for a grant under the pilot framework shall submit an application:
+57 (i) in a form that the administering agency prescribes; and
+58 (ii) that includes a pre-analysis plan that:
+59 (A) identifies the intended outcomes of the proposed project; and
+60 (B) provides a significant measurement and evaluation framework to demonstrate
+61 the effect of the project on the intended outcomes.
+62 (b) The administering agency may not award a grant unless the administering agency
+63 determines that the applicants pre-analysis plan satisfies the evaluation framework
+64 requirements described in Subsection (5).
+- 2 -
+
+12-11 09:38 S.B. 63
+65 (5) The Office of the Legislative Fiscal Analyst and the Governor's Office of Planning and
+66 Budget shall establish:
+67 (a) an evaluation framework applicable to the pilot framework that includes standards
+68 governing:
+69 (i) acceptable outcome measures;
+70 (ii) required elements of a pre-analysis plan;
+71 (iii) acceptable evaluation methodologies; and
+72 (iv) minimum data collection and reporting requirements; and
+73 (b) standards governing independent evaluators, including:
+74 (i) independence and conflict-of-interest requirements;
+75 (ii) minimum qualifications and expertise;
+76 (iii) acceptable evaluation designs and levels of rigor; and
+77 (iv) reporting and transparency requirements.
+78 (6)(a) A recipient of a grant under this section shall participate in an independent
+79 evaluation of the funded project.
+80 (b) An independent evaluator shall:
+81 (i) measure and assess the extent to which the project caused the outcomes identified
+82 in the pre-analysis plan;
+83 (ii) compare actual outcomes to the projected outcomes in the pre-analysis plan using
+84 the metrics described in the pre-analysis plan; and
+85 (iii) provide a written report of the independent evaluation to the administering
+86 agency.
+87 (c) Unless the Legislature indicates otherwise in a specific appropriation for a grant
+88 under the framework, the administering agency may use up to 5% of funds the
+89 Legislature appropriates to procure the independent evaluation described in this
+90 Subsection (6).
+91 (d) The Office of the Legislative Auditor General may:
+92 (i) review the findings of an independent evaluation described in this Subsection (6);
+93 and
+94 (ii) assess the methodological rigor, validity, and reliability of the evaluation.
+95 (7) The administering agency shall annually report to the agency's relevant legislative
+96 appropriations subcommittee regarding the administration of the grant under the pilot
+97 framework, including:
+98 (a) a summary of the number and type of grants the administering agency awards under
+- 3 -
+
+S.B. 63 12-11 09:38
+99 the pilot framework;
+100 (b) the progress of grant projects;
+101 (c) available outcome data;
+102 (d) impact data; and
+103 (e) the results of any independent evaluations of a grant project.
+104 (8) Nothing in this section requires the administering agency to terminate funding solely
+105 based on evaluation results.
+106 Section 2. Effective Date.
+107 This bill takes effect on May 5, 2027.
+- 4 -

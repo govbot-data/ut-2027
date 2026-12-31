@@ -1,0 +1,187 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-11 11:17 H.J.R. 5
+1 Proposal to Amend Utah Constitution - Secretary of State
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Lisa Shepherd
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This joint resolution of the Utah Legislature proposes to amend the Utah Constitution to
+6 establish a Secretary of State.
+7 Highlighted Provisions:
+8 This resolution proposes to amend the Utah Constitution to:
+9 ▸ create the constitutional office of the Secretary of State;
+1 0 ▸ establish the qualifications, the term of office, and the duties of the Secretary of State;
+1 1 ▸ provide for compensation of the Secretary of State;
+1 2 ▸ provide the manner in which a vacancy in the office of Secretary of State is filled; and
+1 3 ▸ make conforming changes.
+14 Other Special Clauses:
+15 This resolution directs the lieutenant governor to submit this proposal to voters.
+16 This resolution provides a contingent effective date of January 1, 2029 for this proposal.
+17 Utah Constitution Sections Affected:
+18 AMENDS:
+19 Article VII, Section 1
+20 Article VII, Section 2
+21 Article VII, Section 3
+22 Article VII, Section 10
+23 Article VII, Section 18
+24 ENACTS:
+25 Article VII, Section 22
+26
+27 Be it resolved by the Legislature of the state of Utah, two-thirds of all members elected to each
+28 of the two houses voting in favor thereof:
+29 Section 1. It is proposed to amend Utah Constitution, Article VII, Section 1, to read:
+30 Article VII, Section 1 . Executive Department officers -- Terms, residence, and
+H.J.R.
+5
+
+H.J.R. 5 12-11 11:17
+31 duties.
+32 (1) The elective constitutional officers of the Executive Department shall consist of
+33 Governor, Lieutenant Governor, State Auditor, State Treasurer, [and ]Attorney General,
+34 and Secretary of State.
+35 (2) Each officer shall:
+36 (a) hold office for four years beginning on the first Monday of January next after their
+37 election;
+38 (b) during their terms of office reside within the state; and
+39 (c) perform such duties as are prescribed by this Constitution and as provided by statute.
+40 (3) The election of the first Secretary of State after the adoption of Article VII, Section 22,
+41 shall occur at the general election in 2030.
+42 Section 2. It is proposed to amend Utah Constitution, Article VII, Section 2, to read:
+43 Article VII, Section 2 . Election of officers -- Governor and Lieutenant Governor
+44 elected jointly.
+45 (1) The officers provided for in Article VII, Section 1 shall be elected by the qualified
+46 voters of the state at the time and place of voting for members of the Legislature. The
+47 candidates respectively having the highest number of votes cast for the office voted for
+48 shall be elected. If two or more candidates have an equal and the highest number of
+49 votes for any one of the offices, the two houses of the Legislature at its next session shall
+50 elect by joint ballot one of those candidates for that office.
+51 (2) In the election the names of the candidates for Governor and Lieutenant Governor for
+52 each political party shall appear together on the ballot and the votes cast for a candidate
+53 for Governor shall be considered as also cast for the candidate for Lieutenant Governor.
+54 Section 3. It is proposed to amend Utah Constitution, Article VII, Section 3, to read:
+55 Article VII, Section 3 . Qualifications of officers.
+56 (1) To be eligible for the office of Governor or Lieutenant Governor a person shall be 30
+57 years of age or older at the time of election.
+58 (2) To be eligible for the office of Attorney General a person shall be 25 years of age or
+59 older, at the time of election, admitted to practice before the Supreme Court of the State
+60 of Utah, and in good standing at the bar.
+61 (3) To be eligible for the office of State Auditor, [or ]State Treasurer, or Secretary of State,
+62 a person shall be 25 years of age or older at the time of election.
+63 (4) No person is eligible to any of the offices provided for in Article VII, Section 1 unless at
+64 the time of election that person is a qualified voter and has been a resident citizen of the
+- 2 -
+
+12-11 11:17 H.J.R. 5
+65 state for five years next preceding the election.
+66 Section 4. It is proposed to amend Utah Constitution, Article VII, Section 10, to read:
+67 Article VII, Section 10 . Governor's appointive power -- Governor to appoint to
+68 fill vacancy in other state offices -- Vacancy in the office of the Lieutenant Governor.
+69 (1)(a) The Governor shall nominate, and by and with consent of the Senate, appoint all
+70 State and district officers whose offices are established by this Constitution, or which
+71 may be created by law, and whose appointment or election is not otherwise provided
+72 for.
+73 (b) If, during the recess of the Senate, a vacancy occurs in any State or district office, the
+74 Governor shall appoint some qualified person to discharge the duties thereof until the
+75 next meeting of the Senate, when the Governor shall nominate some person to fill
+76 such office.
+77 (2) If the office of State Auditor, State Treasurer, [or ]Attorney General, or Secretary of
+78 State be vacated by death, resignation, or otherwise, it shall be the duty of the Governor
+79 to fill the same by appointment, from the same political party as the removed person;
+80 and the appointee shall hold office until a successor shall be elected and qualified, as
+81 provided by law.
+82 (3)(a) A vacancy in the office of Lieutenant Governor occurs when:
+83 (i) the Lieutenant Governor dies, resigns, is removed from office following
+84 impeachment, becomes Governor under Article VII, Section 11, ceases to reside
+85 within the State, or is determined, as provided in Subsection (3)(b), to have a
+86 disability that renders the Lieutenant Governor unable to discharge the duties of
+87 office for the remainder of the Lieutenant Governor's term of office; or
+88 (ii) the Lieutenant Governor-elect fails to take office because of the Lieutenant
+89 Governor-elect's death, failure to qualify for office, or disability, determined as
+90 provided in Subsection (3)(b), that renders the Lieutenant Governor-elect unable
+91 to discharge the duties of office for the Lieutenant Governor-elect's full term of
+92 office.
+93 (b)(i) Except when the disability of a Lieutenant Governor is determined under
+94 Article VII, Section 11, Subsection (6) because the Lieutenant Governor is acting
+95 as Governor under Article VII, Section 11, Subsection (5), the disability of a
+96 Lieutenant Governor or Lieutenant Governor-elect shall be determined by a
+97 written declaration stating that the Lieutenant Governor or Lieutenant
+98 Governor-elect is unable to discharge the powers and duties of the office.
+- 3 -
+
+H.J.R. 5 12-11 11:17
+99 (ii) The written declaration under Subsection (3)(b)(i) shall be transmitted to the
+100 Supreme Court and shall be signed by:
+101 (A) the Governor; or
+102 (B)(I) the Lieutenant Governor, if the Lieutenant Governor is the subject of the
+103 declaration; or
+104 (II) the Lieutenant Governor-elect, if the Lieutenant Governor-elect is the
+105 subject of the declaration.
+106 (iii) If the Lieutenant Governor or Lieutenant Governor-elect, as the case may be,
+107 disputes a declaration transmitted by the Governor under Subsection (3)(b)(i), the
+108 Lieutenant Governor or Lieutenant Governor-elect may, within ten days after the
+109 declaration is transmitted to the Supreme Court, file a petition requesting the
+110 Supreme Court to determine whether a disability exists as stated in the Governor's
+111 declaration.
+112 (iv) In determining whether a disability exists, the Supreme Court shall follow
+113 procedures that the Court establishes, unless the Legislature by statute establishes
+114 procedures for the Supreme Court to follow in determining whether a disability
+115 exists.
+116 (v) A determination of disability under this Subsection (3)(b) is final and conclusive.
+117 (c)(i) If a vacancy in the office of Lieutenant Governor occurs, the Governor shall,
+118 with the consent of the Senate, appoint a person as Lieutenant Governor, to serve:
+119 (A) except as provided in Subsection (3)(c)(i)(B), the remainder of the unexpired
+120 term; or
+121 (B) until the first Monday in January of the year following the next regular general
+122 election after the vacancy occurs, if an election is held for Governor and
+123 Lieutenant Governor under Article VII, Section 11, Subsection (4).
+124 (ii) The person appointed as Lieutenant Governor under Subsection (3)(c)(i) shall be
+125 from the same political party as the Governor.
+126 (iii) Neither the President of the Senate nor the Speaker of the House of
+127 Representatives may, while acting as Governor under Article VII, Section 11,
+128 Subsection (5), appoint a person as Lieutenant Governor to fill a vacancy in that
+129 office.
+130 Section 5. It is proposed to amend Utah Constitution, Article VII, Section 18, to read:
+131 Article VII, Section 18 . Compensation of state and local officers.
+132 (1) The Governor, Lieutenant Governor, State Auditor, State Treasurer, Attorney General,
+- 4 -
+
+12-11 11:17 H.J.R. 5
+133 Secretary of State, and any other state officer as the Legislature may provide, shall
+134 receive for their services a fixed and definite compensation as provided by law.
+135 (2)(a) The compensation provided for in Subsection (1) shall be in full for all services
+136 rendered by those officers in any official capacity or employment during their terms
+137 of office.
+138 (b) An officer may not receive for the performance of any official duty any fee for
+139 personal use, but all fees fixed by the Legislature for the performance by [ ]any of
+140 them of any official duty shall be collected in advance and deposited with the
+141 appropriate treasury.
+142 (c) The Legislature may provide for the payment of actual and necessary expenses of
+143 those officers while traveling in the performance of official duties.
+144 Section 6. It is proposed to enact Utah Constitution, Article VII, Section 22, to read:
+145 Article VII, Section 22 . Duties.
+146 The Secretary of State shall:
+147 (1) oversee and generally supervise, as provided by statute, all elections, and functions
+148 relating to elections, in the state, except that the Legislature may, by statute, grant
+149 authority relating to elections to another state official when the Secretary of State has a
+150 conflict of interest in the exercise of that authority; and
+151 (2) perform other duties as may be provided by statute.
+152 Section 7. Submittal to voters.
+153 The lieutenant governor is directed to submit this proposed amendment to the voters of
+154 the state at the next regular general election in the manner provided by law.
+155 Section 8. Contingent effective date.
+156 If the amendment proposed by this joint resolution is approved by a majority of those
+157 voting on it at the next regular general election, the amendment shall take effect on January 1,
+158 2029.
+- 5 -

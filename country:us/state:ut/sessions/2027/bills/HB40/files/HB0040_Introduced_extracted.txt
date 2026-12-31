@@ -1,0 +1,981 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-07 13:21 H.B. 40
+1 First Responder Mental Health Adjustments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Ryan D. Wilcox
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Law Enforcement and Criminal Justice Interim Committee recommended this bill.
+6 Legislative Vote: 10 voting for 0 voting against 4 absent
+7 General Description:
+8 This bill addresses resiliency training and support for first responders.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ creates a chief resiliency officer appointed by the commissioner of public safety;
+1 2 ▸ requires the chief resiliency officer to adopt a statewide resiliency curriculum and create a
+13 statewide list of resiliency program officers;
+1 4 ▸ requires certain first responder agencies to designate a resiliency program officer who is
+15 required to:
+16 ● complete annual training in the statewide resiliency curriculum; and
+17 ● train other peace officers in resiliency skills and offer support to other first responders;
+1 8 ▸ provides that certain communications with resiliency peace officers are confidential and
+19 protected under the Government Records Access and Management Act;
+2 0 ▸ establishes reporting requirements;
+2 1 ▸ provides rulemaking authority;
+2 2 ▸ defines terms; and
+2 3 ▸ makes technical and conforming changes.
+24 Money Appropriated in this Bill:
+25 None
+26 Other Special Clauses:
+27 None
+28 Utah Code Sections Affected:
+29 AMENDS:
+30 53-1-102, as last amended by Laws of Utah 2026, Chapter 49
+H.B.
+40
+
+H.B. 40 12-07 13:21
+31 53-6-202, as last amended by Laws of Utah 2026, Chapter 394
+32 53-7-204, as last amended by Laws of Utah 2026, Chapter 333
+33 53-21-102, as last amended by Laws of Utah 2026, Chapter 469
+34 63G-2-305, as last amended by Laws of Utah 2026, Chapter 370
+35 ENACTS:
+36 53-21-106, Utah Code Annotated 1953
+37
+38 Be it enacted by the Legislature of the state of Utah:
+39 Section 1. Section 53-1-102 is amended to read:
+40 53-1-102 . Definitions.
+41 (1) As used in this title:
+42 (a) "Capitol hill complex" means capitol hill, as defined in Section 63O-1-101.
+43 (b) "Chief resiliency officer" means the chief resiliency officer appointed under Section
+44 53-21-106.
+45 [(b)] (c) "Commissioner" means the commissioner of public safety appointed under
+46 Section 53-1-107.
+47 [(c)] (d) "Department" means the Department of Public Safety created in Section
+48 53-1-103.
+49 [(d)] (e) "Governor-elect" means an individual whom the board of canvassers determines
+50 to be the successful candidate for governor after a general election for the office of
+51 governor.
+52 [(e)] (f) "Institution of higher education" means the same as that term is defined in
+53 Section 53H-1-101.
+54 [(f)] (g) "Law enforcement agency" means an entity or division of:
+55 (i)(A) the federal government, a state, or a political subdivision of a state;
+56 (B) an institution of higher education; or
+57 (C) a private institution of higher education, if the entity or division is certified by
+58 the commissioner under Title 53, Chapter 19, Certification of Private Law
+59 Enforcement Agency; and
+60 (ii) that exists primarily to prevent and detect crime and enforce criminal laws,
+61 statutes, and ordinances.
+62 [(g)] (h) "Law enforcement officer" means the same as that term is defined in Section
+63 53-13-103.
+64 [(h)] (i) "Motor vehicle" means every self-propelled vehicle and every vehicle propelled
+- 2 -
+
+12-07 13:21 H.B. 40
+65 by electric power obtained from overhead trolley wires, but not operated upon rails,
+66 except motorized wheel chairs and vehicles moved solely by human power.
+67 [(i)] (j) "Peace officer" means any officer certified in accordance with Title 53, Chapter
+68 13, Peace Officer Classifications.
+69 [(j)] (k) "Public official" means:
+70 (i) a member of the Legislature;
+71 (ii) an individual elected to a position in the executive branch of state government;
+72 (iii) an individual appointed to or employed in a position in the executive or
+73 legislative branch of state government, if that individual:
+74 (A) occupies a policymaking position;
+75 (B) makes purchasing or contracting decisions;
+76 (C) drafts legislation or makes rules;
+77 (D) determines rates or fees; or
+78 (E) makes adjudicative decisions;
+79 (iv) an elected member of a local government, as defined in Section 36-11-102;
+80 (v) an individual appointed to or employed in a position in a local government, as
+81 defined in Section 36-11-102, if that individual:
+82 (A) occupies a policymaking position;
+83 (B) makes purchasing or contracting decisions;
+84 (C) drafts ordinances or resolutions, or drafts or makes rules;
+85 (D) determines rates or fees; or
+86 (E) makes adjudicative decisions;
+87 (vi) a member of a board of education, as defined in Section 36-11-102;
+88 (vii) an individual appointed to or employed in a position under a board of education,
+89 as defined in Section 36-11-102, if that individual:
+90 (A) occupies a policymaking position;
+91 (B) makes purchasing or contracting decisions;
+92 (C) drafts resolutions or policies, or drafts or makes rules;
+93 (D) determines rates or fees;
+94 (E) makes decisions relating to an education budget or the expenditure of public
+95 money; or
+96 (F) makes adjudicative decisions; or
+97 (viii) an immediate family member of an individual described in Subsections [(1)(i)(i)
+98 through (vii)] (1)(k)(i) through (vii).
+- 3 -
+
+H.B. 40 12-07 13:21
+99 (l) "Resiliency program officer" means the individual a first responder agency designates
+100 to fulfill the duties described in Section 53-21-102.
+101 (m) "Statewide resiliency curriculum" means the statewide standardized resiliency
+102 curriculum the chief resiliency officer adopts in accordance with Section 53-21-106.
+103 [(k)] (n) "Vehicle" means every device in, upon, or by which any person or property is or
+104 may be transported or drawn upon a highway, excepting devices used exclusively
+105 upon stationary rails or tracks.
+106 (2) The definitions provided in Subsection (1) are to be applied throughout this title in
+107 addition to definitions that are applicable to specific chapters or parts.
+108 Section 2. Section 53-6-202 is amended to read:
+109 53-6-202 . Basic training course -- Completion required -- Annual training --
+110 Prohibition from exercising powers -- Reinstatement -- Resiliency officer designation --
+111 Resiliency officer training.
+112 (1)(a) The director shall:
+113 (i)(A) suggest and prepare subject material; and
+114 (B) schedule instructors for basic training courses; or
+115 (ii) review the material and instructor choices submitted by a certified academy.
+116 (b) The subject material, instructors, and schedules shall be approved or disapproved by
+117 a majority vote of the council.
+118 (2) The materials shall be reviewed and approved by the council on or before July 1st of
+119 each year and may from time to time be changed or amended by majority vote of the
+120 council.
+121 (3) The basic training in a certified academy:
+122 (a) shall be appropriate for the basic training of peace officers in the techniques of law
+123 enforcement in the discretion of the director;
+124 (b) may not include the use of chokeholds, carotid restraints, or any act that impedes the
+125 breathing or circulation of blood likely to produce a loss of consciousness, as a valid
+126 method of restraint; and
+127 (c) shall include instruction on identifying, responding to, and reporting a criminal
+128 offense that is motivated by a personal attribute as that term is defined in Section
+129 76-3-203.14.
+130 (4)(a) All peace officers shall satisfactorily complete the basic training course or the
+131 waiver process provided for in this chapter as well as annual certified training of not
+132 less than 40 hours as the director, with the advice and consent of the council, directs.
+- 4 -
+
+12-07 13:21 H.B. 40
+133 (b) A peace officer who fails to satisfactorily complete the annual training described in
+134 Subsection (4)(a) shall automatically be prohibited from exercising peace officer
+135 powers until any deficiency is made up.
+136 (c) The annual training described in Subsection (4)(a) shall include training focused on
+137 arrest control and de-escalation training.
+138 (5)(a) Beginning July 1, 2024, all peace officers who are currently employed shall
+139 participate in a training at least every three years focused on the following:
+140 (i) mental health and other crisis intervention responses;
+141 (ii) intervention responses for mental illnesses, autism spectrum disorder, and other
+142 neurological and developmental disorders; [and]
+143 (iii) responses to sexual traumas and investigations of sexual assault and sexual abuse
+144 in accordance with Section 53-10-908[.] ; and
+145 (iv) the statewide resiliency curriculum the chief resiliency officer adopts in
+146 accordance with Section 53-21-106.
+147 (b) Any training in which a peace officer participates as described in Subsection (5)(a)
+148 shall count toward the peace officer's 40-hour required annual training described in
+149 Subsection (4)(a) for the year in which the peace officer participated in the training.
+150 (6)(a) The director or the director's designee, in coordination with the council, shall
+151 promulgate the standards for the trainings described in Subsection (4).
+152 (b) The chief law enforcement officer or executive officer of the peace officer's
+153 employing agency shall determine if a peace officer has complied with the standards
+154 established under Subsection (6)(a).
+155 (7)(a) Beginning July 1, 2026, each local law enforcement agency shall ensure that at
+156 least one peace officer employed by the agency completes specialized cryptocurrency
+157 investigation training at least once every three years, focused on:
+158 (i) advanced cryptocurrency tracing and blockchain analysis techniques;
+159 (ii) digital asset seizure procedures and evidence preservation;
+160 (iii) use of cryptocurrency investigation tools and software;
+161 (iv) legal requirements for cryptocurrency search warrants and subpoenas;
+162 (v) coordination with federal agencies and cryptocurrency exchanges; and
+163 (vi) recovery and liquidation of seized digital assets.
+164 (b) The director or the director's designee, in coordination with the council, shall create
+165 standards for the trainings described in Subsection (7)(a).
+166 (c) The chief law enforcement officer or executive officer of the peace officer's
+- 5 -
+
+H.B. 40 12-07 13:21
+167 employing agency shall determine if a peace officer has complied with the standards
+168 created under Subsection (7)(b).
+169 (d) A peace officer who completes the specialized training described in Subsection (7)(a)
+170 may assist other local law enforcement agencies with cryptocurrency investigations.
+171 (8) Beginning July 1, 2027, each local law enforcement agency shall ensure that:
+172 (a) at least one peace officer employed by the agency is designated as the agency's
+173 resiliency program officer under Section 53-21-102; and
+174 (b) the designated resiliency program officer completes:
+175 (i) annually, training using the statewide resiliency curriculum that the chief
+176 resiliency officer provides; and
+177 (ii) any other training for resiliency program officers the chief resiliency officer
+178 adopts and the department requires in rules the department makes in accordance
+179 with Title 63G, Chapter 3, Utah Administrative Rulemaking Act.
+180 Section 3. Section 53-7-204 is amended to read:
+181 53-7-204 . Duties of Utah Fire Prevention Board -- Unified Code Analysis
+182 Council -- Local administrative duties.
+183 (1) The board shall:
+184 (a) administer the state fire code as the standard in the state;
+185 (b) subject to the state fire code, make rules in accordance with Title 63G, Chapter 3,
+186 Utah Administrative Rulemaking Act:
+187 (i) establishing standards for the prevention of fire and for the protection of life and
+188 property against fire and panic in any:
+189 (A) publicly owned building, including all public and private schools, colleges,
+190 and university buildings;
+191 (B) building or structure used or intended for use as an asylum, a mental hospital,
+192 a hospital, a sanitarium, a home for the elderly, an assisted living facility, a
+193 children's home or day care center, or any building or structure used for a
+194 similar purpose; or
+195 (C) place of assemblage where 50 or more persons may gather together in a
+196 building, structure, tent, or room for the purpose of amusement, entertainment,
+197 instruction, or education;
+198 (ii) establishing safety and other requirements for placement and discharge of display
+199 fireworks on the basis of:
+200 (A) the state fire code; and
+- 6 -
+
+12-07 13:21 H.B. 40
+201 (B) relevant publications of the National Fire Protection Association;
+202 (iii) establishing safety standards for retail storage, handling, and sale of a division
+203 1.4G common state approved explosive;
+204 (iv) defining methods to establish proof of competence to place and discharge display
+205 fireworks, special effects fireworks, and flame effects;
+206 (v) subject to Subsection (2), creating a uniform statewide policy regarding a state,
+207 county, special district, and local government entity's safe seizure, storage, and
+208 repurposing, destruction, or disposal of a division 1.1G explosive, division 1.2G
+209 explosive, division 1.3G explosive, or division 1.4G explosive that:
+210 (A) is illegal; or
+211 (B) a person uses or handles in an illegal manner;
+212 (vi) deputizing qualified persons to act as deputy fire marshals, and to secure special
+213 services in emergencies;
+214 (vii) implementing Section 15A-1-403;
+215 (viii) establishing criteria for the certification of firefighters, pump operators,
+216 instructors, fire officers, fire investigators, and rescue personnel not certified or
+217 licensed under any other section of the Utah Code;
+218 (ix) establishing criteria for the certification of firefighters designated as a resiliency
+219 program officer under Section 53-1-102, that includes a requirement that the
+220 firefighter annually complete training provided by the chief resiliency officer
+221 using the statewide resiliency training, and other training established in rules the
+222 commissioner makes under Section 53-21-106, in coordination with the board;
+223 [(ix)] (x) establishing criteria for training and safety equipment grants for fire
+224 departments enrolled in firefighter certification;
+225 [(x)] (xi) establishing ongoing training standards for hazardous materials emergency
+226 response agencies;
+227 [(xi)] (xii) establishing criteria for the fire safety inspection of a food truck; and
+228 [(xii)] (xiii) establishing criteria for the accreditation and reaccreditation of fire
+229 service training organizations;
+230 (c) recommend to the commissioner a state fire marshal;
+231 (d) develop policies under which the state fire marshal and the state fire marshal's
+232 authorized representatives will perform;
+233 (e) provide for the employment of field assistants and other salaried personnel as
+234 required;
+- 7 -
+
+H.B. 40 12-07 13:21
+235 (f) prescribe the duties of the state fire marshal and the state fire marshal's authorized
+236 representatives;
+237 (g) provide technical expertise, advice, and support to Utah Valley University in the
+238 establishment and operation of the fire and rescue training program described in
+239 Section 53H-4-705;
+240 (h) establish a statewide fire statistics program for the purpose of gathering fire data
+241 from all political subdivisions of the state;
+242 (i) coordinate the efforts of all people engaged in fire suppression in the state;
+243 (j) work aggressively with the local political subdivisions to reduce fire losses;
+244 (k) regulate the sale and servicing of portable fire extinguishers and automatic fire
+245 suppression systems in the interest of safeguarding lives and property;
+246 (l) establish a certification program for persons who inspect and test automatic fire
+247 sprinkler systems;
+248 (m) establish a certification program for persons who inspect and test fire alarm systems;
+249 (n) establish a certification for persons who provide response services regarding
+250 hazardous materials emergencies;
+251 (o) in accordance with Section 53-7-602, establish a licensing and certification program
+252 for carbon dioxide systems;
+253 (p) in accordance with Sections 15A-1-403 and 68-3-14, submit a written report to the
+254 Business and Labor Interim Committee; and
+255 (q) jointly create the Unified Code Analysis Council with the Uniform Building Code
+256 Commission in accordance with Section 15A-1-203.
+257 (2)(a) In the rules that the board makes under Subsection (1)(b)(v), the board shall
+258 include a provision prohibiting a state, county, special district, or local government
+259 entity from disposing of an item described in Subsection (1)(b)(v) by means of open
+260 burning, except under circumstances described in the rule.
+261 (b) When making a rule under Subsection (1)(b)(v), the board shall:
+262 (i) review and include applicable references to:
+263 (A) requirements described in Title 15A, Chapter 5, State Fire Code Act; and
+264 (B) provisions of the International Fire Code; and
+265 (ii) consider the appropriate role of the following in relation to the rule:
+266 (A) the federal Bureau of Alcohol, Tobacco, Firearms, and Explosives; and
+267 (B) a firework wholesaler or distributor.
+268 (3) The board may incorporate in its rules by reference, in whole or in part:
+- 8 -
+
+12-07 13:21 H.B. 40
+269 (a) the state fire code; or
+270 (b) subject to the state fire code, a nationally recognized and readily available standard
+271 pertaining to the protection of life and property from fire, explosion, or panic.
+272 (4) The following functions shall be administered locally by a city, county, or fire
+273 protection district:
+274 (a) issuing permits, including open burning permits pursuant to Sections 11-7-1 and
+275 19-2-114;
+276 (b) creating a local board of appeals in accordance with the state fire code; and
+277 (c) subject to the state fire code and the other provisions of this chapter, establishing,
+278 modifying, or deleting fire flow and water supply requirements.
+279 Section 4. Section 53-21-102 is amended to read:
+280 53-21-102 . Mental health services -- Requirement to provide -- Eligibility --
+281 Confidentiality -- Requests -- Reporting noncompliance -- Designation -- Resiliency
+282 program officer duties.
+283 (1) As used in this section, "public safety portal" means the data portal created in Section [
+284 63A-16-1002] 75E-2-210.
+285 (2) Every first responder agency within the state shall provide or make available mental
+286 health resources to:
+287 (a) all first responders;
+288 (b) the spouse and children of first responders;
+289 (c) surviving spouses of first responders whose death is classified as a line-of-duty death
+290 under Title 49, Utah State Retirement and Insurance Benefit Act;
+291 (d) retired or separated first responders for at least three years from the date that the
+292 retired or separated first responder requests mental health resources, regardless of any
+293 subsequent employment as a non-first responder; and
+294 (e) spouses of retired or separated first responders for at least three years from the date
+295 that the spouse of the retired or separated first responder requests mental health
+296 resources, regardless of any subsequent employment as a non-first responder.
+297 (3) All access by first responders and their families to mental health resources shall be kept
+298 confidential.
+299 (4) A first responder agency shall:
+300 (a) annually provide information to all employed first responders regarding:
+301 (i) the availability of mental health resources under this section, including:
+302 (A) for individuals in addition to the first responders as described in Subsection (2);
+- 9 -
+
+H.B. 40 12-07 13:21
+303 and
+304 (B) subsequent to a separation or retirement;
+305 (ii) how to access the mental health resources under this section; and
+306 (iii) directions on how to appeal a denial of mental health resources under this section
+307 to the department, as provided under Section 53-21-104.3; and
+308 (b)(i) assign a designated mental health resources liaison;
+309 (ii) inform the [department] chief resiliency officer of the identity of the designated
+310 mental health resources liaison; and
+311 (iii) update the [department] chief resiliency officer as to the identity of the designated
+312 mental health resources liaison when a new individual is assigned.
+313 (5)(a)(i) The department shall annually submit a report to the Law Enforcement and
+314 Criminal Justice Interim Committee, on or before the date of the committee's
+315 November meeting, on first responder agencies' compliance with this section.
+316 (ii) The department may fulfill the requirement described in Subsection (5)(a)(i) by
+317 conducting a survey of first responder agencies and reporting the first responder
+318 agencies' responses related to the first responder agencies' compliance with this
+319 section.
+320 (b) The department shall submit a copy of the report described in Subsection (5)(a) to
+321 the public safety portal as described in Section [63A-16-1002] 75E-2-210.
+322 (6) By July 1, 2027:
+323 (a) each law enforcement agency shall designate a peace officer to be a resiliency
+324 program officer; and
+325 (b) each first responder agency that is not a small first responder agency and that
+326 employs a first responder to provide fire protection shall designate a firefighter to be
+327 a resiliency program officer.
+328 (7) Resiliency program officers shall:
+329 (a) annually complete training;
+330 (b) provide training in resiliency skills to other first responders in the resiliency program
+331 officer's first responder agency;
+332 (c) upon request, provide resiliency skills training or peer support to first responders in
+333 other first responder agencies; and
+334 (d) provide referrals to mental health resources to any first responder in any first
+335 responder agency upon request, including:
+336 (i) resources described in this chapter;
+- 10 -
+
+12-07 13:21 H.B. 40
+337 (ii) resources described in Section 53-2d-206; and
+338 (iii) peer counseling described in Section 78B-5-903.
+339 (8)(a) Communications between a first responder and a resiliency program officer for
+340 the purpose of requesting or receiving peer support are confidential and may be
+341 classified as protected under Title 63G, Chapter 2, Government Records Access and
+342 Management Act.
+343 (b) A resiliency program officer may only disclose confidential communications
+344 described in Subsection (8)(a):
+345 (i)(A) to report an ongoing crime; or
+346 (B) if the first responder poses a substantial danger to self or others; and
+347 (ii) in accordance with the statewide resiliency curriculum.
+348 Section 5. Section 53-21-106 is enacted to read:
+349 53-21-106 . Chief resiliency officer -- Duties -- Statewide resiliency curriculum --
+350 Statewide list of resiliency program officers.
+351 (1) As used in this section, "public safety portal" means the data portal created in Section
+352 75E-2-210.
+353 (2) The commissioner shall appoint a chief resiliency officer.
+354 (3) The chief resiliency officer shall:
+355 (a) adopt a statewide resiliency curriculum consistent with industry best practices;
+356 (b) provide training using the statewide resiliency curriculum to all resiliency program
+357 officers;
+358 (c) coordinate with designated mental health resources liaisons and resiliency program
+359 officers to:
+360 (i) implement the statewide resiliency curriculum;
+361 (ii) provide mental health resources to first responders; and
+362 (iii) assist resiliency program officers in training other first responders in resiliency
+363 skills;
+364 (d) provide referrals to first responder agencies and first responders to available mental
+365 health resources;
+366 (e) create and make available to all first responders and first responder agencies a
+367 statewide list of all resiliency program officers, including contact information;
+368 (f) create a comprehensive list of all first responder agencies;
+369 (g) submit the lists created under Subsections (3)(a) and (3)(f) to the public safety portal;
+370 (h) communicate to first responder agencies about the mental health resources available
+- 11 -
+
+H.B. 40 12-07 13:21
+371 to first responders, including:
+372 (i) the statewide resiliency curriculum;
+373 (ii) resiliency program officers; and
+374 (iii) the mental health resources described in Section 53-21-102;
+375 (i) survey first responders and annually report to the Law Enforcement and Criminal
+376 Justice Interim Committee, on or before the date of the committee's November
+377 meeting, the percentage of first responders who report knowledge of, or use of
+378 resources provided by:
+379 (i) the statewide resiliency curriculum;
+380 (ii) resiliency program officers; and
+381 (iii) mental health resources described in Section 53-21-102; and
+382 (j) perform other duties:
+383 (i) described in Section 53-21-102; and
+384 (ii) as assigned by the commissioner.
+385 (4) The commissioner shall make rules in accordance with Title 63G, Chapter 3, Utah
+386 Administrative Rulemaking Act, to implement the requirements of this section and
+387 requirements related to resiliency program officers described in Sections 53-6-202 and
+388 53-21-102, including to establish:
+389 (a) best practices for the statewide resiliency curriculum;
+390 (b) additional training for resiliency program officers, including in coordination with the
+391 Utah Fire Safety Board for resiliency program officers who are firefighters;
+392 (c) benchmarks for the report described in Subsection (3)(i); and
+393 (d) remedial actions for failure to meet benchmarks described in Subsection (4)(c).
+394 Section 6. Section 63G-2-305 is amended to read:
+395 63G-2-305 . Protected records.
+396 The following records are protected if properly classified by a governmental entity:
+397 (1) trade secrets as defined in Section 13-24-2 if the person submitting the trade secret
+398 provides the governmental entity with the information specified in Section 63G-2-309;
+399 (2)(a) commercial information or nonindividual financial information obtained from a
+400 person if:
+401 (i) disclosure of the information could reasonably be expected to result in unfair
+402 competitive injury to the person submitting the information or would impair the
+403 ability of the governmental entity to obtain necessary information in the future;
+404 (ii) the person submitting the information has a greater interest in prohibiting access
+- 12 -
+
+12-07 13:21 H.B. 40
+405 than the public in obtaining access; and
+406 (iii) the person submitting the information provides the governmental entity with the
+407 information specified in Section 63G-2-309; or
+408 (b) confidential economic development information:
+409 (i)(A) if the information is related to an economic development opportunity;
+410 (B) that a person provides to a governmental entity involved with recruiting or
+411 negotiating with the person to expand the person's existing business within the
+412 state or bring a new business to the state; and
+413 (C) if the person submitting the information provides the governmental entity with
+414 the information specified in Section 63G-2-309; or
+415 (ii) that takes the form of a nondisclosure agreement between a person and a
+416 governmental entity exploring an economic development opportunity;
+417 (3) commercial or financial information acquired or prepared by a governmental entity to
+418 the extent that disclosure would lead to financial speculations in currencies, securities, or
+419 commodities that will interfere with a planned transaction by the governmental entity or
+420 cause substantial financial injury to the governmental entity or state economy;
+421 (4) records, the disclosure of which could cause commercial injury to, or confer a
+422 competitive advantage upon a potential or actual competitor of, a commercial project
+423 entity as defined in Subsection 11-13-103(4);
+424 (5) test questions and answers to be used in future license, certification, registration,
+425 employment, or academic examinations;
+426 (6) records, the disclosure of which would impair governmental procurement proceedings
+427 or give an unfair advantage to any person proposing to enter into a contract or agreement
+428 with a governmental entity, except, subject to Subsections (1) and (2), that this
+429 Subsection (6) does not restrict the right of a person to have access to, after the contract
+430 or grant has been awarded and signed by all parties:
+431 (a) a bid, proposal, application, or other information submitted to or by a governmental
+432 entity in response to:
+433 (i) an invitation for bids;
+434 (ii) a request for proposals;
+435 (iii) a request for quotes;
+436 (iv) a grant; or
+437 (v) other similar document; or
+438 (b) an unsolicited proposal, as defined in Section 63G-6a-712;
+- 13 -
+
+H.B. 40 12-07 13:21
+439 (7) information submitted to or by a governmental entity in response to a request for
+440 information, except, subject to Subsections (1) and (2), that this Subsection (7) does not
+441 restrict the right of a person to have access to the information, after:
+442 (a) a contract directly relating to the subject of the request for information has been
+443 awarded and signed by all parties; or
+444 (b)(i) a final determination is made not to enter into a contract that relates to the
+445 subject of the request for information; and
+446 (ii) at least two years have passed after the day on which the request for information
+447 is issued;
+448 (8) records that would identify real property or the appraisal or estimated value of real or
+449 personal property, including intellectual property, under consideration for public
+450 acquisition before any rights to the property are acquired unless:
+451 (a) public interest in obtaining access to the information is greater than or equal to the
+452 governmental entity's need to acquire the property on the best terms possible;
+453 (b) the information has already been disclosed to persons not employed by or under a
+454 duty of confidentiality to the entity;
+455 (c) in the case of records that would identify property, potential sellers of the described
+456 property have already learned of the governmental entity's plans to acquire the
+457 property;
+458 (d) in the case of records that would identify the appraisal or estimated value of
+459 property, the potential sellers have already learned of the governmental entity's
+460 estimated value of the property; or
+461 (e) the property under consideration for public acquisition is a single family residence
+462 and the governmental entity seeking to acquire the property has initiated negotiations
+463 to acquire the property as required under Section 78B-6-505;
+464 (9) records prepared in contemplation of sale, exchange, lease, rental, or other compensated
+465 transaction of real or personal property including intellectual property, which, if
+466 disclosed before completion of the transaction, would reveal the appraisal or estimated
+467 value of the subject property, unless:
+468 (a) the public interest in access is greater than or equal to the interests in restricting
+469 access, including the governmental entity's interest in maximizing the financial
+470 benefit of the transaction; or
+471 (b) when prepared by or on behalf of a governmental entity, appraisals or estimates of
+472 the value of the subject property have already been disclosed to persons not
+- 14 -
+
+12-07 13:21 H.B. 40
+473 employed by or under a duty of confidentiality to the entity;
+474 (10) records created or maintained for civil, criminal, or administrative enforcement
+475 purposes or audit purposes, or for discipline, licensing, certification, or registration
+476 purposes, if release of the records:
+477 (a) reasonably could be expected to interfere with investigations undertaken for
+478 enforcement, discipline, licensing, certification, or registration purposes;
+479 (b) reasonably could be expected to interfere with audits, disciplinary, or enforcement
+480 proceedings;
+481 (c) would create a danger of depriving a person of a right to a fair trial or impartial
+482 hearing;
+483 (d) reasonably could be expected to disclose the identity of a source who is not generally
+484 known outside of government and, in the case of a record compiled in the course of
+485 an investigation, disclose information furnished by a source not generally known
+486 outside of government if disclosure would compromise the source; or
+487 (e) reasonably could be expected to disclose investigative or audit techniques,
+488 procedures, policies, or orders not generally known outside of government if
+489 disclosure would interfere with enforcement or audit efforts;
+490 (11) records the disclosure of which would jeopardize the life or safety of an individual;
+491 (12) records the disclosure of which would jeopardize the security of governmental
+492 property, governmental programs, or governmental recordkeeping systems from
+493 damage, theft, or other appropriation or use contrary to law or public policy;
+494 (13) records that, if disclosed, would jeopardize the security or safety of a correctional
+495 facility, or records relating to incarceration, treatment, probation, or parole, that would
+496 interfere with the control and supervision of an offender's incarceration, treatment,
+497 probation, or parole;
+498 (14) records that, if disclosed, would reveal recommendations made to the Board of
+499 Pardons and Parole by an employee of or contractor for the Department of Corrections,
+500 the Board of Pardons and Parole, or the Department of Health and Human Services that
+501 are based on the employee's or contractor's supervision, diagnosis, or treatment of any
+502 person within the board's jurisdiction;
+503 (15) records and audit workpapers that identify audit, collection, and operational procedures
+504 and methods used by the State Tax Commission, if disclosure would interfere with
+505 audits or collections;
+506 (16) records of a governmental audit agency relating to an ongoing or planned audit until
+- 15 -
+
+H.B. 40 12-07 13:21
+507 the final audit is released;
+508 (17) records that are subject to the attorney client privilege;
+509 (18) records prepared for or by an attorney, consultant, surety, indemnitor, insurer,
+510 employee, or agent of a governmental entity for, or in anticipation of, litigation or a
+511 judicial, quasi-judicial, or administrative proceeding;
+512 (19)(a)(i) personal files of a state legislator, including personal correspondence to or
+513 from a member of the Legislature; and
+514 (ii) notwithstanding Subsection (19)(a)(i), correspondence that gives notice of
+515 legislative action or policy may not be classified as protected under this section;
+516 and
+517 (b)(i) an internal communication that is part of the deliberative process in connection
+518 with the preparation of legislation between:
+519 (A) members of a legislative body;
+520 (B) a member of a legislative body and a member of the legislative body's staff; or
+521 (C) members of a legislative body's staff; and
+522 (ii) notwithstanding Subsection (19)(b)(i), a communication that gives notice of
+523 legislative action or policy may not be classified as protected under this section;
+524 (20)(a) records in the custody or control of the Office of Legislative Research and
+525 General Counsel, that, if disclosed, would reveal a particular legislator's
+526 contemplated legislation or contemplated course of action before the legislator has
+527 elected to support the legislation or course of action, or made the legislation or course
+528 of action public; and
+529 (b) notwithstanding Subsection (20)(a), the form to request legislation submitted to the
+530 Office of Legislative Research and General Counsel is a public document unless a
+531 legislator asks that the records requesting the legislation be maintained as protected
+532 records until such time as the legislator elects to make the legislation or course of
+533 action public;
+534 (21) a research request from a legislator to a legislative staff member and research findings
+535 prepared in response to the request;
+536 (22) drafts, unless otherwise classified as public;
+537 (23) records concerning a governmental entity's strategy about:
+538 (a) collective bargaining; or
+539 (b) imminent or pending litigation;
+540 (24) records of investigations of loss occurrences and analyses of loss occurrences that may
+- 16 -
+
+12-07 13:21 H.B. 40
+541 be covered by the Risk Management Fund, the Employers' Reinsurance Fund, the
+542 Uninsured Employers' Fund, or similar divisions in other governmental entities;
+543 (25) records, other than personnel evaluations, that contain a personal recommendation
+544 concerning an individual if disclosure would constitute a clearly unwarranted invasion
+545 of personal privacy, or disclosure is not in the public interest;
+546 (26) records that reveal the location of historic, prehistoric, paleontological, or biological
+547 resources that if known would jeopardize the security of those resources or of valuable
+548 historic, scientific, educational, or cultural information;
+549 (27) records of independent state agencies if the disclosure of the records would conflict
+550 with the fiduciary obligations of the agency;
+551 (28) records of an institution of higher education defined in Section 53H-1-101 regarding
+552 tenure evaluations, appointments, applications for admissions, retention decisions, and
+553 promotions, which could be properly discussed in a meeting closed in accordance with
+554 Title 52, Chapter 4, Open and Public Meetings Act, provided that records of the final
+555 decisions about tenure, appointments, retention, promotions, or those students admitted,
+556 may not be classified as protected under this section;
+557 (29) records of the governor's office, including budget recommendations, legislative
+558 proposals, and policy statements, that if disclosed would reveal the governor's
+559 contemplated policies or contemplated courses of action before the governor has
+560 implemented or rejected those policies or courses of action or made them public;
+561 (30) records of the Office of the Legislative Fiscal Analyst relating to budget analysis,
+562 revenue estimates, and fiscal notes of proposed legislation before issuance of the final
+563 recommendations in these areas;
+564 (31) records provided by the United States or by a government entity outside the state that
+565 are given to the governmental entity with a requirement that they be managed as
+566 protected records if the providing entity certifies that the record would not be subject to
+567 public disclosure if retained by [it] the providing entity;
+568 (32) transcripts, minutes, recordings, or reports of the closed portion of a meeting of a
+569 public body except as provided in Section 52-4-206;
+570 (33) records that would reveal the contents of settlement negotiations but not including final
+571 settlements or empirical data to the extent that they are not otherwise exempt from
+572 disclosure;
+573 (34) memoranda prepared by staff and used in the decision-making process by an
+574 administrative law judge, a member of the Board of Pardons and Parole, or a member of
+- 17 -
+
+H.B. 40 12-07 13:21
+575 any other body charged by law with performing a quasi-judicial function;
+576 (35) records that would reveal negotiations regarding assistance or incentives offered by or
+577 requested from a governmental entity for the purpose of encouraging a person to expand
+578 or locate a business in Utah, but only if disclosure would result in actual economic harm
+579 to the person or place the governmental entity at a competitive disadvantage, but this
+580 section may not be used to restrict access to a record evidencing a final contract;
+581 (36) materials to which access must be limited for purposes of securing or maintaining the
+582 governmental entity's proprietary protection of intellectual property rights including
+583 patents, copyrights, and trade secrets;
+584 (37) the name of a donor or a prospective donor to a governmental entity, including an
+585 institution of higher education defined in Section 53H-1-101, and other information
+586 concerning the donation that could reasonably be expected to reveal the identity of the
+587 donor, provided that:
+588 (a) the donor requests anonymity in writing;
+589 (b) any terms, conditions, restrictions, or privileges relating to the donation may not be
+590 classified protected by the governmental entity under this Subsection (37); and
+591 (c) except for an institution of higher education defined in Section 53H-1-101, the
+592 governmental unit to which the donation is made is primarily engaged in educational,
+593 charitable, or artistic endeavors, and has no regulatory or legislative authority over
+594 the donor, a member of the donor's immediate family, or any entity owned or
+595 controlled by the donor or the donor's immediate family;
+596 (38) accident reports, except as provided in Sections 41-6a-404, 41-12a-202, and 73-18-13;
+597 (39) a notification of workers' compensation insurance coverage described in Section
+598 34A-2-205;
+599 (40) subject to Subsections (40)(g) and (h), the following records of an institution of higher
+600 education defined in Section 53H-1-101, which have been developed, discovered,
+601 disclosed to, or received by or on behalf of faculty, staff, employees, or students of the
+602 institution:
+603 (a) unpublished lecture notes;
+604 (b) unpublished notes, data, and information:
+605 (i) relating to research; and
+606 (ii) of:
+607 (A) the institution of higher education defined in Section 53H-1-101; or
+608 (B) a sponsor of sponsored research;
+- 18 -
+
+12-07 13:21 H.B. 40
+609 (c) unpublished manuscripts;
+610 (d) creative works in process;
+611 (e) scholarly correspondence;
+612 (f) confidential information contained in research proposals;
+613 (g) this Subsection (40) may not be construed to prohibit disclosure of public
+614 information required in accordance with Subsection 53H-14-202(2)(a) or (b); and
+615 (h) this Subsection (40) may not be construed to affect the ownership of a record;
+616 (41)(a) records in the custody or control of the Office of the Legislative Auditor General
+617 that would reveal the name of a particular legislator who requests a legislative audit
+618 before the date that audit is completed and made public; and
+619 (b) notwithstanding Subsection (41)(a), a request for a legislative audit submitted to the
+620 Office of the Legislative Auditor General is a public document unless the legislator
+621 asks that the records in the custody or control of the Office of the Legislative Auditor
+622 General that would reveal the name of a particular legislator who requests a
+623 legislative audit be maintained as protected records until the audit is completed and
+624 made public;
+625 (42) records that provide detail as to the location of an explosive, including a map or other
+626 document that indicates the location of:
+627 (a) a production facility; or
+628 (b) a magazine;
+629 (43) information contained in the statewide database of the Division of Aging and Adult
+630 Services created by Section 26B-6-210;
+631 (44) information contained in the Licensing Information System described in Title 80,
+632 Chapter 2, Child Welfare Services;
+633 (45) information regarding National Guard operations or activities in support of the
+634 National Guard's federal mission;
+635 (46) records provided by any pawn or secondhand business to a law enforcement agency or
+636 to the central database in compliance with Title 13, Chapter 32a, Pawnshop, Secondhand
+637 Merchandise, and Catalytic Converter Transaction Information Act;
+638 (47) information regarding food security, risk, and vulnerability assessments performed by
+639 the Department of Agriculture and Food;
+640 (48) except to the extent that the record is exempt from this chapter in accordance with
+641 Section 63G-2-106, records related to an emergency plan or program, a copy of which is
+642 provided to or prepared or maintained by the Division of Emergency Management, and
+- 19 -
+
+H.B. 40 12-07 13:21
+643 the disclosure of which would jeopardize:
+644 (a) the safety of the general public; or
+645 (b) the security of:
+646 (i) governmental property;
+647 (ii) governmental programs; or
+648 (iii) the property of a private person who provides the Division of Emergency
+649 Management information;
+650 (49) records of the Department of Agriculture and Food that provides for the identification,
+651 tracing, or control of livestock diseases, including any program established under Title
+652 4, Chapter 24, Utah Livestock Brand and Anti-Theft Act, or Title 4, Chapter 31, Control
+653 of Animal Disease;
+654 (50) as provided in Section 26B-2-709:
+655 (a) information or records held by the Department of Health and Human Services related
+656 to a complaint regarding a provider, program, or facility which the department is
+657 unable to substantiate; and
+658 (b) information or records related to a complaint received by the Department of Health
+659 and Human Services from an anonymous complainant regarding a provider, program,
+660 or facility;
+661 (51) unless otherwise classified as public under Section 63G-2-301 and except as provided
+662 under Section 41-1a-116, an individual's home address, home telephone number, or
+663 personal mobile phone number, if:
+664 (a) the individual is required to provide the information in order to comply with a law,
+665 ordinance, rule, or order of a government entity; and
+666 (b) the subject of the record has a reasonable expectation that this information will be
+667 kept confidential due to:
+668 (i) the nature of the law, ordinance, rule, or order; and
+669 (ii) the individual complying with the law, ordinance, rule, or order;
+670 (52) the portion of the following documents that contains a candidate's residential or
+671 mailing address, if the candidate provides to the filing officer another address or phone
+672 number where the candidate may be contacted:
+673 (a) a declaration of candidacy, a nomination petition, or a certificate of nomination,
+674 described in Section 20A-9-201, 20A-9-202, 20A-9-203, 20A-9-404, 20A-9-405,
+675 20A-9-408, 20A-9-408.5, 20A-9-502, or 20A-9-601;
+676 (b) an affidavit of impecuniosity, described in Section 20A-9-201; or
+- 20 -
+
+12-07 13:21 H.B. 40
+677 (c) a notice of intent to gather signatures for candidacy, described in Section 20A-9-408;
+678 (53) the name, home address, work addresses, and telephone numbers of an individual that
+679 is engaged in, or that provides goods or services for, medical or scientific research that is:
+680 (a) conducted within the state system of higher education, as described in Section
+681 53H-1-102; and
+682 (b) conducted using animals;
+683 (54) in accordance with Section 78A-12-203, any record of the Judicial Performance
+684 Evaluation Commission concerning an individual commissioner's vote, in relation to
+685 whether a judge meets or exceeds minimum performance standards under Subsection
+686 78A-12-203(4), and information disclosed under Subsection 78A-12-203(5)(e);
+687 (55) information collected and a report prepared by the Judicial Performance Evaluation
+688 Commission concerning a judge, unless Section 20A-7-702 or Title 78A, Chapter 12,
+689 Judicial Performance Evaluation Commission, requires disclosure of, or makes public,
+690 the information or report;
+691 (56) records provided or received by the Public Lands Policy Coordinating Office in
+692 furtherance of any contract or other agreement made in accordance with Section
+693 63L-11-202;
+694 (57) information requested by and provided to the 911 Division under Section 63H-7a-302;
+695 (58) in accordance with Section 73-10-33:
+696 (a) a management plan for a water conveyance facility in the possession of the Division
+697 of Water Resources or the Board of Water Resources; or
+698 (b) an outline of an emergency response plan in possession of the state or a county or
+699 municipality;
+700 (59) the following records in the custody or control of the Office of Inspector General of
+701 Medicaid Services, created in Section 63A-13-201:
+702 (a) records that would disclose information relating to allegations of personal
+703 misconduct, gross mismanagement, or illegal activity of a person if the information
+704 or allegation cannot be corroborated by the Office of Inspector General of Medicaid
+705 Services through other documents or evidence, and the records relating to the
+706 allegation are not relied upon by the Office of Inspector General of Medicaid
+707 Services in preparing a final investigation report or final audit report;
+708 (b) records and audit workpapers to the extent they would disclose the identity of a
+709 person who, during the course of an investigation or audit, communicated the
+710 existence of any Medicaid fraud, waste, or abuse, or a violation or suspected
+- 21 -
+
+H.B. 40 12-07 13:21
+711 violation of a law, rule, or regulation adopted under the laws of this state, a political
+712 subdivision of the state, or any recognized entity of the United States, if the
+713 information was disclosed on the condition that the identity of the person be
+714 protected;
+715 (c) before the time that an investigation or audit is completed and the final investigation
+716 or final audit report is released, records or drafts circulated to a person who is not an
+717 employee or head of a governmental entity for the person's response or information;
+718 (d) records that would disclose an outline or part of any investigation, audit survey plan,
+719 or audit program; or
+720 (e) requests for an investigation or audit, if disclosure would risk circumvention of an
+721 investigation or audit;
+722 (60) records that reveal methods used by the Office of Inspector General of Medicaid
+723 Services, the fraud unit, or the Department of Health and Human Services, to discover
+724 Medicaid fraud, waste, or abuse;
+725 (61) information provided to the Department of Health and Human Services or the Division
+726 of Professional Licensing under Subsections 58-67-304(3) and (4) and Subsections
+727 58-68-304(3) and (4);
+728 (62) a record described in Section 63G-12-210;
+729 (63) captured plate data that is obtained through an automatic license plate reader system
+730 used by a governmental entity as authorized in Section 41-6a-2003;
+731 (64) an audio or video recording created by a body-worn camera, as that term is defined in
+732 Section 77-7a-103, that records sound or images inside a hospital or health care facility
+733 as those terms are defined in Section 78B-3-403, inside a clinic of a health care provider,
+734 as that term is defined in Section 78B-3-403, or inside a human services program as that
+735 term is defined in Section 26B-2-101, except for recordings that:
+736 (a) depict the commission of an alleged crime;
+737 (b) record any encounter between a law enforcement officer and a person that results in
+738 death or bodily injury, or includes an instance when an officer fires a weapon;
+739 (c) record any encounter that is the subject of a complaint or a legal proceeding against a
+740 law enforcement officer or law enforcement agency;
+741 (d) contain an officer-involved critical incident as defined in Subsection 76-2-408(1)(f);
+742 or
+743 (e) have been requested for reclassification as a public record by a subject or authorized
+744 agent of a subject featured in the recording;
+- 22 -
+
+12-07 13:21 H.B. 40
+745 (65) a record pertaining to the search process for a president of an institution of higher
+746 education described in Section 53H-3-302;
+747 (66) an audio recording that is:
+748 (a) produced by an audio recording device that is used in conjunction with a device or
+749 piece of equipment designed or intended for resuscitating an individual or for treating
+750 an individual with a life-threatening condition;
+751 (b) produced during an emergency event when an individual employed to provide law
+752 enforcement, fire protection, paramedic, emergency medical, or other first responder
+753 service:
+754 (i) is responding to an individual needing resuscitation or with a life-threatening
+755 condition; and
+756 (ii) uses a device or piece of equipment designed or intended for resuscitating an
+757 individual or for treating an individual with a life-threatening condition; and
+758 (c) intended and used for purposes of training emergency responders how to improve
+759 their response to an emergency situation;
+760 (67) records submitted by or prepared in relation to an applicant seeking a recommendation
+761 by the Research and General Counsel Subcommittee, the Budget Subcommittee, or the
+762 Legislative Audit Subcommittee, established under Section 36-12-8, for an employment
+763 position with the Legislature;
+764 (68) work papers as defined in Section 31A-2-204;
+765 (69) a record made available to Adult Protective Services or a law enforcement agency
+766 under Section 61-1-206;
+767 (70) a record submitted to the Insurance Department in accordance with Section
+768 31A-37-201;
+769 (71) a record described in Section 31A-37-503;
+770 (72) any record created by the Division of Professional Licensing as a result of Subsection
+771 58-37f-304(5) or 58-37f-702(2)(a)(ii);
+772 (73) a record described in Section 72-16-306 that relates to the reporting of an injury
+773 involving an amusement ride;
+774 (74) except as provided in Subsection 63G-2-305.5(1), the signature of an individual on a
+775 political petition, or on a request to withdraw a signature from a political petition,
+776 including a petition or request described in the following titles:
+777 (a) Title 10, Utah Municipal Code;
+778 (b) Title 17, Counties;
+- 23 -
+
+H.B. 40 12-07 13:21
+779 (c) Title 17B, Limited Purpose Local Government Entities - Special Districts;
+780 (d) Title 17D, Limited Purpose Local Government Entities - Other Entities; and
+781 (e) Title 20A, Election Code;
+782 (75) except as provided in Subsection 63G-2-305.5(2), the signature of an individual in a
+783 voter registration record;
+784 (76) except as provided in Subsection 63G-2-305.5(3), any signature, other than a signature
+785 described in Subsection (74) or (75), in the custody of the lieutenant governor or a local
+786 political subdivision collected or held under, or in relation to, Title 20A, Election Code;
+787 (77) a Form I-918 Supplement B certification as described in Title 77, Chapter 38, Part 5,
+788 Victims Guidelines for Prosecutors Act;
+789 (78) a record submitted to the Insurance Department under Section 31A-48-103;
+790 (79) personal information, as defined in Section 63G-26-102, to the extent disclosure is
+791 prohibited under Section 63G-26-103;
+792 (80) an image taken of an individual during the process of booking the individual into jail,
+793 unless:
+794 (a) the individual is convicted of a criminal offense based upon the conduct for which
+795 the individual was incarcerated at the time the image was taken;
+796 (b) a law enforcement agency releases or disseminates the image:
+797 (i) after determining that the individual is a fugitive or an imminent threat to an
+798 individual or to public safety and releasing or disseminating the image will assist
+799 in apprehending the individual or reducing or eliminating the threat; or
+800 (ii) to a potential witness or other individual with direct knowledge of events relevant
+801 to a criminal investigation or criminal proceeding for the purpose of identifying or
+802 locating an individual in connection with the criminal investigation or criminal
+803 proceeding;
+804 (c) a judge orders the release or dissemination of the image based on a finding that the
+805 release or dissemination is in furtherance of a legitimate law enforcement interest; or
+806 (d) the image is displayed to a person who is permitted to view the image under Section
+807 17-72-802;
+808 (81) a record:
+809 (a) concerning an interstate claim to the use of waters in the Colorado River system;
+810 (b) relating to a judicial proceeding, administrative proceeding, or negotiation with a
+811 representative from another state or the federal government as provided in Section
+812 73-35-205; and
+- 24 -
+
+12-07 13:21 H.B. 40
+813 (c) the disclosure of which would:
+814 (i) reveal a legal strategy relating to the state's claim to the use of the water in the
+815 Colorado River system;
+816 (ii) harm the ability of the Colorado River Authority of Utah or river commissioner to
+817 negotiate the best terms and conditions regarding the use of water in the Colorado
+818 River system; or
+819 (iii) give an advantage to another state or to the federal government in negotiations
+820 regarding the use of water in the Colorado River system;
+821 (82) any part of an application described in Section 63N-16-201 that the Governor's Office
+822 of Economic Development determines is nonpublic, confidential information that if
+823 disclosed would result in actual economic harm to the applicant, but this Subsection (82)
+824 may not be used to restrict access to a record evidencing a final contract or approval
+825 decision;
+826 (83) the following records of a drinking water or wastewater facility:
+827 (a) an engineering or architectural drawing of the drinking water or wastewater facility;
+828 (b) except as provided in Section 63G-2-106, a record detailing tools or processes the
+829 drinking water or wastewater facility uses to secure, or prohibit access to, the records
+830 described in Subsection (83)(a); and
+831 (c) any record related to an emergency response plan or incident report described in
+832 Section 19-4-117;
+833 (84) a statement that an employee of a governmental entity provides to the governmental
+834 entity as part of the governmental entity's personnel or administrative investigation into
+835 potential misconduct involving the employee if the governmental entity:
+836 (a) requires the statement under threat of employment disciplinary action, including
+837 possible termination of employment, for the employee's refusal to provide the
+838 statement; and
+839 (b) provides the employee assurance that the statement cannot be used against the
+840 employee in any criminal proceeding;
+841 (85) any part of an application for a Utah Fits All Scholarship account described in Section
+842 53F-6-402 or other information identifying a scholarship student as defined in Section
+843 53F-6-401;
+844 (86) a record:
+845 (a) concerning a claim to the use of waters in the Great Salt Lake;
+846 (b) relating to a judicial proceeding, administrative proceeding, or negotiation with a
+- 25 -
+
+H.B. 40 12-07 13:21
+847 person concerning the claim, including a representative from another state or the
+848 federal government; and
+849 (c) the disclosure of which would:
+850 (i) reveal a legal strategy relating to the state's claim to the use of the water in the
+851 Great Salt Lake;
+852 (ii) harm the ability of the Great Salt Lake commissioner to negotiate the best terms
+853 and conditions regarding the use of water in the Great Salt Lake; or
+854 (iii) give an advantage to another person including another state or to the federal
+855 government in negotiations regarding the use of water in the Great Salt Lake;
+856 (87) a consumer complaint described in Section 13-2-112, unless the consumer complaint is
+857 reclassified as public as described in Subsection 13-2-112(3);
+858 (88) a record of the Utah water agent, appointed under Section 73-10g-702:
+859 (a) concerning a claim to the use of waters;
+860 (b) relating to a judicial proceeding, administrative proceeding, or negotiation with a
+861 representative from another state, a tribe, the federal government, or other
+862 government entity as provided in Title 73, Chapter 10g, Part 7, Utah Water Agent;
+863 and
+864 (c) the disclosure of which would:
+865 (i) reveal a legal strategy relating to the state's claim to the use of the water;
+866 (ii) harm the ability of the Utah water agent to negotiate the best terms and conditions
+867 regarding the use of water; or
+868 (iii) give an advantage to another state, a tribe, the federal government, or other
+869 government entity in negotiations regarding the use of water;
+870 (89) a record created or maintained for an investigation of the Prosecutor Conduct
+871 Commission, created in Section 75E-8-102, that contains any personal identifying
+872 information of a prosecuting attorney, including:
+873 (a) a complaint, or a document that is submitted or created for a complaint, received by
+874 the Prosecutor Conduct Commission; or
+875 (b) a finding by the Prosecutor Conduct Commission;
+876 (90) the identity of an agency title insurance producer that makes a report to the [Insurance
+877 Commissioner] insurance commissioner in accordance with Subsection
+878 31A-23a-204(11)(a);
+879 (91) a record created, submitted, or maintained for an investigation by the Judicial Conduct
+880 Commission, created in Section 78A-11-101; [and]
+- 26 -
+
+12-07 13:21 H.B. 40
+881 (92) a report that a participating plan provider submits to the state treasurer's office in
+882 accordance with Subsection 67-4-23(5)[.] ; and
+883 (93) communications between a resiliency program officer and a first responder as
+884 described in Section 53-21-102.
+885 Section 7. Effective Date.
+886 This bill takes effect on May 5, 2027.
+- 27 -
