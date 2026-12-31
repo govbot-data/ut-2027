@@ -1,0 +1,43 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-30 16:42 S.B. 95
+1 Broadband Center Advisory Commission Sunset Extension
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Chris H. Wilson
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill extends the repeal date for the Utah Broadband Center Advisory Commission.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ extends the repeal date for the Utah Broadband Center Advisory Commission by two
+9 years.
+10 Money Appropriated in this Bill:
+11 None
+12 Other Special Clauses:
+13 None
+14 Utah Code Sections Affected:
+15 AMENDS:
+16 63I-2-236, as last amended by Laws of Utah 2026, Chapter 483
+17
+18 Be it enacted by the Legislature of the state of Utah:
+19 Section 1. Section 63I-2-236 is amended to read:
+20 63I-2-236 . Repeal dates: Title 36.
+21 (1) Section 36-12-8.2, Medical cannabis governance structure working group, is repealed
+22 July 1, 2027.
+23 (2) Section 36-29-109, Utah Broadband Center Advisory Commission, is repealed
+24 November 30, [2027] 2029.
+25 Section 2. Effective Date.
+26 This bill takes effect on May 5, 2027.
+S.B.
+95

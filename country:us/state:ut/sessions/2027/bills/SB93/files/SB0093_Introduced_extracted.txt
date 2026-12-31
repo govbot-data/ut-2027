@@ -1,0 +1,1052 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-30 11:44 S.B. 93
+1 Lobbyist Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Jen Plumb
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions relating to lobbying.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ defines terms, including by moving several exceptions from the term "lobbyist'" to the
+9 term "lobbying";
+1 0 ▸ modifies provisions relating to denying a license application;
+1 1 ▸ provides a deadline for updating client disclosures and foreign agent disclosures;
+1 2 ▸ prohibits a lobbyist from failing to disclose the identity of a client;
+1 3 ▸ modifies the provisions prohibiting:
+14 ● contingent compensation; and
+15 ● communicating false information;
+1 6 ▸ prohibits omitting information, or providing false or misleading information, in a required
+17 filing;
+1 8 ▸ prohibits a lobbyist or applicant from engaging in certain unprofessional conduct;
+1 9 ▸ modifies existing administrative penalties, and imposes new administrative penalties, for
+20 violating certain provisions of the Lobbyist Disclosure and Regulation Act;
+2 1 ▸ modifies the mental state that must be proven for certain violations;
+2 2 ▸ makes it a class B misdemeanor to lobby without a license;
+2 3 ▸ removes an exception to the prohibition on former state officials lobbying within one year
+24 after leaving office; and
+2 5 ▸ makes technical and conforming changes.
+26 Money Appropriated in this Bill:
+27 None
+28 Other Special Clauses:
+29 None
+30 Utah Code Sections Affected:
+S.B.
+93
+
+S.B. 93 12-30 11:44
+31 AMENDS:
+32 36-11-102, as last amended by Laws of Utah 2026, Chapter 95
+33 36-11-103, as last amended by Laws of Utah 2022, Chapter 125
+34 36-11-103.5, as enacted by Laws of Utah 2022, Chapter 125
+35 36-11-201, as last amended by Laws of Utah 2026, Chapter 49
+36 36-11-301, as repealed and reenacted by Laws of Utah 2026, Chapter 49
+37 36-11-303, as enacted by Laws of Utah 1991, Chapter 280
+38 36-11-304, as last amended by Laws of Utah 2026, Chapter 49
+39 36-11-305, as last amended by Laws of Utah 2025, Chapter 98
+40 36-11-401, as last amended by Laws of Utah 2022, Chapter 125
+41 36-11-403, as enacted by Laws of Utah 1991, Chapter 280
+42 67-24-102, as enacted by Laws of Utah 2009, Chapter 360
+43 67-24-103, as last amended by Laws of Utah 2026, Chapter 49
+44 ENACTS:
+45 36-11-107, Utah Code Annotated 1953
+46 36-11-308, Utah Code Annotated 1953
+47 36-11-309, Utah Code Annotated 1953
+48 REPEALS:
+49 67-24-101, as enacted by Laws of Utah 2009, Chapter 360
+50
+51 Be it enacted by the Legislature of the state of Utah:
+52 Section 1. Section 36-11-102 is amended to read:
+53 36-11-102 . Definitions.
+54 As used in this chapter:
+55 (1) "Aggregate daily expenditures" means:
+56 (a) for a single lobbyist, principal, or government officer, the total of all expenditures
+57 made within a calendar day by the lobbyist, principal, or government officer for the
+58 benefit of an individual public official;
+59 (b) for an expenditure made by a member of a lobbyist group, the total of all
+60 expenditures made within a calendar day by every member of the lobbyist group for
+61 the benefit of an individual public official; or
+62 (c) for a multiclient lobbyist, the total of all expenditures made by the multiclient
+63 lobbyist within a calendar day for the benefit of an individual public official,
+64 regardless of whether the expenditures were attributed to different clients.
+- 2 -
+
+12-30 11:44 S.B. 93
+65 (2) "Approved activity" means an event, a tour, or a meeting:
+66 (a)(i) to which a legislator or another nonexecutive branch public official is invited;
+67 and
+68 (ii) attendance at which is approved by:
+69 (A) the speaker of the House of Representatives, if the public official is a member
+70 of the House of Representatives or another nonexecutive branch public official;
+71 or
+72 (B) the president of the Senate, if the public official is a member of the Senate or
+73 another nonexecutive branch public official; or
+74 (b)(i) to which a public official who holds a position in the executive branch of state
+75 government is invited; and
+76 (ii) attendance at which is approved by the governor or the lieutenant governor.
+77 (3) "Board of education" means:
+78 (a) a local school board described in Title 53G, Chapter 4, School Districts;
+79 (b) the State Board of Education;
+80 (c) the State Charter School Board created under Section 53G-5-201; or
+81 (d) a charter school governing board described in Title 53G, Chapter 5, Charter Schools.
+82 (4) "Capitol hill complex" means capitol hill, as defined in Section 63O-1-101.
+83 (5)(a) "Compensation" means anything of economic value, however designated, that is
+84 paid, loaned, granted, given, donated, or transferred to an individual for the provision
+85 of services or ownership before any withholding required by federal or state law.
+86 (b) "Compensation" includes:
+87 (i) a salary or commission;
+88 (ii) a bonus;
+89 (iii) a benefit;
+90 (iv) a contribution to a retirement program or account;
+91 (v) a payment includable in gross income, as defined in Section 62, Internal Revenue
+92 Code, and subject to social security deductions, including a payment in excess of
+93 the maximum amount subject to deduction under social security law;
+94 (vi) an amount that the individual authorizes to be deducted or reduced for salary
+95 deferral or other benefits authorized by federal law; or
+96 (vii) income based on an individual's ownership interest.
+97 (6) "Compensation payor" means a person who pays compensation to a public official in
+98 the ordinary course of business:
+- 3 -
+
+S.B. 93 12-30 11:44
+99 (a) because of the public official's ownership interest in the compensation payor; or
+100 (b) for services rendered by the public official on behalf of the compensation payor.
+101 (7)(a) "Consideration" means anything of value, or an agreement or promise to provide
+102 anything of value, including payment, a reward, an incentive, or employment.
+103 (b) "Consideration" does not include reimbursement solely for reasonable travel
+104 expenses.
+105 [(7)] (8) "Education action" means:
+106 (a) the passage or defeat of a resolution, policy, amendment, or other official action for
+107 consideration by a board of education;
+108 (b) a nomination or appointment by an education official or a board of education;
+109 (c) the passage or defeat of a vote on an administrative action taken by a vote of a board
+110 of education; or
+111 (d) determining a rate or fee[.].
+112 [(8)] (9) "Education official" means:
+113 (a) a member of a board of education; or
+114 (b) an individual appointed to or employed in a position under a board of education, if
+115 that individual:
+116 (i) occupies a policymaking position;
+117 (ii) determines rates or fees; or
+118 (iii) makes decisions relating to an education budget or the expenditure of public
+119 money.
+120 [(9)] (10) "Event" means entertainment, a performance, a contest, or a recreational activity
+121 that an individual participates in or is a spectator at, including a sporting event, an
+122 artistic event, a play, a movie, dancing, or singing.
+123 [(10)] (11) "Executive action" means:
+124 (a) a nomination or appointment by the governor;
+125 (b) the action of the governor in approving or vetoing legislation;
+126 (c) the passage or defeat by a state agency of a rule, or an amendment to a rule, made in
+127 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act; or
+128 (d) agency ratemaking proceedings.
+129 [(11)] (12) "Executive official" means:
+130 (a) an individual elected to an executive office or appointed to fill a vacancy in an
+131 executive office; or
+132 (b) an individual appointed to or employed in a position in the executive branch of state
+- 4 -
+
+12-30 11:44 S.B. 93
+133 government, if that individual:
+134 (i) occupies a policymaking position; or
+135 (ii) determines rates or fees.
+136 [(12)] (13)(a) "Expenditure" means any of the items listed in this Subsection [(12)(a)]
+137 (13)(a) when given to or for the benefit of a public official unless consideration of
+138 equal or greater value is received:
+139 (i) a purchase, payment, or distribution;
+140 (ii) a loan, gift, or advance;
+141 (iii) a deposit, subscription, or forbearance;
+142 (iv) services or goods;
+143 (v) money;
+144 (vi) real property;
+145 (vii) a ticket or admission to an event; or
+146 (viii) a contract, promise, or agreement, regardless of whether the contract, promise,
+147 or agreement is legally enforceable, to provide any item listed in Subsections [
+148 (12)(a)(i) through (vii)] (13)(a)(i) through (vii).
+149 (b) "Expenditure" does not include:
+150 (i) a commercially reasonable loan made in the ordinary course of business;
+151 (ii) a campaign contribution:
+152 (A) reported in accordance with Title 20A, Chapter 11, Campaign and Financial
+153 Reporting Requirements, Section 10-3-208, Section 17-70-403, or any
+154 applicable ordinance adopted under Subsection 10-3-208(7) or 17-70-403(1); or
+155 (B) lawfully given to a person that is not required to report the contribution under
+156 a law or ordinance described in Subsection [(12)(b)(ii)(A)] (13)(b)(ii)(A);
+157 (iii) printed informational material that is related to the performance of the recipient's
+158 official duties;
+159 (iv) a devise or inheritance;
+160 (v) any item listed in Subsection [(12)(a)] (13)(a) if:
+161 (A) given by a relative;
+162 (B) given by a compensation payor for a purpose solely unrelated to the public
+163 official's position as a public official;
+164 (C) the item is food or beverage with a value that does not exceed the food
+165 reimbursement rate, and the aggregate daily expenditures for food and
+166 beverage do not exceed the food reimbursement rate; or
+- 5 -
+
+S.B. 93 12-30 11:44
+167 (D) the item is not food or beverage, has a value of less than $25, and the
+168 aggregate daily expenditures do not exceed $25;
+169 (vi) food or beverage that is provided at an event, a tour, or a meeting to which the
+170 following are invited:
+171 (A) all members of the Legislature;
+172 (B) all members of a standing or interim committee;
+173 (C) all members of an official legislative task force;
+174 (D) all members of a party caucus; or
+175 (E) all members of a group described in Subsections [(12)(b)(vi)(A) through (D)]
+176 (13)(b)(vi)(A) through (D) who are attending a meeting of a national
+177 organization whose primary purpose is addressing general legislative policy;
+178 (vii) food or beverage that is provided at an event, a tour, or a meeting to a public
+179 official who is:
+180 (A) giving a speech at the event, tour, or meeting;
+181 (B) participating in a panel discussion at the event, tour, or meeting; or
+182 (C) presenting or receiving an award at the event, tour, or meeting;
+183 (viii) a plaque, commendation, or award that:
+184 (A) is presented in public; and
+185 (B) has the name of the individual receiving the plaque, commendation, or award
+186 inscribed, etched, printed, or otherwise permanently marked on the plaque,
+187 commendation, or award;
+188 (ix) a gift that:
+189 (A) is an item that is not consumable and not perishable;
+190 (B) a public official, other than a local official or an education official, accepts on
+191 behalf of the state;
+192 (C) the public official promptly remits to the state;
+193 (D) a property administrator does not reject under Section 63G-23-103;
+194 (E) does not constitute a direct benefit to the public official before or after the
+195 public official remits the gift to the state; and
+196 (F) after being remitted to the state, is not transferred, divided, distributed, or used
+197 to distribute a gift or benefit to one or more public officials in a manner that
+198 would otherwise qualify the gift as an expenditure if the gift were given
+199 directly to a public official;
+200 (x) any of the following with a cash value not exceeding $50:
+- 6 -
+
+12-30 11:44 S.B. 93
+201 (A) a publication; or
+202 (B) a commemorative item;
+203 (xi) admission to or attendance at an event, a tour, or a meeting, the primary purpose
+204 of which is:
+205 (A) to solicit a contribution that is reportable under Title 20A, Chapter 11,
+206 Campaign and Financial Reporting Requirements, 2 U.S.C. Sec. 434, Section
+207 10-3-208, Section 17-70-403, or an applicable ordinance adopted under
+208 Subsection 10-3-208(7) or 17-70-403(1);
+209 (B) to solicit a campaign contribution that a person is not required to report under
+210 a law or ordinance described in Subsection (12)(b)(xi)(A); or
+211 (C) charitable solicitation, as defined in Section 13-22-101;
+212 (xii) travel to, lodging at, food or beverage served at, and admission to an approved
+213 activity;
+214 (xiii) sponsorship of an approved activity;
+215 (xiv) notwithstanding Subsection [(12)(a)(vii)] (13)(a)(vii), admission to, attendance
+216 at, or travel to or from an event, a tour, or a meeting:
+217 (A) that is sponsored by a governmental entity;
+218 (B) that is widely attended and related to a governmental duty of a public official;
+219 (C) for a local official, that is sponsored by an organization that represents only
+220 local governments, including the Utah Association of Counties, the Utah
+221 League of Cities and Towns, or the Utah Association of Special Districts; or
+222 (D) for an education official, that is sponsored by a public school, a charter
+223 school, or an organization that represents only public schools or charter
+224 schools, including the Utah Association of Public Charter Schools, the Utah
+225 School Boards Association, or the Utah School Superintendents Association;
+226 (xv) travel to a widely attended tour or meeting related to a governmental duty of a
+227 public official if that travel results in a financial savings to:
+228 (A) for a public official who is not a local official or an education official, the
+229 state; or
+230 (B) for a public official who is a local official or an education official, the local
+231 government or board of education to which the public official belongs;
+232 (xvi) notwithstanding Subsection [(12)(a)(vii)] (13)(a)(vii), admission to, attendance
+233 at, or travel to or from a recreational or sporting event provided by an institution
+234 of higher education described in Subsection 53H-1-102(1), or by a private,
+- 7 -
+
+S.B. 93 12-30 11:44
+235 nonprofit institution of higher education in the state, if:
+236 (A) the institution of higher education is competing in the recreational or sporting
+237 event, or the recreational or sporting event occurs at a location owned or leased
+238 by the institution of higher education; and
+239 (B) the purpose of the public official attending the event is to build a relationship
+240 between the institution of higher education and the public official; or
+241 (xvii) notwithstanding Subsection [(12)(a)(vii)] (13)(a)(vii), admission to, attendance
+242 at, or travel to or from a theatrical, musical, dancing, or other artistic performance,
+243 an art exhibition, or another artistic event provided by an institution of higher
+244 education described in Subsection 53H-1-102(1), or by a private, nonprofit
+245 institution of higher education in the state, if:
+246 (A) the institution of higher education is participating in the event, or the event
+247 occurs at a location owned or leased by the institution of higher education; and
+248 (B) the purpose of the public official attending the event is to build a relationship
+249 between the institution of higher education and the public official.
+250 [(13)] (14) "Food reimbursement rate" means the total amount set by the director of the
+251 Division of Finance, by rule, under Section 63A-3-107, for in-state meal reimbursement,
+252 for an employee of the executive branch, for an entire day.
+253 [(14)] (15)(a) "Foreign agent" means an individual who engages in lobbying under
+254 contract with a foreign government.
+255 (b) "Foreign agent" does not include an individual who is recognized by the United
+256 States Department of State as a duly accredited diplomatic or consular officer of a
+257 foreign government, including a duly accredited honorary consul.
+258 [(15)] (16) "Foreign government" means a government other than the government of:
+259 (a) the United States;
+260 (b) a state within the United States;
+261 (c) a territory or possession of the United States; or
+262 (d) a political subdivision of the United States.
+263 [(16)] (17) "Government action" means:
+264 (a) an education action;
+265 (b) an executive action;
+266 (c) a legislative action; or
+267 (d) a local action.
+268 [(17)] (18)(a) "Government officer" means:
+- 8 -
+
+12-30 11:44 S.B. 93
+269 (i) an individual elected to a position in state or local government, when acting in the
+270 capacity of the state or local government position;
+271 (ii) an individual elected to a board of education, when acting in the capacity of a
+272 member of a board of education;
+273 (iii) an individual appointed to fill a vacancy in a position described in Subsection [
+274 (17)(a)(i) or (ii)] (18)(a)(i) or (ii), when acting in the capacity of the position; or
+275 (iv) an individual appointed to or employed in a full-time position by state
+276 government, local government, or a board of education, when acting in the
+277 capacity of the individual's appointment or employment.
+278 (b) "Government officer" does not mean a member of the legislative branch of state
+279 government.
+280 [(18)] (19) "Immediate family" means:
+281 (a) a spouse;
+282 (b) a child residing in the household; or
+283 (c) an individual claimed as a dependent for tax purposes.
+284 [(19)] (20) "Legislative action" means the passage or defeat of a bill, resolution,
+285 amendment, nomination, veto override, appropriation, or other matter pending or
+286 proposed in either house of the Legislature or a committee of the Legislature, or
+287 requested by a legislator.
+288 [(20)] (21) "Legislative official" means a member, or a member-elect, of the Senate or the
+289 House of Representatives.
+290 [(21) "Lobbying" means communicating with a public official for the purpose of
+291 influencing government action.]
+292 [(22)(a) "Lobbyist" means an individual who accepts or agrees to accept employment
+293 payment, a reward, an incentive, something of value, or other consideration in
+294 exchange for lobbying.]
+295 [(b) "Lobbyist" includes an individual who engages in lobbying on behalf of an entity,
+296 other than a publicly-traded entity, in which the individual obtained a non-controlling
+297 ownership interest within the immediately preceding 18 months.]
+298 [(c) "Lobbyist" does not include:]
+299 [(i) a government officer;]
+300 [(ii) a member or employee of the legislative branch of state government;]
+301 [(iii) an individual who, in exchange for lobbying, accepts or agrees to accept only
+302 reimbursement for reasonable travel expenses;]
+- 9 -
+
+S.B. 93 12-30 11:44
+303 [(iv)] (22)(a) [a person, including a principal, while ] "Lobbying" means communicating
+304 with a public official on behalf of another person for the purpose of influencing
+305 government action:
+306 (i) in exchange for consideration or a promise or expectation of consideration; or
+307 (ii) if the other person is an entity, other than a publicly-traded entity, in which the
+308 individual lobbying obtained a non-controlling ownership interest within the
+309 immediately preceding 18 months.
+310 (b) "Lobbying" does not include:
+311 (i) appearing at, or providing written comments to, a hearing conducted in
+312 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, or
+313 Title 63G, Chapter 4, Administrative Procedures Act;
+314 [(v)] (ii) [a person ]participating on or appearing before an advisory or study task
+315 force, commission, board, or committee, constituted by the Legislature, a local
+316 government, a board of education, or any agency or department of state
+317 government, except legislative standing, appropriation, or interim committees;
+318 [(vi)] (iii) [a representative of] representing a political party;
+319 [(vii)] (iv) [an individual ]representing a bona fide church solely for the purpose of
+320 protecting the right to practice the religious doctrines of the church, unless the [
+321 individual or ]church or an individual representing the church makes an
+322 expenditure that confers a benefit on a public official;
+323 [(viii)] (v) [a] publishing in a newspaper, on a television station or network, on a radio
+324 station or network, in a periodical of general circulation, [or ] in a book[ publisher] ,
+325 or another means of news publication for the purpose of publishing news items,
+326 editorials, other comments, or paid advertisements that directly or indirectly urge
+327 government action;
+328 [(ix)] (vi) [an individual who appears on the] appearing, on an individual's own behalf
+329 before a committee of the Legislature, an agency of the executive branch of state
+330 government, a board of education, the governing body of a local government, a
+331 committee of a local government, or a committee of a board of education, solely
+332 for the purpose of testifying in support of or in opposition to government action; or
+333 [(x) an individual representing a business, entity, or industry, who:]
+334 [(A)] (vii) [interacts] an individual interacting with a public official, in the public
+335 official's capacity as a public official, if:
+336 (A) the interaction occurs:
+- 10 -
+
+12-30 11:44 S.B. 93
+337 (I) while the individual is accompanied by a registered lobbyist who is
+338 lobbying in relation to the subject of the interaction; or
+339 (II) [ ]while the individual is presenting at a legislative committee meeting at
+340 the same time that the registered lobbyist who would otherwise accompany
+341 the individual is attending another legislative committee meeting; and
+342 (B) the individual does not make an expenditure for, or on behalf of, a public
+343 official in relation to the interaction or during the period of interaction.
+344 [(B) does not make an expenditure for, or on behalf of, a public official in
+relation
+345 to the interaction or during the period of interaction.]
+346 (23)(a) "Lobbyist" means an individual who engages in lobbying or agrees to engage in
+347 lobbying.
+348 (b) "Lobbyist" does not include:
+349 (i) a government officer acting in the capacity of a government officer;
+350 (ii) a member of the Legislature acting in the capacity of a member of the
+351 Legislature; or
+352 (iii) an employee of the legislative branch of the state, acting in the capacity of an
+353 employee of the legislative branch of the state.
+354 [(23)] (24) "Lobbyist group" means two or more lobbyists, principals, government officers,
+355 or any combination of lobbyists, principals, and government officers, who each
+356 contribute a portion of an expenditure made to benefit a public official or member of the
+357 public official's immediate family.
+358 [(24)] (25) "Local action" means:
+359 (a) an ordinance or resolution for consideration by a local government;
+360 (b) a nomination or appointment by a local official or a local government;
+361 (c) a vote on an administrative action taken by a vote of a local government's legislative
+362 body; or
+363 (d) determining a rate or fee.
+364 [(25)] (26) "Local government" means:
+365 (a) a county, city, or town;
+366 (b) a special district governed by Title 17B, Limited Purpose Local Government Entities
+367 - Special Districts;
+368 (c) a special service district governed by Title 17D, Chapter 1, Special Service District
+369 Act;
+- 11 -
+
+S.B. 93 12-30 11:44
+370 (d) a community reinvestment agency governed by Title 17C, Limited Purpose Local
+371 Government Entities - Community Reinvestment Agency Act;
+372 (e) a conservation district governed by Title 17D, Chapter 3, Conservation District Act;
+373 (f) a redevelopment agency; or
+374 (g) an interlocal entity or a joint cooperative undertaking governed by Title 11, Chapter
+375 13, Interlocal Cooperation Act.
+376 [(26)] (27) "Local official" means:
+377 (a) an individual elected to a local government office or appointed to fill a vacancy in a
+378 local government office; or
+379 (b) an individual appointed to or employed in a position in a local government if that
+380 individual:
+381 (i) occupies a policymaking position; or
+382 (ii) determines rates or fees.
+383 [(27)] (28) "Meeting" means a gathering of people to discuss an issue, receive instruction, or
+384 make a decision, including a conference, seminar, or summit.
+385 [(28)] (29) "Multiclient lobbyist" means a single lobbyist, principal, or government officer
+386 who represents two or more clients and divides the aggregate daily expenditure made to
+387 benefit a public official or member of the public official's immediate family between
+388 two or more of those clients.
+389 [(29)] (30) "Principal" means a person that[ pays or provides, or agrees or promises to pay
+390 or provide, employment, a reward, an incentive, something of value, or other
+391 consideration] :
+392 (a) gives, agrees to give, or promises to give consideration to a person to engage in
+393 lobbying[.] ; or
+394 (b) employs a person to lobby.
+395 [(30)] (31) "Public official" means:
+396 (a) an education official;
+397 (b) an executive official;
+398 (c) a legislative official;
+399 (d) a local official; or
+400 (e) an immediate family member of an official or individual described in Subsections [
+401 (30)(a) through (d)] (31)(a) through (d).
+402 [(31)] (32) "Public official type" means a notation to identify whether a public official is:
+403 (a)(i) a member of the Legislature;
+- 12 -
+
+12-30 11:44 S.B. 93
+404 (ii) an individual elected to a position in the executive branch of state government;
+405 (iii) an individual appointed to or employed in a position in the legislative branch of
+406 state government who meets the definition of legislative official;
+407 (iv) an individual appointed to or employed in a position in the executive branch of
+408 state government who meets the definition of executive official;
+409 (v) a local official, including a description of the type of local government for which
+410 the individual is a local official; or
+411 (vi) an education official, including a description of the type of board of education for
+412 which the individual is an education official; or
+413 (b) an immediate family member of an individual described in Subsections [(30)(a)
+414 through (d)] (31)(a) through (d).
+415 [(32)] (33) "Quarterly reporting period" means the three-month period covered by each
+416 financial report required under Subsection 36-11-201(2)(a).
+417 [(33)] (34) "Related person" means a person, agent, or employee who assists a lobbyist,
+418 principal, or government officer in lobbying.
+419 [(34)] (35) "Relative" means:
+420 (a) a spouse;
+421 (b) a child, parent, grandparent, grandchild, brother, sister, parent-in-law, brother-in-law,
+422 sister-in-law, nephew, niece, aunt, uncle, or first cousin; or
+423 (c) a spouse of an individual described in Subsection [(34)(b)] (35)(b).
+424 [(35)] (36) "Tour" means visiting a location, for a purpose relating to the duties of a public
+425 official, and not primarily for entertainment, including:
+426 (a) viewing a facility;
+427 (b) viewing the sight of a natural disaster; or
+428 (c) assessing a circumstance in relation to which a public official may need to take
+429 action within the scope of the public official's duties.
+430 Section 2. Section 36-11-103 is amended to read:
+431 36-11-103 . Licensing requirements.
+432 (1)(a) Before engaging in any lobbying, a lobbyist shall obtain a license from the
+433 lieutenant governor by completing the form required by this section.
+434 (b) The lieutenant governor shall issue licenses to qualified lobbyists.
+435 (c) The lieutenant governor shall prepare a lobbyist license application form that
+436 includes:
+437 (i) a place for the lobbyist's name and business address;
+- 13 -
+
+S.B. 93 12-30 11:44
+438 (ii) a place for the following information for each principal for whom the lobbyist
+439 works or is hired as an independent contractor:
+440 (A) the principal's name;
+441 (B) the principal's business address;
+442 (C) the name of each public official that the principal employs and the nature of
+443 the employment with the public official; and
+444 (D) the general purposes, interests, and nature of the principal;
+445 (iii) a place for the name and address of the person who paid or will pay the lobbyist's
+446 licensing fee, if the fee is not paid by the lobbyist;
+447 (iv) a place for the lobbyist to disclose:
+448 (A) any elected or appointed position that the lobbyist holds in state or local
+449 government, if any; and
+450 (B) the name of each public official that the lobbyist employs and the nature of the
+451 employment with the public official, if any;
+452 (v) a place for the lobbyist to disclose the types of expenditures for which the
+453 lobbyist will be reimbursed;
+454 (vi) a statement that an individual is required to register as a foreign agent under
+455 Section 36-11-103.5 before engaging in lobbying on behalf of a foreign
+456 government;
+457 (vii) a place for the lobbyist to indicate whether the lobbyist would like to register as
+458 a foreign agent; and
+459 (viii) a certification to be signed by the lobbyist that certifies that the information
+460 provided in the form is true, accurate, and complete to the best of the lobbyist's
+461 knowledge and belief.
+462 [(2) Each lobbyist who obtains a license under this section shall update the licensure
+463 information when the lobbyist accepts employment for lobbying by a new client.]
+464 [(3)] (2)(a) Except as provided in Subsection [(4)] (3), the lieutenant governor shall grant
+465 a lobbying license to an applicant who:
+466 (i) files an application with the lieutenant governor that contains the information
+467 required by this section and, if applicable, Section 36-11-103.5;
+468 (ii) completes the training required by Section 36-11-307; and
+469 (iii) pays a $60 licensing fee.
+470 (b) A license entitles a person to serve as a lobbyist on behalf of one or more principals
+471 and expires on December 31 each year.
+- 14 -
+
+12-30 11:44 S.B. 93
+472 [(4)] (3)(a) The lieutenant governor may disapprove an application for a lobbying license:
+473 (i) if the applicant has been convicted of violating Section 76-8-103, 76-8-107,
+474 76-8-108, or 76-8-303 within five years before the date of the lobbying license
+475 application;
+476 (ii) if, within one year before the date of the lobbying license application, the
+477 applicant is convicted of a violation of:
+478 (A) Section 76-8-104; or
+479 (B) Section 76-9-102, if the violation is a misdemeanor that occurs at an official
+480 meeting;
+481 (iii) during the term of any suspension imposed under [Section 36-11-401] this chapter;
+482 (iv) if the applicant has not complied with Subsection 36-11-307(6);
+483 (v) during the term of a suspension imposed under Subsection 36-11-501(3);
+484 (vi) if the lobbyist fails to pay a fine imposed under Subsection 36-11-501(3);
+485 (vii) if, within one year before the date of the lobbying license application, the
+486 applicant has been found to have[ willingly and knowingly:] committed a
+487 violation for which a lobbying license may be suspended under this chapter; or
+488 [(A) violated this section or Section 36-11-201, 36-11-301, 36-11-302, 36-11-303,
+489 36-11-304, 36-11-305, or 36-11-403; or]
+490 [(B) filed a document required by this chapter that the lobbyist knew contained
+491 materially false information or omitted material information; or]
+492 (viii) if the applicant is prohibited from becoming a lobbyist under Title 67, Chapter
+493 24, Lobbying Restrictions Act.
+494 (b) An applicant may appeal the disapproval in accordance with the procedures
+495 established by the lieutenant governor under this chapter and Title 63G, Chapter 4,
+496 Administrative Procedures Act.
+497 [(5)] (4) The lieutenant governor shall deposit each licensing fee into the General Fund as a
+498 dedicated credit to be used by the lieutenant governor to pay the cost of administering
+499 the license program described in this section.
+500 [(6)] (5) A principal need not obtain a license under this section, but if the principal makes
+501 expenditures to benefit a public official without using a lobbyist as an agent to confer
+502 those benefits, the principal shall disclose those expenditures as required by Section
+503 36-11-201.
+504 [(7)] (6) [Government officers] A government officer, when acting in the capacity of a
+505 government officer, need not obtain a license under this section, but shall disclose any
+- 15 -
+
+S.B. 93 12-30 11:44
+506 expenditures made to benefit public officials as required by Section 36-11-201.
+507 [(8)] (7) Surrender, cancellation, or expiration of a lobbyist license does not absolve the
+508 lobbyist of the duty to file the financial reports if the lobbyist is otherwise required to
+509 file the reports by Section 36-11-201.
+510 Section 3. Section 36-11-103.5 is amended to read:
+511 36-11-103.5 . Registering as foreign agent.
+512 (1) Before engaging in lobbying as a foreign agent, a foreign agent shall register with the
+513 lieutenant governor under this section.
+514 (2) If a lobbyist indicates on the lobbyist license application form described in Section
+515 36-11-103, or otherwise indicates to the lieutenant governor that the lobbyist would like
+516 to register as a foreign agent, the lieutenant governor shall provide the lobbyist a foreign
+517 agent registration form that includes:
+518 (a) a place for the lobbyist's name, address, business telephone number, and principal
+519 place of business;
+520 (b) a place for the lobbyist to list each foreign government for which the lobbyist is
+521 registering as a foreign agent;
+522 (c) a place for the lobbyist to describe the issues on which the lobbyist expects to engage
+523 in lobbying as a foreign agent; and
+524 (d) a certification for the lobbyist to sign, certifying that the information the lobbyist
+525 provides in the form is true, accurate, and complete.
+526 (3)(a) A lobbyist who registers as a foreign agent under this section shall update the
+527 information in the lobbyist's foreign agent registration form [when] no later than two
+528 business days after the day on which the lobbyist agrees to lobby on behalf of a
+529 foreign government that is not listed in the lobbyist's foreign agent registration form.
+530 (b) A lobbyist may not lobby on behalf of a foreign government that is not listed in the
+531 lobbyist's foreign agent registration form.
+532 (4) A lobbyist who violates a provision of this section is subject to the penalties described
+533 in Subsection 36-11-401(2).
+534 Section 4. Section 36-11-107 is enacted to read:
+535 36-11-107 . Requirement to disclose clients -- Penalties for failure to disclose.
+536 (1) A lobbyist who agrees to lobby on behalf of a person shall, no later than two business
+537 days after the day of the agreement, disclose to the lieutenant governor, in writing, the
+538 information described in Subsections 36-11-103(1)(c)(i) and (ii) in relation to the
+539 person, regardless of whether the lobbyist has begun lobbying on the person's behalf.
+- 16 -
+
+12-30 11:44 S.B. 93
+540 (2) A lobbyist may not:
+541 (a) fail to disclose a principal of the lobbyist by, instead of disclosing the principal,
+542 disclosing a person that serves or represents the principal in another capacity;
+543 (b) conceal or obscure, or attempt to conceal or obscure, the identity of a principal of the
+544 lobbyist by:
+545 (i) disclosing a pass-through entity or individual instead of directly disclosing the
+546 identity of the principal;
+547 (ii) disclosing an alternate or less-known name of the principal; or
+548 (iii) any other method.
+549 (3) An attorney who is a lobbyist:
+550 (a) may not refuse or fail to disclose the identity of a principal of the lobbyist on the
+551 grounds that:
+552 (i) the principal is a legal client of the attorney; or
+553 (ii) the identity of the principal is protected from disclosure due to a duty of
+554 confidentiality; and
+555 (b) is not required to disclose whether a principal of the lobbyist is also a legal client of
+556 the attorney.
+557 (4) An individual who is a lobbyist:
+558 (a) may not refuse or fail to disclose the identity of a principal of the lobbyist on the
+559 grounds that:
+560 (i) the lobbyist also represents or serves the principal in another capacity; or
+561 (ii) the identity of the principal is protected from disclosure due to a duty of
+562 confidentiality; and
+563 (b) is not required to disclose whether the lobbyist represents or serves the principal in
+564 another capacity.
+565 (5) A lobbyist who violates a provision of this section is subject to the penalties described
+566 in Subsection 36-11-401(2).
+567 Section 5. Section 36-11-201 is amended to read:
+568 36-11-201 . Lobbyist, principal, and government officer financial reporting
+569 requirements -- Prohibition for related person to make expenditures.
+570 (1)(a)(i) Except as provided in Subsection (1)(a)(ii), a lobbyist shall file financial
+571 reports with the lieutenant governor on or before the due dates specified in
+572 Subsection (2).
+573 (ii) A lobbyist who has not made an expenditure during a quarterly reporting period
+- 17 -
+
+S.B. 93 12-30 11:44
+574 is not required to file a quarterly financial report for that quarterly reporting period.
+575 (iii) A lobbyist who is not required to file any quarterly reports under this section for
+576 a calendar year shall, on or before January 10 of the following year, file a financial
+577 report listing the amount of the expenditures for the entire preceding year as
+578 "none."
+579 (b) Except as provided in Subsection (1)(c), a government officer or principal that makes
+580 an expenditure during any of the quarterly reporting periods under Subsection (2)(a)
+581 shall file a financial report with the lieutenant governor on or before the date that a
+582 report for that quarter is due.
+583 (c)(i) As used in this Subsection (1)(c), "same local government type" means:
+584 (A) for a county government, the same county government or another county
+585 government;
+586 (B) for a municipal government, the same municipal government or another
+587 municipal government;
+588 (C) for a board of education, the same board of education;
+589 (D) for a local school board described in Title 53G, Chapter 4, School Districts,
+590 the same local school board or another local school board;
+591 (E) for a special district, the same special district or another special district or a
+592 special service district;
+593 (F) for a special service district, the same special service district or another special
+594 service district or a special district; or
+595 (G) for a participant in an interlocal agreement, another participant in the same
+596 interlocal agreement.
+597 (ii) A local official or an education official is not required, under this section, to
+598 report an expenditure made by the local official or education official to another
+599 local official or education official of the same local government type as the local
+600 official or education official making the expenditure.
+601 (2)(a) A financial report is due quarterly on the following dates:
+602 (i) April 10, for the period of January 1 through March 31;
+603 (ii) July 10, for the period of April 1 through June 30;
+604 (iii) October 10, for the period of July 1 through September 30; and
+605 (iv) January 10, for the period of October 1 through December 31 of the previous
+606 year.
+607 (b) If the due date for a financial report falls on a Saturday, Sunday, or legal holiday, the
+- 18 -
+
+12-30 11:44 S.B. 93
+608 report is due on the next succeeding business day.
+609 (c) A financial report is timely filed if it is filed electronically before the close of regular
+610 office hours on or before the due date.
+611 (3) A financial report shall contain:
+612 (a) the total amount of expenditures made to benefit any public official during the
+613 quarterly reporting period;
+614 (b) the total amount of expenditures made, by the type of public official, during the
+615 quarterly reporting period;
+616 (c) for the financial report due on January 10:
+617 (i) the total amount of expenditures made to benefit any public official during the last
+618 calendar year; and
+619 (ii) the total amount of expenditures made, by the type of public official, during the
+620 last calendar year;
+621 (d) a disclosure of each expenditure made during the quarterly reporting period to
+622 reimburse or pay for travel or lodging for a public official, including:
+623 (i) each travel destination and each lodging location;
+624 (ii) the name of each public official who benefitted from the expenditure on travel or
+625 lodging;
+626 (iii) the public official type of each public official named;
+627 (iv) for each public official named, a listing of the amount and purpose of each
+628 expenditure made for travel or lodging; and
+629 (v) the total amount of expenditures listed under Subsection (3)(d)(iv);
+630 (e) a disclosure of aggregate daily expenditures greater than $25 made during the
+631 quarterly reporting period including:
+632 (i) the date and purpose of the expenditure;
+633 (ii) the location of the expenditure;
+634 (iii) the name of any public official benefitted by the expenditure;
+635 (iv) the type of the public official benefitted by the expenditure; and
+636 (v) the total monetary worth of the benefit that the expenditure conferred on any
+637 public official;
+638 (f) for each public official who was employed by the lobbyist, principal, or government
+639 officer, a list that provides:
+640 (i) the name of the public official; and
+641 (ii) the nature of the employment with the public official;
+- 19 -
+
+S.B. 93 12-30 11:44
+642 (g) each bill or resolution, by number and short title, on behalf of which the lobbyist,
+643 principal, or government officer made an expenditure to a public official;
+644 (h) a description of each government action on behalf of which the lobbyist, principal, or
+645 government officer made an expenditure to a public official;
+646 (i) a description of each government action regarding which the lobbyist, principal, or
+647 government officer made an expenditure to a local official or education official;
+648 (j) the general purposes, interests, and nature of the entities that the lobbyist, principal,
+649 or government officer filing the report represents; and
+650 (k) for a lobbyist, a certification that the information provided in the report is true,
+651 accurate, and complete to the lobbyist's best knowledge and belief.
+652 (4) A related person may not, while assisting a lobbyist, principal, or government officer in
+653 lobbying, make an expenditure that benefits a public official under circumstances that
+654 would otherwise fall within the disclosure requirements of this chapter if the expenditure
+655 was made by the lobbyist, principal, or government officer.
+656 (5) The lieutenant governor shall:
+657 (a)(i) develop a preprinted form for a financial report required by this section; and
+658 (ii) make copies of the form available to a lobbyist, principal, or government officer
+659 who requests a form; and
+660 (b) provide a reporting system that allows a lobbyist, principal, or government officer to
+661 submit a financial report required by this chapter via the internet.
+662 (6)(a) A lobbyist and a principal shall continue to file a financial report required by this
+663 section until the lobbyist or principal files a statement with the lieutenant governor
+664 that:
+665 (i)(A) for a lobbyist, states that the lobbyist has ceased lobbying activities; or
+666 (B) for a principal, states that the principal no longer employs an individual as a
+667 lobbyist;
+668 (ii) in the case of a lobbyist, states that the lobbyist is surrendering the lobbyist's
+669 license;
+670 (iii) contains a listing, as required by this section, of all previously unreported
+671 expenditures that have been made through the date of the statement; and
+672 (iv) states that the lobbyist or principal will not make any additional expenditure that
+673 is not disclosed on the statement unless the lobbyist or principal complies with the
+674 disclosure and licensing requirements of this chapter.
+675 (b) Except as provided in Subsection (1)(a)(ii), a lobbyist or principal that is required to
+- 20 -
+
+12-30 11:44 S.B. 93
+676 file a financial report under this section is required to file the report quarterly until the
+677 lobbyist or principal files the statement required by Subsection (6)(a).
+678 (7) A person who fails to timely file a financial report described in this section is subject to
+679 the administrative penalties described in Subsection 36-11-401(3).
+680 Section 6. Section 36-11-301 is amended to read:
+681 36-11-301 . Contingent consideration prohibited.
+683 (1) It is unlawful for a lobbyist to solicit, accept, or agree to accept [anything of value from
+684 a person as consideration for, a reward for, or an incentive for,] consideration for
+685 lobbying, if:
+686 [(1)] (a) the consideration[, reward, or incentive] is based, in whole or in part, on whether
+687 certain government action occurs or does not occur; or
+688 [(2)] (b) the value of the consideration is calculated based on the amount appropriated for
+689 a certain program or expenditure made by the entity lobbied.
+690 (2) It is unlawful for a lobbyist to fail to bill for, or fail to accept or otherwise obtain, in
+691 whole or in part, consideration to which the lobbyist is entitled, if the failure is based on
+692 the fact that the objective for which the lobbyist was retained was not achieved.
+693 Section 7. Section 36-11-303 is amended to read:
+694 36-11-303 . Prohibition on communicating false information to a public officer or
+695 falsely claiming to represent a person.
+697 (1) A person may not [intentionally ]communicate to a public official any [false ]
+698 information materially related to a matter within the responsibility of the public official
+699 if the person knows or has reason to know that the information is false.
+700 (2) A lobbyist or principal may not:
+701 (a) claim to represent a person that the lobbyist or principal does not represent;
+702 (b) falsely claim to:
+703 (i) be an agent of another person; or
+704 (ii) otherwise speak or act for another person.
+705 Section 8. Section 36-11-304 is amended to read:
+706 36-11-304 . Expenditures over certain amounts prohibited -- Exceptions.
+707 (1) Except as provided in Subsection (2) or (3), a lobbyist, principal, or government officer
+708 may not make or offer to make aggregate daily expenditures that exceed:
+709 (a) for food or beverage, the food reimbursement rate;
+710 (b) except as provided in Subsection (1)(c), $25 for expenditures other than food or
+711 beverage; or
+- 21 -
+
+S.B. 93 12-30 11:44
+712 (c) $50 for expenditures for a publication or a commemorative item.
+713 (2) A lobbyist, principal, or government officer may make aggregate daily expenditures that
+714 exceed the limits described in Subsection (1):
+715 (a) for the following items, if the expenditure is reported in accordance with Section
+716 36-11-201:
+717 (i) food;
+718 (ii) beverage;
+719 (iii) travel;
+720 (iv) lodging; or
+721 (v) admission to or attendance at a tour or meeting that is not an approved activity; or
+722 (b) if the expenditure is made for a purpose solely unrelated to the public official's
+723 position as a public official.
+724 (3)(a) As used in this Subsection (3), "same local government type" means:
+725 (i) for a county government, the same county government or another county
+726 government;
+727 (ii) for a municipal government, the same municipal government or another
+728 municipal government;
+729 (iii) for a board of education, the same board of education;
+730 (iv) for a local school board described in Title 53G, Chapter 4, School Districts, the
+731 same local school board or another local school board;
+732 (v) for a special district, the same special district or another special district or a
+733 special service district;
+734 (vi) for a special service district, the same special service district or another special
+735 service district or a special district; or
+736 (vii) for a participant in an interlocal agreement, another participant in the same
+737 interlocal agreement.
+738 (b) This section does not apply to an expenditure made by a local official or an
+739 education official to another local official or education official of the same local
+740 government type as the local official or education official making the expenditure.
+741 (4) A violation of this section is subject to the penalties described in Subsection
+742 36-11-401(1).
+743 Section 9. Section 36-11-305 is amended to read:
+744 36-11-305 . Campaign contribution during session or veto period prohibited --
+745 Exceptions related to federal campaigns -- Federal contribution intended to influence
+- 22 -
+
+12-30 11:44 S.B. 93
+746 governor or state official prohibited.
+747 (1) As used in this section:
+748 (a) "Federal campaign contribution" means a contribution made for a campaign for
+749 federal office to:
+750 (i) a state official who is a candidate for federal office; or
+751 (ii) a governor who is a candidate for federal office.
+752 (b)(i) "State campaign contribution" means a contribution, as defined in Section
+753 20A-11-101.
+754 (ii) "State campaign contribution" does not include a federal campaign contribution.
+755 (c) "State official" means:
+756 (i) a member of the Utah Senate or the Utah House of Representatives;
+757 (ii) the lieutenant governor;
+758 (iii) the attorney general;
+759 (iv) the state auditor; or
+760 (v) the state treasurer.
+761 (2) It is unlawful for a person, lobbyist, principal, or political committee to make a state
+762 campaign contribution to, or to contract, promise, or agree to make a state campaign
+763 contribution to, any of the following during the time the Legislature is convened in
+764 annual general session, veto override session, or special session:
+765 (a) a state official;
+766 (b) the personal campaign committee of a state official; or
+767 (c) a political action committee controlled by a state official.
+768 (3) It is unlawful for a lobbyist or principal to make a federal campaign contribution to, or
+769 to contract, promise, or agree to make a federal campaign contribution to, any of the
+770 following during the time the Legislature is convened in annual general session, veto
+771 override session, or special session:
+772 (a) a state official who is running for federal office;
+773 (b) a federal campaign committee of a person described in Subsection (3)(a); or
+774 (c) a political committee, as defined in 52 U.S.C. Sec. 30101, that is controlled by a
+775 person described in Subsection (3)(a).
+776 (4) It is unlawful for a person to make a federal campaign contribution to, or to contract,
+777 promise, or agree to make a federal campaign contribution to, a person described in
+778 Subsection (3)(a), (b), or (c), if the person makes the federal campaign contribution,
+779 contract, promise, or agreement with the intent to:
+- 23 -
+
+S.B. 93 12-30 11:44
+780 (a) influence a state official to take or fail to take an action in the state official's capacity
+781 as a state official; or
+782 (b) reward a state official for taking or failing to take an action in the state official's
+783 capacity as a state official.
+784 (5) It is unlawful for a person, lobbyist, principal, or political committee to make a state
+785 campaign contribution to, or to contract, promise, or agree to make a state campaign
+786 contribution to, any of the following during the time the Legislature is convened in
+787 annual general session, veto override session, or special session, or during the time
+788 period established by the Utah Constitution, Article VII, Section 8, for the governor to
+789 approve or veto bills passed by the Legislature in the annual general session:
+790 (a) the governor;
+791 (b) the governor's personal campaign committee; or
+792 (c) a political action committee controlled by the governor.
+793 (6) It is unlawful for a lobbyist or principal to make a federal campaign contribution to, or
+794 to contract, promise, or agree to make a federal campaign contribution to, any of the
+795 following during the time the Legislature is convened in annual general session, veto
+796 override session, or special session, or during the time period established by the Utah
+797 Constitution, Article VII, Section 8, for the governor to approve or veto bills passed by
+798 the Legislature in the annual general session:
+799 (a) a governor who is running for federal office;
+800 (b) the governor's federal campaign committee; or
+801 (c) a political committee, as defined in 52 U.S.C. Sec. 30101, that is controlled by the
+802 governor.
+803 (7) It is unlawful for a person to make a federal campaign contribution to, or to contract,
+804 promise, or agree to make a federal campaign contribution to, a person described in
+805 Subsection (6)(a), (b), or (c), if the person makes the federal campaign contribution,
+806 contract, promise, or agreement with the intent to:
+807 (a) influence the governor to take or fail to take an action in the governor's capacity as
+808 governor; or
+809 (b) reward the governor for taking or failing to take an action in the governor's capacity
+810 as governor.
+811 (8) A violation of this section is a class A misdemeanor.
+812 (9) In addition to the criminal penalty described in Subsection (8), a person who violates a
+813 provision of this section is subject to the administrative penalties described in
+- 24 -
+
+12-30 11:44 S.B. 93
+814 Subsection 36-11-401(1).
+815 Section 10. Section 36-11-308 is enacted to read:
+816 36-11-308 . Omitting required information or providing false or misleading
+817 information -- Penalty.
+818 (1) As used in this section, "required form" means:
+819 (a) a lobbying license application described in Section 36-11-103;
+820 (b) a foreign agent registration form described in Section 36-11-103.5;
+821 (c) a client disclosure described in Section 36-11-107;
+822 (d) an update required under Subsection 36-11-103.5(3)(a); or
+823 (e) a financial report described in Section 36-11-201.
+824 (2) A person who omits required information from, or provides false or misleading
+825 information in, a required form, is subject to the penalties described in Subsection
+826 36-11-401(2), if the person knew or should have known that the person was:
+827 (a) omitting required information; or
+828 (b) providing false or misleading information.
+829 Section 11. Section 36-11-309 is enacted to read:
+830 36-11-309 . Unprofessional conduct.
+831 (1) A lobbyist or an applicant for a lobbying license may not engage in the following
+832 unprofessional conduct:
+833 (a) acting or attempting to act, or communicating or attempting to communicate, in a
+834 false, misleading, deceptive, or fraudulent manner:
+835 (i) while lobbying or acting in the capacity of a lobbyist;
+836 (ii) in interactions with a government officer or government employee; or
+837 (iii) in relation to a legislative, judicial, or executive action or process;
+838 (b) acting, or attempting to act, to prohibit or inhibit the ability of a person from making
+839 a complaint to the lieutenant governor by any means, including through the use of a
+840 contract provision;
+841 (c) verbally, physically, mentally, or sexually abusing or exploiting:
+842 (i) a government officer or government employee; or
+843 (ii) a person, through conduct connected with lobbying or with a legislative, judicial,
+844 or executive action or process;
+845 (d) engaging in conduct that violates a provision of law or a legislative rule:
+846 (i) while lobbying or acting in the capacity of a lobbyist;
+847 (ii) in interactions with a government officer or government employee; or
+- 25 -
+
+S.B. 93 12-30 11:44
+848 (iii) in relation to a legislative, judicial, or executive action or process; or
+849 (e) aiding or encouraging another to engage in conduct prohibited by this chapter.
+850 (2) A lobbyist who violates a provision of this section is subject to the penalties described
+851 in Subsection 36-11-401(2), unless:
+852 (a) the violation constitutes a violation of Section 36-11-501; and
+853 (b) a more serious penalty is imposed against the lobbyist for the violation described in
+854 Subsection (2)(a) under Subsection 36-11-501(3).
+855 Section 12. Section 36-11-401 is amended to read:
+856 36-11-401 . Penalties.
+857 (1) [Any] The lieutenant governor shall impose the following administrative penalties on a
+858 person who intentionally violates Section 36-11-103, [36-11-103.5, 36-11-201,
+859 36-11-301, 36-11-302, 36-11-303,] Section 36-11-304 in relation to an expenditure for
+860 food or beverage, Section 36-11-305, or Section 36-11-403[, is subject to the following
+861 penalties]:
+862 (a) an administrative penalty of up to $1,000 for each violation; and
+863 (b) for each subsequent violation of that same section within 24 months, either:
+864 (i) an administrative penalty of up to $5,000; or
+865 (ii) suspension of the violator's lobbying license for up to one year, if the person is a
+866 lobbyist.
+867 [(2) Any person who intentionally fails to file a financial report required by this chapter,
+868 omits material information from a license application form or financial report, or files
+869 false information on a license application form or financial report, is subject to the
+870 following penalties:]
+871 [(a) an administrative penalty of up to $1,000 for each violation; or]
+872 [(b) suspension of the violator's lobbying license for up to one year, if the person is a
+873 lobbyist.]
+874 (2)(a) Except as provided in Subsection 36-11-309(2), the lieutenant governor shall
+875 impose the following penalties on a person who violates a provision of Section
+876 36-11-103.5, Section 36-11-107, Section 36-11-301, Section 36-11-302, Section
+877 36-11-303 in relation to an expenditure for something other than food or beverage,
+878 Section 36-11-308, or Section 36-11-309:
+879 (i) except as provided in Subsection (2)(a)(ii) or (iii), a fine of up to $1,000;
+880 (ii) except as provided in Subsection (2)(a)(iii), for a second violation of a provision
+881 of the same section within two years, a fine of up to $5,000; or
+- 26 -
+
+12-30 11:44 S.B. 93
+882 (iii) for a third or subsequent violation of a provision of the same section within two
+883 years:
+884 (A) a fine of up to $5,000; and
+885 (B) a suspension of the lobbyist's lobbying license for up to one year.
+886 (b) A second, third, or subsequent violation described in Subsection (2)(a)(ii) or (iii):
+887 (i) refers to a violation of any provision of that section; and
+888 (ii) does not require that the second, third, or subsequent violation be a violation of
+889 the same provision of the section as a preceding violation.
+890 (3) [Any person who intentionally] The lieutenant governor shall impose the following
+891 administrative penalties on a person who fails to timely file a financial report [required
+892 by this chapter on the date that it is due shall, in addition to the penalties, if any,
+893 imposed under Subsection (1) or (2), pay a ] described in Section 36-11-201:
+894 (a) a fine of $1,000; and
+895 (b) an additional penalty of up to $50 per day for each day that the report is late.
+896 (4)(a) When a lobbyist is convicted of violating Section 76-8-103, 76-8-107, 76-8-108,
+897 or 76-8-303, the lieutenant governor shall suspend the lobbyist's license for up to five
+898 years from the date of the conviction.
+899 (b) When a lobbyist is convicted of violating Section 76-8-104, or Section 76-9-102 if
+900 the violation is a misdemeanor that occurs at an official meeting, the lieutenant
+901 governor shall suspend a lobbyist's license for up to one year from the date of
+902 conviction.
+903 (5)(a) A person who intentionally violates Section 36-11-301, 36-11-302, or 36-11-303
+904 is guilty of a class B misdemeanor.
+905 (b) The lieutenant governor shall suspend the lobbyist license of any person convicted
+906 under any of these sections for up to one year.
+907 (c) The suspension shall be in addition to any administrative penalties imposed by the
+908 lieutenant governor under this section.
+909 (d) Any person with evidence of a possible violation of this chapter may submit that
+910 evidence to the lieutenant governor for investigation and resolution.
+911 (6) An administrative fine imposed under this chapter is in addition to, and not in lieu of, an
+912 applicable criminal penalty.
+913 [(6)] (7) Nothing in this chapter creates a third-party cause of action or appeal rights.
+914 Section 13. Section 36-11-403 is amended to read:
+915 36-11-403 . Lobbying without a license.
+- 27 -
+
+S.B. 93 12-30 11:44
+916 (1) [No person may engage in any lobbying activities] A person may not engage in lobbying
+917 or hold oneself out as a lobbyist:
+918 (a) without the license required by this chapter; or
+919 [(b) during the period of any bar from obtaining a license; or]
+920 [(c)] (b) [when] while the person's license[ has been] , required by this chapter, is
+921 suspended or revoked.
+922 (2) A violation of Subsection (1) is a class B misdemeanor.
+923 [(2)] (3) The attorney general may seek injunctive relief against any person violating this
+924 section.
+925 Section 14. Section 67-24-102 is amended to read:
+926 67-24-102 . Definitions.
+927 As used in this chapter:
+928 (1) "Lobbying" [is as] means the same as that term is defined in Section 36-11-102.
+929 (2) "Lobbyist" [is as] means the same as that term is defined in Section 36-11-102.
+930 (3) "State official" means:
+931 (a) a member of the Legislature;
+932 (b) the governor;
+933 (c) the lieutenant governor;
+934 (d) the state auditor;
+935 (e) the state treasurer; [and] or
+936 (f) the attorney general.
+937 Section 15. Section 67-24-103 is amended to read:
+938 67-24-103 . Qualified prohibitions on lobbyists -- Time limit.
+939 [(1) Except as provided in Subsection (2), a] A former state official may not become a
+940 lobbyist or engage in lobbying that would require registration as a lobbyist under Title
+941 36, Chapter 11, Lobbyist Disclosure and Regulation Act, for one calendar year,
+942 beginning on the day the state official leaves office and ending on the one-year
+943 anniversary of that day.
+944 [(2) This section does not apply if the former state official engages in lobbying on behalf of:]
+945 [(a) the former state official; or]
+946 [(b) a business with which the former state official is associated, unless the primary
+947 activity of the business is lobbying or governmental relations.]
+948 Section 16. Repealer.
+949 This bill repeals:
+- 28 -
+
+12-30 11:44 S.B. 93
+950 Section 67-24-101, Title.
+951 Section 17. Effective Date.
+952 This bill takes effect on May 5, 2027.
+- 29 -

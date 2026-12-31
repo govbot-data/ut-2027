@@ -1,0 +1,120 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-30 11:34 H.B. 153
+1 Limitations on Dangerous Weapon Restrictions
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: A. Cory Maloy
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses individuals who are restricted persons with regard to dangerous weapons
+6 due to possession or use of a controlled substance.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ amends when an individual who is an unlawful user of a controlled substance qualifies as
+10 a restricted person by adding a requirement that:
+11 ● the individual also be a danger to the individual's self or to another individual based on
+12 the individual's use of the controlled substance; or
+13 ● the controlled substance always renders a user of the controlled substance dangerous
+14 because of the controlled substance's potency or other effects;
+1 5 ▸ amends when an individual who is in possession of both a firearm and a controlled
+16 substance qualifies as a restricted person by adding a requirement that the possession of
+17 the controlled substance increases the risk of the individual using the dangerous weapon
+18 unlawfully; and
+1 9 ▸ makes technical and conforming changes.
+20 Money Appropriated in this Bill:
+21 None
+22 Other Special Clauses:
+23 None
+24 Utah Code Sections Affected:
+25 AMENDS:
+26 76-11-303, as enacted by Laws of Utah 2025, Chapter 208
+27
+28 Be it enacted by the Legislature of the state of Utah:
+29 Section 1. Section 76-11-303 is amended to read:
+30 76-11-303 . Category II restricted person established.
+H.B.
+153
+
+H.B. 153 12-30 11:34
+31 Except as provided in Section 76-11-304, Exceptions, limitations, and exclusions to
+32 restricted person categories, an individual is categorized as a category II restricted person and
+33 subject to the restrictions and penalties described in Section 76-11-306:
+34 (1) if the individual has been convicted of:
+35 (a) a domestic violence offense that is a felony; or
+36 (b) multiple felonies that are not part of a single criminal episode;
+37 (2) if the individual has:
+38 (a) been convicted of:
+39 (i) a felony that is not a domestic violence offense or a violent felony; or
+40 (ii) multiple felonies that are part of a single criminal episode and are not domestic
+41 violence offenses or violent felonies; and
+42 (b) within seven years after completing the sentence for the conviction described in
+43 Subsection (2)(a), been convicted of, or charged with, another felony or class A
+44 misdemeanor;
+45 (3) for seven years after the day on which the individual completes a sentence for:
+46 (a) a conviction for a felony that is not a domestic violence offense or a violent felony; or
+47 (b) convictions for multiple felonies that are part of a single criminal episode and are not
+48 domestic violence offenses or violent felonies;
+49 (4) for seven years after the day on which the individual was an adjudicated delinquent for
+50 an offense which if committed by an adult would have been a felony;
+51 (5) if the individual:
+52 (a) [ ]is an unlawful user of a controlled substance; and
+53 (b)(i) due to the individual's unlawful use of the controlled substance described in
+54 Subsection (5)(a), the individual is a danger to the individual's self or to another
+55 individual; or
+56 (ii) the controlled substance described in Subsection (5)(a) always renders a user of
+57 the controlled substance dangerous because of the controlled substance's potency
+58 or other effects;
+59 (6) if the individual[ is] :
+60 (a) [ in possession of] possesses a dangerous weapon;
+61 (b) [ while knowingly and intentionally being in unlawful possession of] intentionally or
+62 knowingly possesses a schedule I controlled substance or a schedule II controlled
+63 substance; and
+64 (c) the individual's possession of the controlled substance increases the risk of the
+- 2 -
+
+12-30 11:34 H.B. 153
+65 individual using the dangerous weapon unlawfully;
+66 (7) if the individual has been found not guilty by reason of insanity for a felony offense;
+67 (8) if the individual has been found mentally incompetent to stand trial for a felony offense;
+68 (9) if the individual has been adjudicated as mentally defective as provided in the Brady
+69 Handgun Violence Prevention Act, Pub. L. No. 103-159, 107 Stat. 1536 (1993), or
+70 having been committed to a mental institution;
+71 (10) if the individual has been dishonorably discharged from the armed forces;
+72 (11) if the individual has renounced the individual's citizenship after having been a citizen
+73 of the United States;
+74 (12) if the individual is a respondent or defendant subject to a protective order or child
+75 protective order that:
+76 (a) is issued after a hearing for which the individual received actual notice and at which
+77 the individual had an opportunity to participate;
+78 (b) restrains the individual from harassing, stalking, threatening, or engaging in other
+79 conduct that would place an intimate partner, or a child of the intimate partner, in
+80 reasonable fear of bodily injury to the intimate partner or child of the intimate
+81 partner; and
+82 (c)(i) includes a finding that the individual represents a credible threat to the physical
+83 safety of an intimate partner or the child of the intimate partner; or
+84 (ii) explicitly prohibits the use, attempted use, or threatened use of physical force that
+85 would reasonably be expected to cause bodily harm against an intimate partner or
+86 the child of an intimate partner; or
+87 (13) except as provided in Subsection 76-11-304(2), if the individual has been convicted of
+88 the commission or attempted commission of misdemeanor assault under Section
+89 76-5-102, or aggravated assault under Section 76-5-103, against a victim:
+90 (a) who is a current or former spouse, parent, or guardian of the individual;
+91 (b) with whom the individual shares a child in common;
+92 (c) who is cohabitating or has cohabitated with the individual as a spouse, parent, or
+93 guardian;
+94 (d) involved in a dating relationship with the individual within the last five years; or
+95 (e) similarly situated to a spouse, parent, or guardian of the individual.
+96 Section 2. Effective Date.
+97 This bill takes effect on May 5, 2027.
+- 3 -

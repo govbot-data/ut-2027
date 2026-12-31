@@ -1,0 +1,182 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-30 12:00 H.B. 154
+1 Transgender Medical Procedures Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Nicholeen P. Peck
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses public funding for certain transgender medical treatments and
+6 procedures.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ subject to certain exceptions, prohibits the use of public funds to pay for the performance
+10 of certain transgender medical treatments or procedures;
+1 1 ▸ requires a government entity that, before May 5, 2027, via insurance coverage, paid or
+12 reimbursed for a procedure to transition an individual from the individual's biological
+13 sex, to offer the same type and amount of insurance coverage for a procedure to restore
+14 that individual, to the extent possible, to that individual's biological sex; and
+1 5 ▸ describes the effect of the provisions of this bill in relation to:
+16 ● procedures, treatment, health insurance, or third party administrator services offered,
+17 provided, or paid for by the University of Utah; or
+18 ● Medicaid funds; and
+1 9 ▸ makes technical changes.
+20 Money Appropriated in this Bill:
+21 None
+22 Other Special Clauses:
+23 None
+24 Utah Code Sections Affected:
+25 AMENDS:
+26 63G-29-101, as last amended by Laws of Utah 2024, Chapter 438
+27 ENACTS:
+28 63G-29-301, Utah Code Annotated 1953
+29 63G-29-302, Utah Code Annotated 1953
+30
+H.B.
+154
+
+H.B. 154 12-30 12:00
+31 Be it enacted by the Legislature of the state of Utah:
+32 Section 1. Section 63G-29-101 is amended to read:
+33 CHAPTER 29. Provisions Applicable to Multiple Government Entities
+34 63G-29-101 . Definitions.
+35 As used in this chapter:
+36 (1)(a) "Governmental entity" means:
+37 (i) the state;
+38 (ii) a county, city, town, school district, special district, special service district, or
+39 other political subdivision of the state; or
+40 (iii) an independent entity.
+41 (b) "Governmental entity" includes an agency, bureau, office, department, division,
+42 board, commission, institution, laboratory, or other instrumentality of an entity
+43 described in Subsection (1)(a).
+44 (2) "Independent entity" means the same as that term is defined in Section 63E-1-102.
+45 (3) "Members of a person's social network" means the people a person authorizes to be part
+46 of the person's social media communications and network.
+47 (4) "Public funds" means the same as that term is defined in Section 51-7-3.
+48 [(4)] (5)(a) "Social credit score" means a numeric, alphanumeric, or alphabetic value or
+49 other categorization assigned to a person based on:
+50 (i) the person's:
+51 (A) compliance or noncompliance with government guidance;
+52 (B) social media post;
+53 (C) participation or membership in a lawful club, association, or union;
+54 (D) political affiliation; or
+55 (E) employment industry or employer; or
+56 (ii) the identity of the members of the person's social network.
+57 (b) "Social credit score" does not include:
+58 (i) a consumer report as defined in 15 U.S.C. Sec. 1681a;
+59 (ii) compliance or noncompliance with statute, administrative rule, or other law; or
+60 (iii) a numeric, alphanumeric, or alphabetic value or other categorization assigned to
+61 a person for:
+62 (A) purposes of education, training, or job performance assessment;
+63 (B) purposes of a contest or competition;
+64 (C) purposes of hiring a prospective employee or independent contractor;
+- 2 -
+
+12-30 12:00 H.B. 154
+65 (D) purposes of issuance or taking an action against a professional license,
+66 certification, registration, or permit;
+67 (E) purposes of a professional or tax audit; or
+68 (F) use by a financial institution or an affiliate of a financial institution regulated
+69 under Title V of the Gramm-Leach-Bliley Act, 15 U.S.C. Sec. 6801 et seq., to
+70 determine risk of loss, impairment, or default.
+71 Section 2. Section 63G-29-301 is enacted to read:
+72 Part 3. Restrictions on Expenditure of Public Funds
+73 63G-29-301 . Definitions.
+74 As used in this part:
+75 (1) "Cost" includes a cost, expense, expenditure, charge, or fee.
+76 (2) "Health insurance service" means:
+77 (a) health insurance coverage, including:
+78 (i) self-funded health insurance coverage; or
+79 (ii) health insurance coverage other than self-funded health insurance coverage; or
+80 (b) third party administrator services in relation to health insurance coverage described
+81 in Subsection (2)(a).
+82 (3) "Hormonal transgender treatment" means the same as that term is defined in Section
+83 58-1-603.
+84 (4) "University of Utah" means:
+85 (a) the University of Utah;
+86 (b) all entities owned or controlled by the University of Utah; and
+87 (c) each clinic, hospital, or other facility under the ownership or control of an entity
+88 described in Subsection (4)(a) or (b).
+89 Section 3. Section 63G-29-302 is enacted to read:
+90 63G-29-302 . Public funding for transgender treatment or procedure prohibited
+91 -- Exceptions -- Coverage for detransitioning.
+92 (1) A governmental entity may not expend public funds to pay or otherwise reimburse,
+93 either directly or indirectly, any person for the performance of:
+94 (a) except as provided in Subsection (2), hormonal transgender treatment;
+95 (b) a primary sex characteristic surgical procedure as defined in Section 58-67-102; or
+96 (c) a secondary sex characteristic surgical procedure as defined in Section 58-67-102.
+97 (2) If, on May 4, 2027, an individual was undergoing hormonal transgender treatment that
+98 was, as of that date, payable or reimbursable by public funds, the individual may
+- 3 -
+
+H.B. 154 12-30 12:00
+99 complete that course of treatment on the same terms of payment or reimbursement that
+100 were available for that course of treatment on May 4, 2027, until that course of treatment
+101 ends, if the physician overseeing that course of treatment determines that it is medically
+102 necessary to continue the course of treatment.
+103 (3) A government entity that, before May 5, 2027, via insurance coverage, paid or
+104 otherwise reimbursed a person either directly or indirectly for a treatment or a surgical
+105 procedure described in Subsection (1) that was performed before May 5, 2027, to
+106 transition an individual from the individual's biological sex, shall offer the same type
+107 and amount of insurance coverage for a treatment or a surgical procedure to restore that
+108 individual, to the extent possible, to that individual's biological sex.
+109 (4)(a) Notwithstanding the provisions of Subsections (1) and (2), the University of Utah
+110 may provide a treatment or procedure described in Subsection (1), if the following
+111 costs in relation to the treatment or procedure are not paid, in whole or in part, with
+112 funds appropriated by the Legislature to the University of Utah:
+113 (i) the cost of using a clinic, hospital, or other facility, or a portion of a clinic,
+114 hospital, or facility, to prepare for, provide, or recover from, the treatment or
+115 procedure;
+116 (ii) the cost for using equipment to prepare for, provide, or recover from, the
+117 treatment or procedure;
+118 (iii) the cost of medication used or prescribed in relation to the treatment or
+119 procedure; or
+120 (iv) the costs of physicians, medical professionals, or other health care personnel
+121 providing care to a patient preparing for, receiving, or recovering from, the
+122 treatment or procedure.
+123 (b) Notwithstanding the provisions of Subsections (1) and (2), and except as provided in
+124 Subsection (4)(c), the University of Utah may offer or provide health insurance
+125 services that include coverage for a treatment or procedure described in Subsection
+126 (1) to:
+127 (i) employees of the University of Utah;
+128 (ii) dependents of employees of the University of Utah; or
+129 (iii) individuals or groups in the private market.
+130 (c) If the University of Utah offers or provides health insurance services to persons
+131 described in Subsection (4)(b)(i), (ii), or (iii) that includes coverage for a treatment or
+132 procedure described in Subsection (1), the University of Utah:
+- 4 -
+
+12-30 12:00 H.B. 154
+133 (i) shall determine the difference between:
+134 (A) the cost of offering and providing the health insurance services to persons
+135 described in Subsection (4)(b)(i), (ii), or (iii) that includes coverage for a
+136 treatment or procedure described in Subsection (1); and
+137 (B) the cost of offering and providing the health insurance services to persons
+138 described in Subsection (4)(b)(i), (ii), or (iii), if the health insurance services
+139 did not offer or provide coverage for a treatment or procedure described in
+140 Subsection (4)(c)(i)(A); and
+141 (ii) may not use funds appropriated by the Legislature to the University of Utah to
+142 pay, in whole or in part:
+143 (A) the cost difference described in Subsection (4)(c)(i); or
+144 (B) a health insurance claim for a treatment or procedure described in Subsection
+145 (1).
+146 (5)(a) This section prohibits the use of Medicaid funds to provide or pay for a treatment
+147 or procedure described in Subsection (1), except to the extent otherwise required by
+148 federal law.
+149 (b) This section does not prohibit the University of Utah from using Medicaid funds to
+150 offer, provide, or pay for a treatment or procedure described in Subsection (1) if
+151 federal law requires the offer, provision, or payment.
+152 Section 4. Effective Date.
+153 This bill takes effect on May 5, 2027.
+- 5 -
