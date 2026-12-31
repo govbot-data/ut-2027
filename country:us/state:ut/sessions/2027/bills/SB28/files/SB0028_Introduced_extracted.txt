@@ -1,0 +1,72 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-04 16:02 S.B. 28
+1 Road Jurisdiction Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Wayne A. Harper
+House Sponsor: Jake Hunsaker
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Transportation Interim Committee recommended this bill.
+6 Legislative Vote: 10 voting for 0 voting against 8 absent
+7 General Description:
+8 This bill modifies the description of a state highway.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ amends the description of SR-111 in the state highway system; and
+1 2 ▸ makes technical changes.
+13 Money Appropriated in this Bill:
+14 None
+15 Other Special Clauses:
+16 None
+17 Utah Code Sections Affected:
+18 AMENDS:
+19 72-4-117, as last amended by Laws of Utah 2010, Chapter 199
+20
+21 Be it enacted by the Legislature of the state of Utah:
+22 Section 1. Section 72-4-117 is amended to read:
+23 72-4-117 . State highways -- SR-111 to SR-120.
+24 State highways include:
+25 [(1) SR-111. From Route 48 east of Copperton northerly through Bacchus to Route 201
+26 northeast of Magna.]
+27 (1) SR-111, which extends from:
+28 (a) Herriman Boulevard northerly along 7230 West to South Jordan Parkway at Bacchus
+29 Highway; and
+30 (b) Route 209 northerly along Bacchus Highway and 8400 West to Route 201 in Magna.
+S.B.
+28
+
+S.B. 28 12-04 16:02
+31 (2) SR-112[. From ] , which extends from Route 138 on 800 East in Grantsville
+32 southeasterly to Tooele on 1000 North to Route 36.
+33 (3) SR-113[. From ] , which extends from Route 189 in Charleston northerly to Midway;
+34 then easterly to Route 40 in Heber City.
+35 (4) SR-114[. From ] , which extends from Route 89 in Provo westerly on Center Street to
+36 Geneva Road; then northerly through Lakeview, Vineyard, and Geneva to Route 89 in
+37 Pleasant Grove.
+38 (5) SR-115[. From ] , which extends from Route 198 in Payson northerly to Benjamin; then
+39 easterly to Route 156 in Spanish Fork.
+40 (6) SR-116[. From ] , which extends from Route 132 in Moroni easterly to Route 89 in Mt.
+41 Pleasant.
+42 (7) SR-117[. From ] , which extends from Wales easterly through Chester to Spring City;
+43 then northeasterly to Route 89.
+44 (8) SR-118[. From ] , which extends from Route 70 easterly through Joseph and Monroe;
+45 then northerly to Route 120 in south Richfield. Beginning again with Route 120 at 300
+46 North in Richfield, northeasterly to Route 24 near Sigurd.
+47 (9) SR-119[. From ] , which extends from Route 118 in Richfield easterly to Route 24 at
+48 Kings Meadow Canyon.
+49 (10) SR-120[. From ] , which extends from Route 70 easterly to Main Street in Richfield;
+50 then northerly on Main Street to Route 70 north of Richfield.
+51 Section 2. Effective Date.
+52 This bill takes effect on May 5, 2027.
+- 2 -

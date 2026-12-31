@@ -1,0 +1,258 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-07 16:22 H.B. 46
+1 Division of Purchasing Modifications
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Lisa Shepherd
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Government Operations Interim Committee recommended this bill.
+6 Legislative Vote: 10 voting for 0 voting against 7 absent
+7 General Description:
+8 This bill amends provisions relating to cooperative contracts, cooperative procurements,
+9 and related funds, administered by the Division of Purchasing.
+10 Highlighted Provisions:
+11 This bill:
+1 2 ▸ establishes in code the Cooperative Contracting Enterprise Fund ("the fund") and changes
+13 the fund from an internal service fund to an enterprise fund;
+1 4 ▸ describes sources of the fund and the permitted uses for money in the fund;
+1 5 ▸ describes the requirements for establishing fees in relation to state cooperative contracts
+16 or procurements;
+1 7 ▸ describes the duties of the chief procurement officer in relation to the fund and state
+18 cooperative contracts and procurements;
+1 9 ▸ provides for the transfer of assets, liabilities, and the remaining fund balance from the
+20 Cooperative Contracting Internal Service Fund to the Cooperative Contracting
+21 Enterprise Fund; and
+2 2 ▸ makes technical and conforming changes.
+23 Money Appropriated in this Bill:
+24 None
+25 Other Special Clauses:
+26 This bill provides a special effective date.
+27 Utah Code Sections Affected:
+28 AMENDS:
+29 63A-2-103, as last amended by Laws of Utah 2023, Chapter 73
+30 63G-6a-303, as last amended by Laws of Utah 2025, Chapter 69
+H.B.
+46
+
+H.B. 46 12-07 16:22
+31 63I-2-263, as last amended by Laws of Utah 2026, Chapter 379
+32 ENACTS:
+33 63G-6a-306, Utah Code Annotated 1953
+34
+35 Be it enacted by the Legislature of the state of Utah:
+36 Section 1. Section 63A-2-103 is amended to read:
+37 63A-2-103 . Duties and authority of purchasing director -- State agency
+38 requirements -- Rate schedule.
+39 (1) The purchasing director:
+40 (a) shall operate, manage, and maintain:
+41 (i) a central mailing service; and
+42 (ii) an electronic central store system for procuring goods and services;
+43 (b) shall operate, manage, and maintain the surplus property program; and
+44 (c) may establish:
+45 (i) a contract administration service, including contract performance surveys; and
+46 (ii) other central services.
+47 (2)(a) Each state agency shall:
+48 (i) subscribe to all of the services described in Subsection (1)(a), unless the director
+49 delegates the director's authority to a state agency under Section 63A-2-104; and
+50 (ii) complete contract performance surveys as requested by the purchasing director
+51 under Subsection (1)(c)(i).
+52 (b) An institution of higher education, the State Board of Education, a school district, or
+53 a political subdivision of the state may subscribe to one or more of the services
+54 described in Subsection (1)(a).
+55 (3)[(a)] The purchasing director shall[:]
+56 [(i)] prescribe a schedule of rates to be charged for all services provided by the
+57 division[ after the purchasing director] , as follows:
+58 [(A)] (a) [submits the proposed rates for services provided by] in relation to the division's
+59 internal service [fund] funds, by:
+60 (i) submitting the proposed rates for services to the Rate Committee established in
+61 Section 63A-1-114; and
+62 [(B)] (ii) [obtains] obtaining the approval of the Legislature, as required by Section
+63 63J-1-410; or
+64 (b) in relation to state cooperative contracts or procurements described in Subsection
+- 2 -
+
+12-07 16:22 H.B. 46
+65 63G-6a-303(2)(b) and Section 63G-6a-2105, in accordance with Section 63J-1-504.
+66 [(ii)] (4) In prescribing rates under Subsection (3), the purchasing director shall:
+67 (a) ensure that the rates are approximately equal to the cost of providing the services; and
+68 [(iii)] (b) annually conduct a market analysis of rates[.]
+69 [(b) A market analysis under Subsection (3)(a)(iii) shall include] that includes a
+70 comparison of the division's rates with the rates of other public or private sector
+71 providers[ if] , to the extent comparable services and rates are reasonably available.
+72 Section 2. Section 63G-6a-303 is amended to read:
+73 63G-6a-303 . Role, duties, and authority of chief procurement officer.
+74 (1) The chief procurement officer:
+75 (a) is the director of the division;
+76 (b) serves as the central procurement officer of the state;
+77 (c) serves as a voting member of the board; and
+78 (d) serves as the protest officer for a protest relating to a procurement of an executive
+79 branch procurement, except an executive branch procurement unit designated under
+80 Subsection 63G-6a-103(40)(b), (c), (d), or (e) as an independent procurement unit, or
+81 a state cooperative contract procurement, unless the chief procurement officer
+82 designates another to serve as protest officer, as authorized in this chapter.
+83 (2) Except as otherwise provided in this chapter, the chief procurement officer shall:
+84 (a) develop procurement policies and procedures supporting ethical procurement
+85 practices, fair and open competition among vendors, and transparency within the
+86 state's procurement process;
+87 (b) administer the state's cooperative purchasing program, including:[ ]
+88 (i) state cooperative contracts, state cooperative procurements, and associated
+89 administrative fees; and
+90 (ii) the Cooperative Contracting Enterprise Fund created in Section 63G-6a-306;
+91 (c) enter into an agreement with a public entity for services provided by the division, if
+92 the agreement is in the best interest of the state;
+93 (d) ensure the division's compliance with any applicable law, rule, or policy, including a
+94 law, rule, or policy applicable to the division's role as an issuing procurement unit or
+95 conducting procurement unit, or as the state's central procurement organization;
+96 (e) manage the division's electronic procurement system;
+97 (f) oversee the recruitment, training, career development, certification requirements, and
+98 performance evaluation of the division's procurement personnel;
+- 3 -
+
+H.B. 46 12-07 16:22
+99 (g) make procurement training available to procurement units and persons who do
+100 business with procurement units;
+101 (h) provide exemplary customer service and continually improve the division's
+102 procurement operations;
+103 (i) exercise all other authority, fulfill all other duties and responsibilities, and perform all
+104 other functions authorized under this chapter; and
+105 (j) ensure that any training described in this Subsection (2) complies with Chapter 22,
+106 State Training and Certification Requirements.
+107 (3) With respect to a procurement or contract over which the chief procurement officer has
+108 authority under this chapter, the chief procurement officer, except as otherwise provided
+109 in this chapter:
+110 (a) shall:
+111 (i) manage and supervise a procurement to ensure to the extent practicable that
+112 taxpayers receive the best value;
+113 (ii) prepare and issue standard specifications for procurement items;
+114 (iii) review contracts, coordinate contract compliance, conduct contract audits, and
+115 approve change orders;
+116 (iv) in accordance with Section 63G-6a-109.5, coordinate with the Division of
+117 Technology Services, created in Section 63A-16-103, with respect to the
+118 procurement of information technology services by an executive branch
+119 procurement unit;
+120 (v) correct, amend, or cancel a procurement at any stage of the procurement process
+121 if the procurement is out of compliance with this chapter or a board rule;
+122 (vi) after consultation with the attorney general's office, correct, amend, or cancel a
+123 contract at any time during the term of the contract if:
+124 (A) the contract is out of compliance with this chapter or a board rule; and
+125 (B) the chief procurement officer determines that correcting, amending, or
+126 canceling the contract is in the best interest of the state; and
+127 (vii) make a reasonable attempt to resolve a contract dispute, in coordination with the
+128 attorney general's office; and
+129 (b) may:
+130 (i) delegate limited purchasing authority to a state agency, with appropriate oversight
+131 and control to ensure compliance with this chapter;
+132 (ii) delegate duties and authority to an employee of the division, as the chief
+- 4 -
+
+12-07 16:22 H.B. 46
+133 procurement officer considers appropriate;
+134 (iii) negotiate and settle contract overcharges, undercharges, and claims, in
+135 accordance with the law and after consultation with the attorney general's office;
+136 (iv) authorize a procurement unit to make a procurement pursuant to a regional
+137 solicitation, as defined in Subsection 63G-6a-2105(7), even if the procurement
+138 item is also offered under a state cooperative contract, if the chief procurement
+139 officer determines that the procurement pursuant to a regional solicitation is in the
+140 best interest of the acquiring procurement unit; and
+141 (v) remove an individual from the procurement process or contract administration for:
+142 (A) having a conflict of interest or the appearance of a conflict of interest with a
+143 person responding to a solicitation or with a contractor;
+144 (B) having a bias or the appearance of bias for or against a person responding to a
+145 solicitation or for or against a contractor;
+146 (C) making an inconsistent or unexplainable score for a solicitation response;
+147 (D) having inappropriate contact or communication with a person responding to a
+148 solicitation;
+149 (E) socializing inappropriately with a person responding to a solicitation or with a
+150 contractor;
+151 (F) engaging in any other action or having any other association that causes the
+152 chief procurement officer to conclude that the individual cannot fairly evaluate
+153 a solicitation response or administer a contract; or
+154 (G) any other violation of a law, rule, or policy.
+155 (4) The chief procurement officer may not delegate to an individual outside the division the
+156 chief procurement officer's authority over a procurement described in Subsection
+157 (3)(a)(iv).
+158 (5) The chief procurement officer has final authority to determine whether an executive
+159 branch procurement unit's anticipated expenditure of public funds, anticipated agreement
+160 to expend public funds, or provision of a benefit constitutes a procurement that is subject
+161 to this chapter.
+162 (6) Except as otherwise provided in this chapter, the chief procurement officer shall review,
+163 monitor, and audit the procurement activities and delegated procurement authority of an
+164 executive branch procurement unit, except to the extent that an executive branch
+165 procurement unit is designated under Subsection 63G-6a-103(40)(b), (c), (d), or (e) as
+166 an independent procurement unit, to ensure compliance with this chapter, rules made by
+- 5 -
+
+H.B. 46 12-07 16:22
+167 the applicable rulemaking authority, and division policies.
+168 Section 3. Section 63G-6a-306 is enacted to read:
+169 63G-6a-306 . Cooperative Contracting Enterprise Fund -- Creation --
+170 Administration -- Revenue -- Use of funds.
+171 (1) There is created an enterprise fund known as the "Cooperative Contracting Enterprise
+172 Fund."
+173 (2) The division shall administer the fund under the direction of the chief procurement
+174 officer.
+175 (3) The fund consists of:
+176 (a) revenue collected from administrative fees associated with state cooperative
+177 contracts described in Subsection 63G-6a-303(2)(b) and Section 63G-6a-2105;
+178 (b) money appropriated to the fund by the Legislature;
+179 (c) interest and other earnings generated from money in the fund; and
+180 (d) other money received by the division for the administration of the state's cooperative
+181 purchasing program.
+182 (4) The chief procurement officer:
+183 (a) may assess administrative fees on contractors and vendors under state cooperative
+184 contracts administered in accordance with Subsection 63G-6a-303(2)(b) and Section
+185 63G-6a-2105; and
+186 (b) shall establish the administrative fees described in Subsection (4)(a) in accordance
+187 with Section 63J-1-504.
+188 (5) Money in the fund may be used only to:
+189 (a) administer, develop, solicit, award, manage, and oversee:
+190 (i) state cooperative contracts; and
+191 (ii) state cooperative procurements authorized under Section 63G-6a-2105;
+192 (b) pay expenses directly attributable to administration of the state's cooperative
+193 purchasing program, including expenses relating to operations, technology, paying
+194 personnel, and other general administrative expenses; or
+195 (c) pay other expenses necessary to carry out the duties of the chief procurement officer
+196 relating to state cooperative contracts or procurements.
+197 (6)(a) The fund shall earn interest.
+198 (b) Interest earned on money in the fund shall be deposited into the fund.
+199 (7) The division shall account for the fund as an enterprise fund in accordance with
+200 generally accepted accounting principles.
+- 6 -
+
+12-07 16:22 H.B. 46
+201 (8) On July 1, 2027, the Division of Finance shall transfer the assets, liabilities, and
+202 remaining fund balance attributable to the Cooperative Contracting Internal Service
+203 Fund to the Cooperative Contracting Enterprise Fund created in this section.
+204 Section 4. Section 63I-2-263 is amended to read:
+205 63I-2-263 . Repeal dates: Titles 63A through 63O.
+206 (1) Section 63A-5b-807, Eminent domain of unincorporated city owned land, is repealed
+207 January 1, 2027.
+208 (2) Section 63A-17-806, Definitions -- Infant at Work Pilot Program -- Administration --
+209 Report, is repealed June 30, 2026.
+210 (3) Subsection 63H-7a-403(2)(b), regarding the charge to maintain the public safety
+211 communications network, is repealed July 1, 2033.
+212 (4) Subsection 63J-1-602.2(34), regarding funding the Enterprise Zone Act, is repealed
+213 December 31, 2026.
+214 (5) Subsection 63J-1-602.2(27), regarding appropriations to the State Tax Commission for
+215 deferral reimbursements, is repealed July 1, 2027.
+216 (6) Title 63N, Chapter 2, Part 2, Enterprise Zone Act, is repealed December 31, 2026.
+217 (7) Subsection 63N-3a-201(3)(c), regarding a county legislative body making certain
+218 findings regarding proposed economic development projects, is repealed July 1, 2027.
+219 (8) Subsection 63G-6a-306(8), regarding the transfer of assets, liabilities, and the remaining
+220 fund balance from the Cooperative Contracting Internal Service Fund to the Cooperative
+221 Contracting Enterprise Fund, is repealed January 1, 2028.
+222 Section 5. Effective Date.
+223 This bill takes effect on July 1, 2027.
+- 7 -

@@ -1,0 +1,1644 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-08 11:02 S.J.R. 1
+1 Joint Rules Resolution - Modifications to Joint Rules
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Lincoln Fillmore
+House Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Legislative Process Committee recommended this bill.
+6 Legislative Vote: 7 voting for 0 voting against 1 absent
+7 General Description:
+8 This rules resolution modifies Joint Rules.
+9 Highlighted Provisions:
+10 This resolution:
+1 1 ▸ for Title 3, Chapter 2, Joint Committees:
+12 ● modifies definitions;
+13 ● clarifies terminology;
+14 ● technically reorganizes provisions; and
+15 ● updates cross references;
+1 6 ▸ provides a process for when the Senate or House recedes from its amendments;
+1 7 ▸ modifies the process related to an interim committee's sunset review;
+1 8 ▸ amends the definition of "authorized legislative training day" to include an extraordinary
+19 session day;
+2 0 ▸ clarifies the list of prohibited items in legislative committee meetings;
+2 1 ▸ addresses quorum requirements for legislators who are assigned to two or more legislative
+22 committees that meet concurrently;
+2 3 ▸ updates the term "Rules Review and General Oversight Committee" to "General
+24 Oversight Committee";
+2 5 ▸ repeals the process of converting certain joint and concurrent resolutions; and
+2 6 ▸ makes technical and conforming changes.
+27 Money Appropriated in this Bill:
+28 None
+29 Other Special Clauses:
+30 None
+S.J.R.
+1
+
+S.J.R. 1 12-08 11:02
+31 Legislative Rules Affected:
+32 AMENDS:
+33 JR3-2-101
+34 JR3-2-102
+35 JR3-2-103
+36 JR4-2-101
+37 JR4-2-301
+38 JR4-3-108
+39 JR4-3-110
+40 JR4-5-102
+41 JR5-1-101
+42 JR5-3-101
+43 JR7-1-104
+44 JR7-1-203
+45 JR7-1-403
+46 JR7-1-405
+47 JR7-1-602
+48 JR7-1-610
+49 ENACTS:
+50 JR3-2-105
+51 JR7-1-412
+52 RENUMBERS AND AMENDS:
+53 JR3-2-104
+54 JR3-2-201
+55 JR3-2-202
+56 JR3-2-203
+57 JR3-2-204
+58 JR3-2-205
+59 JR3-2-206
+60 JR3-2-207
+61 JR3-2-301
+62 JR3-2-302
+63 JR3-2-303
+64 JR3-2-304
+- 2 -
+
+12-08 11:02 S.J.R. 1
+65 JR3-2-305
+66 JR3-2-306
+67 JR3-2-307
+68 JR3-2-308
+69 JR3-2-309
+70 JR3-2-310
+71 JR3-2-311
+72 JR3-2-312
+73 JR3-2-313
+74 JR3-2-401
+75 JR3-2-402
+76 JR3-2-403
+77 JR3-2-404
+78 JR3-2-405
+79 JR3-2-406
+80 JR3-2-407
+81 JR3-2-408
+82 JR3-2-409
+83 JR3-2-410
+84 JR3-2-411
+85 JR3-2-412
+86 JR3-2-501
+87 JR3-2-502
+88 JR3-2-503
+89 JR3-2-504
+90 JR3-2-505
+91 JR3-2-506
+92 JR3-2-507
+93 JR3-2-508
+94 JR3-2-509
+95 JR3-2-510
+96 JR3-2-511
+97 JR3-2-601
+98 JR3-2-602
+- 3 -
+
+S.J.R. 1 12-08 11:02
+99 JR3-2-603
+100 JR3-2-604
+101 REPEALS:
+102 JR4-5-104
+103
+104 Be it resolved by the Legislature of the state of Utah:
+105 Section 1. JR3-2-101 is amended to read:
+106 Part 1. General Provisions
+107 JR3-2-101 . Definitions.
+108 As used in this chapter:
+109 [(1) "Accountable process budget" means a budget that is created by starting from zero and
+110 adding line items and programs recommended through an accountable budget process.]
+111 [(2)] (1) "Accountable budget process" means a review of a line item or program [in a
+112 simple base budget] by starting from zero to determine whether or the extent to which to
+113 recommend the line item or program be included in a budget for the upcoming fiscal
+114 year.
+115 (2) "Appropriations committee" means:
+116 (a) a joint appropriations subcommittee created in JR3-2-202; or
+117 (b) the Executive Appropriations Committee created in JR3-2-203.
+118 (3) "Base budget" means:
+119 [(a) an accountable process budget; or]
+120 [(b) for a line item or program that was not the subject of an accountable process budget
+121 analysis during the immediately preceding interim, a simple base budget.]
+122 (a) the product of an accountable budget process; or
+123 (b) a simple base budget that includes:
+124 (i) amounts appropriated by the Legislature not designated as one-time for each line
+125 item for the current fiscal year;
+126 (ii) any changes to those amounts approved by the Executive Appropriations
+127 Committee; and
+128 (iii) amounts appropriated for debt service.
+129 (4) "Chair" means:
+130 (a) the chair of an appropriations [subcommittee or the Executive Appropriations
+131 Committee] committee; or
+132 (b) a member of [a joint appropriations subcommittee or the Executive Appropriations
+- 4 -
+
+12-08 11:02 S.J.R. 1
+133 Committee member] an appropriations committee who is authorized to act as chair
+134 under [JR3-2-303] JR3-2-204.
+135 [(5) "Committee" means a joint appropriations subcommittee or the Executive
+136 Appropriations Committee.]
+137 [(6)] (5) "Fee agency" means the same as that term is defined in Utah Code Section
+138 63J-1-504.
+139 [(7)] (6) "Fee schedule" means the same as that term is defined in Utah Code Section
+140 63J-1-504.
+141 [(8)] (7) "Majority vote" means a majority of a quorum as provided in [JR3-2-404] JR3-2-206.
+142 [(9)] (8) "Minority leader" means the highest ranking individual elected to lead the minority
+143 party.
+144 [(10)] (9) "Minority party" means the political party in the Legislature with the second most
+145 members.
+146 [(11)] (10) "Original motion" means a non-privileged motion that is accepted by the chair
+147 when no other motion is pending.
+148 [(12)] (11) "Pending motion" means a motion starting when a chair accepts a motion and
+149 ending when the motion is withdrawn or when the chair calls for a vote on the motion.
+150 [(13)] (12)(a) "Privileged motion" means a procedural motion to adjourn, set a time to
+151 adjourn, recess, end debate, extend debate, or limit debate.
+152 (b) "Privileged motions" are not substitute motions.
+153 [(14)] (13)(a) "Proposed budget item" means any funding item [under consideration]
+154 proposed for inclusion in an appropriations bill.
+155 (b) "Proposed budget item" includes a request for appropriation.
+156 [(15)] (14) "Request for appropriation" means a legislator request to:
+157 (a) obtain funding for a project or program that has not previously been funded;
+158 (b) significantly expand funding for an existing project or program; or
+159 (c) obtain separate funding for a project or program.
+160 [(16)(a) "Simple base budget" means amounts appropriated by the Legislature for each
+161 line item for the current fiscal year that:]
+162 [(i) are not designated as one-time in an appropriation, regardless of whether the
+163 appropriation is covered by ongoing or one-time revenue sources; and]
+164 [(ii) were not vetoed by the governor, unless the Legislature overrode the veto.]
+165 [(b) "Simple base budget" includes:]
+166 [(i) any changes to those amounts approved by the Executive Appropriations
+- 5 -
+
+S.J.R. 1 12-08 11:02
+167 Committee; and]
+168 [(ii) amounts appropriated for debt service.]
+169 [(17)] (15) "Substitute motion" means a non-privileged motion that is made when a
+170 non-privileged motion is pending.
+171 [(18)] (16) "Under consideration" means the time starting when a chair opens a discussion
+172 on a subject or an appropriations request that is listed on [a] an appropriations committee
+173 agenda and ending when the appropriations committee disposes of the subject or
+174 request, moves on to another item on the agenda, or adjourns.
+175 Section 2. JR3-2-102 is amended to read:
+176 JR3-2-102 . Rules governing joint committees.
+177 Committees of the Legislature meeting jointly shall be organized and operate under:
+178 (1) standing committee rules, for standing committees meeting jointly;
+179 (2) interim committee rules, for interim committees meeting jointly; and
+180 (3) the rules under this [part] chapter, for [joint appropriations subcommittee or the
+181 Executive Appropriations Committee] appropriations committees meeting jointly.
+182 Section 3. JR3-2-103 is amended to read:
+183 JR3-2-103 . Minimum membership.
+184 Each standing, [appropriation] appropriations, and interim committee, meeting jointly,
+185 shall have at least two senators and at least two representatives in [its] the committee's
+186 membership.
+187 Section 4. JR3-2-104, which is renumbered from Section JR3-2-201 is renumbered
+188 and amended to read:
+189 [JR3-2-201] JR3-2-104 . Standing committees meeting jointly.
+190 The chairs of similar standing committees in the House and Senate may convene a joint
+191 standing committee meeting to discuss legislation of common interest with the approval of
+192 both the speaker of the House and president of the Senate.
+193 Section 5. JR3-2-105 is enacted to read:
+194 JR3-2-105 . Prohibited items and activities in appropriations committee meetings.
+195 (1) A member of the public attending a meeting of an appropriations committee may not:
+196 (a) bring into the meeting room, or possess while in the meeting room, any of the
+197 following:
+198 (i) a sign, poster, banner, or placard;
+199 (ii) glitter or confetti;
+200 (iii) a laser pointer;
+- 6 -
+
+12-08 11:02 S.J.R. 1
+201 (iv) paint;
+202 (v) an open flame;
+203 (vi) an incendiary device;
+204 (vii) a noise maker;
+205 (viii) flammable liquid; or
+206 (ix) any harmful or hazardous substance; or
+207 (b) engage in any of the following while in the meeting room:
+208 (i) commercial solicitation;
+209 (ii) leafletting;
+210 (iii) throwing an item; or
+211 (iv) adhering any item to a furnishing, a wall, or other state property.
+212 (2) Nothing in Subsection (1) prohibits a member of the public from wearing a sticker that
+213 is no larger than three by five inches.
+214 (3) To the extent reasonably applicable, any action by a chair under this rule applies to a
+215 member of the public participating in the meeting via video conference.
+216 Section 6. JR3-2-201, which is renumbered from Section JR3-2-301 is renumbered
+217 and amended to read:
+218 Part 2. Creation and Organization of Appropriations Committees
+219 [JR3-2-301] JR3-2-201 . Joint Appropriations Committee -- Creation.
+220 The Joint Appropriations Committee of the Legislature consists of all the members of
+221 the Legislature.
+222 Section 7. JR3-2-202, which is renumbered from Section JR3-2-302 is renumbered
+223 and amended to read:
+224 [JR3-2-302] JR3-2-202 . Joint appropriations subcommittees -- Creation --
+225 Membership -- Staffing.
+227 (1) The members of the Joint Appropriations Committee shall be divided into the
+228 following joint appropriations subcommittees:
+229 [(1)] (a) Transportation and Infrastructure;
+230 [(2)] (b) Economic and Community Development;
+231 [(3)] (c) Criminal Justice;
+232 [(4)] (d) Social Services;
+233 [(5)] (e) Higher Education;
+234 [(6)] (f) Natural Resources, Agriculture, and Environmental Quality;
+235 [(7)] (g) Public Education; and
+- 7 -
+
+S.J.R. 1 12-08 11:02
+236 [(8)] (h) General Government.
+237 (2) The president of the Senate and speaker of the House shall appoint their respective
+238 members to each joint appropriations subcommittee described in Subsection (1).
+239 (3)(a) The president of the Senate:
+240 (i) shall designate one senator in each joint appropriations subcommittee as the
+241 Senate chair; and
+242 (ii) may designate one senator in each joint appropriations subcommittee as the
+243 Senate vice chair.
+244 (b) The speaker of the House shall designate one representative in each joint
+245 appropriations subcommittee as the House chair and one representative in each joint
+246 appropriations subcommittee as the House vice chair.
+247 (4) The Office of the Legislative Fiscal Analyst shall staff the joint appropriations
+248 subcommittees.
+249 Section 8. JR3-2-203, which is renumbered from Section JR3-2-401 is renumbered
+250 and amended to read:
+251 [JR3-2-401] JR3-2-203 . Executive Appropriations Committee -- Creation --
+252 Membership -- Staffing.
+253 (1) As used in this rule, "minority leadership" means one or more individuals elected to lead
+254 the minority party.
+255 (2) There is created an Executive Appropriations Committee consisting of 20 members
+256 composed of:
+257 (a) three members of the majority leadership of the Senate and four members of the
+258 majority leadership of the House;
+259 (b) two members of the minority leadership of the Senate and three members of the
+260 minority leadership of the House;
+261 (c) [the chair and vice chair of the Senate Appropriations Committee and the chair and
+262 vice chair of the House Appropriations Committee]
+263 (i) two representatives appointed by the speaker of the House to serve as chair and
+264 vice chair; and
+265 (ii) two senators appointed by the president of the Senate to serve as chair and vice
+266 chair; and
+267 (d)(i) one member from the majority party of the Senate as appointed by the president
+268 of the Senate or as chosen by the Senate majority caucus;
+269 (ii) two members from the minority party of the Senate as appointed by the Senate
+- 8 -
+
+12-08 11:02 S.J.R. 1
+270 minority leader or as chosen by the Senate minority caucus; and
+271 (iii) one member from the minority party of the House as appointed by the House
+272 minority leader or as chosen by the House minority caucus.
+273 (3) A member of the Executive Appropriations Committee, whose membership is
+274 determined under Subsection (2)(a) or (b), may appoint a designee to permanently serve
+275 in that individual's place if:
+276 (a) the individual is a member of the majority party and the designee is approved by the
+277 speaker or the president; or
+278 (b) the individual is a member of the minority party and the designee is approved by the
+279 House or Senate minority party leader.
+280 (4) The Office of the Legislative Fiscal Analyst shall staff the Executive Appropriations
+281 Committee.
+282 Section 9. JR3-2-204, which is renumbered from Section JR3-2-303 is renumbered
+283 and amended to read:
+284 [JR3-2-303] JR3-2-204 . Absence of the chair.
+285 [(1)(a) The president of the Senate and speaker of the House shall appoint their
+286 respective members to each committee.]
+287 [(b)(i) The president of the Senate shall designate one senator in each committee as
+288 the Senate chair.]
+289 [(ii) The speaker of the House shall designate one representative in each committee
+290 as the House chair and one representative in each committee as the House vice
+291 chair.]
+292 [(2)] (1) A vice chair may perform the duties of a chair:
+293 (a) as requested by the chair; or
+294 (b) in the absence of the chair.
+295 [(3)] (2) The chair, or the vice chair as authorized under Subsection [(2)] (1), may designate
+296 a member of the appropriations committee to conduct [a] an appropriations committee
+297 meeting when neither the chair nor the vice chair is able to attend a meeting.
+298 [(4)] (3) [A ] An appropriations committee member designated under Subsection [(3)] (2)
+299 may conduct [a] an appropriations committee meeting but may not perform the duties of
+300 a chair described in [JR3-2-603] JR3-2-303 and [JR3-2-604] JR3-2-304.
+301 [(5) The Office of the Legislative Fiscal Analyst shall staff the joint appropriations
+302 subcommittees.]
+303 Section 10. JR3-2-205, which is renumbered from Section JR3-2-403 is renumbered
+- 9 -
+
+S.J.R. 1 12-08 11:02
+304 and amended to read:
+305 [JR3-2-403] JR3-2-205 . Quorum requirements.
+306 A quorum of [a joint appropriations subcommittee and the Executive Appropriations
+307 Committee] an appropriations committee is at least 50% in one chamber and more than 50% in
+308 the other, subject to the requirements in [JR3-2-404] JR3-2-206.
+309 Section 11. JR3-2-206, which is renumbered from Section JR3-2-404 is renumbered
+310 and amended to read:
+311 [JR3-2-404] JR3-2-206 . Voting requirements.
+312 (1) A majority vote of [a joint appropriations subcommittee and the Executive
+313 Appropriations Committee] an appropriations committee is at least 50% of [those in
+314 attendance] a quorum in one chamber and more than 50% of [those in attendance] a
+315 quorum in the other.
+316 (2) For [an appropriation] a joint appropriations subcommittee, [and excluding the
+317 Executive Appropriations Committee, ]in determining whether a quorum is present, a
+318 legislator who is the president, the speaker, a majority leader, a majority whip, an
+319 assistant majority whip, the Senate Rules Committee chair, the Senate Rules Committee
+320 vice chair, the House Rules Committee chair, the House Rules Committee vice chair, an
+321 Executive Appropriations Committee chair, an Executive Appropriations Committee
+322 vice chair, a minority leader, a minority whip, an assistant minority whip, or the fourth
+323 member of leadership from a minority party, is not counted in determining a quorum for
+324 the [committee] joint appropriations subcommittee, except during the time that the
+325 legislator is present at the meeting.
+326 Section 12. JR3-2-207, which is renumbered from Section JR3-2-405 is renumbered
+327 and amended to read:
+328 [JR3-2-405] JR3-2-207 . Appropriations committee order of business.
+329 Unless [a] an appropriations committee chair, or [a] an appropriations committee by
+330 majority vote, determines otherwise, the order of business for an appropriations committee is:
+331 (1) call to order by the chair;
+332 (2) approval of the minutes of previous meetings;
+333 (3) announcement of the agenda;
+334 (4) announcement of time restrictions, if any, subject to the requirements of [JR3-2-604]
+335 JR3-2-304; and
+336 (5) consideration of appropriations committee business.
+337 Section 13. JR3-2-301, which is renumbered from Section JR3-2-601 is renumbered
+- 10 -
+
+12-08 11:02 S.J.R. 1
+338 and amended to read:
+339 Part 3. Duties of an Appropriations Committee Chair
+340 [JR3-2-601] JR3-2-301 . Chair to enforce legislative rules and procedures.
+341 The chair shall ensure the integrity of the appropriations committee process by enforcing
+342 legislative rules and parliamentary procedure without delay.
+343 Section 14. JR3-2-302, which is renumbered from Section JR3-2-602 is renumbered
+344 and amended to read:
+345 [JR3-2-602] JR3-2-302 . Chair to set agenda -- Requirements.
+346 The chair of an appropriations committee shall set the agenda for the appropriations
+347 committee meeting.
+348 Section 15. JR3-2-303, which is renumbered from Section JR3-2-603 is renumbered
+349 and amended to read:
+350 [JR3-2-603] JR3-2-303 . Chair to post notice and agenda -- Notification to
+351 sponsors of request for an appropriation.
+352 (1) The chair shall cause a public notice and agenda to be posted at least 24 hours before
+353 each appropriations committee meeting as required under Utah Code Title 52, Chapter 4,
+354 Open and Public Meetings Act.
+355 (2) The chair shall notify the sponsor of a request for appropriation that is listed on an
+356 agenda of the time and place of the appropriations committee meeting in which the
+357 request for appropriation will be considered not less than 24 hours before the
+358 appropriations committee meeting.
+359 Section 16. JR3-2-304, which is renumbered from Section JR3-2-604 is renumbered
+360 and amended to read:
+361 [JR3-2-604] JR3-2-304 . Chair may direct order of agenda -- Time restrictions.
+362 The chair, or [a] an appropriations committee by majority vote, may adopt appropriations
+363 committee procedures and time restrictions, including:
+364 (1) directing the order of the agenda;
+365 (2) directing the order in which a witness or presenter will be heard;
+366 (3) directing the number of witnesses or presenters that will be heard; and
+367 (4) limiting the time the appropriations committee will spend on:
+368 (a) an item on the agenda; or
+369 (b) an individual witness or presenter.
+370 Section 17. JR3-2-305, which is renumbered from Section JR3-2-605 is renumbered
+371 and amended to read:
+- 11 -
+
+S.J.R. 1 12-08 11:02
+372 [JR3-2-605] JR3-2-305 . Chair to preserve order and decorum.
+373 In accordance with JR7-1-302, the chair shall preserve order and decorum during [a] an
+374 appropriations committee meeting.
+375 Section 18. JR3-2-306, which is renumbered from Section JR3-2-606 is renumbered
+376 and amended to read:
+377 [JR3-2-606] JR3-2-306 . Chair to recognize appropriations committee members
+378 -- Remarks to be germane -- Appropriations committee members may make motions
+379 when recognized -- Addressing the appropriations committee.
+380 (1) The chair shall recognize [a] an appropriations committee member who desires to speak
+381 to a subject that is under consideration by [an] the appropriations committee.
+382 (2) Upon recognition by the chair, [a] an appropriations committee member:
+383 (a) shall ensure that the member's remarks are germane to the subject under
+384 consideration; and
+385 (b) may make a motion that is authorized by this chapter.
+386 (3)(a) Presenters, witnesses, visitors, staff, and committee members may not speak to an
+387 appropriations committee unless recognized by the chair.
+388 (b) The chair may not take comment from a member of the public unless:
+389 (i) the individual provides the individual's legal name and the entity that the
+390 individual represents, if any; and
+391 (ii) if the individual is participating via video conference:
+392 (A) the individual provides the individual's place of residence; and
+393 (B) the individual's video is enabled.
+394 Section 19. JR3-2-307, which is renumbered from Section JR3-2-607 is renumbered
+395 and amended to read:
+396 [JR3-2-607] JR3-2-307 . Chair to accept all motions that are in order -- Once
+397 accepted, the motion is pending.
+398 (1) The chair shall accept a motion requested by a member of an appropriations committee
+399 who has been properly recognized unless the motion is prohibited by this chapter or by
+400 parliamentary procedure.
+401 (2) To properly accept a motion, the chair shall[:] restate each verbal motion.
+402 [(a) restate each verbal motion; and]
+403 [(b) distribute copies of each written motion to members of the committee.]
+404 (3) When a chair properly accepts a motion under Subsection (2), the motion is pending.
+405 Section 20. JR3-2-308, which is renumbered from Section JR3-2-608 is renumbered
+- 12 -
+
+12-08 11:02 S.J.R. 1
+406 and amended to read:
+407 [JR3-2-608] JR3-2-308 . Chair to allow response to motions before placing
+408 motions for a vote.
+409 After a motion has been accepted, and before the chair places a motion for a vote, the
+410 chair shall permit:
+411 (1) members of the appropriations committee to ask the appropriations committee member
+412 who placed the motion questions about the motion;
+413 (2) members of the appropriations committee to debate the motion;
+414 (3) the sponsor of a budget item or request for appropriation that is affected by the motion
+415 to respond to the motion; and
+416 (4) the appropriations committee member who placed the motion to have the final word on
+417 the motion.
+418 Section 21. JR3-2-309, which is renumbered from Section JR3-2-609 is renumbered
+419 and amended to read:
+420 [JR3-2-609] JR3-2-309 . Chair to place motion for vote.
+421 After the chair has permitted [a] an appropriations committee member to sum on a
+422 motion as required under [JR3-2-608(4)] JR3-2-308(4), the chair shall place the motion for a
+423 vote unless the motion is withdrawn subject to the requirements of [JR3-2-811] JR3-2-511.
+424 Section 22. JR3-2-310, which is renumbered from Section JR3-2-610 is renumbered
+425 and amended to read:
+426 [JR3-2-610] JR3-2-310 . Chair to verbally announce vote on motions -- Motions
+427 pass with majority vote of a quorum -- Exceptions.
+428 (1) After an appropriations committee votes on a motion, the chair shall:
+429 (a) determine whether the motion passed or failed;
+430 (b) verbally announce that the motion passed or that the motion failed; and
+431 (c) if the vote on the motion is not unanimous, verbally identify by name either the
+432 appropriations committee members who voted "yes" or the appropriations committee
+433 members who voted "no."
+434 (2) Unless otherwise specifically indicated in this chapter, motions pass with a majority
+435 vote of a quorum as defined in [JR3-2-404] JR3-2-206.
+436 Section 23. JR3-2-311, which is renumbered from Section JR3-2-611 is renumbered
+437 and amended to read:
+438 [JR3-2-611] JR3-2-311 . Chair may direct a roll call vote.
+439 Although most motions will be determined by a voice vote, the chair, or [a] an
+- 13 -
+
+S.J.R. 1 12-08 11:02
+440 appropriations committee by majority vote, may direct a roll call vote.
+441 Section 24. JR3-2-312, which is renumbered from Section JR3-2-612 is renumbered
+442 and amended to read:
+443 [JR3-2-612] JR3-2-312 . Chair to decide points of order -- Appropriations
+444 committee may appeal chair's decision.
+445 (1) A chair shall rule on a point of order without appropriations committee discussion or
+446 debate.
+447 (2) As provided in [JR3-2-806] JR3-2-506, [a] an appropriations committee member may:
+448 (a) make a point of order; or
+449 (b) appeal the decision of the chair.
+450 Section 25. JR3-2-313, which is renumbered from Section JR3-2-613 is renumbered
+451 and amended to read:
+452 [JR3-2-613] JR3-2-313 . Chair to ensure integrity of minutes -- Retention of
+453 minutes -- Content requirements.
+454 (1) The chair shall:
+455 (a) ensure that a secretary takes minutes of [appropriation] appropriations committee
+456 meetings; and
+457 (b) present the minutes to the appropriations committee for approval.
+458 (2) The chair shall ensure that appropriations committee minutes comply with the
+459 requirements of Utah Code Title 52, Chapter 4, Open and Public Meetings Act.
+460 (3) The chair shall ensure that appropriations committee minutes include:
+461 (a) the date, time, and place of each appropriations committee meeting;
+462 (b) a list of appropriations committee members present;
+463 (c) each motion made;
+464 (d) the vote on each motion;
+465 (e) points of order; and
+466 (f) the outcome of each appeal of the decision of the chair.
+467 Section 26. JR3-2-401, which is renumbered from Section JR3-2-402 is renumbered
+468 and amended to read:
+469 Part 4. Powers and Duties of an Appropriations Committee
+470 [JR3-2-402] JR3-2-401 . Executive Appropriations Committee duties -- Base
+471 budgets.
+472 (1)(a) The Executive Appropriations Committee shall meet no later than the third
+473 Wednesday in December to:
+- 14 -
+
+12-08 11:02 S.J.R. 1
+474 (i) direct staff as to what revenue estimate to use in preparing budget
+475 recommendations, to include a forecast for federal fund receipts;
+476 (ii) consider treating above-trend revenue growth as one-time revenue for major tax
+477 types and for federal funds;
+478 (iii) hear a report on the historical, current, and anticipated status of the following:
+479 (A) debt;
+480 (B) long term liabilities;
+481 (C) contingent liabilities;
+482 (D) General Fund borrowing;
+483 (E) reserves;
+484 (F) fund balances;
+485 (G) nonlapsing appropriation balances;
+486 (H) cash funded infrastructure investment; and
+487 (I) changes in federal funds paid to the state;
+488 (iv) hear a report on:
+489 (A) the next fiscal year base budget appropriation for Medicaid accountable care
+490 organizations [according to] in accordance with Utah Code Section 26B-3-203;
+491 (B) an explanation of program funding needs;
+492 (C) estimates of overall medical inflation in the state; and
+493 (D) mandated program changes and their estimated cost impact on Medicaid
+494 accountable care organizations;
+495 (v) decide whether to set aside special allocations for the end of the session, including
+496 allocations:
+497 (A) to address any anticipated reduction in the amount of federal funds paid to the
+498 state; and
+499 (B) of one-time revenue to pay down debt and other liabilities;
+500 (vi)(A) hear a report on construction inflation and the ongoing operation and
+501 maintenance costs of any [capital development] dedicated project requested by
+502 an institution under Utah Code Section [53B-2a-117] 53H-9-604 or [
+503 53B-22-204] 53H-9-504; and
+504 (B) in response to the report described in Subsection (1)(a)(vi)(A), decide whether
+505 to adjust the next fiscal year base budget or set aside special allocations for the
+506 end of the session;
+507 (vii) decide whether to set aside special allocations for legislation that will reduce
+- 15 -
+
+S.J.R. 1 12-08 11:02
+508 taxes, including legislation that will reduce one or more tax rates;
+509 (viii) subject to Subsection (1)(c), unless waived by majority vote, if the amortization
+510 rate as defined in Utah Code Section 49-11-102 for the new fiscal year is less than
+511 the amortization rate for the preceding fiscal year, set aside an amount equal to the
+512 value of the reduction in the amortization rate;
+513 (ix) approve the appropriate amount for each joint appropriations subcommittee to
+514 use in preparing[ its] the subcommittee's budget;
+515 (x) set a budget figure; and
+516 (xi) adopt a base budget in accordance with Subsection (1)(b) and direct the
+517 legislative fiscal analyst to prepare one or more appropriations acts appropriating
+518 one or more base budgets for the next fiscal year.
+519 (b) In a base budget adopted under Subsection (1)(a), the Executive Appropriations
+520 Committee shall set appropriations from the General Fund, the Income Tax Fund,
+521 and the Uniform School Fund as follows:
+522 (i) if the next fiscal year ongoing revenue estimates set under Subsection (1)(a)(i) are
+523 equal to or greater than the current fiscal year ongoing appropriations, the new
+524 fiscal year base budget is not changed;
+525 (ii) if the next fiscal year ongoing revenue estimates set under Subsection (1)(a)(i) are
+526 less than the current fiscal year ongoing appropriations, the new fiscal year base
+527 budget is reduced by the same percentage that projected next fiscal year ongoing
+528 revenue estimates are lower than the total of current fiscal year ongoing
+529 appropriations;
+530 (iii) in making a reduction under Subsection (1)(b)(ii), appropriated debt service shall
+531 not be reduced, and other ongoing appropriations shall be reduced, in an amount
+532 sufficient to make the total ongoing appropriations, including the unadjusted debt
+533 service, equal to the percentage calculated under Subsection (1)(b)(ii); and
+534 (iv) the new fiscal year base budget shall include an appropriation to the Department
+535 of Health and Human Services for Medicaid accountable care organizations in the
+536 amount required by Utah Code Section 26B-3-203.
+537 (c)(i) The Executive Appropriations Committee shall:
+538 (A) comply with the set aside requirement described in Subsection (1)(a)(viii)
+539 using money from the General Fund, Income Tax Fund, and Uniform School
+540 Fund;
+541 (B) accumulate money set aside under Subsection (1)(a)(viii) across fiscal years;
+- 16 -
+
+12-08 11:02 S.J.R. 1
+542 and
+543 (C) when the total amount set aside under Subsection (1)(a)(viii), including any
+544 amount to be set aside in the new fiscal year, equals or exceeds the cost of a
+545 0.50% increase in benefited state employee salaries for the new fiscal year,
+546 include in the base budget an increase in benefited state employee salaries
+547 equal to the total set aside amount.
+548 (ii) The Executive Appropriations Committee may waive or modify a requirement
+549 described in Subsection (1)(c)(i) by majority vote.
+550 (d) The chairs of each joint appropriations subcommittee are invited to attend the
+551 meeting described in this Subsection (1).
+552 (2) All proposed budget items shall be submitted to one of the [subcommittees named in
+553 JR3-2-302] joint appropriations subcommittees for consideration and recommendation.
+554 (3)(a) After receiving and reviewing joint appropriations subcommittee reports, the
+555 Executive Appropriations Committee may refer the report back to a joint
+556 appropriations subcommittee with any guidelines the Executive Appropriations
+557 Committee considers necessary to assist the joint appropriations subcommittee in
+558 producing a balanced budget.
+559 (b) The joint appropriations subcommittee shall meet to review the new guidelines and
+560 report the adjustments to the chairs of the Executive Appropriations Committee as
+561 soon as possible.
+562 (4)(a) After receiving the reports, the Executive Appropriations Committee chairs will [
+563 report them] provide the reports to the Executive Appropriations Committee.
+564 (b) The Executive Appropriations Committee shall:
+565 (i) make any further adjustments necessary to balance the budget; and
+566 (ii) complete all decisions necessary to draft the final appropriations bills no later
+567 than the last Friday before the 45th day of the annual general session.
+568 (5) No later than December 1 of each calendar year, the Executive Appropriations
+569 Committee shall:
+570 (a) review the budget for the Office of the Legislative Fiscal Analyst, the Office of
+571 Legislative Research and General Counsel, the Office of the Legislative Auditor
+572 General, and the Office of Legislative Services; and
+573 (b) certify the Legislature's budget to the governor in accordance with Utah Code
+574 Section 63J-1-201.
+575 Section 27. JR3-2-402, which is renumbered from Section JR3-2-501 is renumbered
+- 17 -
+
+S.J.R. 1 12-08 11:02
+576 and amended to read:
+577 [JR3-2-501] JR3-2-402 . Meetings -- Accountable budget process creation --
+578 Appropriations and fee reviews.
+579 (1)(a) During the interim, the Executive Appropriations Committee shall meet at least
+580 every other month on the day before interim meetings.
+581 (b) The joint appropriations subcommittee chairs may attend these meetings and provide
+582 input regarding their budget.
+583 (2) [Appropriations ] Joint appropriations subcommittees shall meet at least once during the
+584 interim and may also hold additional meetings if authorized by the Legislative
+585 Management Committee.
+586 (3)(a) Each interim, each joint appropriations subcommittee shall [create] undertake an
+587 accountable [process budget] budget process for approximately 20% of the budgets
+588 that fall within the joint appropriations subcommittee's responsibilities.
+589 (b) Each joint appropriations subcommittee shall ensure that each of the budgets for
+590 which the joint appropriations subcommittee has responsibility is the subject of an
+591 accountable budget process at least once every five years.
+592 (c) For each budget that is subject to an accountable budget process, [an] a joint
+593 appropriations subcommittee shall:
+594 (i) review and discuss the budget evaluation submitted in accordance with Utah Code
+595 Section 63J-1-903;
+596 (ii) identify whether any portion of the budget overlaps with another budget; and
+597 (iii) identify any opportunities to increase budgetary efficiencies.
+598 (d) If a fee agency's budget is subject to review under Subsection (3)(c), [an] a joint
+599 appropriations subcommittee shall:
+600 (i) review the fee agency's current fee schedule submitted under Utah Code Section
+601 63J-1-504; and
+602 (ii) consider and make recommendations regarding:
+603 (A) the methods the fee agency uses to determine the amount of each fee; and
+604 (B) the fee agency's estimated cost related to each fee.
+605 (4)(a) The Executive Appropriations Committee may, based on a legislator's or citizen's
+606 complaint, review any appropriation, whether in an appropriations bill or otherwise,
+607 to ensure that the entity to which the funds were appropriated complies with any
+608 legislative intent expressed in the legislation appropriating the funds.
+609 (b) If the Executive Appropriations Committee finds that an entity has not complied
+- 18 -
+
+12-08 11:02 S.J.R. 1
+610 with any legislative intent concerning an appropriation expressed in the legislation
+611 appropriating the fund, the [committee] Executive Appropriations Committee may
+612 make a recommendation concerning the appropriation to the entity receiving the
+613 funds and the Legislative Management Committee.
+614 Section 28. JR3-2-403, which is renumbered from Section JR3-2-701 is renumbered
+615 and amended to read:
+616 [JR3-2-701] JR3-2-403 . Request for appropriation -- Contents -- Timing.
+617 (1)(a) A legislator intending to file a request for appropriation shall file the request for
+618 appropriation with the Office of the Legislative Fiscal Analyst in accordance with
+619 this rule.
+620 (b) Except for an amendment to a proposed budget item described in [JR3-2-703]
+621 JR3-2-405, [a] an appropriations committee may not adopt, recommend, or prioritize
+622 a request for appropriation that is not filed or generated in accordance with this rule.
+623 (c) A legislator may not file a request for appropriation if the request is intended to fund
+624 the fiscal impact of legislation.
+625 (d) The Office of the Legislative Fiscal Analyst shall automatically generate a request
+626 for appropriation to fund the fiscal impact of legislation if:
+627 (i) the legislation has an expenditure impact of $1,000,000 or more from the General
+628 Fund or the Income Tax Fund; and
+629 (ii) the Office of the Legislative Fiscal Analyst knows the fiscal impact of the
+630 legislation before the deadline described in Subsection (3)(a).
+631 (2)(a) A legislator may file a request for appropriation beginning 60 days after the day
+632 on which the Legislature adjourns its annual general session sine die.
+633 (b) A legislator-elect may file a request for appropriation beginning on:
+634 (i) the day after the day on which the election canvass is complete; or
+635 (ii) if the legislator-elect's election results have not been finalized as of the canvass
+636 date, the day after the day on which the election results for the legislator-elect's
+637 race are final.
+638 (c)(i) An incumbent legislator may not file a request for appropriation as of the date
+639 that the legislator:
+640 (A) fails to file to run for reelection;
+641 (B) is ineligible to be included on the ballot for the election in which the legislator
+642 would have sought an additional term; or
+643 (C) fails to win reelection and the legislator's opponent is eligible to file a request
+- 19 -
+
+S.J.R. 1 12-08 11:02
+644 for appropriation under Subsection (2)(b).
+645 (ii) Subsection (2)(c)(i) does not apply to a request for appropriation for a general
+646 session that occurs while the legislator is in office.
+647 (3)(a) Except as provided in Subsection (3)(b), a legislator may not file a request for
+648 appropriation with the Office of the Legislative Fiscal Analyst after noon on the 11th
+649 day of the annual general session.
+650 (b) After the date established by this Subsection (3), a legislator may file a request for
+651 appropriation if:
+652 (i) for a request by a House member, the representative makes a motion to file a
+653 request for appropriation and that motion is approved by a constitutional majority
+654 of the House;
+655 (ii) for a request by a senator, the senator makes a motion to file a request for
+656 appropriation and that motion is approved by a constitutional majority vote of the
+657 Senate; or
+658 (iii) a member of the Executive Appropriations Committee has presented the request
+659 at a public meeting of the Executive Appropriations Committee.
+660 (4) A legislator who files a request for appropriation:
+661 (a) is the chief sponsor; and
+662 (b) shall provide the following information related to the project or program that is the
+663 subject of the request for appropriation:
+664 (i) the name and a description of the project or program;
+665 (ii) the statewide purpose of the project or program;
+666 (iii) if applicable, the legislator's designee who is knowledgeable about and
+667 responsible for providing pertinent information while the Office of the Legislative
+668 Fiscal Analyst processes the request;
+669 (iv) the state funding source from which the legislator proposes to fund the project or
+670 program;
+671 (v) the amount of the request and whether the amount is to be appropriated one-time,
+672 ongoing, or a combination of one-time and ongoing;
+673 (vi) an itemized budget for the project or program;
+674 (vii) the state agency that has jurisdiction over the project or program;
+675 (viii) if the request is for pass through funding that a state agency will distribute, the
+676 type of entity or organization the legislator intends to receive the funding;
+677 (ix) the scalability of the project or program; and
+- 20 -
+
+12-08 11:02 S.J.R. 1
+678 (x) one or more outcomes the legislator expects the project or program to achieve.
+679 Section 29. JR3-2-404, which is renumbered from Section JR3-2-702 is renumbered
+680 and amended to read:
+681 [JR3-2-702] JR3-2-404 . Review and referral of requests for appropriation.
+682 (1)(a) The legislative fiscal analyst shall review each request for appropriation.
+683 (b) If the request for appropriation requires that a statute be enacted, amended, or
+684 repealed, the legislative fiscal analyst shall immediately transfer the request to the
+685 Office of Legislative Research and General Counsel as a request for legislation.
+686 (c) If the request for appropriation contains each item described in [JR3-2-701(4)]
+687 JR3-2-403(4) and does not require that a statute be enacted, amended, or repealed,
+688 the legislative fiscal analyst shall number, title, and refer the request for appropriation
+689 to:
+690 (i) the House chair of the Executive Appropriations Committee, if the sponsor is a
+691 House member; or
+692 (ii) the Senate chair of the Executive Appropriations Committee, if the sponsor is a
+693 Senate member.
+694 (2) The House or Senate chair of the Executive Appropriations Committee shall refer the
+695 request for appropriation to the joint appropriations subcommittee with oversight
+696 responsibility or to the Executive Appropriations Committee.
+697 (3) Each joint appropriations subcommittee that receives a request for appropriation shall:
+698 (a) allow the sponsor to present and discuss the request for appropriation with the joint
+699 appropriations subcommittee;
+700 (b) discuss the request for appropriation; and
+701 (c) do one of the following:
+702 (i) include all or part of the request for appropriation in the budget recommendation
+703 made by the joint appropriations subcommittee or the Executive Appropriations
+704 Committee;
+705 (ii) reject the request for appropriation; or
+706 (iii) recommend to the Executive Appropriations Committee that all or part of the
+707 requested appropriation be placed on a funding prioritization list.
+708 Section 30. JR3-2-405, which is renumbered from Section JR3-2-703 is renumbered
+709 and amended to read:
+710 [JR3-2-703] JR3-2-405 . Amending proposed budget items -- Amendments must
+711 be germane.
+- 21 -
+
+S.J.R. 1 12-08 11:02
+712 (1)(a) Except as provided in Subsection (2), and if recognized by the chair, [a] an
+713 appropriations committee member may make a motion to amend a proposed budget
+714 item that is under consideration.
+715 (b)(i) [A ] An appropriations committee member may propose a verbal amendment to
+716 a proposed budget item under consideration if the amendment contains 15 or
+717 fewer words.
+718 (ii) Before proposing a motion to amend, [a] an appropriations committee member
+719 shall ensure that a proposed amendment that contains more than 15 words is
+720 printed and distributed to appropriations committee staff and to all appropriations
+721 committee members present.
+722 (2)(a) [A ] An appropriations committee member may only make a motion to amend that
+723 is germane to the proposed budget item under consideration.
+724 (b) [A ] An appropriations committee member who believes that an amendment is not
+725 germane to the subject of the proposed budget item may make a point of order or
+726 appeal as described in [JR3-2-806] JR3-2-506.
+727 Section 31. JR3-2-406, which is renumbered from Section JR3-2-704 is renumbered
+728 and amended to read:
+729 [JR3-2-704] JR3-2-406 . Reconsideration of action.
+730 (1) Except as provided in Subsection (2), and if recognized by the chair, [a] an
+731 appropriations committee member may make a motion to reconsider the appropriations
+732 committee's action on a proposed budget item if the proposed budget item is:
+733 (a) assigned to the appropriations committee; and
+734 (b) listed on the appropriations committee agenda as required by Utah Code Title 52,
+735 Chapter 4, Open and Public Meetings Act.
+736 (2) [A ] An appropriations committee may not reconsider[ its ] the committee's action:
+737 (a) more than once in a meeting; and
+738 (b) until the committee has considered other appropriations committee business.
+739 Section 32. JR3-2-407, which is renumbered from Section JR3-2-705 is renumbered
+740 and amended to read:
+741 [JR3-2-705] JR3-2-407 . Testimony may be taken under oath.
+742 (1) At the direction of the chair, or upon a majority vote of the appropriations committee,
+743 the testimony of a witness, presenter, or visitor who speaks to [a] an appropriations
+744 committee may be taken under oath.
+745 (2) The chair or appropriations committee staff shall administer the oath.
+- 22 -
+
+12-08 11:02 S.J.R. 1
+746 Section 33. JR3-2-408, which is renumbered from Section JR3-2-706 is renumbered
+747 and amended to read:
+748 [JR3-2-706] JR3-2-408 . Additional appropriations committee meetings.
+749 With permission from the president of the Senate and the speaker of the House, a chair
+750 may hold an appropriations committee meeting independent of the regularly scheduled
+751 appropriations committee meetings.
+752 Section 34. JR3-2-409, which is renumbered from Section JR3-2-707 is renumbered
+753 and amended to read:
+754 [JR3-2-707] JR3-2-409 . Closed appropriations committee meetings.
+755 An appropriations committee may close [a] an appropriations committee meeting in
+756 accordance with the procedures and requirements of Utah Code Title 52, Chapter 4, Open and
+757 Public Meetings Act.
+758 Section 35. JR3-2-410, which is renumbered from Section JR3-2-708 is renumbered
+759 and amended to read:
+760 [JR3-2-708] JR3-2-410 . Prohibited from meeting while House or Senate is in
+761 session -- Exceptions.
+762 (1) An appropriations committee may not meet while the House or Senate is in session
+763 unless:
+764 (a)(i) the House chair receives permission from the speaker to meet; and
+765 (ii) the Senate chair receives permission from the president to meet; or
+766 (b)(i) a majority of the House approves a motion for the appropriations committee to
+767 meet while the House is in session; and
+768 (ii) a majority of the Senate approves a motion for the appropriations committee to
+769 meet while the Senate is in session.
+770 (2) Unless [a] an appropriations committee is authorized to meet as provided in Subsection
+771 (1), any action taken by [a] an appropriations committee while the House or Senate is in
+772 session is invalid.
+773 Section 36. JR3-2-411, which is renumbered from Section JR3-2-709 is renumbered
+774 and amended to read:
+775 [JR3-2-709] JR3-2-411 . Review of nonlapsing appropriations.
+776 (1) Each joint appropriations subcommittee shall:
+777 (a) during an accountable budget process under [JR3-2-501] JR3-2-402, review each
+778 account, fund, and appropriation to a program that is designated as nonlapsing under
+779 Utah Code Section 63J-1-602.1 or 63J-1-602.2; and
+- 23 -
+
+S.J.R. 1 12-08 11:02
+780 (b) review any nonlapsing appropriations report submitted in accordance with Utah
+781 Code Section 63J-1-602.
+782 (2) For any nonlapsing appropriation that is saved over multiple years to pay for an
+783 anticipated expense, [an] a joint appropriations subcommittee shall make a
+784 recommendation as to whether the Legislature should instead appropriate one-time
+785 funding for the expense.
+786 Section 37. JR3-2-412, which is renumbered from Section JR3-2-710 is renumbered
+787 and amended to read:
+788 [JR3-2-710] JR3-2-412 . Right of legislators to attend appropriations committee
+789 meetings.
+790 (1) Any member of the Legislature may:
+791 (a) attend any meeting of an appropriations committee[ or subcommittee], unless the
+792 meeting is closed in accordance with Utah Code Title 52, Chapter 4, Open and Public
+793 Meetings Act; and
+794 (b) if recognized by the chair during a portion of the meeting when public comment is
+795 permitted, present the legislator's views on the subject under consideration.
+796 (2) A legislator who attends a meeting of an appropriations committee [or subcommittee ]of
+797 which the legislator is not a member may not:
+798 (a) make a motion; or
+799 (b) vote.
+800 Section 38. JR3-2-501, which is renumbered from Section JR3-2-801 is renumbered
+801 and amended to read:
+802 Part 5. Appropriations Committee Parliamentary Procedures
+803 [JR3-2-801] JR3-2-501 . Obtaining the floor in an appropriations committee --
+804 Remarks to be germane.
+805 (1) As required in [JR3-2-606] JR3-2-306, a chair shall recognize [a] an appropriations
+806 committee member who desires to speak to the appropriations committee.
+807 (2) [A ] An appropriations committee member who is recognized by the chair may make a
+808 motion consistent with the requirements of this chapter.
+809 (3) A second to a motion is not required.
+810 Section 39. JR3-2-502, which is renumbered from Section JR3-2-802 is renumbered
+811 and amended to read:
+812 [JR3-2-802] JR3-2-502 . Appropriations committee members shall vote.
+813 [A] An appropriations committee member shall vote on every motion placed for a vote
+- 24 -
+
+12-08 11:02 S.J.R. 1
+814 while the appropriations committee member is present at a meeting.
+815 Section 40. JR3-2-503, which is renumbered from Section JR3-2-803 is renumbered
+816 and amended to read:
+817 [JR3-2-803] JR3-2-503 . Privileged motions in an appropriations committee --
+818 General requirements, procedure, and priority.
+819 (1) Privileged motions:
+820 (a) are non-debatable; and
+821 (b) take precedence over non-privileged motions.
+822 (2) If a privileged motion is requested while another privileged motion is pending, the chair
+823 shall grant priority to the privileged motions in the following order:
+824 (a) adjourn;
+825 (b) set time to adjourn;
+826 (c) recess;
+827 (d) end debate or call the question;
+828 (e) extend debate; and
+829 (f) limit debate.
+830 (3) Except for a motion to adjourn, a privileged motion, if adopted, does not dispose of
+831 other pending motions.
+832 Section 41. JR3-2-504, which is renumbered from Section JR3-2-804 is renumbered
+833 and amended to read:
+834 [JR3-2-804] JR3-2-504 . Original motions in an appropriations committee --
+835 General requirements, procedure, and priority.
+836 (1) Original motions:
+837 (a) are debatable; and
+838 (b) may be replaced with a substitute motion.
+839 (2) [A ] An appropriations committee member may not make an original motion if:
+840 (a) a privileged motion is pending; or
+841 (b) a substitute motion is pending.
+842 Section 42. JR3-2-505, which is renumbered from Section JR3-2-805 is renumbered
+843 and amended to read:
+844 [JR3-2-805] JR3-2-505 . Substitute motions in an appropriations committee --
+845 General requirements, procedure, and priority.
+846 (1) Substitute motions:
+847 (a) are debatable; and
+- 25 -
+
+S.J.R. 1 12-08 11:02
+848 (b) take precedence over original motions.
+849 (2)(a) [A ] An appropriations committee member may make a substitute motion if an
+850 original motion is pending.
+851 (b) [A ] An appropriations committee member may not make a substitute motion if:
+852 (i) a privileged motion is pending; or
+853 (ii) another substitute motion is pending.
+854 (c) If a substitute motion is adopted, a substitute motion disposes of the original motion.
+855 (d) If a substitute motion is not adopted, the original motion is pending.
+856 Section 43. JR3-2-506, which is renumbered from Section JR3-2-806 is renumbered
+857 and amended to read:
+858 [JR3-2-806] JR3-2-506 . Point of order -- Appeal of chair's decision.
+859 (1) A point of order is not a motion and, except during a vote, may be made by a member of
+860 an appropriations committee at any time during [a] an appropriations committee meeting.
+861 (2) If a member of an appropriations committee is concerned that legislative rules or
+862 procedures are not being followed, the appropriations committee member may make a
+863 point of order.
+864 (3) When a point of order is made, the chair shall immediately allow the appropriations
+865 committee member to state the member's point.
+866 (4) A chair shall rule on the point of order without appropriations committee discussion or
+867 debate as provided in [JR3-2-612] JR3-2-312.
+868 (5) An appeal of the decision of the chair is not a motion and may be made by [a] an
+869 appropriations committee member after the chair has ruled on a point of order.
+870 (6)(a) An appropriations committee may, by majority vote, overrule the decision of the
+871 chair on a point of order.
+872 (b) If the appropriations committee overrules the decision of the chair, the ruling of [a]
+873 an appropriations committee is final.
+874 (c) If [a] an appropriations committee does not overrule the decision of the chair, the
+875 ruling of a chair is final.
+876 Section 44. JR3-2-507, which is renumbered from Section JR3-2-807 is renumbered
+877 and amended to read:
+878 [JR3-2-807] JR3-2-507 . Point of information.
+879 (1) A point of information is not a motion and, except during summation or a vote, may be
+880 made by a member of an appropriations committee at any time during [a] an
+881 appropriations committee meeting.
+- 26 -
+
+12-08 11:02 S.J.R. 1
+882 (2) If a member of an appropriations committee desires clarification on any aspect of [a] an
+883 appropriations committee meeting, the appropriations committee member may make a
+884 point of information.
+885 (3) When a point of information is made, the chair shall immediately allow the
+886 appropriations committee member to state the point.
+887 Section 45. JR3-2-508, which is renumbered from Section JR3-2-808 is renumbered
+888 and amended to read:
+889 [JR3-2-808] JR3-2-508 . Division of a motion.
+890 (1) A division is not a motion and, except during a vote, may be made by a member of an
+891 appropriations committee at any time during [a] an appropriations committee meeting
+892 without being recognized by the chair.
+893 (2) The appropriations committee member who divides a motion shall clearly state how the
+894 motion is to be divided.
+895 (3) [A ] An appropriations committee member may not divide a motion in such a manner
+896 that could create an unintelligible or ambiguous result.
+897 Section 46. JR3-2-509, which is renumbered from Section JR3-2-809 is renumbered
+898 and amended to read:
+899 [JR3-2-809] JR3-2-509 . Prohibited motions.
+900 (1)(a) Except for a motion to adjourn, [a] an appropriations committee member may not
+901 make a motion unless a quorum of the appropriations committee is present.
+902 (b) When a quorum is not present, a motion to adjourn is passed with a majority vote of
+903 those present.
+904 (2) No motion is in order during a vote.
+905 (3) A point of order is not in order during a vote.
+906 Section 47. JR3-2-510, which is renumbered from Section JR3-2-810 is renumbered
+907 and amended to read:
+908 [JR3-2-810] JR3-2-510 . Repeating defeated motion.
+909 (1) Except as provided in Subsection (2), a motion that is defeated may not be made by [a]
+910 an appropriations committee member until the appropriations committee has considered
+911 other [committee ]business.
+912 (2) A motion to postpone a proposed budget item to a day certain, if defeated, may not be
+913 made again by any appropriations committee member during the same appropriations
+914 committee meeting.
+915 Section 48. JR3-2-511, which is renumbered from Section JR3-2-811 is renumbered
+- 27 -
+
+S.J.R. 1 12-08 11:02
+916 and amended to read:
+917 [JR3-2-811] JR3-2-511 . Withdraw motion.
+918 A pending motion may be withdrawn at any time before the motion is placed for a vote.
+919 Section 49. JR3-2-601, which is renumbered from Section JR3-2-901 is renumbered
+920 and amended to read:
+921 Part 6. Conference Committees
+922 [JR3-2-901] JR3-2-601 . Appointment and chairs -- Notice.
+923 (1)(a) If the Senate refuses to concur in the House amendments to Senate legislation, the
+924 secretary of the Senate shall notify the House of the refusal and ask the House to
+925 recede from its amendments.
+926 (b) Either chamber may recede from its position on any difference existing between the
+927 two chambers by a majority vote of its members.
+928 (c)(i) If the House refuses to recede, the speaker shall appoint a conference
+929 committee of three.
+930 (ii) After making the appointment, the speaker shall:
+931 (A) publicly announce the House members of the conference committee and the
+932 time and place that the conference committee will meet;
+933 (B) ensure that no more than two of the appointees are members of the majority
+934 party; and
+935 (C) direct House staff to provide electronic notice that identifies the House
+936 members of the conference committee and the time and place of the conference
+937 committee meeting.
+938 (d) If the speaker does not immediately appoint a conference committee, the president
+939 may appoint a conference committee as provided in Subsection (2)(c).
+940 (e) After the Senate refuses to concur in the House amendments to Senate legislation,
+941 the House may not amend or substitute the legislation, unless:
+942 (i) the sole effect of the amendment or substitute is to recede from one or more House
+943 amendments to the legislation; or
+944 (ii) the amendment or substitute is part of a conference committee report.
+945 (2)(a) If the House refuses to concur in the Senate amendments to House legislation, the
+946 chief clerk of the House shall notify the Senate of the refusal and ask the Senate to
+947 recede from its amendments.
+948 (b) Either chamber may recede from its position on any difference existing between the
+949 two chambers by a majority vote of its members.
+- 28 -
+
+12-08 11:02 S.J.R. 1
+950 (c)(i) If the Senate refuses to recede, the president shall appoint a conference
+951 committee of three.
+952 (ii) After making the appointment, the president shall:
+953 (A) publicly announce the Senate members of the conference committee and the
+954 time and place that the conference committee will meet;
+955 (B) ensure that no more than two of the appointees are members of the majority
+956 party; and
+957 (C) direct Senate staff to provide electronic notice that identifies the Senate
+958 members of the conference committee and the time and place of the conference
+959 committee meeting.
+960 (d) If the president does not immediately appoint a conference committee, the speaker
+961 may appoint a conference committee as provided in Subsection (1)(c).
+962 (e) After the House refuses to concur in the Senate amendments to House legislation, the
+963 Senate may not amend or substitute the legislation, unless:
+964 (i) the sole effect of the amendment or substitute is to recede from one or more
+965 Senate amendments to the legislation; or
+966 (ii) the amendment or substitute is part of a conference committee report.
+967 (3)(a) Whenever the president or speaker appoints a conference committee, the secretary
+968 of the Senate or chief clerk of the House shall:
+969 (i) immediately notify the other chamber of the action taken; and
+970 (ii) request the appointment of conference committee members from that other
+971 chamber.
+972 (b) After receiving the notice and request, the presiding officer of the other chamber
+973 shall:
+974 (i) appoint a conference committee of three;
+975 (ii) publicly announce the members of the conference committee from that chamber
+976 and the time and place that the conference committee will meet; and
+977 (iii) direct staff to provide electronic notice that identifies the members of the
+978 conference committee and the time and place of the conference committee
+979 meeting.
+980 (4)(a) The first senator named on the conference committee is the Senate chair of the
+981 committee, and the first representative named on the conference committee is the
+982 House chair.
+983 (b) The conference committee chairs shall direct the preparation of the conference
+- 29 -
+
+S.J.R. 1 12-08 11:02
+984 committee report.
+985 Section 50. JR3-2-602, which is renumbered from Section JR3-2-902 is renumbered
+986 and amended to read:
+987 [JR3-2-902] JR3-2-602 . Conference committee procedures.
+988 (1) The chair from the chamber of origin of the legislation shall chair meetings of the
+989 conference committee.
+990 (2) Staff from the Office of Legislative Research and General Counsel may attend the
+991 conference committee meeting to assist in the preparation of the committee report.
+992 (3)(a) Subject to Subsection (3)(b), conference committee meetings are open to the
+993 public.
+994 (b) Public comment may not be received or made during a conference committee
+995 meeting unless a majority of committee members from one chamber and at least 50%
+996 from the other chamber vote to receive public comment.
+997 (4)(a) A majority of committee members from each chamber must approve a conference
+998 committee report in order for [it] the report to be presented to the Legislature.
+999 (b)(i) If the conference committee cannot reach an agreement, the committee shall
+1000 report the failure to agree to both chambers.
+1001 (ii) Upon notice that a conference committee has failed to agree:
+1002 (A) the presiding officer of each chamber may appoint a new committee by
+1003 following the requirements of [JR3-2-901] JR3-2-601 or reappoint the former
+1004 committee and announce the time and place of the committee's meeting; or
+1005 (B) either chamber may vote to refuse further conferences.
+1006 (iii) If a chamber votes to refuse further conferences, the legislation shall be returned
+1007 to the originating chamber and filed.
+1008 Section 51. JR3-2-603, which is renumbered from Section JR3-2-903 is renumbered
+1009 and amended to read:
+1010 [JR3-2-903] JR3-2-603 . Conference committee report -- Contents -- Disposition.
+1011 (1) The conference committee's report shall:
+1012 (a) be in writing; and
+1013 (b) list the vote of each member of the conference committee by name.
+1014 (2)(a) Subject to Subsection (2)(b), the committee may report any modifications or
+1015 amendments to the legislation that the committee thinks advisable.
+1016 (b) A conference committee may not consider or report on any matter except those at
+1017 issue between the two chambers.
+- 30 -
+
+12-08 11:02 S.J.R. 1
+1018 (3)(a) If the legislation being discussed by the conference committee is House
+1019 legislation, the Senate conference committee members shall present the conference
+1020 committee report first to the Senate.
+1021 (b) If the legislation being discussed by the conference committee is Senate legislation,
+1022 the House conference committee members shall present the conference committee
+1023 report first to the House.
+1024 (4) Before a chamber votes on a motion to adopt a conference committee report, the report
+1025 shall be read.
+1026 (5)(a) If a chamber approves a motion to adopt a conference committee report, the
+1027 legislation shall be put at the top of the chamber's third reading calendar for
+1028 consideration.
+1029 (b) If the chamber is the first chamber to consider the conference committee report, after
+1030 the chamber acts on the legislation, the chamber shall transmit the legislation and the
+1031 conference committee report to the other chamber along with a letter explaining the
+1032 chamber's action.
+1033 (6)(a) If a motion to adopt a conference committee report fails, either chamber may
+1034 request that the other chamber:
+1035 (i) appoint a new committee by following the requirements of [JR3-2-901] JR3-2-601;
+1036 or
+1037 (ii) reappoint the former committee and announce the time and place of the
+1038 committee's meeting.
+1039 (b) If a chamber refuses a request under Subsection (6)(a), the legislation shall be
+1040 returned to the originating chamber and filed.
+1041 Section 52. JR3-2-604, which is renumbered from Section JR3-2-904 is renumbered
+1042 and amended to read:
+1043 [JR3-2-904] JR3-2-604 . Failure to meet.
+1044 If the members of the conference committee do not meet in a timely manner after being
+1045 appointed, the presiding officers of both chambers may appoint a new conference committee
+1046 and disband the original conference committee.
+1047 Section 53. JR4-2-101 is amended to read:
+1048 JR4-2-101 . Requests for legislation -- Timing.
+1049 (1) As used in this rule, "appointed legislator" means:
+1050 (a) an incumbent legislator appointed to replace another legislator who resigns or is
+1051 unable to serve; or
+- 31 -
+
+S.J.R. 1 12-08 11:02
+1052 (b) an individual appointed to replace a legislator who resigns or is unable to serve.
+1053 (2)(a) A legislator wishing to introduce a bill or resolution shall file a request for
+1054 legislation with the Office of Legislative Research and General Counsel within the
+1055 time limits established by this rule.
+1056 (b) The request for legislation shall:
+1057 (i) designate the chief sponsor, who is knowledgeable about and responsible for
+1058 providing pertinent information as the legislation is drafted; and
+1059 (ii) include drafting instructions for the legislation.
+1060 (c) The chief sponsor of a resolution shall ensure that the drafting instructions provided
+1061 under Subsection (2)(b)(ii) comply with JR4-1-204.
+1062 (d)(i)(A) The chief sponsor may modify the drafting instructions provided under
+1063 Subsection (2)(b)(ii) only if the modified drafting instructions do not deviate
+1064 from the core subject matter of the original drafting instructions.
+1065 (B) The Office of Legislative Research and General Counsel shall apply the
+1066 standard described in Subsection (2)(d)(i)(A) in a manner that favors the chief
+1067 sponsor.
+1068 (ii) If the chief sponsor wishes to modify the drafting instructions in a manner
+1069 prohibited under Subsection (2)(d)(i), the chief sponsor shall file a new, separate
+1070 request for legislation in accordance with this rule.
+1071 (e) If a legislator files a request for a constitutional joint resolution, the Office of
+1072 Legislative Research and General Counsel may file, on the legislator's behalf, a
+1073 separate request for a bill that addresses statutory changes necessary to implement the
+1074 constitutional joint resolution, if applicable.
+1075 (3)(a) Any legislator may file a request for legislation beginning 60 days after the
+1076 Legislature adjourns its annual general session sine die.
+1077 (b) A legislator-elect may file a request for legislation beginning on:
+1078 (i) the day after:
+1079 (A) for a single county race, the date on which the county election canvass is
+1080 completed; or
+1081 (B) for a multi-county race, the date on which the statewide election canvass is
+1082 completed; or
+1083 (ii) if the legislator-elect's election results have not been finalized as of the canvass
+1084 date, the day after the date the election results for the legislator-elect's race are
+1085 finalized.
+- 32 -
+
+12-08 11:02 S.J.R. 1
+1086 (c)(i) An incumbent legislator may not file any requests for legislation as of the date
+1087 that the legislator:
+1088 (A) fails to file to run for election to a seat in the Legislature;
+1089 (B) is ineligible to be included on the ballot for the election in which the legislator
+1090 would have sought an additional term; or
+1091 (C) fails to win reelection and the legislator's opponent is eligible to file a request
+1092 for legislation under Subsection (3)(b).
+1093 (ii) Subsection (3)(c)(i) does not apply to a request for legislation for:
+1094 (A) a general session that occurs while the legislator is in office; or
+1095 (B) a special session that occurs while the legislator is in office.
+1096 (d)(i) Except as provided in Subsection (3)(e), if a legislator who filed a request for
+1097 legislation is unable to serve in the next annual general session for any reason, the
+1098 former legislator may seek another legislator to assume sponsorship of the former
+1099 legislator's legislation.
+1100 (ii) If a former legislator is unable to find another legislator to assume sponsorship
+1101 under Subsection (3)(d)(i), the Office of Legislative Research and General
+1102 Counsel shall abandon each request the earlier of:
+1103 (A) 30 days after the day on which the former legislator is unable to serve; or
+1104 (B) noon on the 11th day of the annual general session.
+1105 (iii) The 30-day time period described in Subsection (3)(d)(ii)(A) begins the day on
+1106 which a former legislator no longer holds the former legislator's seat.
+1107 (e)(i) If a legislator dies while in office and is the chief sponsor of one or more
+1108 requests for legislation or pieces of legislation, the individual appointed to the
+1109 legislator's seat may assume sponsorship of each request for legislation or piece of
+1110 legislation.
+1111 (ii) If the individual appointed to the legislator's seat chooses not to assume
+1112 sponsorship of one or more of the legislator's requests for legislation or pieces of
+1113 legislation, the following individual shall seek another legislator to assume
+1114 sponsorship of each request for legislation or piece of legislation:
+1115 (A) if the legislator was a member of the House majority caucus, the House
+1116 majority leader;
+1117 (B) if the legislator was a member of the House minority caucus, the House
+1118 minority leader;
+1119 (C) if the legislator was a member of the Senate majority caucus, the Senate
+- 33 -
+
+S.J.R. 1 12-08 11:02
+1120 majority leader; or
+1121 (D) if the legislator was a member of the Senate minority caucus, the Senate
+1122 minority leader.
+1123 (iii) If the individual described in Subsection (3)(e)(ii) does not find a new sponsor:
+1124 (A) for a request for legislation, the Office of Legislative Research and General
+1125 Counsel shall abandon the request for legislation; and
+1126 (B) for legislation, the legislation shall be returned to the originating chamber and
+1127 filed.
+1128 (f)(i) A legislator-elect who is an incumbent legislator may retain any requests for
+1129 legislation the legislator-elect filed before the date described in Subsection (3)(b).
+1130 (ii) An appointed legislator who is an incumbent legislator may retain any requests
+1131 for legislation the appointed legislator filed before assuming the seat to which the
+1132 legislator is appointed.
+1133 (4)(a) Except as provided in Subsection (4)(c), a legislator may not file a request for
+1134 legislation with the Office of Legislative Research and General Counsel after noon
+1135 on the 11th day of the annual general session.
+1136 (b) On the 11th day of the annual general session, the Office of Legislative Research and
+1137 General Counsel shall make public on the Legislature's website the short title and
+1138 sponsor of each request for legislation, unless the sponsor abandons the request for
+1139 legislation before noon on the 11th day of the annual general session.
+1140 (c)(i) After the 11th day of the annual general session, a legislator may file a request
+1141 for legislation only if:
+1142 (A) for House legislation, the representative makes a motion to request legislation
+1143 for drafting and introduction and that motion is approved by a constitutional
+1144 majority of the House; or
+1145 (B) for Senate legislation, the senator makes a motion to request legislation for
+1146 drafting and introduction and that motion is approved by a constitutional
+1147 majority vote of the Senate.
+1148 (ii) The Office of Legislative Research and General Counsel shall make public on the
+1149 Legislature's website the short title and sponsor of each request for legislation
+1150 described in this Subsection (4)(c).
+1151 (5) After a request for legislation is abandoned, a legislator may not revive the request for
+1152 legislation.
+1153 (6) A legislator wishing to obtain funding for a project, program, or entity, when that
+- 34 -
+
+12-08 11:02 S.J.R. 1
+1154 funding request does not require that a statute be enacted, repealed, or amended, may not
+1155 file a request for legislation but instead shall file a request for appropriation by following
+1156 the procedures and requirements of [JR3-2-701] JR3-2-403.
+1157 Section 54. JR4-2-301 is amended to read:
+1158 JR4-2-301 . Drafting and sponsor approval of legislation.
+1159 (1) After receiving a request for legislation, the Office of Legislative Research and General
+1160 Counsel shall:
+1161 (a) review the request and any accompanying draft; and
+1162 (b) draft the legislation for approval by the sponsor in the order and priority set under
+1163 JR4-2-102.
+1164 (2) In drafting the legislation, the Office of Legislative Research and General Counsel shall,
+1165 when applicable:
+1166 (a) ensure that the legislation is in proper legal form;
+1167 (b) remove any ambiguities;
+1168 (c) avoid constitutional or statutory conflicts; and
+1169 (d) correct technical errors as provided in Utah Code Section [36-12-12] 36-12-12.2.
+1170 (3) When the Office of Legislative Research and General Counsel has completed the
+1171 legislation, the office shall:
+1172 (a) send the legislation to the chief sponsor for review and approval; and
+1173 (b) after the chief sponsor approves the legislation, number and distribute the legislation
+1174 as provided in JR4-2-503.
+1175 Section 55. JR4-3-108 is amended to read:
+1176 JR4-3-108 . Consideration and action on legislation made in the other chamber.
+1177 (1) As used in this rule:
+1178 (a) "Committee amendment sponsor" means the legislator who requests an amendment
+1179 to legislation for introduction in a Senate or House standing committee.
+1180 (b) "Committee substitute sponsor" means the legislator who requests substitute
+1181 legislation for introduction in a Senate or House standing committee.
+1182 (c) "Floor amendment sponsor" means the legislator who requests an amendment to
+1183 legislation for introduction on the Senate or House floor.
+1184 (d) "Floor substitute sponsor" means the legislator who requests substitute legislation for
+1185 introduction on the Senate or House floor.
+1186 (2)(a) A Senate standing committee may not adopt an amendment or substitute
+1187 legislation if the committee amendment sponsor or the committee substitute sponsor
+- 35 -
+
+S.J.R. 1 12-08 11:02
+1188 is a representative, unless the representative is the legislation's legislative sponsor.
+1189 (b) A House standing committee may not adopt an amendment or substitute legislation if
+1190 the committee amendment sponsor or the committee substitute sponsor is a senator,
+1191 unless the senator is the legislation's legislative sponsor.
+1192 (3)(a) The Senate may not adopt an amendment or substitute legislation unless the floor
+1193 amendment sponsor or the floor substitute sponsor is a senator.
+1194 (b) The House may not adopt an amendment or substitute legislation unless the floor
+1195 amendment sponsor or the floor substitute sponsor is a representative.
+1196 (4)(a) If the Senate amends and passes, or substitutes and passes, a piece of House
+1197 legislation, the House:
+1198 (i) must either "concur" or "refuse to concur" in the amendments or substitute; and
+1199 (ii) may not amend or substitute the legislation.
+1200 (b)(i) If the House concurs, the legislation shall be voted on for final passage in the
+1201 House.
+1202 (ii) If the legislation passes, the chief clerk of the House shall notify the Senate,
+1203 obtain the signatures required by JR4-5-101, and send the legislation to the Office
+1204 of Legislative Research and General Counsel for enrolling.
+1205 (c) If the House refuses to concur in the Senate amendments or substitute to [a piece of ]
+1206 House legislation[, ] and the Senate refuses to recede from its amendments or
+1207 substitute, the chief clerk of the House and the House shall follow the procedures and
+1208 requirements of Joint Rules Title 3, Chapter 2, Part [9] 6, Conference Committees.
+1209 (d)(i) If the House refuses to concur in the Senate amendments or substitute to
+1210 legislation and the Senate recedes from its amendments:
+1211 (A) the Office of Legislative Research and General Counsel shall create a
+1212 substitute that is identical to the version of the legislation that the House
+1213 passed; and
+1214 (B) the Senate shall vote on the substitute legislation for final passage.
+1215 (ii) If the substitute legislation passes, the secretary of the Senate shall notify the
+1216 House, obtain the signatures required by JR4-5-101, and send the legislation to the
+1217 Office of Legislative Research and General Counsel for enrolling.
+1218 (5)(a) If the House amends and passes, or substitutes and passes, [a piece of ]Senate
+1219 legislation, the Senate:
+1220 (i) must either "concur" or "refuse to concur" in the amendments or substitute; and
+1221 (ii) may not amend or substitute the legislation.
+- 36 -
+
+12-08 11:02 S.J.R. 1
+1222 (b)(i) If the Senate concurs, the legislation shall be voted on for final passage in the
+1223 Senate.
+1224 (ii) If the legislation passes, the secretary of the Senate shall notify the House, obtain
+1225 the signatures required by JR4-5-101, and send the legislation to the Office of
+1226 Legislative Research and General Counsel for enrolling.
+1227 (c) If the Senate refuses to concur in the House amendments or substitute to [a piece of ]
+1228 Senate legislation[, ] and the House refuses to recede from its amendments or
+1229 substitute, the secretary of the Senate and the Senate shall follow the procedures and
+1230 requirements of Joint Rules Title 3, Chapter 2, Part [9] 6, Conference Committees.
+1231 (d)(i) If the Senate refuses to concur in the House amendments or substitute to Senate
+1232 legislation and the House recedes from its amendments:
+1233 (A) the Office of Legislative Research and General Counsel shall create a
+1234 substitute that is identical to the version of the legislation that the Senate
+1235 passed; and
+1236 (B) the House shall vote on the substitute legislation for final passage.
+1237 (ii) If the substitute legislation passes, the chief clerk of the House shall notify the
+1238 Senate, obtain the signatures required by JR4-5-101, and send the legislation to
+1239 the Office of Legislative Research and General Counsel for enrolling.
+1240 Section 56. JR4-3-110 is amended to read:
+1241 JR4-3-110 . Consideration of sunset bills.
+1242 (1) As used in this rule[, "sunset bill" ] :
+1243 (a) "Sunset bill" means [legislation that amends] a bill that extends or repeals a sunset
+1244 date under Utah Code Title 63I, Chapter 1, Part 2, Repeal Dates Requiring
+1245 Committee Review by Title.
+1246 (b) "Sunset bill" does not include the master sunset bill as defined in JR7-1-412.
+1247 (2) Except as provided in Subsection (4):
+1248 (a) The Senate shall table on third reading any House sunset bill.
+1249 (b) The House shall refer a Senate sunset bill to the House Rules Committee before
+1250 giving the [legislation] bill a third reading.
+1251 (3) The Legislature may pass or defeat a sunset bill on or before the 45th day of the annual
+1252 general session.
+1253 (4)(a) For a fiscal note bill as defined in JR4-4-101 that is a sunset bill:
+1254 (i) this rule does not apply; and
+1255 (ii) the Senate and House shall comply with JR4-4-101(3).
+- 37 -
+
+S.J.R. 1 12-08 11:02
+1256 (b) For legislation that increases legislative workload as defined in JR4-3-301 that is a
+1257 sunset bill:
+1258 (i) this rule does not apply; and
+1259 (ii) the Senate and House shall comply with JR4-3-302.
+1260 Section 57. JR4-5-102 is amended to read:
+1261 JR4-5-102 . Enrollment and transmittal of legislation to the governor.
+1262 (1)(a) After a piece of legislation that has passed both chambers has been signed by the
+1263 presiding officers, the secretary or chief clerk shall deliver it to the Office of
+1264 Legislative Research and General Counsel.
+1265 (b) The Office of Legislative Research and General Counsel shall:
+1266 (i) examine and enroll the legislation;
+1267 (ii) correct any technical errors as provided by Utah Code Section [36-12-12]
+1268 36-12-12.2; and
+1269 (iii) transmit a copy of the enrolled legislation to:
+1270 (A) the secretary of the Senate for legislation originating in the Senate; and
+1271 (B) the chief clerk of the House for legislation originating in the House.
+1272 (2) When enrolling the legislation, the Office of Legislative Research and General Counsel
+1273 shall:
+1274 (a) include the name of the House floor sponsor for Senate legislation under the heading
+1275 "House Sponsor:"; or
+1276 (b) include the name of the Senate floor sponsor for House legislation under the heading
+1277 "Senate Sponsor:".
+1278 (3) The secretary of the Senate or chief clerk of the House shall:
+1279 (a) certify each enrolled piece of legislation; and
+1280 (b) ensure that a copy of the enrolled legislation is:
+1281 (i) transmitted to the governor;
+1282 (ii) filed with the secretary or chief clerk;
+1283 (iii) transmitted to the chief sponsor upon request; and
+1284 (iv) transmitted to the Office of Legislative Services.
+1285 Section 58. JR5-1-101 is amended to read:
+1286 JR5-1-101 . Definitions.
+1287 As used in this title:
+1288 (1) "Authorized legislative day" means:
+1289 (a) a general session day, which includes any day during the period that begins on the
+- 38 -
+
+12-08 11:02 S.J.R. 1
+1290 day that the Legislature convenes in annual general session until midnight of the 45th
+1291 day of the annual general session;
+1292 (b) a special session day;
+1293 (c) an extraordinary session day;
+1294 [(c)] (d) a veto override session day;
+1295 [(d)] (e) an interim day designated by the Legislative Management Committee;
+1296 [(e)] (f) an authorized legislative training day; or
+1297 [(f)] (g) any other day that includes a meeting of a committee, subcommittee,
+1298 commission, task force, or other legislative meeting, provided that:
+1299 (i) the committee, subcommittee, commission, task force, or other entity is created by
+1300 statute or joint resolution;
+1301 (ii) the legislator's attendance at the meeting is approved by the Legislative
+1302 Management Committee; and
+1303 (iii) service and payment for service by the legislator is not in violation of the Utah
+1304 Constitution, including Article V and Article VI, Sections 6 and 7.
+1305 (2) "Authorized legislative training day" means a day that a Legislative Expenses Oversight
+1306 Committee designates as an authorized legislative day for training or informational
+1307 purposes under JR5-1-102, including the following:
+1308 (a) chair training;
+1309 (b) an issue briefing;
+1310 (c) legislative leadership instruction;
+1311 (d) legislative process training;
+1312 (e) legislative rules training;
+1313 (f) a site visit;
+1314 [(f)] (g) new legislator orientation; or
+1315 [(g)] (h) another meeting to brief, instruct, orient, or train a legislator or legislator-elect in
+1316 furtherance of the legislator's or legislator-elect's official duties.
+1317 (3) "Reimbursement" means money paid to compensate a legislator for money spent by the
+1318 legislator in furtherance of the legislator's official duties.
+1319 Section 59. JR5-3-101 is amended to read:
+1320 JR5-3-101 . Legislator compensation -- Expense reimbursement.
+1321 (1) Except as provided under Subsection (2), a legislator shall receive daily compensation
+1322 established in accordance with Utah Code Sections 36-2-2 and 36-2-3 for an authorized
+1323 legislative day as defined in JR5-1-101.
+- 39 -
+
+S.J.R. 1 12-08 11:02
+1324 (2) The Legislative Management Committee may authorize compensation and expense
+1325 reimbursement, or expense reimbursement only, for a legislator who attends a meeting
+1326 on an authorized legislative day as defined in JR5-1-101.
+1327 (3) A legislator may not receive compensation for a meeting that the legislator attends
+1328 under:
+1329 (a) [JR3-2-710] JR3-2-412;
+1330 (b) JR7-1-410;
+1331 (c) SR3-4-103; or
+1332 (d) HR3-3-103.
+1333 Section 60. JR7-1-104 is amended to read:
+1334 JR7-1-104 . Prohibited items and activities in legislative committee meetings.
+1335 (1) A member of the public attending a meeting of a legislative committee may not:
+1336 (a) bring into the meeting room, or possess while in the meeting room, any of the
+1337 following:
+1338 (i) a sign, poster, banner, or placard;
+1339 (ii) glitter or confetti;
+1340 (iii) a laser pointer;
+1341 (iv) paint;
+1342 (v) an open flame;
+1343 (vi) an incendiary device;
+1344 (vii) a noise maker;
+1345 (viii) flammable liquid; or
+1346 (ix) any harmful or hazardous substance; or
+1347 (b) engage in any of the following while in the meeting room:
+1348 (i) commercial solicitation;
+1349 (ii) leafletting;
+1350 (iii) throwing an item; or
+1351 (iv) adhering any item to a furnishing, a wall, or other state property.
+1352 (2) Nothing in Subsection (1) prohibits a member of the public from wearing a sticker that
+1353 is no larger than three by five inches.
+1354 [(2)] (3) To the extent reasonably applicable, any action by a chair under this rule applies to
+1355 a member of the public participating in the meeting via video conference.
+1356 Section 61. JR7-1-203 is amended to read:
+1357 JR7-1-203 . Quorum requirements.
+- 40 -
+
+12-08 11:02 S.J.R. 1
+1358 (1) Except as provided in Subsection (2) and subject to the other provisions of this rule, a
+1359 quorum of a legislative committee:
+1360 (a) is at least 50% of the members of the legislative committee from one chamber and
+1361 more than 50% of the members of the legislative committee from the other chamber;
+1362 and
+1363 (b) notwithstanding Subsection (2) or (3), shall include at least one member of the
+1364 legislative committee from the Senate.
+1365 (2) A quorum of a mixed special committee is:
+1366 (a) at least 50% of the legislator members of the mixed special committee from one
+1367 chamber and more than 50% of the legislator members of the mixed special
+1368 committee from the other chamber; and
+1369 (b) more than 50% of the nonlegislator members of the mixed special committee.
+1370 (3) If a member of a legislative committee does not attend two consecutive meetings of the
+1371 legislative committee in a calendar year, the member is not counted for purposes of
+1372 determining a quorum for the remainder of the calendar year, unless the member is
+1373 present at the meeting when the action requiring a quorum occurs.
+1374 (4) The following individuals are not counted for purposes of determining a quorum, unless
+1375 the member is present at the legislative committee meeting when the action requiring a
+1376 quorum occurs:
+1377 (a) a member of the Legislative Management Committee;
+1378 (b) the Senate chair and vice chair of the Executive Appropriations Committee;
+1379 (c) the House chair and vice chair of the Executive Appropriations Committee;
+1380 (d) the chair and vice chair of the Senate Rules Committee;
+1381 (e) the chair and vice chair of the House Rules Committee;
+1382 (f) the fourth member of leadership from the minority party in the Senate; and
+1383 (g) the fourth member of leadership from the minority party in the House of
+1384 Representatives.
+1385 (5)(a) Subject to Subsection (5)(b), a member of two or more legislative committees that
+1386 are meeting concurrently is not counted for purposes of determining a quorum unless
+1387 the member is present at the legislative committee meeting when the action requiring
+1388 the quorum occurs.
+1389 (b) Subsection (5)(a) only applies if there are two senators present at the legislative
+1390 committee meeting from which the member described in Subsection (5)(a) is absent.
+1391 Section 62. JR7-1-403 is amended to read:
+- 41 -
+
+S.J.R. 1 12-08 11:02
+1392 JR7-1-403 . Review rules referred by General Oversight Committee.
+1393 If a legislative committee receives an administrative rule for review from the [Rules
+1394 Review and ]General Oversight Committee, the legislative committee may:
+1395 (1) review the administrative rule; and
+1396 (2)(a) recommend to the [Rules Review and ]General Oversight Committee whether the
+1397 Legislature should reauthorize the administrative rule; or
+1398 (b) decide whether to recommend any related statutory change to the Legislature.
+1399 Section 63. JR7-1-405 is amended to read:
+1400 JR7-1-405 . Prohibited meeting times -- Exceptions.
+1401 (1) Except as provided in this rule, a legislative committee may not meet:
+1402 (a) while the Senate or the House of Representatives is in session; or
+1403 (b) during the period that begins on the first Thursday in December and ends the day
+1404 after the day on which the Legislature adjourns the following calendar year's general
+1405 session sine die.
+1406 (2) Subsection (1) does not apply to:
+1407 (a) the Legislative Management Committee and its subcommittees;
+1408 (b) the Senate or House Management Committee;
+1409 (c) the Senate or House Rules Committee;
+1410 (d) the Senate or House Legislative Expenses Oversight Committee;
+1411 (e) a senate confirmation committee;
+1412 (f) a meeting of the [Rules Review and ]General Oversight Committee for the purpose of
+1413 considering draft legislation reauthorizing agency rules in accordance with Utah
+1414 Code Section 63G-3-502; or
+1415 (g) the Legislative Process Committee.
+1416 (3) A meeting otherwise prohibited by this rule may be held if approved by:
+1417 (a) the president of the Senate and the speaker of the House of Representatives; or
+1418 (b) a majority vote of the Senate and a majority vote of the House of Representatives.
+1419 (4) Any action of a legislative committee that occurs during a meeting that violates this rule
+1420 is invalid.
+1421 Section 64. JR7-1-412 is enacted to read:
+1422 JR7-1-412 . Conducting a sunset review.
+1423 (1) As used in this rule:
+1424 (a) "Master sunset bill" means a bill that includes each interim committee
+1425 recommendation described in Subsection (2)(a)(ii) resulting from a sunset review.
+- 42 -
+
+12-08 11:02 S.J.R. 1
+1426 (b) "Sunset review" means an interim committee's review conducted under Utah Code
+1427 Section 63I-1-103 of any statute or agency scheduled for termination.
+1428 (2)(a) Upon conducting a sunset review, an interim committee may:
+1429 (i) open a committee bill file to address recommendations concerning the extension
+1430 or repeal of the statute or agency, subject to the limitations described in
+1431 JR7-1-601.5(4); or
+1432 (ii) recommend a sunset date extension or repeal be included in the master sunset bill,
+1433 subject to Subsection (2)(b).
+1434 (b) An interim committee's recommendation under Subsection (2)(a)(ii) is limited to
+1435 changes to Utah Code Title 63I, Chapter 1, Part 2, Repeal Dates Requiring
+1436 Committee Review by Title.
+1437 Section 65. JR7-1-602 is amended to read:
+1438 JR7-1-602 . Chairs' authority to open committee bill files.
+1439 (1) Subject to the provisions of this rule, the following authorized legislative committees
+1440 may delegate the authority to open a committee bill file to the chairs of the committee:
+1441 (a) an interim committee;
+1442 (b) the Legislative Process Committee; or
+1443 (c) the [Rules Review and ]General Oversight Committee.
+1444 (2) An authorized legislative committee described in Subsection (1) may authorize the
+1445 committee chairs to independently open one or more committee bill files throughout the
+1446 interim period, up to the applicable limit described in JR7-1-601.5(4), if:
+1447 (a) that authority is granted by the committee to the chairs by means of a motion and
+1448 majority vote;
+1449 (b) the motion and vote occur during the committee's first meeting after the Legislature
+1450 adjourns that year's general session sine die;
+1451 (c) the subject matter of each committee bill file opened by the chairs is directly related
+1452 to:
+1453 (i) for an interim committee, a study item on the list adopted by the interim
+1454 committee under JR7-1-401(3); or
+1455 (ii) a subject or issue that is expressly stated in the motion made under this rule; and
+1456 (d) the decision to open each committee bill file is made jointly by the chairs.
+1457 (3) No committee other than an authorized legislative committee described in Subsection (1)
+1458 may delegate the authority to independently open a committee bill file to the chairs of a
+1459 committee.
+- 43 -
+
+S.J.R. 1 12-08 11:02
+1460 (4) In the next committee meeting after opening a bill file under Subsection (2), the chairs
+1461 shall give the committee members notice:
+1462 (a) that the chairs have opened the committee bill file; and
+1463 (b) of the short title and subject matter of the committee bill file.
+1464 Section 66. JR7-1-610 is amended to read:
+1465 JR7-1-610 . Committee bill files -- Effect of favorable recommendation --
+1466 Committee bill files without recommendation abandoned.
+1467 (1) As used in this rule, "technical correction" means the same as that term is defined in
+1468 JR4-2-401.
+1469 (2) After an authorized legislative committee reviews draft legislation the authorized
+1470 legislative committee may give the draft legislation a favorable recommendation.
+1471 (3) If an authorized legislative committee gives draft legislation a favorable
+1472 recommendation, the Office of Legislative Research and General Counsel shall:
+1473 (a) attach a committee note to the committee bill, as required under JR4-2-401; and
+1474 (b) assign the committee bill a bill number in accordance with JR4-2-501.
+1475 (4)(a) Except as provided in Subsection (4)(b), a committee bill file that does not receive
+1476 a favorable recommendation at the committee's last scheduled meeting of the
+1477 calendar year in which the committee bill file was opened is abandoned.
+1478 (b) Subsection (4)(a) does not apply to a committee bill file opened by:
+1479 (i) the [Rules Review and ]General Oversight Committee for the purpose of
+1480 reauthorizing agency rules in accordance with Utah Code Section 63G-3-502; or
+1481 (ii) the Legislative Process Committee created in Utah Code Section 36-17-1.
+1482 (5)(a) Nothing in this rule prohibits a legislator from making a request for legislation in
+1483 the legislator's name to sponsor legislation that was abandoned in accordance with
+1484 Subsection (4).
+1485 (b) A request for legislation described in Subsection (5)(a) is subject to the drafting
+1486 priority described in JR4-2-102.
+1487 (6) Between an authorized legislative committee's last scheduled meeting of the calendar
+1488 year and the day on which the Office of Legislative Research and General Counsel
+1489 numbers the committee's committee bill, a sponsor assigned to the committee bill in
+1490 accordance with JR7-1-611 may not alter the committee bill, except to make a technical
+1491 correction.
+1492 Section 67. Repealer.
+1493 This bill repeals:
+- 44 -
+
+12-08 11:02 S.J.R. 1
+1494 Section JR4-5-104, Converting certain joint and concurrent resolutions.
+1495 Section 68. Effective Date.
+1496 This resolution takes effect upon a successful vote for final passage.
+- 45 -

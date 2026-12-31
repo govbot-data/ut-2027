@@ -1,0 +1,88 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-28 16:02 H.B. 152
+1 Special Education Caseload Standards
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: John Arthur
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill requires a study of special education teacher caseload standards.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ directs Utah State University's Institute for Disability Research, Policy & Practice (the
+9 institute) to study special education teacher caseload standards; and
+1 0 ▸ requires the institute to report findings to the Education Interim Committee.
+11 Money Appropriated in this Bill:
+12 None
+13 Other Special Clauses:
+14 None
+15 Utah Code Sections Affected:
+16 ENACTS:
+17 53E-7-211, Utah Code Annotated 1953
+18
+19 Be it enacted by the Legislature of the state of Utah:
+20 Section 1. Section 53E-7-211 is enacted to read:
+21 53E-7-211 . Special education caseload study.
+22 (1) Utah State University, through the Utah State University's Institute for Disability
+23 Research, Policy & Practice, shall conduct a study, in coordination with the state board,
+24 of special education teacher caseload standards in Utah public schools.
+25 (2) Utah State University in coordination with the state board shall ensure the study
+26 examines:
+27 (a) current caseload levels for a special education teacher in an LEA, disaggregated by
+28 service delivery model, including a self-contained, resource, and itinerant model;
+29 (b) caseload standards that other states apply, including approaches that differentiate by
+30 service delivery model or student need;
+H.B.
+152
+
+H.B. 152 12-28 16:02
+31 (c) the relationship between a teacher's caseload level and paraprofessional staffing
+32 within an LEA;
+33 (d) incentive-based flexibility models under which an LEA may satisfy specified
+34 conditions to modify an otherwise applicable caseload standard, including conditions
+35 related to:
+36 (i) co-teaching arrangements and shared staffing models;
+37 (ii) educator pipeline investment, including the Grow Your Own Pipeline Program
+38 established in Section 53F-5-218, registered apprenticeship programs, and
+39 paraprofessional-to-teacher pathways;
+40 (iii) local dedicated funding for special education staffing; and
+41 (iv) community and university partnership agreements;
+42 (e) the application of a caseload standard to a rural LEA, including workforce supply
+43 constraints and the interaction with recruitment and compliance planning;
+44 (f) the application of a caseload standard to a charter school whose charter designates the
+45 school as a specialized program primarily serving students with a disability;
+46 (g) the application of a caseload standard to a special education teacher that a regional
+47 education service agency, as defined in Section 53G-4-410, employs;
+48 (h) the application of a caseload standard to the statewide outreach program of the Utah
+49 Schools for the Deaf and the Blind created in Section 53E-8-201, including the
+50 distinction between campus-based and itinerant outreach staffing; and
+51 (i) any other factor the state board determines relevant to reducing special education
+52 teacher caseloads.
+53 (3) In conducting the study under this section, Utah State University in coordination with
+54 the state board shall consult with:
+55 (a) LEAs, including rural LEAs and charter schools;
+56 (b) the Utah Schools for the Deaf and the Blind;
+57 (c) regional education service agencies;
+58 (d) special education teacher preparation programs;
+59 (e) organizations that represent special education teachers and paraprofessionals; and
+60 (f) organizations that represent students with disabilities and the families of those
+61 students.
+62 (4) No later than October 1, 2028, Utah State University in collaboration with the state
+63 board shall report the findings of the study to the Education Interim Committee.
+64 Section 2. Effective Date.
+- 2 -
+
+12-28 16:02 H.B. 152
+65 This bill takes effect on May 5, 2027.
+- 3 -

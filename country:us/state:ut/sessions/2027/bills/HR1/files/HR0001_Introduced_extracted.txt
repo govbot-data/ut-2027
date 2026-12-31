@@ -1,0 +1,425 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-08 11:21 H.R. 1
+1 House Rules Resolution - Amendments to House Rules
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Candice B. Pierucci
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Legislative Process Committee recommended this bill.
+6 Legislative Vote: 7 voting for 0 voting against 1 absent
+7 General Description:
+8 This rules resolution amends House Rules.
+9 Highlighted Provisions:
+10 This resolution:
+1 1 ▸ modifies the definition of "agency head";
+1 2 ▸ clarifies the process for a representative to cosponsor legislation;
+1 3 ▸ modifies the circumstances under which a House standing committee may consider
+14 legislation without an approved fiscal note;
+1 5 ▸ modifies the list of items prohibited in House committee meetings;
+1 6 ▸ updates references to the "second reading calendar";
+1 7 ▸ changes the vote requirement to lift legislation during the last three days of an annual
+18 general session;
+1 9 ▸ modifies the procedure related to legislation placed on the consent calendar;
+2 0 ▸ modifies the procedures for legislation on the House concurrence calendar;
+2 1 ▸ clarifies that a vote is final once the presiding officer announces the results of the vote;
+2 2 ▸ clarifies that a call of the House is in order during a vote; and
+2 3 ▸ makes technical and conforming changes.
+24 Money Appropriated in this Bill:
+25 None
+26 Other Special Clauses:
+27 None
+28 Legislative Rules Affected:
+29 AMENDS:
+30 HR1-10-101
+31 HR2-5-101
+H.R.
+1
+
+H.R. 1 12-08 11:21
+32 HR3-2-101
+33 HR3-2-402
+34 HR3-3-102
+35 HR4-4-101
+36 HR4-4-201
+37 HR4-4-203
+38 HR4-4-301
+39 HR4-4-401
+40 HR4-6-109
+41 HR4-7-201
+42 HR4-7-203
+43 HR4-8-102
+44
+45 Be it resolved by the House of Representatives of the state of Utah:
+46 Section 1. HR1-10-101 is amended to read:
+47 HR1-10-101 . Requests for legislation -- Sharing with caucus staff -- Disclosure.
+48 (1) As used in this rule:
+49 (a) "Agency head" means a cabinet officer or [an executive director] a commissioner
+50 with responsibility to administer policy for a state agency.
+51 (b) "Caucus staff" means House staff assigned to the chief sponsor's caucus.
+52 (c) "State agency" means an executive branch department, division, or office.
+53 (2)(a) After a representative files a request for legislation in accordance with JR4-2-101,
+54 the Office of Legislative Research and General Counsel shall provide caucus staff the
+55 drafting instructions, as defined in JR4-1-101, provided in the request for legislation
+56 and the request's assigned short title, unless the representative elects not to share the
+57 drafting instructions and short title with caucus staff.
+58 (b) Caucus staff or staff from the Office of Legislative Research and General Counsel
+59 may share information provided under Subsection (2)(a) with other representatives
+60 who are members of the chief sponsor's caucus.
+61 (3)(a) When a representative files a request for legislation in accordance with JR4-2-101,
+62 the representative may disclose whether the representative filed the request for
+63 legislation at the request of an agency head and the nature of the agency head's
+64 request.
+65 (b) The Office of Legislative Research and General Counsel shall:
+- 2 -
+
+12-08 11:21 H.R. 1
+66 (i) track whether a disclosure is made under Subsection (3)(a); and
+67 (ii) provide to caucus staff the number of requests for legislation that contain a
+68 disclosure.
+69 Section 2. HR2-5-101 is amended to read:
+70 HR2-5-101 . Representatives may request and sponsor legislation -- Substituting
+71 a sponsor -- Withdrawing as a cosponsor.
+72 (1) A representative may request and sponsor legislation as provided in Joint Rules Title 4,
+73 Bills and Resolutions.
+74 (2)(a) After [a piece of ]legislation has been introduced, the chief representative sponsor
+75 of the legislation may withdraw from sponsoring the legislation by:
+76 (i) finding another representative to act as chief sponsor of the legislation; and
+77 (ii) filing a substitution of sponsorship form with the chief clerk before final passage
+78 of the legislation in the House.
+79 (b) A representative seeking to withdraw as the chief sponsor need not obtain permission
+80 from the House to withdraw.
+81 (3)(a) A representative seeking to cosponsor legislation shall obtain permission from the
+82 legislation's chief sponsor.
+83 (b) During a general session, before final passage [of a piece of legislation in the House]
+84 of legislation, a representative cosponsor of the legislation may withdraw as a
+85 cosponsor[ ].
+86 [(b)] (c) A representative seeking to withdraw as a cosponsor need not:
+87 (i) obtain permission [from the House ]to withdraw; or
+88 (ii) provide a substitute cosponsor for the legislation.
+89 Section 3. HR3-2-101 is amended to read:
+90 HR3-2-101 . Definitions.
+91 As used in this chapter:
+92 (1) "Chair" means:
+93 (a) the chair of a standing committee; or
+94 (b) a standing committee member who is authorized to act as chair under HR3-2-202.
+95 (2) "Committee" means a standing committee created under HR3-2-201.
+96 (3) "Dispose of legislation" refers to a committee action that transfers ownership of
+97 legislation to the House Rules Committee, to another standing committee, or to the
+98 House floor.
+99 (4) "Favorable recommendation" or "favorably recommend" refers to a committee action
+- 3 -
+
+H.R. 1 12-08 11:21
+100 that transfers ownership of legislation to the House [second reading calendar] for second
+101 reading.
+102 (5) "Legislation" means a Senate bill, House bill, Senate resolution, House resolution, joint
+103 resolution, or concurrent resolution.
+104 (6) "Legislative sponsor" means:
+105 (a) the chief sponsor; or
+106 (b) the legislator designated by the chief sponsor to be the opposite chamber floor
+107 sponsor.
+108 (7) "Majority vote" means a majority of a quorum as provided in HR3-2-203.
+109 (8) "Minority leader" means the highest ranking individual elected to lead the minority
+110 party.
+111 (9) "Minority party" means the political party in the Legislature with the second most
+112 members.
+113 (10) "Original motion" means a non-privileged motion that is accepted by the chair when
+114 no other motion is pending.
+115 (11) "Pending motion" refers to a motion starting when a chair accepts a motion and ending
+116 when the motion is withdrawn or when the chair calls for a vote on the motion.
+117 (12)(a) "Privileged motion" means a procedural motion to adjourn, set a time to adjourn,
+118 recess, end debate, extend debate, or limit debate.
+119 (b) Privileged motions are not substitute motions.
+120 (13) "Substitute motion" means a non-privileged motion that is made when an original
+121 motion is pending.
+122 (14) "Under consideration" means the time starting when a chair opens a discussion on a
+123 subject or [piece of ]legislation that is listed on a committee agenda and ending when the
+124 committee disposes of the legislation, moves on to another item on the agenda, or
+125 adjourns.
+126 Section 4. HR3-2-402 is amended to read:
+127 HR3-2-402 . Standing committee consideration of legislation -- Regulated
+128 occupation -- Fiscal impact.
+129 (1) As used in this rule:
+130 (a) "Office" means the Office of Professional Licensure Review created in Utah Code
+131 Title 13, Chapter 1b, Office of Professional Licensure Review.
+132 (b) "Regulated occupation" means the same as that term is defined in Utah Code Section
+133 13-1b-101.
+- 4 -
+
+12-08 11:21 H.R. 1
+134 (2) When considering legislation that proposes to make an occupation a regulated
+135 occupation, a standing committee shall determine whether the office conducted a sunrise
+136 review of the occupation in accordance with Utah Code Title 13, Chapter 1b, Part 3,
+137 Office Review and Reporting.
+138 (3)(a)(i) A standing committee may not consider legislation unless the legislation has
+139 an approved fiscal note.
+140 (ii) Notwithstanding Subsection (3)(a)(i), a standing committee may consider a
+141 substitute [not previously adopted, regardless of whether the substitute has an
+142 approved fiscal note] without an approved fiscal note if the substitute:
+143 (A) has not been previously adopted; or
+144 (B) was adopted by the House Rules Committee in accordance with HR3-1-102.
+145 (b) Except as provided in HR3-2-401, a standing committee in one or both chambers
+146 shall consider legislation before the legislation is held in the opposite chamber
+147 because of the legislation's fiscal impact.
+148 Section 5. HR3-3-102 is amended to read:
+149 HR3-3-102 . Prohibited items and activities in House committee meetings.
+150 (1) A member of the public attending a meeting of a House committee may not:
+151 (a) bring into the meeting room, or possess while in the meeting room, any of the
+152 following:
+153 (i) a sign, poster, banner, or placard;
+154 (ii) glitter or confetti;
+155 (iii) a laser pointer;
+156 (iv) paint;
+157 (v) an open flame;
+158 (vi) an incendiary device;
+159 (vii) a noise maker;
+160 (viii) flammable liquid; or
+161 (ix) any harmful or hazardous substance; or
+162 (b) engage in any of the following while in the meeting room:
+163 (i) commercial solicitation;
+164 (ii) leafletting;
+165 (iii) throwing an item; or
+166 (iv) adhering any item to a furnishing, a wall, or other state property.
+167 (2) Notwithstanding Subsection (1)(a)(i), a member of the public may, while in a committee
+- 5 -
+
+H.R. 1 12-08 11:21
+168 meeting room, wear a sticker that is no larger than three by five inches.
+169 [(2)] (3) A member of the public participating in a House committee meeting via video
+170 conference may not:
+171 (a) use a virtual background other than one that is simple and free from distracting
+172 visuals; or
+173 (b) engage in any behavior that if performed in the meeting room would violate
+174 Subsection (1).
+175 Section 6. HR4-4-101 is amended to read:
+176 Part 1. Second Reading
+177 HR4-4-101 . Committee reports -- Second reading.
+178 (1) House staff shall:
+179 (a) read to the House each standing committee report submitted to the House; and
+180 (b) read the legislation by title unless the House suspends this requirement by a
+181 two-thirds vote.
+182 (2)(a) If the House passes a motion to adopt the committee report, the amendments and
+183 substitutes adopted by the committee and identified on the committee report become
+184 legally part of the legislation.
+185 (b) If a motion to adopt the committee report fails, the presiding officer shall return the
+186 legislation to the House Rules Committee.
+187 (3) A majority vote of the House is required to:
+188 (a) approve a motion to adopt the committee report; and
+189 (b) pass the legislation on second reading to the third reading or consent calendar.
+190 (4) The placement of [a piece of ]legislation on a House [reading ]calendar is the second
+191 reading of that legislation.
+192 Section 7. HR4-4-201 is amended to read:
+193 HR4-4-201 . Third reading calendar -- Procedures.
+194 (1)(a) For the third reading[ on a piece of legislation], House staff shall read [the ]
+195 legislation by title unless the House suspends this requirement by a two-thirds vote.
+196 (b)(i) After reading the title of the legislation, House staff shall identify the House
+197 standing committee that reviewed the legislation and the vote in that committee.
+198 (ii) If the legislation has not been reviewed by a House standing committee, House
+199 staff shall announce that the legislation was not reviewed by a House standing
+200 committee unless the legislation is exempt from standing committee review under
+201 HR3-2-401.
+- 6 -
+
+12-08 11:21 H.R. 1
+202 (2) When House staff has completed the third reading of the legislation, the legislation is
+203 before the House for debate.
+204 (3) When debate on the legislation is complete, the presiding officer shall take the final vote
+205 on the legislation.
+206 Section 8. HR4-4-203 is amended to read:
+207 HR4-4-203 . Motion to lift legislation from committee.
+208 (1)(a) Except as provided in Subsection (1)(b) and subject to Subsection (2), a
+209 representative may make a motion to lift legislation from a standing committee or the
+210 House Rules Committee and place it on the third reading calendar.
+211 (b) A representative may not make a motion under Subsection (1)(a) if the legislation
+212 was tabled by a standing committee.
+213 (2) Except as provided in Subsections (3) and (4), a motion to lift legislation from a
+214 standing committee or the House Rules Committee may be approved with a majority
+215 vote of the members present.
+216 (3) A motion to lift legislation that failed to pass a standing committee motion to [send the
+217 legislation to the second reading calendar] favorably recommend requires a vote of
+218 two-thirds of the members present.
+219 (4) A motion to lift legislation during the 43rd, 44th, and 45th day of the annual general
+220 session, and during any special session, requires[ ] a [vote of two-thirds of the members
+221 present] constitutional majority vote.
+222 (5) If a motion to lift legislation is approved, the presiding officer shall direct that the
+223 legislation be placed on the third reading calendar.
+224 Section 9. HR4-4-301 is amended to read:
+225 HR4-4-301 . Consent calendar.
+226 (1) The presiding officer shall place legislation on the consent calendar if:
+227 (a) a standing committee report recommends that the legislation be placed on the
+228 consent calendar and the standing committee report is adopted by the House; or
+229 (b) the legislation is a nonbinding resolution as provided in HR3-2-405.
+230 (2) If the chief clerk receives written objections to legislation from six or more
+231 representatives, the chief clerk shall:
+232 (a) remove the legislation from the consent calendar;
+233 (b) inform the sponsor that the legislation has been removed from the consent calendar;
+234 and
+235 (c) place the legislation at the bottom of the third reading calendar.
+- 7 -
+
+H.R. 1 12-08 11:21
+236 (3) Legislation that has been assigned to the consent calendar may be reassigned to the third
+237 reading calendar by the House by majority vote upon motion from the floor.
+238 (4) When legislation is removed from the consent calendar under this rule, the presiding
+239 officer shall inform the House of its removal.
+240 (5)(a) [If] Except as provided in Subsection (5)(c), if, after two calendar days, no more
+241 than five members have registered written objections to the legislation with the chief
+242 clerk:
+243 (i) the legislation shall be read the third time;
+244 (ii) the presiding officer shall grant the sponsor of the legislation two minutes to
+245 introduce and explain the legislation; and
+246 (iii) the presiding officer shall pose the question and take the final vote on the
+247 legislation.
+248 (b) The presiding officer may not allow debate on legislation on the consent calendar.
+249 (c) The two-day period described in Subsection (5)(a) does not apply to House
+250 legislation placed on the consent calendar after the Friday immediately preceding the
+251 45th day of an annual general session.
+252 (6)(a) If the representative sponsoring the legislation on the consent calendar is absent
+253 from the floor when the legislation is ready to be read for the third time and
+254 considered for passage, a representative may make a motion to circle the legislation.
+255 (b) If the motion to circle is successful and the representative sponsoring the legislation
+256 has not moved to uncircle the legislation before floor time is recessed or adjourned,
+257 the bill shall be placed on the bottom of the third reading calendar.
+258 Section 10. HR4-4-401 is amended to read:
+259 HR4-4-401 . Concurrence calendar.
+260 (1) After the chief clerk or the chief clerk's designee reads the transmittal letter from the
+261 Senate informing the House that the Senate has amended [a piece of ]House legislation,
+262 the presiding officer shall place the legislation on the concurrence calendar.
+263 (2)(a) During the first 43 days of the annual general session, the legislation shall remain
+264 on the concurrence calendar for at least one legislative day before the House may
+265 consider the question of concurrence.
+266 (b) During the last two days of the annual general session, and during any special
+267 session, the House may consider legislation for concurrence after the House has been
+268 given a reasonable time to review the Senate amendments.
+269 (3)(a) When presenting legislation to the House for concurrence, the presiding officer
+- 8 -
+
+12-08 11:21 H.R. 1
+270 shall ask the sponsor of the legislation for a motion.
+271 (b) The sponsor of the legislation may move to either:
+272 (i) concur with the Senate amendments; or
+273 (ii) refuse to concur with the Senate amendments and ask the Senate to recede from
+274 its amendments.
+275 (4)(a) If a motion to concur with the Senate amendments passes by majority vote, the
+276 presiding officer shall open the vote on final passage of the legislation.
+277 (b)(i) If a motion to concur with the Senate amendments passes by a majority vote
+278 but the legislation fails to pass the final vote:
+279 (A) except as provided in Subsection (4)(b)(ii), a motion to reconsider the final
+280 vote on the legislation is in order; and
+281 (B) if a motion to reconsider the final vote on the legislation is successful, the
+282 legislation shall be placed on the concurrence calendar and a motion to
+283 reconsider the vote to concur with the Senate amendments is in order.
+284 (ii) As provided in HR4-9-103(4)(c), the House may not reconsider legislation under
+285 this Subsection (4) if the House previously voted to reconsider a final vote on the
+286 legislation.
+287 (c)(i) If a motion to concur with the Senate amendments fails, a motion to refuse to
+288 concur with the Senate amendments and ask the Senate to recede from its
+289 amendments is in order.
+290 (ii) If the motion to refuse to concur with the Senate amendments and ask the Senate
+291 to recede from its amendments under Subsection (4)(c)(i) fails, the chief clerk
+292 shall file the legislation.
+293 (5)(a) If a motion to refuse to concur with the Senate amendments and ask the Senate to
+294 recede from its amendments passes by a majority vote:
+295 [(a)] (i) the chief clerk shall return the legislation to the Senate for its further action;
+296 and
+297 [(b)] (ii) if the Senate refuses to recede, the Senate and House shall follow the
+298 procedures and requirements of JR3-2-901 relating to the appointment of a
+299 conference committee.
+300 (b) If a motion to refuse to concur with the Senate amendments and ask the Senate to
+301 recede from its amendments fails, a motion to concur with the Senate amendments is
+302 in order.
+303 Section 11. HR4-6-109 is amended to read:
+- 9 -
+
+H.R. 1 12-08 11:21
+304 HR4-6-109 . Motions in order during debate.
+305 (1)(a) When a motion or question is being debated, the presiding officer may not accept
+306 any other motion except a motion:
+307 (i) to adjourn, which is nondebatable;
+308 (ii) to determine the time at which to adjourn, which is debatable;
+309 (iii) to recess or saunter, which is nondebatable;
+310 (iv) to end debate (call the previous question), which is nondebatable and requires a
+311 two-thirds vote to pass;
+312 (v) to refer to a committee, which is debatable;
+313 (vi) to limit debate, which is debatable;
+314 (vii) to postpone to a time certain, which is debatable;
+315 (viii) to circle, which is debatable;
+316 (ix) to strike the enacting clause, which is debatable;
+317 (x) to substitute, which is debatable; or
+318 (xi) to amend, which is debatable.
+319 (b) Points of order and appeals of the decision of the presiding officer are not motions
+320 and are always in order.
+321 (c) The presiding officer shall grant priority to the motions listed in Subsection (1)(a)
+322 according to the order in which they are listed in that rule.
+323 (2)(a) If an amendment or substitute to [a piece of ]legislation has been proposed and is
+324 under consideration by the House, the presiding officer shall treat a motion to end
+325 debate (call the previous question) as directed only toward the amendment or
+326 substitute.
+327 (b) If no motion to amend or substitute [a piece of ]legislation has been made, the chair
+328 shall treat a motion to end debate (call the previous question) as directed toward
+329 action on the legislation itself.
+330 (3) If a motion to postpone [a piece of ]legislation to a day certain or a motion to return [a
+331 piece of ]legislation to the House Rules committee is defeated, a representative may not
+332 make the same motion on the same [piece of ]legislation during the same reading of the
+333 legislation.
+334 (4) When a motion to refer to committee, to postpone to a time certain, or to circle is made,
+335 the presiding officer may not allow consideration of amendments or debate on the main
+336 question.
+337 (5) During a [roll call] vote, no motion or other business is in order [except for a call of the
+- 10 -
+
+12-08 11:21 H.R. 1
+338 House, until after the announcement of the result of the vote] until the result of the vote
+339 is announced, except for a call of the House.
+340 Section 12. HR4-7-201 is amended to read:
+341 HR4-7-201 . Means of voting -- Requirements.
+342 (1) The presiding officer shall ensure that the vote on final passage of [a piece of ]
+343 legislation is taken by electronic vote or roll call vote.
+344 (2) The presiding officer may place other questions to the House using a voice vote, an
+345 electronic vote, or a roll call vote.
+346 (3) A vote is final once the presiding officer announces the result of the vote.
+347 Section 13. HR4-7-203 is amended to read:
+348 HR4-7-203 . Placing the question -- Electronic vote -- Process.
+349 (1) When conducting an electronic vote, the presiding officer shall announce that voting is
+350 open on the measure or question that is to be voted upon.
+351 (2)(a) Except as provided in Subsection (2)(b), the chief clerk or the chief clerk's
+352 designee shall ensure that the electronic board identifies:
+353 (i) the number of [the piece of ]legislation being voted upon, if the vote is on a bill or
+354 resolution; or
+355 (ii) by brief description, the nature of the matter being voted upon, if the vote is on a
+356 motion or question.
+357 (b) If the legislation or matter cannot be electronically displayed, the presiding officer
+358 shall announce the measure at the time the presiding officer announces that voting is
+359 open.
+360 (3) The presiding officer may establish a specific time limit for voting.
+361 (4)(a) The presiding officer shall announce that voting is closed and close the vote.
+362 (b) A vote is final once the presiding officer announces the result of the vote.
+363 (5) When an electronic vote is taken, the printed tally sheets are the official record of the
+364 vote.
+365 Section 14. HR4-8-102 is amended to read:
+366 HR4-8-102 . Initiating a call of the House.
+367 (1) Subject to the requirements of this rule, a representative may, without being recognized
+368 by the presiding officer, demand a call of the House by verbally stating "call of the
+369 House."
+370 (2) After a representative demands a call of the House, the presiding officer shall say: "If 10
+371 or more will stand, we will be in a call of the House."
+- 11 -
+
+H.R. 1 12-08 11:21
+372 (3) If the presiding officer determines that 10 or more representatives demand a call of the
+373 House, the presiding officer shall order the call.
+374 (4) A representative may demand a call of the House during a vote.
+375 Section 15. Effective Date.
+376 This resolution takes effect upon a successful vote for final passage.
+- 12 -

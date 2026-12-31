@@ -1,0 +1,2180 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-15 13:15 H.B. 134
+1 Department of Agriculture and Food Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Carl R. Albrecht
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses the Department of Agriculture and Food and related regulation.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ creates the Utah Commission of Agriculture (commission) to take over the functions of
+9 the Agricultural Advisory Board, the executive committee of the Agricultural Advisory
+10 Board, and the Conservation Commission, including membership on a variety of entities;
+1 1 ▸ increases the cap on the Department of Agriculture and Food Laboratory Equipment Fund;
+1 2 ▸ requires approval by the commission of a pollinator habitat program;
+1 3 ▸ modifies provisions related to the department's regulation of eggs;
+1 4 ▸ defines and modifies terms;
+1 5 ▸ clarifies fee and rulemaking authority for the Department of Agriculture and Food
+16 (department) regarding the distribution, sale, and inspection of shell eggs;
+1 7 ▸ establishes that a person may not distribute shell eggs unless the person obtains a license
+18 from the department or sell shell eggs from a small producer outside of the state;
+1 9 ▸ removes language regarding denatured eggs;
+2 0 ▸ requires a large egg producer to register with the department as a food establishment;
+2 1 ▸ clarifies the requirements for small and large egg producers;
+2 2 ▸ removes outdated language related to labeling;
+2 3 ▸ allows for a joint permit under certain circumstances related to bedding, upholstered
+24 furniture, quilted clothing, or filling material;
+2 5 ▸ modifies definitions related to pesticides;
+2 6 ▸ modifies the definition of "disaster" for purposes of the Agriculture Resource
+27 Development Fund;
+2 8 ▸ addresses membership of, appointments to, and voting of the Livestock Brand Board;
+2 9 ▸ reorganizes the chapter related to plant pest emergency control;
+3 0 ▸ amends provisions related to how money may be used from the Plant Pest Fund;
+H.B.
+134
+
+H.B. 134 12-15 13:15
+3 1 ▸ provides for approval by the commission of actions of the Land Conservation Board;
+3 2 ▸ repeals certain provisions related to regulation of eggs; and
+3 3 ▸ makes technical and conforming changes.
+34 Money Appropriated in this Bill:
+35 None
+36 Other Special Clauses:
+37 None
+38 Utah Code Sections Affected:
+39 AMENDS:
+40 4-2-103 (Effective 05/05/27), as last amended by Laws of Utah 2025, Chapters 130, 462
+41 4-2-203 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 417
+42 4-2-502 (Effective 05/05/27), as last amended by Laws of Utah 2021, Chapter 126
+43 4-2-503 (Effective 05/05/27), as last amended by Laws of Utah 2021, Chapter 126
+44 4-2-701 (Effective 05/05/27), as last amended by Laws of Utah 2025, First Special
+45 Session, Chapter 9
+46 4-3-402 (Effective 05/05/27), as renumbered and amended by Laws of Utah 2017,
+47 Chapter 345
+48 4-4-102 (Effective 05/05/27), as last amended by Laws of Utah 2023, Chapter 528
+49 4-4-103 (Effective 05/05/27), as last amended by Laws of Utah 2024, Chapter 90
+50 4-4-108 (Effective 05/05/27), as last amended by Laws of Utah 2024, Chapter 90
+51 4-5-201 (Effective 05/05/27), as last amended by Laws of Utah 2025, Chapter 79
+52 4-10-105 (Effective 05/05/27), as last amended by Laws of Utah 2020, Chapter 316
+53 4-14-102 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 478
+54 4-14-106 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 478
+55 4-14-111 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 478
+56 4-14-112 (Effective 05/05/27), as enacted by Laws of Utah 2026, Chapter 478
+57 4-17-104 (Effective 05/05/27) (Repealed 07/01/36), as last amended by Laws of Utah
+58 2026, Chapter 242
+59 4-18-103 (Effective 05/05/27), as last amended by Laws of Utah 2025, Chapter 91
+60 4-18-106 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 417
+61 4-18-108 (Effective 05/05/27), as last amended by Laws of Utah 2023, Chapters 144, 238
+62 4-18-302 (Effective 05/05/27) (Repealed 07/01/36), as last amended by Laws of Utah
+63 2022, Chapter 274 and enacted by Laws of Utah 2021, Chapter 178
+64 4-19-104 (Effective 05/05/27), as last amended by Laws of Utah 2021, Chapter 126
+- 2 -
+
+12-15 13:15 H.B. 134
+65 4-20-103 (Effective 05/05/27) (Repealed 07/01/32), as last amended by Laws of Utah
+66 2022, Chapters 84, 382
+67 4-24-104 (Effective 05/05/27) (Repealed 07/01/35), as last amended by Laws of Utah
+68 2018, Chapter 355
+69 4-35-102 (Effective 05/05/27), as last amended by Laws of Utah 2024, Chapter 507
+70 4-46-102 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 379
+71 4-46-202 (Effective 05/05/27) (Repealed 07/01/27), as last amended by Laws of Utah
+72 2026, Chapter 379
+73 4-46-402 (Effective 05/05/27), as enacted by Laws of Utah 2022, Chapter 68
+74 17D-3-102 (Effective 05/05/27), as last amended by Laws of Utah 2020, Chapter 311
+75 19-5-102 (Effective 05/05/27) (Repealed 07/01/29), as last amended by Laws of Utah
+76 2020, Chapter 256
+77 63I-1-204 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 19
+78 63L-13-101 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 361
+79 73-3d-401 (Effective 05/05/27), as enacted by Laws of Utah 2023, Chapter 126
+80 73-10g-203.5 (Effective 05/05/27) (Repealed 07/01/28), as last amended by Laws of
+81 Utah 2024, Chapter 233
+82 73-10g-204 (Effective 05/05/27) (Repealed 07/01/28), as last amended by Laws of Utah
+83 2026, Chapter 492
+84 73-10g-206 (Effective 05/05/27) (Repealed 07/01/28), as last amended by Laws of Utah
+85 2026, Chapter 417
+86 ENACTS:
+87 4-4-104.5 (Effective 05/05/27), Utah Code Annotated 1953
+88 4-4-105.5 (Effective 05/05/27), Utah Code Annotated 1953
+89 4-4-107.5 (Effective 05/05/27), Utah Code Annotated 1953
+90 RENUMBERS AND AMENDS:
+91 4-2-110 (Effective 05/05/27) (Repealed 07/01/28), (Renumbered from 4-2-108, as last
+92 amended by Laws of Utah 2026, Chapter 417)
+93 4-35-106.5 (Effective 05/05/27), (Renumbered from 4-35-107, as last amended by
+94 Laws of Utah 2020, Chapter 326)
+95 4-35-107.5 (Effective 05/05/27), (Renumbered from 4-35-108, as renumbered and
+96 amended by Laws of Utah 2017, Chapter 345)
+97 4-35-108.5 (Effective 05/05/27), (Renumbered from 4-35-106, as last amended by
+98 Laws of Utah 2022, Chapters 79, 326)
+- 3 -
+
+H.B. 134 12-15 13:15
+99 REPEALS:
+100 4-4-104 (Effective 05/05/27), as last amended by Laws of Utah 2024, Chapter 90
+101 4-4-105 (Effective 05/05/27), as renumbered and amended by Laws of Utah 2017,
+102 Chapter 345
+103 4-4-107 (Effective 05/05/27), as last amended by Laws of Utah 2024, Chapter 90
+104 4-18-104 (Effective 05/05/27), as last amended by Laws of Utah 2024, Chapter 529
+105 4-18-105 (Effective 05/05/27), as last amended by Laws of Utah 2023, Chapter 126
+106
+107 Be it enacted by the Legislature of the state of Utah:
+108 Section 1. Section 4-2-103 is amended to read:
+109 4-2-103 (Effective 05/05/27). Functions, powers, and duties of department -- Fees
+110 for services -- Marketing orders -- Procedure -- Purchasing and auditing.
+111 (1) The department shall:
+112 (a) inquire into and promote the interests and products of agriculture and allied
+113 industries;
+114 (b) promote methods for increasing the production and facilitating the distribution of the
+115 agricultural products of the state;
+116 (c)(i) inquire into the cause of contagious, infectious, and communicable diseases
+117 among livestock and the means for [their] the prevention and cure of contagious,
+118 infectious, and communicable diseases; and
+119 (ii) initiate, implement, and administer plans and programs to prevent the spread of
+120 diseases among livestock;
+121 (d) encourage experiments designed to determine the best means and methods for the
+122 control of diseases among domestic and wild animals;
+123 (e) issue a marketing [orders] order for any designated agricultural product to:
+124 (i) promote orderly market conditions for any product;
+125 (ii) give the producer a fair return on the producer's investment at the marketplace;
+126 and
+127 (iii) only promote and not restrict or restrain the marketing of Utah agricultural
+128 commodities;
+129 (f) administer and enforce [all] the laws assigned to the department by the Legislature;
+130 (g) establish standards and grades for agricultural products and fix and collect
+131 reasonable fees for services performed by the department in conjunction with the
+132 grading of agricultural products;
+- 4 -
+
+12-15 13:15 H.B. 134
+133 (h) establish operational standards for any establishment that manufactures, processes,
+134 produces, distributes, stores, sells, or offers for sale any agricultural product;
+135 (i) in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, make
+136 rules necessary for the effective administration of the agricultural laws of the state;
+137 (j) when necessary, make investigations, subpoena witnesses and records, conduct
+138 hearings, issue orders, and make recommendations concerning matters related to
+139 agriculture;
+140 (k)(i) inspect any nursery, orchard, farm, garden, park, cemetery, greenhouse, or any
+141 private or public place that may become infested or infected with harmful insects,
+142 plant diseases, noxious or poisonous weeds, or other agricultural pests;
+143 (ii) establish and enforce quarantines;
+144 (iii) issue and enforce orders and rules for the control and eradication of pests,
+145 wherever they may exist within the state; and
+146 (iv) perform other duties relating to plants and plant products considered advisable
+147 and not contrary to law;
+148 (l) inspect apiaries for diseases inimical to bees and beekeeping;
+149 (m) take charge of any agricultural exhibit within the state, if considered necessary by
+150 the department, and award premiums at that exhibit;
+151 (n) provide for the coordination of state conservation efforts, including by:
+152 (i) assisting the [Conservation Commission] Utah Commission of Agriculture, created
+153 in Section 4-2-110, in the administration of [Chapter 18, Conservation
+154 Commission Act] Chapter 18, Conservation Act;
+155 (ii) implementing Chapter 46, Conservation Coordination Act, including entering into
+156 agreements with other state agencies; and
+157 (iii) administering and disbursing money available to assist conservation districts in
+158 the state in the conservation of the state's soil and water resources;
+159 (o) participate in the United States Department of Agriculture certified agricultural
+160 mediation program, in accordance with 7 U.S.C. Sec. 5101 and 7 C.F.R. Part 785;
+161 (p) promote and support the multiple use of public lands;
+162 (q) ensure that any training or certification required of a public official or public
+163 employee, as those terms are defined in Section 63G-22-102, complies with Title
+164 63G, Chapter 22, State Training and Certification Requirements, if the training or
+165 certification is required:
+166 (i) under this title;
+- 5 -
+
+H.B. 134 12-15 13:15
+167 (ii) by the department; or
+168 (iii) by an entity within the department;
+169 (r) in accordance with Title 73, Chapter 3d, Part 4, Compensation:
+170 (i) conduct mediation or arbitration; and
+171 (ii) assist in the issuance of loans by the [Conservation Commission] Utah
+172 Commission of Agriculture; and
+173 (s) perform any additional functions, powers, and duties provided by law.
+174 (2) The department, by following the procedures and requirements of Section 63J-1-504,
+175 may adopt a schedule of fees assessed for services provided by the department.
+176 (3)(a) A marketing order issued under Subsection (1)(e) may not take effect until:
+177 (i) the department gives notice of the proposed order to the producers and handlers of
+178 the affected product;
+179 (ii) the commissioner conducts a hearing on the proposed order; and
+180 (iii) at least 50% of the registered producers and handlers of the affected products
+181 vote in favor of the proposed order.
+182 (b)(i) The department may establish boards of control to administer [marketing orders]
+183 a marketing order and the proceeds derived from [any order] a marketing order.
+184 (ii) A board of control shall:
+185 (A) ensure that proceeds are placed in an account in the board of control's name in
+186 a depository institution; and
+187 (B) ensure that the account described in Subsection (3)(b)(ii)(A) is annually
+188 reviewed by an accountant approved by the commissioner.
+189 (4) Money collected by grain grading, as provided by Subsection (1)(g), shall be deposited
+190 into the General Fund as dedicated credits for the grain grading program.
+191 (5) In fulfilling the department's duties in this chapter, the department may:
+192 (a) purchase, as authorized or required by law, services that the department is
+193 responsible to provide for a legally eligible [persons] person;
+194 (b) take necessary steps, including legal action, to recover money or the monetary value
+195 of services provided to a recipient who is not eligible;
+196 (c) examine and audit the expenditures of any public [funds] money provided to a local
+197 authority, agency, or organization that contracts with or receives [funds] money from [
+198 those authorities or agencies] the authority, agency, or organization;
+199 (d) accept and administer grants from the federal government and from other sources,
+200 public or private; and
+- 6 -
+
+12-15 13:15 H.B. 134
+201 (e) fund grants using money appropriated by the Legislature or money received from
+202 any other source.
+203 Section 2. Section 4-2-110, which is renumbered from Section 4-2-108 is renumbered
+204 and amended to read:
+205 [4-2-108] 4-2-110 (Effective 05/05/27) (Repealed 07/01/28). Utah Commission of
+206 Agriculture.
+207 (1) There is created the [Agricultural Advisory Board] Utah Commission of Agriculture
+208 composed of the following [21] 13 members:
+209 (a) the [dean of the S.J. and Jessie E. Quinney College of Agriculture and Natural
+210 Resources at] executive director of extension for the Utah State University, or the
+211 executive director's designee;[ and]
+212 (b) a representative of the Utah Association of Counties appointed by the commissioner;
+213 (c) the commissioner of the Department of Natural Resources, or the Department of
+214 Natural Resources commissioner's designee;
+215 (d) the commissioner of the Department of Environmental Quality, or the Department of
+216 Environmental Quality commissioner's designee;
+217 (e) a representative of an organization representing farmers appointed by the
+218 commissioner;
+219 (f) seven representatives of a conservation district, created under Title 17D, Chapter 3,
+220 Conservation District Act, appointed by the commissioner, except that the
+221 commissioner shall appoint members from conservation districts who represent major
+222 agriculture industries including cattle, poultry, dairy, fruits and vegetables, horses,
+223 sheep, or other agricultural industries; and
+224 (g) the commissioner of the department, who is:
+225 (i) a nonvoting member, except that the commissioner shall vote in the case of a tie;
+226 and
+227 (ii) chair of the commission.
+228 [(b) the following appointed by the commissioner:]
+229 [(i) two representatives of associations representing interests of farmers, selected
+230 from a list of nominees submitted by at least two associations representing
+231 farmers;]
+232 [(ii) one representative of an association representing cattlemen, selected from a list
+233 of nominees submitted by at least one association representing cattlemen;]
+234 [(iii) one representative of an association representing wool growers, selected from a
+- 7 -
+
+H.B. 134 12-15 13:15
+235 list of nominees submitted by at least one association representing wool growers;]
+236 [(iv) one representative of an association representing dairies, selected from a list of
+237 nominees submitted by at least one association representing dairies;]
+238 [(v) one representative of an association representing pork producers, selected from a
+239 list of nominees submitted by at least one association representing pork producers;]
+240 [(vi) one representative of egg and poultry producers;]
+241 [(vii) one representative of an association representing veterinarians, selected from a
+242 list of nominees submitted by at least one association representing veterinarians;]
+243 [(viii) one representative of an association representing livestock auctions, selected
+244 from a list of nominees submitted by at least one association representing
+245 livestock auctions;]
+246 [(ix) one representative of an association representing conservation districts, selected
+247 from a list of nominees submitted by at least one association representing
+248 conservation districts;]
+249 [(x) one representative of the Utah horse industry;]
+250 [(xi) one representative of the food processing industry;]
+251 [(xii) one representative of the fruit and vegetable industry;]
+252 [(xiii) one representative of the turkey industry;]
+253 [(xiv) one representative of manufacturers of food supplements;]
+254 [(xv) one representative of a consumer affairs group;]
+255 [(xvi) one representative of urban and small farmers;]
+256 [(xvii) one representative of an association representing elk breeders, selected from a
+257 list of nominees submitted by at least one association representing elk breeders;]
+258 [(xviii) one representative of an association representing beekeepers, selected from a
+259 list of nominees submitted by at least one association representing beekeepers; and]
+260 [(xix) one representative of fur breeders, selected from a list of nominees submitted
+261 by at least one association representing fur breeders.]
+262 [(2) The Agricultural Advisory Board shall:]
+263 [(a) advise the commissioner regarding:]
+264 [(i) the planning, implementation, and administration of the department's programs;
+265 and]
+266 [(ii) the establishment of standards governing the care of livestock and poultry,
+267 including consideration of:]
+268 [(A) food safety;]
+- 8 -
+
+12-15 13:15 H.B. 134
+269 [(B) local availability and affordability of food; and]
+270 [(C) acceptable practices for livestock and farm management; and]
+271 [(b) adopt best management practices for sheep, swine, cattle, and poultry industries in
+272 the state.]
+273 [(3) The Agricultural Advisory Board may adopt best management practices for
+274 domesticated elk, mink, apiaries, and other agricultural industries in the state.]
+275 [(4) For purposes of this section, "best management practices" means practices used by
+276 agriculture in the production of food and fiber that are commonly accepted practices, or
+277 that are at least as effective as commonly accepted practices, and that:]
+278 [(a) protect the environment;]
+279 [(b) protect human health; and]
+280 [(c) promote the financial viability of agricultural production.]
+281 [(5)] (2)(a) Except as required by Subsection [(1)(a) or (5)(b)] (2)(b), [members of the
+282 Agricultural Advisory Board are appointed by the commissioner to four-year terms of
+283 office] the commissioner shall appoint a member of the Utah Commission of
+284 Agriculture appointed under Subsection (1)(b), (1)(e), or (1)(f) to a term of four years.
+285 (b) [Notwithstanding the requirements of Subsection (5)(a), the ] The commissioner
+286 shall, at the time of appointment or reappointment, adjust the length of terms to
+287 ensure that the terms of [board ]members are staggered so that approximately half of
+288 the [board is] commission members appointed under Subsection (1)(b), (1)(e), or
+289 (1)(f) are appointed every two years.
+290 (c) A member appointed under Subsection (1)(b), (1)(e), or (1)(f) may be removed at the
+291 discretion of the commissioner upon the request of the group the member represents.
+292 (d) When a vacancy occurs in the membership appointed under Subsection (1)(b), (1)(e),
+293 or (1)(f) for any reason, the commissioner shall appoint a replacement for the
+294 unexpired term.
+295 [(6) The Agricultural Advisory Board shall elect one member to serve as chair of the
+296 Agricultural Advisory Board for a term of one year.]
+297 [(7)] (3)(a) The [Agricultural Advisory Board] Utah Commission of Agriculture shall
+298 meet [twice] four times a year, but may meet more often at the discretion of the chair.
+299 (b) Attendance of [11] seven members at a [duly called ]meeting of the [Agricultural
+300 Advisory Board] Utah Commission of Agriculture constitutes a quorum for the
+301 transaction of official business.
+302 [(8)] (4) A member of the [Agricultural Advisory Board] Utah Commission of Agriculture
+- 9 -
+
+H.B. 134 12-15 13:15
+303 may not receive compensation or benefits for the member's service, but may receive per
+304 diem and travel expenses in accordance with:
+305 (a) Section 63A-3-106;
+306 (b) Section 63A-3-107; and
+307 (c) rules made by the Division of Finance [pursuant to] in accordance with Sections
+308 63A-3-106 and 63A-3-107.
+309 [(9)(a) There is created an executive committee of the Agricultural Advisory Board
+310 consisting of the following seven members selected from members of the
+311 Agricultural Advisory Board:]
+312 [(i) the two representatives appointed under Subsection (1)(b)(i);]
+313 [(ii) the representative appointed under Subsection (1)(b)(ix); and]
+314 [(iii) four members selected from the Agricultural Advisory Board as follows:]
+315 [(A) for the initial members of the executive committee, by the commissioner; and]
+316 [(B) after the initial members of the executive committee are selected, by the
+317 executive committee.]
+318 [(b)(i) A member of the executive committee shall serve a term of four years on the
+319 executive committee.]
+320 [(ii) A member of the executive committee may serve for more than one term on the
+321 executive committee.]
+322 [(iii) When a vacancy occurs in the membership of the executive committee for any
+323 reason, the replacement shall be selected in the same manner as under Subsection
+324 (9)(a) and for the unexpired term.]
+325 [(c) Four members of the executive committee constitute a quorum and an action of the
+326 majority present when a quorum is present is action by the executive committee.]
+327 [(d) The executive committee shall annually select a chair of the executive committee.]
+328 [(e) The executive committee shall meet at least quarterly, except that the chair of the
+329 executive committee may call the executive committee for additional meetings.]
+330 [(f) The executive committee shall:]
+331 [(i) recommend to the department fees to be imposed under this title;]
+332 [(ii) accept public comment received under this title; and]
+333 [(iii) carry out the responsibilities assigned to the executive committee by statute.]
+334 (5) A member of the Utah Commission of Agriculture shall comply with the conflict of
+335 interest provisions described in Title 63G, Chapter 24, Part 3, Conflicts of Interest.
+336 (6) The Utah Commission of Agriculture shall:
+- 10 -
+
+12-15 13:15 H.B. 134
+337 (a) advise the commissioner regarding:
+338 (i) the planning, implementation, and administration of the department's programs;
+339 and
+340 (ii) the establishment of standards governing the care of livestock and poultry,
+341 including consideration of:
+342 (A) food safety;
+343 (B) local availability and affordability of food; and
+344 (C) acceptable practices for livestock and farm management;
+345 (b) recommend to the department fees to be imposed under this title;
+346 (c) accept public comment received under this title;
+347 (d) facilitate the development and implementation of the strategies and programs
+348 necessary to:
+349 (i) protect, conserve, use, and develop the soil, water, and air resources of the state;
+350 and
+351 (ii) promote the protection, integrity, and restoration of land for agricultural and other
+352 beneficial purposes;
+353 (e) disseminate information regarding conservation districts' activities and programs;
+354 (f) supervise the formation, reorganization, or dissolution of conservation districts
+355 according to the requirements of Title 17D, Chapter 3, Conservation District Act;
+356 (g) prescribe uniform accounting and recordkeeping procedures for conservation
+357 districts and require each conservation district to submit annually the information
+358 required in Section 17D-3-103;
+359 (h) approve and make loans for purposes listed in Section 4-18-106, through the loan
+360 advisory board described in Section 4-18-106, from the Agriculture Resource
+361 Development Fund;
+362 (i) seek to obtain and administer federal or state money in accordance with applicable
+363 federal or state guidelines and make loans or grants from that money to an eligible
+364 entity, as defined by the department by rule made in accordance with Title 63G,
+365 Chapter 3, Utah Administrative Rulemaking Act, for the preservation of soil, water,
+366 and air resources, or for a reason set forth in Section 4-18-108;
+367 (j) seek to coordinate soil and water protection, conservation, and development activities
+368 and programs of state agencies, local governmental units, other states, special interest
+369 groups, and federal agencies;
+370 (k) when assigned by the governor, when required by contract with the Department of
+- 11 -
+
+H.B. 134 12-15 13:15
+371 Environmental Quality, or when required by contract with the United States
+372 Environmental Protection Agency:
+373 (i) develop programs for the prevention, control, or abatement of new or existing
+374 pollution to the soil, water, or air of the state;
+375 (ii) advise, consult, and cooperate with affected parties to further the purpose of
+376 Chapter 18, Conservation Act;
+377 (iii) conduct studies, investigations, research, and demonstrations relating to
+378 agricultural pollution issues;
+379 (iv) give reasonable consideration in the exercise of the Utah Commission of
+380 Agriculture's powers and duties to the economic impact on sustainable agriculture;
+381 (v) meet the requirements of federal law related to water and air pollution in the
+382 exercise of the Utah Commission of Agriculture's powers and duties; and
+383 (vi) establish administrative penalties relating to agricultural discharges as defined in
+384 Section 4-18-103 that are proportional to the seriousness of the resulting
+385 environmental harm;
+386 (l) coordinate with the Division of Conservation created in Section 4-46-401; and
+387 (m) carry out the responsibilities assigned to the Utah Commission of Agriculture by
+388 statute.
+389 (7) The Utah Commission of Agriculture may:
+390 (a) employ, with the approval of the department, an administrator and necessary
+391 technical experts and employees;
+392 (b) execute contracts or other instruments necessary to exercise the Utah Commission of
+393 Agriculture's powers;
+394 (c) take necessary action to promote and enforce the purpose and findings of Section
+395 4-18-102;
+396 (d) sue and be sued; and
+397 (e) adopt rules, in accordance with Title 63G, Chapter 3, Utah Administrative
+398 Rulemaking Act, necessary to carry out the powers and duties described in this
+399 section.
+400 (8) The Utah Commission of Agriculture may adopt best management practices for
+401 domesticated elk, mink, apiaries, and other agricultural industries in the state.
+402 (9) For purposes of this section, "best management practices" means practices used by
+403 agriculture in the production of food and fiber that are commonly accepted practices, or
+404 that are at least as effective as commonly accepted practices, and that:
+- 12 -
+
+12-15 13:15 H.B. 134
+405 (a) protect the environment;
+406 (b) protect human health; and
+407 (c) promote the financial viability of agricultural production.
+408 Section 3. Section 4-2-203 is amended to read:
+409 4-2-203 (Effective 05/05/27). Department of Agriculture and Food Laboratory
+410 Equipment Fund.
+411 (1) There is created an expendable special revenue fund known as the "Department of
+412 Agriculture and Food Laboratory Equipment Fund," which is referred to in this section
+413 as the "fund."
+414 (2) The fund consists of:
+415 (a) collections the Laboratory Services Division [of Laboratories ]within the department
+416 receives under this title that are not expended during the previous fiscal year;
+417 (b) appropriations from the Legislature; and
+418 (c) interest and earnings on the fund.
+419 (3) The state treasurer shall invest the money in the fund according to Title 51, Chapter 7,
+420 State Money Management Act, except that interest or other earnings derived from those
+421 investments shall be deposited into the fund.
+422 (4) The department may use money in the fund only to pay for the repair, replacement, or
+423 upgrade of laboratory equipment in accordance with this section.
+424 (5) The state chemist or the commissioner shall approve expenditures from the fund for
+425 laboratory equipment repair, replacement, or upgrade as follows:
+426 (a) the state chemist may approve using money in the fund to repair, replace, or upgrade
+427 laboratory equipment if the amount to be expended is less than $10,000; and
+428 (b) the state chemist shall obtain the approval of the commissioner for using money in
+429 the fund to repair, replace, or upgrade laboratory equipment if the amount to be
+430 expended equals or exceeds $10,000.
+431 (6)(a) Subject to the other provisions of this Subsection (6), the Division of Finance
+432 shall deposit into the fund the collections that the Laboratory Services Division[ of
+433 Laboratories] receives under this title that are not expended during a fiscal year.
+434 (b) The fund may not exceed [$500,000] $2,000,000 at the end of a fiscal year.
+435 (c) If the fund exceeds [$500,000] $2,000,000 at the end of the fiscal year, the Division
+436 of Finance shall deposit into the General Fund the money in excess of the amount
+437 necessary to maintain the fund balance at [$500,000] $2,000,000.
+438 Section 4. Section 4-2-502 is amended to read:
+- 13 -
+
+H.B. 134 12-15 13:15
+439 4-2-502 (Effective 05/05/27). Definitions.
+440 As used in this part:
+441 (1) ["Board executive committee" means the executive committee of the Agricultural
+442 Advisory Board created in Section 4-2-108] "Agriculture commission" means the Utah
+443 Commission of Agriculture created in Section 4-2-110.
+444 (2) "Horse event" means an event in which horses are roped or tripped for the purpose of a
+445 specific event or contest.
+446 (3)(a) "Horse tripping" means the lassoing or roping of the legs of an equine, or
+447 otherwise tripping or causing an equine to fall by any means, for the purpose of
+448 entertainment, sport, or contest, or practice for entertainment, sport, or contest.
+449 (b) "Horse tripping" does not include accepted animal husbandry practices, customary
+450 farming practices, or commonly accepted practices occurring in conjunction with a
+451 sanctioned rodeo, animal race, or pulling contest.
+452 Section 5. Section 4-2-503 is amended to read:
+453 4-2-503 (Effective 05/05/27). Event reporting requirements.
+454 (1) The owner of a venue holding a horse event shall:
+455 (a) at least 30 days before the day on which the horse event is to be held, notify the [
+456 board executive committee] agriculture commission of the date, time, and name of the
+457 horse event; and
+458 (b) no later than 30 days after the day on which the horse event is held, notify the [board
+459 executive committee] agriculture commission of:
+460 (i) the number and type of competitions held at the horse event;
+461 (ii) the number of horses used;
+462 (iii) whether horse tripping occurred, and if so how many horses were used in horse
+463 tripping and how many times each horse was tripped; and
+464 (iv) whether a veterinarian was called during the horse event, and if so:
+465 (A) the name and contact information of the veterinarian;
+466 (B) the outcome of the veterinarian's examination of a horse; and
+467 (C) the veterinarian charges incurred.
+468 (2)(a) The department shall compile the [reports received pursuant to] notifications
+469 received in accordance with Subsection (1) and provide the information to the [board
+470 executive committee] agriculture commission.
+471 (b) The [board executive committee] agriculture commission shall, at a meeting [
+472 described in Subsection 4-2-108(9)] of the agriculture commission:
+- 14 -
+
+12-15 13:15 H.B. 134
+473 (i) review the information described in Subsection (2)(a); and
+474 (ii) if necessary, make recommendations for rules or legislation designed to prohibit
+475 horse tripping.
+476 (3) The department shall fine the owner of a venue that fails to fulfill the duties described in
+477 Subsection (1) $500 per violation.
+478 (4) The department, in consultation with the [board executive committee] agriculture
+479 commission, shall make rules in accordance with Title 63G, Chapter 3, Utah
+480 Administrative Rulemaking Act, as necessary to enforce this part.
+481 Section 6. Section 4-2-701 is amended to read:
+482 4-2-701 (Effective 05/05/27). Pollinator habitat program.
+483 (1) Subject to the other provisions of this section and to the approval of the Utah
+484 Commission of Agriculture, the department shall implement a pollinator habitat program
+485 that includes one or more of the following:
+486 (a) public education efforts that include workshops, planting guides, or a public
+487 education campaign to raise awareness about creating pollinator habitats;
+488 (b) distribution of pollinator-friendly native flowering plants or seeds for native
+489 flowering plants for planting within the state to protect a diversity of pollinators;
+490 (c) pollinator programs run by local governments and nonprofit organizations with
+491 support from the department; and
+492 (d) grants that:
+493 (i) are provided on a first-come, first-served basis; and
+494 (ii) cover up to 75% of the costs for the planting of pollinator-friendly native
+495 flowering plants or seeds for native flowering plants on private or public land.
+496 (2)(a) The department may coordinate with the federal government, other state agencies,
+497 institutions of higher education, as defined in Section 53H-1-101, or political
+498 subdivisions to provide for the activities described in Subsection (1).
+499 (b) The department may designate smaller areas of the state to begin the activities
+500 described in Subsection (1).
+501 (3) The department may make rules, in accordance with Title 63G, Chapter 3, Utah
+502 Administrative Rulemaking Act, to establish:
+503 (a) the criteria for receiving a grant under this section; and
+504 (b) the process to apply for and receive a grant under this section.
+505 Section 7. Section 4-3-402 is amended to read:
+506 4-3-402 (Effective 05/05/27). Processors, manufacturers, or distributors --
+- 15 -
+
+H.B. 134 12-15 13:15
+507 Unlawful to give money, equipment, or fixtures to retailer or consumer -- Exceptions --
+508 Shelf space for dairy products.
+509 (1) As used in this section:
+510 (a) "[liquid] Liquid dairy product" means a milk container [which] that contains a pint of
+511 milk or less[; and] .
+512 (b) "[novelty] Novelty ice cream" means a package or container of ice cream [which] that
+513 contains eight fluid ounces or less.
+514 (2) Except as provided in Subsections (3) and (4), [no] a processor, manufacturer,
+515 distributor, or [ his affiliates, subsidiaries, associates, agents or stockholders shall] an
+516 affiliate, subsidiary associate, agent, or stockholder of the processor, manufacturer, or
+517 distributor may not furnish, service, repair, give, lease, sell, or loan to a retailer or
+518 consumer any:
+519 (a) money;
+520 (b) equipment;
+521 (c) fixtures, including an ice cream [cabinets or bulk milk dispensers] cabinet or bulk
+522 milk dispenser;
+523 (d) supplies, excluding expendable supplies commonly provided in connection with the
+524 sale of a dairy [products] product to a consumer; or
+525 (e) other things having a real or substantial value.
+526 (3)(a) [Ice cream cabinets ] An ice cream cabinet may be loaned or sold to a retailer if the
+527 ice cream cabinet:
+528 (i) is portable;
+529 (ii) has a storage capacity not exceeding 12 cubic feet; and
+530 (iii) is used solely for retail display sales of novelty ice cream.
+531 (b) [Milk coolers ] A milk cooler may be loaned or sold to a retailer if the milk cooler:
+532 (i) is portable;
+533 (ii) has a storage capacity not exceeding 12 cubic feet; and
+534 (iii) is used solely for retail display sales of a liquid dairy [products] product.
+535 (4) The leasing or renting of [cabinets, dispensers, or coolers for dairy products for civic
+536 affairs, demonstrations, or exhibits] a cabinet, dispenser, or cooler for a dairy product for
+537 a civic affair, demonstration, or exhibit is prohibited unless [it] the leasing or renting is
+538 for a period of 10 days or less in any one period of three consecutive months.
+539 (5)(a) Except as provided in Subsections (5)(b) and (5)(c), [no retailer shall] a retailer
+540 may not lease, sell, or loan shelf or refrigerator space for [dairy products] a dairy
+- 16 -
+
+12-15 13:15 H.B. 134
+541 product to a processor, manufacturer, or distributor or receive anything of value from
+542 a processor, manufacturer, or distributor in exchange for shelf or refrigerator space
+543 for dairy products.
+544 (b) Subsection (5)(a) does not apply to a dairy by-product that is:
+545 (i) a short-term special; or
+546 (ii) a new product being introduced on a trial basis for a period not to exceed 45 days.
+547 (c) A processor, manufacturer, or distributor may loan or sell an ice cream cabinet or
+548 milk cooler to a retailer for the display of the processor's, manufacturer's, or
+549 distributor's products, if the ice cream cabinet or milk cooler meets the requirements
+550 of Subsection (3).
+551 Section 8. Section 4-4-102 is amended to read:
+552 4-4-102 (Effective 05/05/27). Authority to make rules -- Fees.
+553 [(1) The department may establish grades and standards of quality, size, and weight
+554 governing the sale of eggs.]
+555 [(2)] (1) [The ] Except as provided in Subsection 4-4-108(11), the department shall[, subject
+556 to] make rules, in accordance with Title 63G, Chapter 3, Utah Administrative
+557 Rulemaking Act, [make and enforce rules ]that are necessary to administer and enforce
+558 this chapter.
+559 (2) In accordance with Subsection 4-2-103(2) and Section 4-1-107, the department may
+560 collect a fee for the administration and enforcement of this chapter.
+561 Section 9. Section 4-4-103 is amended to read:
+562 4-4-103 (Effective 05/05/27). Definitions.
+563 As used in this chapter:
+564 (1) "Addled" [or "white rot" ]means putrid or rotten.
+565 (2) "Adherent yolk" means the yolk of an egg has settled to one side and become fastened
+566 to the shell of the egg.
+567 (3) "Albumen" means the white of an egg.
+568 (4) "Black rot" means [the egg] an egg that has deteriorated to such an extent that the whole
+569 interior presents a blackened appearance.
+570 (5) "Black spot" means mold or bacteria have developed in isolated areas inside the shell of
+571 an egg.
+572 (6) "Blood ring" means bacteria have developed to such an extent inside of an egg that
+573 blood is formed.
+574 [(7) "Candling" means the act of determining the condition of an egg by holding it before a
+- 17 -
+
+H.B. 134 12-15 13:15
+575 strong light in such a way that the light shines through the egg and reveals the egg's
+576 contents.]
+577 [(8)] (7) "End consumer" means a household consumer[, restaurant, institution, or any other
+578 person who has purchased or received shell eggs for consumption].
+579 (8) "Large producer" means a producer of shell eggs that:
+580 (a) has 3,000 or more layers; and
+581 (b) is subject to:
+582 (i) 21 C.F.R. Chapter 1, Part 118, Production, Storage, and Transportation of Shell
+583 Eggs; and
+584 (ii) 21 U.S.C. Chapter 15, Egg Products Inspection.
+585 (9) "Retailer" means a restaurant or retail grocery store in the state.
+586 [(9)] (10) "Moldy" means mold spores have formed within the shell of an egg.
+587 [(10)] (11) "Shell egg" means an egg in the shell as distinguished from a dried or powdered
+588 egg.
+589 [(11)] (12) "Small producer" means a producer of shell eggs that:
+590 (a) [having ] has less than 3,000 layers; and
+591 (b) [who ]is exempt from 21 C.F.R. Chapter 1, Part 118, Production, Storage, and
+592 Transportation of Shell Eggs.
+593 (13) "White rot" means putrid or rotten.
+594 [(12)] (14) "Wholesale" means, with respect to the sale of [an] a shell egg by an egg
+595 producer, the transfer for sale or sale of [an] the shell egg to a person other than the end
+596 consumer, including a retailer or an industrial or business purchaser.
+597 Section 10. Section 4-4-104.5 is enacted to read:
+598 4-4-104.5 (Effective 05/05/27). When license to distribute required -- Unlawful
+599 acts specified.
+600 (1) A person may not distribute a shell egg in the state unless the person:
+601 (a) obtains a license from the department; or
+602 (b) is a small producer.
+603 (2) A person may not sell, offer for sale, or expose for sale for human consumption a shell
+604 egg that:
+605 (a) is addled or moldy; or
+606 (b) contains:
+607 (i) black spot;
+608 (ii) black rot;
+- 18 -
+
+12-15 13:15 H.B. 134
+609 (iii) white rot;
+610 (iv) blood ring;
+611 (v) adherent yolk; or
+612 (vi) a bloody or green albumen.
+613 Section 11. Section 4-4-105.5 is enacted to read:
+614 4-4-105.5 (Effective 05/05/27). Exemptions from regulations.
+615 (1) Except as provided in this chapter, a small producer and a shell egg produced by a small
+616 producer are exempt from:
+617 (a) regulation by the department; and
+618 (b) the restricted egg tolerances for United States Consumer Grade B Quality as
+619 specified in the United States Standards, Grades, and Weight Classes for Shell Eggs,
+620 Agricultural Marketing Service Secs. 56.200 through 56.203.
+621 (2) Nothing in this section:
+622 (a) affects the authority of the Department of Health and Human Services or the
+623 department to certify, license, regulate, or inspect food or a food product that is not
+624 exempt from certification, licensing regulation, or inspection under this section; or
+625 (b) prohibits the Department of Health and Human Services from investigating a
+626 foodborne illness.
+627 (3) The Department of Health and Human Services, or a local health department, may not
+628 prevent the sale of a shell egg from a small producer unless the Department of Health
+629 and Human Services, or the health department, establishes that the shell egg:
+630 (a) is addled or moldy; or
+631 (b) contains:
+632 (i) black spot;
+633 (ii) black rot;
+634 (iii) white rot;
+635 (iv) blood ring;
+636 (v) adherent yolk; or
+637 (vi) a bloody or green albumen.
+638 Section 12. Section 4-4-107.5 is enacted to read:
+639 4-4-107.5 (Effective 05/05/27). Requirements for large producers -- Inspection of
+640 records.
+641 (1) A large producer shall:
+642 (a) register with the department as a food establishment in accordance with Section
+- 19 -
+
+H.B. 134 12-15 13:15
+643 4-5-301; and
+644 (b) submit to periodic inspections of the large producer's hen housing, operations,
+645 transport vehicles, and records.
+646 (2) A large producer that transports, ships, or receives a shell egg in commerce shall:
+647 (a) maintain records, for a period of at least two years, for the receipt and disposition of
+648 the shell egg; and
+649 (b) permit the department to access and review the large producer's records at reasonable
+650 times.
+651 Section 13. Section 4-4-108 is amended to read:
+652 4-4-108 (Effective 05/05/27). Requirements for small producers -- Rulemaking.
+653 (1) A small producer that sells a shell egg at retail or wholesale shall notify the department
+654 of the small egg producer's operation, including:
+655 (a) the small producer's name;
+656 (b) the small producer's contact information;
+657 (c) the species of egg products offered for sale; and
+658 (d) other information required by department rule, made in accordance with Title 63G,
+659 Chapter 3, Utah Administrative Rulemaking Act, regarding notification.
+660 (2) A small producer shall package the small producer's shell eggs in clean packaging that
+661 bears a label with the following information:
+662 (a) the common name of the food, "eggs";
+663 (b) the quantity or number of shell eggs;
+664 (c) the name and address of the small producer;
+665 (d) the statement "Keep Refrigerated"; and
+666 (e) the statement "SAFE HANDLING INSTRUCTIONS: To prevent illness from
+667 bacteria: Keep eggs refrigerated, cook eggs until yolks are firm, and cook foods
+668 containing eggs thoroughly."
+669 [(2)] (3)(a) A small producer shall label the small producer's shell eggs that are sold in a
+670 grocery store with a statement that the shell eggs:
+671 (i) are exempt from 21 C.F.R. Chapter 1, Part 118, Production, Storage, and
+672 Transportation of Shell Eggs; and
+673 (ii) are not from an inspected source.
+674 (b) The requirements described in Subsection [(2)(a)] (3)(a) are in addition to the
+675 labeling requirements described in Subsection [(1)] (2).
+676 (4) If a shell egg of a small producer is ungraded and not weighed, the packaging for the
+- 20 -
+
+12-15 13:15 H.B. 134
+677 shell egg may not be labeled with a grade or size.
+678 (5) A shell egg produced by a small egg producer and sold in a grocery store shall be
+679 displayed separately in the grocery store from a shell egg not from the small producer.
+680 (6) For wholesale of a shell egg, a small producer may not commingle or combine a shell
+681 egg from a source other than the small producer's operation.
+682 (7) A small producer may not sell a shell egg outside of the state.
+683 [(3)] (8)(a) A small producer may state a "pull date" or "best by" date.
+684 (b) The "pull date" or "best by" date may be hand written on the end of the packaging or
+685 in a conspicuous location that is clearly discernible.
+686 (c) A "pull date" or "best by" date shall first show the month then the day of the month.
+687 (d) A recommended "pull date" or "best by" date is 30 days after production, but the date
+688 may not exceed 45 days after production.
+689 (9) The department may assist, consult, or inspect a shell egg and a small producer's
+690 operation if the small producer requests assistance, consultation, or inspection by the
+691 department.
+692 (10) The department may make rules, in accordance with Title 63G, Chapter 3, Utah
+693 Administrative Rulemaking Act, to:
+694 (a) govern the temperature, cleaning, and sanitization of a shell egg under this chapter
+695 that is sold by a small producer at retail or wholesale;
+696 (b) establish notification requirements in accordance with Subsection (1); and
+697 (c) establish inspection requirements for a small producer that requests an inspection
+698 under Subsection (9).
+699 (11) Notwithstanding Subsection 4-4-102(1), the department may not make rules regarding
+700 a small producer except as authorized under Subsection (10).
+701 [(4) If the eggs of a small producer are ungraded and not weighed, the packaging for the
+702 eggs may not be labeled with a grade or size.]
+703 [(5) Any egg produced by a small egg producer and sold in a grocery store shall be
+704 displayed separately in the grocery store from eggs not from a small producer.]
+705 Section 14. Section 4-5-201 is amended to read:
+706 4-5-201 (Effective 05/05/27). Labeling requirements -- Misbranded food
+707 specified.
+708 (1) The department may require that a label contain specific written, printed, or graphic
+709 information [which] that is:
+710 (a) displayed on the outside container or wrapper of a retail package of an article; or
+- 21 -
+
+H.B. 134 12-15 13:15
+711 (b) easily legible through the outside container or wrapper.
+712 (2) Food is misbranded if:
+713 (a) [its ] the food's label is false or misleading in any way;
+714 (b) [its ] the food's labeling or packaging fails to conform with the requirements of
+715 Section 4-5-205;
+716 (c) [it ] the food is offered for sale under the name of another food;
+717 (d) [its ] the food's container is so made, formed, or filled with packing material or air as
+718 to be misleading; or
+719 (e) [it ] the food fails to conform with any requirement specified in this section.
+720 (3)(a) A food that is an imitation of another food shall bear a label, in type of uniform
+721 size and prominence, stating the word "imitation," and, immediately thereafter, the
+722 name of the food imitated.
+723 (b) If the state allows a cultivated meat product to be manufactured, sold, held or offered
+724 for sale, or distributed, a food that contains the cultivated meat product shall bear a
+725 term or phrase on a label in a place on the packaging that is reasonably certain to
+726 notify a consumer that the food contains a cultivated meat product.
+727 (c) A food that contains a plant or insect based meat substitute:
+728 (i) is not subject to Subsection (3)(a); and
+729 (ii) shall bear a term or phrase on a label in a place on the packaging that is
+730 reasonably certain to notify a consumer that the food contains a plant or insect
+731 based meat substitute.
+732 (d) The department shall interpret and enforce this Subsection (3) in a manner consistent
+733 with applicable federal statute and regulations.
+734 [(e) The department may not enforce the requirements of Subsections (3)(b) and (c) on
+735 or before October 31, 2025.]
+736 (4)(a) A food in package form shall bear a label containing:
+737 (i) the name and place of business of the manufacturer, packer, or distributor; and
+738 (ii) an accurate statement of the quantity of the contents in terms of weight, measure,
+739 or numerical count.
+740 (b) The statement required by Subsection (4)(a)(ii) shall be separately and accurately
+741 stated in a uniform location upon the principal display panel of the label unless
+742 reasonable variations and exemptions for small packages are established by a rule
+743 made by the department.
+744 (c) A manufacturer or distributor of carbonated beverages who [utilizes] uses proprietary
+- 22 -
+
+12-15 13:15 H.B. 134
+745 stock or a proprietary crown is exempt from Subsection (4)(a)(i) if the manufacturer
+746 or distributor files with the department:
+747 (i) a sworn affidavit giving a full and complete description of each area within the
+748 state in which beverages of the manufacturer's or distributor's manufacturing or
+749 distributing are to be distributed; and
+750 (ii) the name and address of the person responsible for compliance with this chapter
+751 within each of those areas.
+752 (5) Any word, statement, or other information required by this chapter to appear on the
+753 label or labeling shall be:
+754 (a) prominently placed on the label;
+755 (b) conspicuous in comparison with other words, statements, designs, or devices in the
+756 labeling; and
+757 (c) in terms [which] that render [it] the word, statement, or information likely to be read
+758 and understood by the ordinary individual under customary conditions of purchase
+759 and use.
+760 (6) If a food is represented as a food for which a definition and standard of identity has
+761 been prescribed by federal regulations or department rules as provided by Section
+762 4-5-207, [it] the food shall:
+763 (a) conform to the definition and standard; and
+764 (b) have a label bearing:
+765 (i) the name of the food specified in the definition and standard; and
+766 (ii) insofar as may be required by the rules, the common names of optional
+767 ingredients, other than spices, flavorings, and colorings, present in the food.
+768 (7) If a food is represented as a food for which a standard of quality has been prescribed by
+769 federal regulations or department rules as provided by Section 4-5-207, and [its] the
+770 food's quality falls below the standard, [its] the food's label shall bear, in the manner and
+771 form as the regulations or rules specify, a statement indicating that [it] the food falls
+772 below the standards.
+773 (8) If a food is represented as a food for which a standard of fill of container has been
+774 prescribed by federal regulations or department rules as provided by Section 4-5-207,
+775 and [it] the food falls below the applicable standard of fill, [its] the food's label shall bear,
+776 in the manner and form as the regulations or rules specify, a statement indicating that [it]
+777 the food falls below the standard.
+778 (9)(a) Any food for which neither a definition nor standard of identity has been
+- 23 -
+
+H.B. 134 12-15 13:15
+779 prescribed by federal regulations or department rules as provided by Section 4-5-207
+780 shall bear labeling clearly giving:
+781 (i) the common or usual name of the food, if any; and
+782 (ii) in case [it] the food is fabricated from two or more ingredients, the common or
+783 usual name of each ingredient, except that spices, flavorings, and colorings, other
+784 than those sold as such, may be designated as spices, flavorings, and colorings
+785 without naming each.
+786 (b) To the extent that compliance with the requirements of Subsection (9)(a)(ii) is
+787 impractical or results in deception or unfair competition, exemptions shall be
+788 established by rules made by the department.
+789 (10) If a food is represented as a food for special dietary uses, [its] the food's label shall bear
+790 the information concerning [its] the food's vitamin, mineral, and other dietary properties
+791 as the department by rule prescribes.
+792 (11)(a) If a food bears or contains any artificial flavoring, artificial coloring, or chemical
+793 preservatives, [its] the food's label shall state that fact.
+794 (b) If compliance with the requirements of Subsection (11)(a) is impracticable,
+795 exemptions shall be established by rules made by the department.
+796 (12)(a) The shipping container of any raw agricultural commodity bearing or containing
+797 a pesticide chemical applied after harvest shall bear labeling [which] that declares the
+798 presence of the chemical in or on the commodity and the common or usual name and
+799 function of the chemical.
+800 (b) The declaration is not required while the commodity, having been removed from the
+801 shipping container, is being held or displaced for sale at retail out of the container in
+802 accordance with the custom of the trade.
+803 (13) A product intended as an ingredient of another food, when used according to the
+804 directions of the purveyor, may not result in the final food product being adulterated or
+805 misbranded.
+806 (14) The packaging and labeling of a color additive shall be in conformity with the
+807 packaging and labeling requirements applicable to the color additive prescribed under
+808 the federal act.
+809 (15)(a) Subsections (6), (9), and (11) with respect to artificial coloring do not apply to
+810 butter, cheese, or ice cream.
+811 (b) Subsection (11) with respect to chemical preservatives does not apply to a pesticide
+812 chemical when used in or on a raw agricultural commodity.
+- 24 -
+
+12-15 13:15 H.B. 134
+813 Section 15. Section 4-10-105 is amended to read:
+814 4-10-105 (Effective 05/05/27). Registration -- Permit -- Fees -- Expiration --
+815 Renewal.
+816 (1)(a) A person may register with the department, on a form prescribed and furnished by
+817 the department, for a permit to manufacture, repair, sterilize, or engage in the
+818 wholesale sale of bedding, upholstered furniture, quilted clothing, or filling material.
+819 (b) Upon receipt of a proper registration form and payment of the appropriate
+820 registration fee, the commissioner, if satisfied that the convenience and necessity of
+821 the industry and the public will be served, shall issue to the applicant a permit to
+822 engage in the particular activity through December 31 of the year in which the permit
+823 is issued, subject to suspension or revocation of the permit for cause.
+824 (c) A person doing business under more than one name shall register with and obtain a
+825 permit from the department for each name under which business is conducted.
+826 (2) The annual registration fee for each permit issued under this chapter shall be determined
+827 by the department [pursuant to] in accordance with Subsection 4-2-103(2).
+828 (3) [Each ] A permit issued under this chapter is renewable for a period of one year upon the
+829 payment of the applicable amount for the particular permit sought to be renewed on or
+830 before December 31 of each year.
+831 (4) A person who holds a valid manufacturer's permit may register and obtain a permit as a
+832 wholesale dealer without the payment of an additional registration fee.
+833 (5) The department may issue a joint permit to a manufacturer and a wholesale dealer
+834 without payment of an additional registration fee if the manufacturer and wholesale
+835 dealer request a Utah specific uniform registry number applicable to both the
+836 manufacturer and wholesaler.
+837 [(5)] (6) A person who fails to renew a permit and engages in conduct requiring a permit
+838 under this chapter shall pay the applicable registration fee for each year in which the
+839 person engages in conduct requiring a permit for which the permit is not renewed.
+840 [(6)] (7) The department may retroactively collect a registration fee owed under Subsection [
+841 (5)] (6).
+842 Section 16. Section 4-14-102 is amended to read:
+843 4-14-102 (Effective 05/05/27). Definitions.
+844 As used in this chapter:
+845 (1) "Active ingredient" means an ingredient that:
+846 (a) prevents, destroys, repels, controls, or mitigates pests; or
+- 25 -
+
+H.B. 134 12-15 13:15
+847 (b) acts as a plant regulator, defoliant, or desiccant.
+848 (2) "Animal" means a vertebrate or invertebrate species.
+849 (3) "Beneficial insect" means an insect that is:
+850 (a) an effective pollinator of plants;
+851 (b) a parasite or predator of pests; or
+852 (c) otherwise beneficial.
+853 (4) "Certified applicator" means an individual who is licensed by the department to apply:
+854 (a) a restricted use pesticide; or
+855 (b) a general use pesticide for hire or in exchange for compensation.
+856 (5)(a) "Commercial pesticide business" means an entity that:
+857 (i) is authorized to do business in this state; and
+858 (ii) offers pesticide application services.
+859 (b) "Commercial pesticide business" does not include an individual licensed agricultural
+860 applicator who may work for hire.
+861 [(5)] (6) "Defoliant" means a substance or mixture intended to cause leaves or foliage to
+862 drop from a plant, with or without causing abscission.
+863 [(6)] (7) "Desiccant" means a substance or mixture intended to artificially accelerate the
+864 drying of plant or animal tissue.
+865 [(7)] (8) "Distribute" means to offer for sale, sell, barter, ship, deliver for shipment, receive,
+866 deliver, or offer to deliver pesticides in this state.
+867 [(8)] (9) "Environment" means all living plants and animals, water, air, land, and the
+868 interrelationships that exist between them.
+869 [(9)] (10)(a) "Equipment" means any type of ground, water, or aerial equipment or
+870 contrivance using motorized, mechanical, or pressurized power to apply a pesticide.
+871 (b) "Equipment" does not mean any pressurized hand-sized household apparatus used to
+872 apply a pesticide or any equipment or contrivance used to apply a pesticide that is
+873 dependent solely upon energy expelled by the person making the pesticide
+874 application.
+875 [(10)] (11) "EPA" means the United States Environmental Protection Agency.
+876 [(11)] (12) "FIFRA" means the Federal Insecticide, Fungicide, and Rodenticide Act.
+877 [(12)] (13)(a) "Fungus" means a nonchlorophyll-bearing thallophyte or a
+878 nonchlorophyll-bearing plant of an order lower than mosses and liverworts, including
+879 rust, smut, mildew, mold, yeast, and bacteria.
+880 (b) "Fungus" does not include fungus existing on or in:
+- 26 -
+
+12-15 13:15 H.B. 134
+881 (i) a living person or other animal; or
+882 (ii) processed food, beverages, or pharmaceuticals.
+883 [(13)] (14) "Herbicide" means a substance that is toxic to plants and is used to control or
+884 eliminate unwanted vegetation.
+885 [(14)] (15) "Insect" means an invertebrate animal generally having a more or less obviously
+886 segmented body:
+887 (a) usually belonging to the Class Insecta, comprising six-legged, usually winged forms,
+888 including beetles, bugs, bees, and flies; and
+889 (b) allied classes of arthropods that are wingless usually having more than six legs,
+890 including spiders, mites, ticks, centipedes, and wood lice.
+891 [(15)] (16) "Label" means any written, printed, or graphic matter on, or attached to, a
+892 pesticide or a container or wrapper of a pesticide.
+893 [(16)] (17)(a) "Labeling" means a label or other written, printed, or graphic matter:
+894 (i) accompanying a pesticide or equipment; or
+895 (ii) to which reference is made on the label or in literature accompanying a pesticide
+896 or equipment.
+897 (b) "Labeling" does not include a written, printed, or graphic matter created by the EPA,
+898 the United States Departments of Agriculture or Interior, the United States
+899 Department of Health, Education, and Welfare, state experimental stations, state
+900 agricultural colleges, and other federal or state institutions or agencies authorized by
+901 law to conduct research in the field of pesticides.
+902 [(17)] (18) "Land" means land, water, air, and plants, animals, structures, buildings,
+903 contrivances, and machinery appurtenant or situated on land, water, air, or a plant,
+904 animal, structure, or contrivance, whether fixed or mobile, including any used for
+905 transportation.
+906 [(18)] (19) "Misbranded" means any label or labeling that is false or misleading or that does
+907 not strictly comport with the label and labeling requirements set forth in Section
+908 4-14-104.
+909 [(19)] (20) "Misuse" means use of any pesticide in a manner inconsistent with the pesticide's
+910 label or labeling.
+911 [(20)] (21) "Nematode" means invertebrate animals of the Phylum Nemathelminthes and
+912 Class Nematoda, including unsegmented round worms with elongated, fusiform, or
+913 saclike bodies covered with cuticle, also known as nemas or eelworms.
+914 [(21)] (22) "Ornamental and turf technician" means an individual who holds a permit under
+- 27 -
+
+H.B. 134 12-15 13:15
+915 Subsection 4-14-112(1).
+916 [(22)] (23) "Ornamental and turf weed pest control" means the use of a herbicide to control
+917 ornamental and turf pests in the maintenance and protection of an ornamental tree,
+918 shrub, flower, or turf.
+919 [(23)] (24)(a) "Pest" means:
+920 (i) any insect, rodent, nematode, fungus, weed; or
+921 (ii) any other form of terrestrial or aquatic plant or animal life, virus, bacteria, or
+922 other microorganism that is injurious to health or to the environment or that the
+923 department declares to be a pest.
+924 (b) "Pest" does not include:
+925 (i) viruses, bacteria, or other microorganisms on or in a living person or other living
+926 animal; or
+927 (ii) protected wildlife species identified in Section 23A-1-101 that are regulated by
+928 the Division of Wildlife Resources in accordance with Sections 23A-2-102,
+929 23A-2-201, 23A-2-301, 23A-2-302, and 23A-2-303.
+930 [(24)] (25) "Pesticide" means any:
+931 (a) substance or mixture of substances, including a living organism, that is intended to
+932 prevent, destroy, control, repel, attract, or mitigate any insect, rodent, nematode,
+933 snail, slug, fungus, weed, or other form of plant or animal life that is normally
+934 considered to be a pest or that the commissioner declares to be a pest;
+935 (b) any substance or mixture of substances intended to be used as a plant regulator,
+936 defoliant, or desiccant;
+937 (c) any spray adjuvant, such as a wetting agent, spreading agent, deposit builder,
+938 adhesive, or emulsifying agent with deflocculating properties of its own used with a
+939 pesticide to aid the pesticide's application or effect; and
+940 (d) any other substance designated by the department by rule.
+941 [(25)(a) "Pesticide applicator business" means an entity that:]
+942 [(i) is authorized to do business in this state; and]
+943 [(ii) offers pesticide application services.]
+944 [(b) "Pesticide applicator business" does not include an individual licensed
+945 agricultural applicator who may work for hire.]
+946 (26) "Pesticide dealer" means any person who distributes restricted use pesticides.
+947 (27)(a) "Plant regulator" means any substance or mixture intended, through
+948 physiological action, to accelerate or retard the rate of growth or rate of maturation,
+- 28 -
+
+12-15 13:15 H.B. 134
+949 or otherwise alter the behavior of ornamental or crop plants.
+950 (b) "Plant regulator" does not include plant nutrients, trace elements, nutritional
+951 chemicals, plant inoculants, or soil amendments.
+952 (28) "Restricted use pesticide" means:
+953 (a) a pesticide, including a highly toxic pesticide, that is a serious hazard to beneficial
+954 insects, animals, or land; or
+955 (b) any pesticide or pesticide use restricted by the administrator of EPA or by the
+956 commissioner.
+957 (29) "Salesperson" means an individual who holds a permit under Subsection 4-14-112(2).
+958 (30) "Signal word" means a word required on the label of a pesticide under 40 C.F.R. Sec.
+959 156.64 to indicate the toxicity category of the pesticide, including "danger," "warning,"
+960 or "caution."
+961 (31) "Soliciting" means an act to solicit a person to agree to the application of a pesticide as
+962 defined by rule made in accordance with Title 63G, Chapter 3, Utah Administrative
+963 Rulemaking Act.
+964 (32) "Weed" means any plant that grows where not wanted.
+965 (33) "Wildlife" means living things that are neither human, domesticated, nor pests.
+966 Section 17. Section 4-14-106 is amended to read:
+967 4-14-106 (Effective 05/05/27). Department authorized to make and enforce rules.
+968 (1) The department may, in accordance with Title 63G, Chapter 3, Utah Administrative
+969 Rulemaking Act, make rules to:
+970 (a) declare as a pest any form of plant or animal life that is injurious to health or the
+971 environment, except:
+972 (i) a human being; or
+973 (ii) a bacteria, virus, or other microorganism on or in a living person or animal;
+974 (b) establish, in accordance with the regulations issued by the EPA under 7 U.S.C. Sec.
+975 136w(c)(2), whether [pesticides] a pesticide registered for special local needs under
+976 the authority of 7 U.S.C. Sec. 136v(c) [are] is highly toxic to [man] an individual;
+977 (c) establish, consistent with EPA regulations, that certain pesticides or quantities of
+978 substances contained in these pesticides are injurious to the environment;
+979 (d) adopt a list of "restricted use pesticides" for the state or designated areas within the
+980 state if the department determines upon substantial evidence presented at a public
+981 hearing that restricted use is necessary to prevent damage to property or to the
+982 environment;
+- 29 -
+
+H.B. 134 12-15 13:15
+983 (e) establish qualifications for a [pesticide applicator business] commercial pesticide
+984 business;
+985 (f) establish the training and supervision requirements described in Subsection
+986 4-14-112(1) for an ornamental and turf technician;
+987 (g) establish what constitutes soliciting the application of a pesticide by, and the training
+988 requirements described in Subsection 4-14-112(2) for a salesperson; and
+989 (h) adopt any rule, not inconsistent with federal regulations issued under FIFRA,
+990 considered necessary to administer and enforce this chapter, including [rules] a rule
+991 relating to the sale, distribution, use, and disposition of pesticides if necessary to
+992 prevent damage and to protect the public health.
+993 (2) The department shall report to the Natural Resources, Agriculture, and Environment
+994 Interim Committee by no later than the 2026 November interim meeting of that
+995 committee regarding a rule made under this chapter to implement requirements related
+996 to an ornamental and turf technician or salesperson permitted under Section 4-14-112.
+997 Section 18. Section 4-14-111 is amended to read:
+998 4-14-111 (Effective 05/05/27). Registration required for a commercial pesticide
+999 business.
+1000 (1) A [pesticide applicator] commercial pesticide business shall register with the department
+1001 by:
+1002 (a) submitting an application on a form provided by the department;
+1003 (b) paying the registration fee; and
+1004 (c) certifying that the business is in compliance with this chapter and departmental rules
+1005 authorized by this chapter.
+1006 (2)(a) By following the procedures and requirements of Section 63J-1-504, the
+1007 department shall establish a registration fee.
+1008 (b)(i) Notwithstanding Section 63J-1-504, the department shall deposit the fees as
+1009 dedicated credits and may only use the fees to administer and enforce this chapter.
+1010 (ii) The Legislature may annually designate the revenue generated from the fee as
+1011 nonlapsing in an appropriations act.
+1012 (3) The department shall issue a business registration certificate to a [pesticide applicator]
+1013 commercial pesticide business if the person:
+1014 (a) has complied with the requirements of this section;
+1015 (b) has shown evidence of competence in the pesticide profession and meets the
+1016 certification requirements established by rule;
+- 30 -
+
+12-15 13:15 H.B. 134
+1017 (c) demonstrates good character;
+1018 (d) has no outstanding infractions and owes no money to the department; and
+1019 (e) pays the registration fee established by the department.
+1020 (4) A registration certificate expires on December 31 of the second calendar year after the
+1021 calendar year in which the registration certificate is issued.
+1022 (5)(a) The department may suspend a registration certificate if the [pesticide applicator]
+1023 commercial pesticide business violates this chapter or any rules authorized by this
+1024 chapter.
+1025 (b) A [pesticide applicator] commercial pesticide business whose registration certificate
+1026 has been suspended may apply to the department for reinstatement of the registration
+1027 certificate by demonstrating compliance with this chapter and rules authorized by this
+1028 chapter.
+1029 (6) A [pesticide applicator] commercial pesticide business shall:
+1030 (a) only employ:
+1031 (i) a certified applicator licensed under Section 4-14-103;
+1032 (ii) an ornamental and turf technician who holds a permit under Subsection
+1033 4-14-112(1); or
+1034 (iii) a salesperson who holds a permit under Subsection 4-14-112(2);
+1035 (b) employ at least one certified applicator licensed under Section 4-14-103;
+1036 (c) ensure that an employee of the [pesticide applicator] commercial pesticide business
+1037 complies with this chapter and the rules authorized by this chapter; and
+1038 (d) ensure that a certified applicator or ornamental and turf technician employed by the [
+1039 pesticide applicator] commercial pesticide business understands and complies with
+1040 the label on a pesticide.
+1041 (7) Notwithstanding the other provisions of this section, the department may by rule made
+1042 in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, adopt a [
+1043 pesticide applicator] commercial pesticide business registration for a person:
+1044 (a) engaged in the marketing of the application of a pesticide but not the application of
+1045 the pesticide; and
+1046 (b) who employs only one or more salespersons.
+1047 Section 19. Section 4-14-112 is amended to read:
+1048 4-14-112 (Effective 05/05/27). Ornamental and turf technician -- Salesperson.
+1049 (1)(a) An individual shall obtain a permit as an ornamental and turf technician before
+1050 commercially applying a herbicide that is:
+- 31 -
+
+H.B. 134 12-15 13:15
+1051 (i) classified as a general use pesticide with a "caution" or "warning" signal word on
+1052 the product label; and
+1053 (ii) being applied for ornamental and turf weed pest control.
+1054 (b) An individual may obtain a permit under this Subsection (1) by:
+1055 (i) submitting an application on a form provided by the department;
+1056 (ii) showing evidence of completing the training required under Subsection (1)(c);
+1057 (iii) having no outstanding infractions and owing no money to the department; and
+1058 (iv) paying the permit fee determined by the department according to Subsection
+1059 4-2-103(2).
+1060 (c) [A ] An ornamental and turf technician may apply a herbicide described in Subsection
+1061 (1)(a) if the ornamental and turf technician:
+1062 (i) completes in each calendar year that the ornamental and turf technician applies a
+1063 herbicide described in Subsection (1)(a) a video training approved by the
+1064 department by rule made in accordance with Title 63G, Chapter 3, Utah
+1065 Administrative Rulemaking Act;
+1066 (ii) works under the indirect supervision of a certified applicator licensed under
+1067 Section 4-14-103 who is employed by the same [pesticide applicator] commercial
+1068 pesticide business that employs the ornamental and turf technician; and
+1069 (iii) understands and complies with the label on a herbicide described in Subsection
+1070 (1)(a).
+1071 (d) An ornamental and turf technician may not apply a pesticide that is not described in
+1072 Subsection (1)(a).
+1073 (e) A [pesticide applicator] commercial pesticide business violates Subsection
+1074 4-14-111(6), if an ornamental and turf technician employed by the [pesticide
+1075 applicator] commercial pesticide business:
+1076 (i) does not hold a permit under this section;
+1077 (ii) fails to complete the training required by Subsection (1)(c);
+1078 (iii) works without the indirect supervision of a certified applicator licensed under
+1079 Section 4-14-103;
+1080 (iv) fails to apply a pesticide described in Subsection (1)(a) in accordance with the
+1081 pesticide's label; or
+1082 (v) applies a pesticide not described in Subsection (1)(a), including applying:
+1083 (A) a herbicide with a "danger" signal word;
+1084 (B) a pesticide for any other purpose than ornamental and turf weed pest control;
+- 32 -
+
+12-15 13:15 H.B. 134
+1085 or
+1086 (C) a restricted use pesticide.
+1087 (2)(a) An individual shall obtain a permit as a salesperson before soliciting a person to
+1088 agree to the application of a pesticide.
+1089 (b) An individual may obtain a permit under this Subsection (2) by:
+1090 (i) submitting an application on a form provided by the department;
+1091 (ii) showing evidence of completing the training required under Subsection (1)(c);
+1092 (iii) having no outstanding infractions and owing no money to the department; and
+1093 (iv) paying the permit fee determined by the department according to Subsection
+1094 4-2-103(2).
+1095 (c) A salesperson may solicit the application of a pesticide as provided in Subsection
+1096 (2)(a) if the salesperson:
+1097 (i) completes in each calendar year a video training approved by the department by
+1098 rule made in accordance with Title 63G, Chapter 3, Utah Administrative
+1099 Rulemaking Act; and
+1100 (ii) is employed by a [pesticide applicator] commercial pesticide business registered
+1101 under Section 4-14-111, including a [pesticide applicator] commercial pesticide
+1102 business registered under Subsection 4-14-111(7).
+1103 (d) When soliciting a salesperson may not make a misrepresentation regarding the
+1104 application of a pesticide.
+1105 (e) A [pesticide applicator] commercial pesticide business violates Subsection
+1106 4-14-111(6), if a salesperson employed by the [pesticide applicator] commercial
+1107 pesticide business:
+1108 (i) does not hold a permit under this section; or
+1109 (ii) fails to complete the training required by Subsection (2)(c).
+1110 (3) An individual may apply for an annual permit under this section that expires on
+1111 December 31 and may renew the permit by complying with the same process as used to
+1112 obtain the permit.
+1113 (4) Notwithstanding Section 63J-1-504, the department shall retain the permit fees collected
+1114 under this section as dedicated credits and may only use the fees to administer and
+1115 enforce this chapter.
+1116 (5) The department may:
+1117 (a) deny an application for a permit under this section;
+1118 (b) revoke a permit under this section for cause; or
+- 33 -
+
+H.B. 134 12-15 13:15
+1119 (c) suspend a permit under this section for cause.
+1120 (6)(a) If a permit is revoked or suspended under Subsection (5), the individual holding
+1121 the permit shall return the permit to the department within 14 days after the day on
+1122 which the individual receives notice of the revocation or suspension.
+1123 (b) An individual who fails to return a permit, as described in Subsection (6)(a), is
+1124 subject to an administrative fine of up to $100 for each 14 days the individual does
+1125 not return the permit.
+1126 Section 20. Section 4-17-104 is amended to read:
+1127 4-17-104 (Effective 05/05/27) (Repealed 07/01/36). Creation of State Weed
+1128 Committee -- Membership -- Powers and duties -- Expenses.
+1129 (1) There is created a State Weed Committee composed of eight members, with each
+1130 member representing one of the following:
+1131 (a) the Department of Agriculture and Food created in Section 4-2-102;
+1132 (b) the Department of Natural Resources created in Section 79-2-201;
+1133 (c) the Utah State University Agricultural Experiment Station;
+1134 (d) the Utah State University Extension Service;
+1135 (e) the Utah Association of Counties;
+1136 (f) private agricultural industry;
+1137 (g) the Utah Weed Control Association; and
+1138 (h) the Utah Weed Supervisors Association.
+1139 (2) The commissioner shall select the members of the committee from those nominated by
+1140 each of the respective groups or agencies described in Subsection (1) following approval
+1141 by the [executive committee of the Agricultural Advisory Board] Utah Commission of
+1142 Agriculture created in Section 4-2-110.
+1143 (3)(a) Except as required by Subsection (3)(b), as terms of current committee members
+1144 expire, the commissioner shall appoint each new member or reappointed member to a
+1145 four-year term.
+1146 (b) Notwithstanding the requirements of Subsection (3)(a), the commissioner shall, at
+1147 the time of appointment or reappointment, adjust the length of terms to ensure that
+1148 the terms of committee members are staggered so that approximately half of the
+1149 committee is appointed every two years.
+1150 (4)(a) [Members may be removed by the commissioner ] The commissioner may remove
+1151 a member for cause.
+1152 (b) When a vacancy occurs in the membership for any reason, the [replacement shall be
+- 34 -
+
+12-15 13:15 H.B. 134
+1153 appointed] commissioner shall appoint a replacement for the unexpired term.
+1154 (5) The State Weed Committee shall:
+1155 (a) confer and advise on matters pertaining to the planning, implementation, and
+1156 administration of the state noxious weed program;
+1157 (b) recommend nominees to the commissioner for membership on the committee; and
+1158 (c) serve as members of the executive committee of the Utah Weed Control Association.
+1159 (6) A member may not receive compensation or benefits for the member's service, but may
+1160 receive per diem and travel expenses in accordance with:
+1161 (a) Section 63A-3-106;
+1162 (b) Section 63A-3-107; and
+1163 (c) rules made by the Division of Finance under Sections 63A-3-106 and 63A-3-107.
+1164 Section 21. Section 4-18-103 is amended to read:
+1165 4-18-103 (Effective 05/05/27). Definitions.
+1166 As used in this chapter:
+1167 (1)(a) "Agricultural discharge" means the release of agriculture water from the property
+1168 of a farm, ranch, or feedlot that:
+1169 (i) pollutes a surface body of water, including a stream, lake, pond, marshland,
+1170 watercourse, waterway, river, ditch, or other water conveyance system;
+1171 (ii) pollutes ground water; or
+1172 (iii) constitutes a significant nuisance to urban land.
+1173 (b) "Agricultural discharge" does not include:
+1174 (i) runoff from a farm, ranch, or feedlot, or the return flow of water from an irrigated
+1175 field onto land that is not part of a body of water; or
+1176 (ii) a release of water from a farm, ranch, or feedlot into a normally dry water
+1177 conveyance leading to an active body of water, if the release does not reach the
+1178 water of a lake, pond, stream, marshland, river, or other active body of water.
+1179 (2) "Agricultural operation" means a farm, ranch, or animal feeding operation.
+1180 (3) "Agriculture water" means:
+1181 (a) water used by a farm, ranch, or feedlot for the production of food, fiber, or fuel;
+1182 (b) the return flow of water from irrigated agriculture; or
+1183 (c) agricultural storm water runoff.
+1184 (4) "Alternate" means a substitute for a district supervisor if the district supervisor cannot
+1185 attend a meeting.
+1186 (5)(a) "Animal feeding operation" means a facility where animals, other than aquatic
+- 35 -
+
+H.B. 134 12-15 13:15
+1187 animals, are stabled or confined and fed or maintained for a total of 45 days or more
+1188 in any 12-month period.
+1189 (b) "Animal feeding operation" does not include an operation where animals are in areas
+1190 such as pastures or rangeland that sustain crops or forage growth during the normal
+1191 growing season.
+1192 (6) "Best management practices" means practices, including management policies and the
+1193 use of technology, used by each sector of agriculture in the production of food and fiber
+1194 that are commonly accepted practices, or that are at least as effective as commonly
+1195 accepted practices, and that:
+1196 (a) protect the environment;
+1197 (b) protect human health;
+1198 (c) ensure the humane treatment of animals; and
+1199 (d) promote the financial viability of agricultural production.
+1200 (7) "Commission" means the [Conservation Commission created in Section 4-18-104] Utah
+1201 Commission of Agriculture created in Section 4-2-110.
+1202 (8) "Comprehensive nutrient management plan" [or "nutrient management plan" ]means a
+1203 plan to properly store, handle, and spread manure and other agricultural byproducts to:
+1204 (a) protect the environment; and
+1205 (b) provide nutrients for the production of crops.
+1206 (9) "Coordinated resource management plan" means a plan of action created at a local level
+1207 with broad participation of land owners, natural resource agencies, and interested
+1208 stakeholders to protect or enhance the environment, human health, humane treatment of
+1209 animals, and financial viability in the community.
+1210 (10) "District" [or "conservation district" has the same meaning] means the same as
+1211 "conservation district" as defined in Section 17D-3-102.
+1212 (11) "Fodder" means food for livestock.
+1213 (12) "Hydroponic" means a technique for growing plants without soil.
+1214 (13) "Pollution" means a harmful human-made or human-induced alteration to the water of
+1215 the state, including an alteration to the chemical, physical, biological, or radiological
+1216 integrity of water that harms the water of the state.
+1217 (14) "State technical standards" means a collection of best management practices that [will ]
+1218 protect the environment in a reasonable and economical manner for each sector of
+1219 agriculture as required by this chapter.
+1220 (15) "Sustainable agriculture" means agriculture production and practices that promote:
+- 36 -
+
+12-15 13:15 H.B. 134
+1221 (a) the environmental responsibility of [owners and operators of farms, ranches, and
+1222 feedlots] an owner or operator of a farm, ranch, or feedlot; and
+1223 (b) the profitability of [owners and operators of farms, ranches, and feedlots] an owner or
+1224 operator of a farm, ranch, or feed lot.
+1225 Section 22. Section 4-18-106 is amended to read:
+1226 4-18-106 (Effective 05/05/27). Agriculture Resource Development Fund --
+1227 Contents -- Use of fund money -- Advisory board.
+1228 (1) As used in this section:
+1229 (a) "Disaster" means:
+1230 (i) an extraordinary circumstance, including a flood, drought, or fire, that results in:
+1231 [(i)] (A) the president of the United States declaring an emergency or major
+1232 disaster in the state;
+1233 [(ii)] (B) the governor declaring a state of emergency under Title 53, Chapter 2a,
+1234 Part 2, Disaster Response and Recovery Act; [or]
+1235 [(iii)] (C) the chief executive officer of a local government declaring a local
+1236 emergency under Title 53, Chapter 2a, Part 2, Disaster Response and Recovery
+1237 Act[.] ; or
+1238 (D) a determination by the commissioner that a disaster exists; or
+1239 (ii) for a county, a drought in which the county, as determined by the United States
+1240 Drought Monitor, reaches:
+1241 (A) a severe drought rating or higher for a period of at least four consecutive
+1242 weeks; or
+1243 (B) an extreme drought or exceptional drought rating for at least one week.
+1244 (b) "Fund" means the Agriculture Resource Development Fund created in this section.
+1245 (c) "Local government" means the same as that term is defined in Section 53-2a-602.
+1246 (2) There is created a revolving loan fund known as the "Agriculture Resource
+1247 Development Fund[.] ," and referred to in this section as the "fund."
+1248 (3) The fund shall consist of:
+1249 (a) money appropriated to the fund by the Legislature;
+1250 (b) money received for the repayment of loans made from the fund;
+1251 (c) money from a preferential user to reimburse the commission for loans made from the
+1252 fund in accordance with Title 73, Chapter 3d, Part 4, Compensation;
+1253 (d) money made available to the state for agriculture resource development or for a
+1254 temporary water shortage emergency, as defined in Section 73-3d-101, from any
+- 37 -
+
+H.B. 134 12-15 13:15
+1255 source; and
+1256 (e) interest earned on the fund.
+1257 (4) The commission may make loans from the fund for:
+1258 (a) a rangeland improvement and management project;
+1259 (b) a watershed protection or flood prevention project;
+1260 (c) a soil and water conservation project;
+1261 (d) a program designed to promote energy efficient farming practices;
+1262 (e) an improvement program for agriculture product storage or program designed to
+1263 protect a crop or animal resource;
+1264 (f) a hydroponic or aquaponic system, including a hydroponic fodder production system;
+1265 (g) a project or program to improve water quality;
+1266 (h) a project to address other environmental issues;
+1267 (i) subject to Subsection (5), a disaster relief program designed to aid the sustainability
+1268 of agriculture during and immediately following a disaster; or
+1269 (j) subject to Subsection (6), [authorized for] a temporary water shortage [emergencies]
+1270 emergency when authorized as provided in Title 73, Chapter 3d, Part 4,
+1271 Compensation.
+1272 (5)(a) Except as provided in Subsection (5)(b), the department shall limit loans for
+1273 disaster relief programs under Subsection (4)(i) to no more than 10% of the total
+1274 amount of:
+1275 (i) the balance of money in the fund; and
+1276 (ii) the outstanding loans issued from the fund.
+1277 (b) Notwithstanding Subsection (5)(a), the department may use the money appropriated
+1278 to the fund by the Legislature or another source, without limitation, if the money is
+1279 appropriated specifically for use in a disaster relief program.
+1280 (6) The commission may not have at one time an aggregate amount of loans made under
+1281 Subsection (4)(j) that exceeds $5,000,000.
+1282 (7) The commission may appoint an advisory board to:
+1283 (a) oversee the award process for loans, as described in this section;
+1284 (b) approve loans; and
+1285 (c) recommend policies and procedures for the fund that are consistent with statute.
+1286 (8) The department shall obtain an approved annual budget from the commission to use
+1287 money from the fund to pay for the costs of administering the fund and loans made from
+1288 the fund.
+- 38 -
+
+12-15 13:15 H.B. 134
+1289 Section 23. Section 4-18-108 is amended to read:
+1290 4-18-108 (Effective 05/05/27). Grants for environmental improvement projects --
+1291 Criteria for award -- Duties of commission.
+1292 (1) The commission may make a grant from the Agriculture Resource Development Fund,
+1293 or from [funds] money appropriated by the federal government, Legislature, or another
+1294 entity, to an eligible entity, as defined by the department by rule made in accordance
+1295 with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, for:
+1296 (a) control or eradication of noxious weeds and invasive plant species in cooperation and
+1297 coordination with a local weed board;
+1298 (b) the costs of plans or projects to improve manure management, control surface water
+1299 runoff, or address other environmental issues on a farm or ranch operation, including
+1300 the costs of preparing or implementing a comprehensive nutrient management plan;
+1301 (c) the improvement of water quality;
+1302 (d) the improvement of water quantity and flows;
+1303 (e) hydroponic fodder production;
+1304 (f) the development of watershed plans; or
+1305 (g) a program to address other environmental issues.
+1306 (2)(a) In awarding a grant, the commission shall consider the following criteria:
+1307 (i) the ability of the grantee to pay for the costs of proposed plans or projects;
+1308 (ii) the availability of:
+1309 (A) matching funds provided by the grantee or another source; or
+1310 (B) material, labor, or other items of value provided in lieu of money by the
+1311 grantee or another source; and
+1312 (iii) the benefits that accrue to the general public by the awarding of a grant.
+1313 (b) The commission may establish by rule additional criteria for the awarding of a grant.
+1314 (3) The commission shall make rules in accordance with Title 63G, Chapter 3, Utah
+1315 Administrative Rulemaking Act, to implement this section.
+1316 (4) The commission may appoint an advisory board to:
+1317 (a) assist with the grant process;
+1318 (b) make recommendations to the commission regarding grants; and
+1319 (c) establish policies and procedures for awarding loans or grants.
+1320 Section 24. Section 4-18-302 is amended to read:
+1321 4-18-302 (Effective 05/05/27) (Repealed 07/01/36). Definitions.
+1322 As used in this part:
+- 39 -
+
+H.B. 134 12-15 13:15
+1323 (1) "Agricultural producer" means a person engaged in the production of a product of
+1324 agriculture, as defined in Section 4-1-109.
+1325 (2) "Commission" means the [Conservation Commission created in Section 4-18-104] Utah
+1326 Commission of Agriculture created in Section 4-2-110.
+1327 (3) "Commissioner" means the commissioner of agriculture and food or the commissioner's
+1328 designee.
+1329 (4) "Demonstration project" means an on- or off-farm or ranch project that incorporates soil
+1330 health practices and principles into soil management for the purposes of demonstrating
+1331 soil health practices and the resulting impacts to agricultural producers and others.
+1332 (5)(a) "Educational project" means a project that promotes knowledge about soil health
+1333 to eligible entities, consumers, policymakers, and others.
+1334 (b) "Educational project" includes the development of written or video-based materials
+1335 or in-person events, such as workshops, field days, or conferences.
+1336 (6) "Eligible [entities] entity" means a public, governmental, [and] or private [entities] entity,
+1337 including:
+1338 (a) [conservation districts] a district;
+1339 (b) [producers] a producer;
+1340 (c) [groups of producers] a group of producers;
+1341 [(d) producer groups;]
+1342 [(e)] (d) a producer [cooperatives] cooperative;
+1343 [(f)] (e) a water conservancy [districts] district;
+1344 [(g)] (f) an American Indian [Tribes] tribe;
+1345 [(h)] (g) a nonprofit [entities] entity;
+1346 [(i)] (h) an academic or research [institutions and subdivisions of these institutions]
+1347 institution or subdivision of an academic or research institution;
+1348 [(j)] (i) the United States or any corporation or agency created or designed by the United
+1349 States; or
+1350 [(k)] (j) the state or any of the state's agencies or political subdivisions.
+1351 (7) "Environmental benefits" means benefits to natural and agricultural resources and
+1352 human health, including:
+1353 (a) improved air quality;
+1354 (b) surface or ground water quality and quantity;
+1355 (c) improved soil health, including nutrient cycling, soil fertility, or drought resilience;
+1356 (d) reductions in agricultural inputs;
+- 40 -
+
+12-15 13:15 H.B. 134
+1357 (e) carbon sequestration or climate resilience;
+1358 (f) increased biodiversity; or
+1359 (g) improved nutritional quality of agricultural products.
+1360 (8) "Historically underserved producer" means a producer who qualifies as one of the
+1361 following:
+1362 (a) a beginning farmer or rancher, as defined in 7 U.S.C. Sec. 2279;
+1363 (b) a limited resource farmer or rancher, as described in 7 U.S.C. Sec. 9081;
+1364 (c) a socially disadvantaged farmer or rancher, as defined in 7 U.S.C. Sec. 2003; or
+1365 (d) a veteran farmer or rancher, as defined in 7 U.S.C. Sec. 1502.
+1366 (9) "Implementation project" means a project that provides incentives directly to [producers]
+1367 a producer to implement on-farm or on-ranch soil health practices.
+1368 (10) "Incentives" means monetary incentives, including grants and loans, or non-monetary
+1369 incentives, including equipment, technical assistance, educational materials, outreach,
+1370 and market development assistance for market premiums or ecosystem services markets.
+1371 (11) "Land manager" means a manager of land where agricultural activities occur,
+1372 including:
+1373 (a) a federal land manager;
+1374 (b) a lessee of federal, tribal, state, county, municipal, or private land where agricultural
+1375 activities occur; or
+1376 (c) others as the department may determine.
+1377 (12) "Landowner" means an owner of record of federal, tribal, state, county, municipal, or
+1378 private land where agricultural activities occur.
+1379 (13) "Program" means the Utah Soil Health Program created in Section 4-18-303.
+1380 (14)(a) "Research project" means a project that advances the scientific understanding of
+1381 how agricultural practices improve soil health, and related impacts, such as
+1382 environmental benefits, benefits to human health, including the nutritive composition
+1383 of foods, or economic impacts.
+1384 (b) "Research project" includes projects at experiment stations, on:
+1385 (i) lands owned by the United States or any corporation or agency created or
+1386 designed by the United States;
+1387 (ii) lands owned by the state or any of the state's agencies or political subdivisions; or
+1388 (iii) private lands.
+1389 (15) "Soil health" means the continued capacity of soil to function as a vital living
+1390 ecosystem that sustains plants, animals, and humans.
+- 41 -
+
+H.B. 134 12-15 13:15
+1391 (16) "Soil health activities" means implementation of soil health practices, research
+1392 projects, demonstration projects, or educational projects, or other activities the
+1393 department finds necessary or appropriate to promote soil health.
+1394 (17) "Soil Health Advisory Committee" means the committee created in Section 4-18-306.
+1395 (18) "Soil health grant program" means the grant program authorized in Section 4-18-304.
+1396 (19) "Soil health practices" means those practices that may contribute to soil health,
+1397 including:
+1398 (a) no-tillage;
+1399 (b) conservation tillage;
+1400 (c) crop rotations;
+1401 (d) intercropping;
+1402 (e) cover cropping;
+1403 (f) planned grazing;
+1404 (g) the application of soil amendments that add carbon or organic matter, including
+1405 biosolids, manure, compost, or biochar;
+1406 (h) revegetation; or
+1407 (i) other practices the department determines contribute or have the potential to
+1408 contribute to soil health.
+1409 (20) "Soil health principle" means a principle that promotes soil health and includes
+1410 maximizing soil cover, minimizing soil disturbance, maximizing biodiversity,
+1411 maintaining a continual live plant or root in the soil, or integrating livestock.
+1412 (21) "State soil health inventory and platform" means a tool, including a geospatial
+1413 inventory, documenting:
+1414 (a) the condition of agricultural soils;
+1415 (b) the implementation of soil health practices; or
+1416 (c) the environmental and economic impacts, including current and potential future
+1417 carbon holding capacity of soils, or other information the department considers
+1418 appropriate.
+1419 (22) "Technical assistance organization" means a person, including an eligible entity, who [
+1420 has demonstrated] demonstrates technical expertise in implementing soil health practices
+1421 and soil health principles, as determined by the department.
+1422 Section 25. Section 4-19-104 is amended to read:
+1423 4-19-104 (Effective 05/05/27). Loans -- Not to exceed period of 10 years -- Utah
+1424 Commission of Agriculture to approve loans and renewals, methods of payments, and
+- 42 -
+
+12-15 13:15 H.B. 134
+1425 interest rates -- Guidelines in fixing interest rates declared.
+1426 (1) The department may not make a loan authorized under this chapter for a period to
+1427 exceed 10 years, but the loan is renewable.
+1428 (2) Except as provided in Subsection (5), the [Agricultural Advisory Board executive
+1429 committee created in Section 4-2-108] Utah Commission of Agriculture created in
+1430 Section 4-2-110 shall approve:
+1431 (a) loans and renewals;
+1432 (b) the methods of repayment; and
+1433 (c) the interest rates charged.
+1434 (3) In fixing interest rates, the [Agricultural Advisory Board executive committee] Utah
+1435 Commission of Agriculture shall consider:
+1436 (a) the current applicable interest rate or rates being charged by the [USDA] United
+1437 States Department of Agriculture Farm Service Agency on similar loans;
+1438 (b) the current prime rate charged by leading lending institutions; and
+1439 (c) any other pertinent economic data.
+1440 (4) The interest rates established shall be compatible with guidelines stated in this section.
+1441 (5) The [Agricultural Advisory Board executive committee] Utah Commission of
+1442 Agriculture may create a subcommittee from the [Agricultural Advisory Board] Utah
+1443 Commission of Agriculture membership to approve a loan or renewal under this section.
+1444 Section 26. Section 4-20-103 is amended to read:
+1445 4-20-103 (Effective 05/05/27) (Repealed 07/01/32). Utah Grazing Improvement
+1446 Program Advisory Board -- Duties.
+1447 (1)(a) There is created within the department the Utah Grazing Improvement Program
+1448 Advisory Board.
+1449 (b) The commissioner shall appoint the following members:
+1450 (i) one member from each regional board;
+1451 (ii) one member from the [Conservation Commission, created in Section 4-18-104]
+1452 Utah Commission of Agriculture created in Section 4-2-110;
+1453 (iii) one representative of the Department of Natural Resources;
+1454 (iv) two livestock producers at-large; and
+1455 (v) one representative of the oil, gas, or mining industry.
+1456 (2) The term of office for a state board member is four years.
+1457 (3) Members of the state board shall elect a chair, who shall serve for two years.
+1458 (4) A member may not receive compensation or benefits for the member's service but may
+- 43 -
+
+H.B. 134 12-15 13:15
+1459 receive per diem and travel expenses in accordance with:
+1460 (a) Section 63A-3-106;
+1461 (b) Section 63A-3-107; and
+1462 (c) rules made by the Division of Finance [pursuant to] in accordance with Sections
+1463 63A-3-106 and 63A-3-107.
+1464 (5) The state board shall:
+1465 (a) receive:
+1466 (i) advice and recommendations from a regional board concerning:
+1467 (A) management plans for public lands, state lands, and school and institutional
+1468 trust lands as defined in Section 53C-1-103, within the regional board's region;
+1469 and
+1470 (B) any issue that impacts grazing on private lands, public lands, state lands, or
+1471 school and institutional trust lands as defined in Section 53C-1-103, in its
+1472 region; and
+1473 (ii) requests for restricted account money from the entities described in Subsections
+1474 (5)(c)(i) through (iv);
+1475 (b) recommend state policy positions and cooperative agency participation in federal and
+1476 state land management plans to the department and to the Public Lands Policy
+1477 Coordinating Office, created under Section 63L-11-201; and
+1478 (c) advise the department on the requests and recommendations of:
+1479 (i) regional boards;
+1480 (ii) county weed control boards, created in Section 4-17-105;
+1481 (iii) cooperative weed management associations; and
+1482 (iv) conservation districts created under the authority of Title 17D, Chapter 3,
+1483 Conservation District Act.
+1484 Section 27. Section 4-24-104 is amended to read:
+1485 4-24-104 (Effective 05/05/27) (Repealed 07/01/35). Livestock Brand Board
+1486 created -- Composition -- Terms -- Removal -- Quorum for transaction of business --
+1487 Compensation -- Duties.
+1488 (1) There is created the Livestock Brand Board consisting of [seven] :
+1489 (a) eight voting members appointed by the governor as follows:
+1490 [(a)] (i) one feeder operator recommended by the Utah Cattlemen's Association;
+1491 [(b)] (ii) three cattle ranchers, one from each of the state's brand districts,
+1492 recommended by the Utah Cattlemen's Association;
+- 44 -
+
+12-15 13:15 H.B. 134
+1493 [(c)] (iii) one dairyman recommended by the Utah Dairymen's Association;
+1494 [(d)] (iv) one livestock market operator recommended jointly by the Utah Cattlemen's
+1495 Association and the Utah Dairymen's Association; [and]
+1496 [(e)] (v) one [horse breeder] equine professional recommended [by the Utah Horse
+1497 Council.] by the Utah Cattlemen's Association; and
+1498 (vi) one representative of the elk industry recommended by the Domesticated Elk Act
+1499 Advisory Council; and
+1500 (b) the commissioner who:
+1501 (i) shall chair the Livestock Brand Board; and
+1502 (ii) may not vote except in the event of a tie.
+1503 (2) If a nominee is rejected by the governor, the recommending association or jointly
+1504 recommending associations shall submit another nominee.
+1505 (3)(a) Except as required by Subsection (3)(b), as terms of current board members
+1506 expire, the governor shall appoint each new member or reappointed member to a
+1507 four-year term.
+1508 (b) Notwithstanding the requirements of Subsection (3)(a), the governor shall, at the
+1509 time of appointment or reappointment, adjust the length of terms to ensure that the
+1510 terms of board members are staggered so that approximately half of the board is
+1511 appointed every two years.
+1512 (4)(a) A member may, at the discretion of the governor, be removed at the request of the [
+1513 association that recommended the appointment] recommending association or the
+1514 request of both of the jointly recommending associations.
+1515 (b) When a vacancy occurs in the membership for any reason, the replacement shall be
+1516 appointed for the unexpired term.
+1517 (5)(a) [One member elected by the board shall serve as chair for a term of one year and
+1518 be responsible for the ] The commissioner shall call and conduct[ of] meetings of the
+1519 Livestock Brand Board.
+1520 (b) Attendance of a simple majority of the voting members at a duly called meeting shall
+1521 constitute a quorum for the transaction of official business.
+1522 (6) A member may not receive compensation or benefits for the member's service, but may
+1523 receive per diem and travel expenses in accordance with:
+1524 (a) Section 63A-3-106;
+1525 (b) Section 63A-3-107; and
+1526 (c) rules made by the Division of Finance pursuant to Sections 63A-3-106 and
+- 45 -
+
+H.B. 134 12-15 13:15
+1527 63A-3-107.
+1528 (7) The Livestock Brand Board with the cooperation of the department shall direct the
+1529 procedures and policies to be followed in administering and enforcing this chapter.
+1530 Section 28. Section 4-35-102 is amended to read:
+1531 4-35-102 (Effective 05/05/27). Definitions.
+1532 As used in this chapter:
+1533 (1) "Department" means the Department of Agriculture and Food.
+1534 (2) "Fund" means the Plant Pest Fund created by Section [4-35-106] 4-35-108.5.
+1535 (3) "Plant pest" means a biological agent that the commissioner determines to be a threat to
+1536 agriculture in the state as described in Subsection 4-2-103(1)(k)(i).
+1537 Section 29. Section 4-35-106.5, which is renumbered from Section 4-35-107 is renumbered
+1538 and amended to read:
+1539 [4-35-107] 4-35-106.5 (Effective 05/05/27). Notice to owner or occupant --
+1540 Corrective action required -- Directive issued by department -- Costs -- Owner or
+1541 occupant may prohibit treatment.
+1542 (1) The department or an authorized agent of the department shall notify the owner or
+1543 occupant of [the] a plant pest problem and the available alternatives to remedy the
+1544 problem. The owner or occupant shall take corrective action within 30 days.
+1545 (2)(a) If the owner or occupant fails to take corrective action under Subsection (1), the
+1546 department may issue a directive for corrective action that shall be taken within 15
+1547 days.
+1548 (b) If the owner or occupant fails to act within the required time, the department shall
+1549 take the necessary action.
+1550 (c) The department may recover full or partial costs incurred for controlling a plant pest
+1551 emergency from the owner or occupant of the property on whose property corrective
+1552 action was taken. The amount of costs to be recovered is at the department's sole
+1553 discretion.
+1554 (3)(a) An owner or occupant of property may prohibit treatment by presenting an
+1555 affidavit from the owner's or occupant's attending physician or physician assistant to
+1556 the department that states that the treatment as planned is a danger to the owner's or
+1557 occupant's health.
+1558 (b) The department shall provide the owner or occupant with alternatives to treatment
+1559 that will abate the plant pest.
+1560 Section 30. Section 4-35-107.5, which is renumbered from Section 4-35-108 is renumbered
+- 46 -
+
+12-15 13:15 H.B. 134
+1561 and amended to read:
+1562 [4-35-108] 4-35-107.5 (Effective 05/05/27). Persons and activities exempt from
+1563 civil liability.
+1564 [ No state agency or state agency officers and employees nor the officers, agents,
+1565 employees, or representatives of any governmental or private entity] None of the following
+1566 acting under the authority granted by this chapter is liable for claims arising out of the
+1567 reasonable exercise or performance of duties and responsibilities under this chapter[.] :
+1568 (1) a state agency;
+1569 (2) a state agency officer or employee; or
+1570 (3) an officer, agent, employee, or representative of a governmental or private entity.
+1571 Section 31. Section 4-35-108.5, which is renumbered from Section 4-35-106 is renumbered
+1572 and amended to read:
+1573 [4-35-106] 4-35-108.5 (Effective 05/05/27). Plant Pest Fund.
+1574 (1) There is created an expendable special revenue fund known as the "Plant Pest Fund."
+1575 (2) The fund is funded from:
+1576 (a) money the plant industry division within the department receives under this title;
+1577 (b) the landowner's and lessee's share of costs, if required by rule made by the
+1578 department in accordance with Title 63G, Chapter 3, Utah Administrative
+1579 Rulemaking Act;
+1580 (c) appropriations from the Legislature;
+1581 (d) federal money deposited into the fund; and
+1582 (e) the interest and earnings on the fund.
+1583 (3) The department may[ only] use money in the fund to fund survey, detection,
+1584 eradication, or suppression efforts for plant pests[ with the exception designated in
+1585 Subsection (4)].
+1586 (4) The department may [annually use an amount not to exceed the lesser of the following]
+1587 use fund money for staff[ or] , administrative costs, or other items the department
+1588 considers necessary to carry out the department's duties under this chapter[:] .
+1589 [(a) 10% of the fund annually; or]
+1590 [(b) $300,000.]
+1591 (5)(a) The fund may not exceed $10,000,000 of money deposited under Subsections
+1592 (2)(a), (c), and (e).
+1593 (b) The Division of Finance shall transfer the money described in Subsection (5)(a) in
+1594 excess of $10,000,000 at the end of a fiscal year into the General Fund.
+- 47 -
+
+H.B. 134 12-15 13:15
+1595 (6) Federal money deposited into the fund shall be accounted for separately.
+1596 (7) Fund money may be used as matching funds for participation in programs of the United
+1597 States Department of Agriculture for survey, detection, eradication, or suppression
+1598 efforts of plant pests.
+1599 Section 32. Section 4-46-102 is amended to read:
+1600 4-46-102 (Effective 05/05/27). Definitions.
+1601 As used in this chapter:
+1602 (1) "Account" means the LeRay McAllister Working Farm and Ranch Account created in
+1603 Section 4-46-301.
+1604 (2) "Agricultural land" means "land in agricultural use," as defined in Section 59-2-502.
+1605 (3) "Board" means the Land Conservation Board established in Section 4-46-201.
+1606 (4) ["Conservation commission" means the Conservation Commission created in Section
+1607 4-18-104] "Commission" means the Utah Commission of Agriculture created in Section
+1608 4-2-110.
+1609 (5) "Conservation district" means a limited purpose local government entity created under
+1610 Title 17D, Chapter 3, Conservation District Act.
+1611 (6) "Director" means the director of the Division of Conservation.
+1612 (7) "Division" means the Division of Conservation created in Section 4-46-401.
+1613 (8) "Land use authority" means:
+1614 (a) a land use authority, as defined in Section 10-20-102, of a municipality; or
+1615 (b) a land use authority, as defined in Section 17-79-102, of a county.
+1616 (9) "Local entity" means a county, city, or town.
+1617 (10)(a) "Open land" means land that is:
+1618 (i) preserved in or restored to a predominantly natural, open, and undeveloped
+1619 condition; and
+1620 (ii) used for:
+1621 (A) wildlife habitat;
+1622 (B) cultural or recreational use;
+1623 (C) watershed protection; or
+1624 (D) another use consistent with the preservation of the land in, or restoration of
+1625 the land to, a predominantly natural, open, and undeveloped condition.
+1626 (b) "Open land" includes land described in Subsection (10)(a) that contains [facilities,
+1627 including trails, waterways, and grassy areas] a facility, including a trail, waterway, or
+1628 grassy area, that:
+- 48 -
+
+12-15 13:15 H.B. 134
+1629 (i) [enhance ] enhances the natural, scenic, or aesthetic qualities of the land; or
+1630 (ii) [facilitate ] facilitates the public's access to or use of the land for the enjoyment of
+1631 the land's natural, scenic, or aesthetic qualities and for compatible recreational
+1632 activities.
+1633 (c) "Open land" does not include land whose predominant use is as a developed facility
+1634 for an active recreational [activities] activity, including baseball, tennis, soccer, golf,
+1635 or other sporting or similar [activities] activity.
+1636 (11)(a) "State conservation efforts" includes:
+1637 (i) efforts to optimize and preserve the uses of land for the benefit of the state's
+1638 agricultural industry and natural resources; and
+1639 (ii) conservation of working landscapes that if conserved, preserves the state's
+1640 agricultural industry and natural resources, such as working agricultural land.
+1641 (b) "State conservation efforts" does not include the purpose of opening private property
+1642 to public access without the consent of the owner of the private property.
+1643 (12)(a) "Working agricultural land" means agricultural land for which an owner or
+1644 producer engages in the activity of producing for commercial purposes crops,
+1645 orchards, livestock, poultry, aquaculture, livestock products, or poultry products and
+1646 the facilities, equipment, and property used to facilitate the activity.
+1647 (b) "Working agricultural land" includes an agricultural protection area established
+1648 under Title 17, Chapter 81, Agriculture, Industrial, and Critical Infrastructure
+1649 Materials.
+1650 Section 33. Section 4-46-202 is amended to read:
+1651 4-46-202 (Effective 05/05/27) (Repealed 07/01/27). Board duties and powers -- No
+1652 regulatory authority -- Criteria.
+1653 (1) The board shall, subject to approval of the board's actions by the commission:
+1654 (a) administer the account as provided in this chapter, including the award of money
+1655 from the account; and
+1656 (b) fulfill other responsibilities imposed on the board by the Legislature.
+1657 (2) The board may not exercise any regulatory authority.
+1658 (3) In carrying out the board's powers and duties under this chapter, the board shall adopt
+1659 ranking criteria that is substantially similar to the ranking criteria used by the
+1660 Agriculture Conservation Easement Program and Agriculture Land Easement as
+1661 determined by the Natural Resources Conservation Service under the United States
+1662 Department of Agriculture.
+- 49 -
+
+H.B. 134 12-15 13:15
+1663 Section 34. Section 4-46-402 is amended to read:
+1664 4-46-402 (Effective 05/05/27). Training -- Coordination with conservation
+1665 districts.
+1666 (1) The division shall provide training to the [conservation ]commission concerning:
+1667 (a) funding state conservation efforts; and
+1668 (b) coordinating state conservation efforts.
+1669 (2) The division shall work with the [conservation ]commission in coordinating with a
+1670 conservation district.
+1671 Section 35. Section 17D-3-102 is amended to read:
+1672 17D-3-102 (Effective 05/05/27). Definitions.
+1673 As used in this chapter:
+1674 (1) "Commission" means the [Conservation Commission, created in Section 4-18-104] Utah
+1675 Commission of Agriculture created in Section 4-2-110.
+1676 (2) "Commissioner" means the commissioner of the department.
+1677 (3) "Conservation district" means a limited purpose local government entity, as described in
+1678 Section 17D-3-103, that operates under, is subject to, and has the powers set forth in this
+1679 chapter.
+1680 (4) "Department" means the Department of Agriculture and Food, created in Section
+1681 4-2-102.
+1682 Section 36. Section 19-5-102 is amended to read:
+1683 19-5-102 (Effective 05/05/27) (Repealed 07/01/29). Definitions.
+1684 As used in this chapter:
+1685 (1) "Agriculture discharge":
+1686 (a) means the release of agriculture water from the property of a farm, ranch, or feed lot
+1687 that:
+1688 (i) pollutes a surface body of water, including a stream, lake, pond, marshland,
+1689 watercourse, waterway, river, ditch, and other water conveyance system of the
+1690 state;
+1691 (ii) pollutes the ground water of the state; or
+1692 (iii) constitutes a significant nuisance on urban land; and
+1693 (b) does not include:
+1694 (i) runoff from a farm, ranch, or feed lot or return flows from irrigated fields onto
+1695 land that is not part of a body of water; or
+1696 (ii) a release into a normally dry water conveyance, unless the release reaches the
+- 50 -
+
+12-15 13:15 H.B. 134
+1697 water of a lake, pond, stream, marshland, river, or other active body of a water.
+1698 (2) "Agriculture water" means:
+1699 (a) water used by a farmer, rancher, or feed lot for the production of food, fiber, or fuel;
+1700 (b) return flows from irrigated agriculture; and
+1701 (c) agricultural storm water runoff.
+1702 (3) "Board" means the Water Quality Board created in Section 19-1-106.
+1703 (4) "Commission" means the [Conservation Commission, created in Section 4-18-104] Utah
+1704 Commission of Agriculture created in Section 4-2-110.
+1705 (5) "Contaminant" means a physical, chemical, biological, or radiological substance or
+1706 matter in water.
+1707 (6) "Director" means the director of the Division of Water Quality or, for purposes of
+1708 groundwater quality at a facility licensed by and under the jurisdiction of the Division of
+1709 Waste Management and Radiation Control, the director of the Division of Waste
+1710 Management and Radiation Control.
+1711 (7) "Discharge" means the addition of a pollutant to waters of the state.
+1712 (8) "Discharge permit" means a permit issued to a person who:
+1713 (a) discharges or whose activities would probably result in a discharge of pollutants into
+1714 the waters of the state; or
+1715 (b) generates or manages sewage sludge.
+1716 (9) "Disposal system" means a system for disposing of wastes and includes sewerage
+1717 systems and treatment works.
+1718 (10) "Division" means the Division of Water Quality[,] created in Subsection 19-1-105(1)(e).
+1719 (11) "Effluent limitations" means restrictions, requirements, or prohibitions, including
+1720 schedules of compliance established under this chapter, that apply to discharges.
+1721 (12) "Point source":
+1722 (a) means discernible, confined, and discrete conveyance, including a pipe, ditch,
+1723 channel, tunnel, conduit, well, discrete fissure, container, rolling stock, concentrated
+1724 animal feeding operation, or vessel or other floating craft, from which pollutants are
+1725 or may be discharged; and
+1726 (b) does not include return flows from irrigated agriculture.
+1727 (13) "Pollutant" means the same as the term "waste" is defined in Subsection (23).
+1728 [(13)] (14) "Pollution" means a man-made or man-induced alteration of the chemical,
+1729 physical, biological, or radiological integrity of waters of the state, unless the alteration
+1730 is necessary for the public health and safety.
+- 51 -
+
+H.B. 134 12-15 13:15
+1731 [(14)] (15) "Publicly owned treatment works" means a facility for the treatment of pollutants
+1732 owned by the state, [its] the state's political subdivisions, or other public entity.
+1733 [(15)] (16) "Schedule of compliance" means a schedule of remedial measures, including an
+1734 enforceable sequence of actions or operations leading to compliance with this chapter.
+1735 [(16)] (17) "Sewage sludge" means solid, semisolid, or liquid residue removed during the
+1736 treatment of municipal wastewater or domestic sewage.
+1737 [(17)] (18) "Sewerage system" means pipelines or conduits, pumping stations, and other
+1738 constructions, devices, appurtenances, and facilities used for collecting or conducting
+1739 wastes to a point of ultimate disposal.
+1740 [(18)] (19) "Total maximum daily load" means a calculation of the maximum amount of a
+1741 pollutant that a body of water can receive and still meet water quality standards.
+1742 [(19)] (20) "Treatment works" means a plant, disposal field, lagoon, dam, pumping station,
+1743 incinerator, or other works used for the purpose of treating, stabilizing, or holding
+1744 wastes.
+1745 [(20)] (21) "Underground injection" means the subsurface emplacement of fluids by well
+1746 injection.
+1747 [(21)] (22) "Underground wastewater disposal system" means a system for underground
+1748 disposal of domestic wastewater discharges as defined by the board and the executive
+1749 director.
+1750 [(22)] (23) "Waste" [or "pollutant" ]means dredged spoil, solid waste, incinerator residue,
+1751 sewage, garbage, sewage sludge, munitions, chemical wastes, biological materials,
+1752 radioactive materials, heat, wrecked or discarded equipment, rock, sand, cellar dirt, and
+1753 industrial, municipal, and agricultural waste discharged into water.
+1754 [(23)] (24) "Waters of the state":
+1755 (a) means streams, lakes, ponds, marshes, watercourses, waterways, wells, springs,
+1756 irrigation systems, drainage systems, and all other bodies or accumulations of water,
+1757 surface and underground, natural or artificial, public or private, that are contained
+1758 within, flow through, or border upon this state or any portion of the state; and
+1759 (b) does not include bodies of water confined to and retained within the limits of private
+1760 property, and that do not develop into or constitute a nuisance, a public health hazard,
+1761 or a menace to fish or wildlife.
+1762 Section 37. Section 63I-1-204 is amended to read:
+1763 63I-1-204 (Effective 05/05/27). Repeal dates: Title 4.
+1764 (1) [Section 4-2-108, Agricultural Advisory Board created -- Composition -- Responsibility
+- 52 -
+
+12-15 13:15 H.B. 134
+1765 -- Terms of office -- Compensation -- Executive committee, is repealed July 1, 2028]
+1766 Section 4-2-110, Utah Commission of Agriculture, is repealed July 1, 2028.
+1767 (2) Section 4-17-104, Creation of State Weed Committee -- Membership -- Powers and
+1768 duties -- Expenses, is repealed July 1, 2036.
+1769 (3) Title 4, Chapter 18, Part 3, Utah Soil Health Program, is repealed July 1, 2036.
+1770 (4) Section 4-20-103, Utah Grazing Improvement Program Advisory Board -- Duties, is
+1771 repealed July 1, 2032.
+1772 (5) Section 4-23-104, Agricultural and Wildlife Damage Prevention Board created --
+1773 Composition -- Appointment -- Terms -- Vacancies -- Compensation, is repealed July 1,
+1774 2034.
+1775 (6) Section 4-23-105, Board responsibilities -- Damage prevention policy -- Rules --
+1776 Methods to control predators and depredating birds and animals, is repealed July 1, 2034.
+1777 (7) Section 4-24-104, Livestock Brand Board created -- Composition -- Terms -- Removal
+1778 -- Quorum for transaction of business -- Compensation -- Duties, is repealed July 1,
+1779 2035.
+1780 (8) Section 4-39-104, Domesticated Elk Act advisory council, is repealed July 1, 2027.
+1781 (9) Title 4, Chapter 46, Part 2, Land Conservation Board, is repealed July 1, 2027.
+1782 (10) Subsection 4-46-304(2)(d), regarding the Land Conservation Board, is repealed July 1,
+1783 2027.
+1784 (11) Subsection 4-46-401(3)(a), regarding the Land Conservation Board, is repealed July 1,
+1785 2027.
+1786 Section 38. Section 63L-13-101 is amended to read:
+1787 63L-13-101 (Effective 05/05/27). Definitions.
+1788 As used in this chapter:
+1789 (1)(a) "Conservation lease" means a lease on a parcel of public land that:
+1790 (i) restricts the use of the parcel for the sole or primary purpose of preserving or
+1791 protecting the land or the land's natural resources;
+1792 (ii) prohibits the extraction of the land's natural resources; or
+1793 (iii) is managed according to an agreement that contradicts the principles of multiple
+1794 use and sustained yield, including the multiple-use, sustained-yield principles in
+1795 the Federal Land Policy and Management Act, 43 U.S.C. Sec. 1732, and the
+1796 National Forest Management Act, 16 U.S.C. Sec. 1604.
+1797 (b) "Conservation lease" includes a lease that is wholly or partially similar to a lease
+1798 described in Subsection (1)(a).
+- 53 -
+
+H.B. 134 12-15 13:15
+1799 (c) "Conservation lease" does not include a conservation easement, as that term is
+1800 defined in Section 57-18-2.
+1801 (2)(a) "Ecosystem services" mean the natural and biological processes on a parcel of
+1802 land that benefit human well-being and quality of life.
+1803 (b) "Ecosystem services" include the:
+1804 (i) conversion of carbon dioxide to oxygen in plants through photosynthesis;
+1805 (ii) purification of in-stream surface water or groundwater by naturally-occurring
+1806 microorganisms, soil or bedrock percolation, or chemical detoxification; and
+1807 (iii) noncommercial recreational benefit of natural lands.
+1808 (3) "Interest in land" means any right, title, lien, claim, interest, or estate with respect to
+1809 land.
+1810 (4)(a) "Land" means all real property within the state.
+1811 (b) "Land" includes:
+1812 (i) agricultural land, as defined in Section 4-46-102;
+1813 (ii) land owned or controlled by a political subdivision;
+1814 (iii) land owned or controlled by a school district;
+1815 (iv) non-federal land, as defined in Section 9-9-402;
+1816 (v) private land;
+1817 (vi) public land;
+1818 (vii) state land, as defined in Subsection 9-9-402(14)(a);
+1819 (viii) waters of the state, as defined in Subsection [19-5-102(23)(a)] 19-5-102(24)(a);
+1820 and
+1821 (ix) subsurface land.
+1822 (c) "Land" does not include real property that is owned, controlled, or held in trust by
+1823 the federal government.
+1824 (5) "Land conveyance" means the transfer of any interest in land from one party to another.
+1825 (6)(a) "Natural asset company" means a company that has the meaning given under the
+1826 notice of the Securities and Exchange Commission titled Notice of Filing of
+1827 Proposed Rule Change To Amend the NYSE Listed Company Manual To Adopt
+1828 Listing Standards for Natural Asset Companies, 88 Fed. Reg. 68811, published
+1829 October 4, 2023.
+1830 (b) "Natural asset company" includes a company that is substantially similar to a
+1831 company described in Subsection (6)(a).
+1832 (7) "Restricted foreign entity" means:
+- 54 -
+
+12-15 13:15 H.B. 134
+1833 (a) a company that the United States Secretary of Defense is required to identify and
+1834 report as a military company under Section 1260H of the William M. (Mac)
+1835 Thornberry National Defense Authorization Act for Fiscal Year 2021, Pub. L. No.
+1836 116-283;
+1837 (b) an entity that the government of China, Iran, North Korea, or Russia owns or directly
+1838 controls;
+1839 (c) an affiliate, subsidiary, or holding company of an entity described in Subsection
+1840 (7)(a) or (b);
+1841 (d) a country with a commercial or defense industrial base of which an entity described
+1842 in Subsection (7)(a), (b), or (c) is a part;
+1843 (e) a state, province, region, prefecture, subdivision, or municipality of a country
+1844 described in Subsection (7)(d);
+1845 (f) an agency, bureau, committee, or department of a country described in Subsection
+1846 (7)(d); or
+1847 (g) an entity in which an entity described in Subsections (7)(a) through (f) maintains at
+1848 least a 25% ownership interest.
+1849 Section 39. Section 73-3d-401 is amended to read:
+1850 73-3d-401 (Effective 05/05/27). Definitions.
+1851 As used in this part:
+1852 (1) "Arbitration" means a private hearing before a neutral or panel of neutrals from the
+1853 department who hear the evidence, consider the contentions of the parties, and enters a
+1854 written award to resolve the issues presented.
+1855 (2) "Commission" means the [Conservation Commission created in Section 4-18-104] Utah
+1856 Commission of Agriculture created in Section 4-2-110.
+1857 (3) "Consequential damages" means the losses or injuries from the exercise of a preference
+1858 under this chapter that result in material losses to an interrupted user and that are
+1859 reasonably foreseeable to someone familiar with the industry where use is being made of
+1860 the water at the time the preference is exercised, including:
+1861 (a) loss of sales or operating revenue;
+1862 (b) damage to equipment; or
+1863 (c) damage to capital facilities or operational assets.
+1864 (4) "Department" means the Department of Agriculture and Food.
+1865 (5) "Fund" means the Agriculture Resource Development Fund created in Section 4-18-106.
+1866 (6) "Interrupted user" means a person whose beneficial use of water is interrupted by the
+- 55 -
+
+H.B. 134 12-15 13:15
+1867 preferential use of water under this chapter, and is:
+1868 (a) the holder or lessee of an approved application to appropriate water that is
+1869 interrupted;
+1870 (b) the record or equitable holder or lessee of a perfected water right that is interrupted;
+1871 or
+1872 (c) the owner, lessor, or lessee of a right to use water that is represented by shares of
+1873 stock in a mutual water company whose water rights are interrupted.
+1874 (7) "Mediation" means a private forum in which one or more impartial persons from the
+1875 department facilitate communication between the interrupted user and the preferential
+1876 user to promote a mutually acceptable resolution or settlement.
+1877 (8) "Preferential user" means a person specified in the executive order declaring a
+1878 temporary water shortage emergency who uses water preferentially during the temporary
+1879 water shortage emergency.
+1880 Section 40. Section 73-10g-203.5 is amended to read:
+1881 73-10g-203.5 (Effective 05/05/27) (Repealed 07/01/28). Definitions.
+1882 As used in this part:
+1883 (1) "Account" means the Agricultural Water Optimization Account created in Section
+1884 73-10g-204.
+1885 (2) "Agricultural water optimization" means the implementation of agricultural and water
+1886 management practices that maintain viable agriculture without increasing water
+1887 depletion to enhance water availability and minimize impacts on water supply, water
+1888 quality, and the environment.
+1889 (3) "Change application" means an application filed under Section 73-3-3.
+1890 (4) "Commission" means the Utah Commission of Agriculture created in Section 4-2-110.
+1891 [(4)] (5) "Committee" means the Agricultural Water Optimization Committee created in
+1892 Section 73-10g-205.
+1893 [(5) "Conservation commission" means the conservation commission created in Section
+1894 4-18-104.]
+1895 (6) "Department" means the Department of Agriculture and Food.
+1896 (7) "Funding application" means an application filed under Section 73-10g-206.
+1897 (8) "Saved water" means the same as that term is defined in Section 73-3-3.
+1898 Section 41. Section 73-10g-204 is amended to read:
+1899 73-10g-204 (Effective 05/05/27) (Repealed 07/01/28). Agricultural Water
+1900 Optimization Account.
+- 56 -
+
+12-15 13:15 H.B. 134
+1901 (1) There is created a restricted account within the General Fund called the "Agricultural
+1902 Water Optimization Account."
+1903 (2) The account consists of:
+1904 (a) appropriations from the Legislature;
+1905 (b) federal funds; and
+1906 (c) grants or donations from other public or private sources.
+1907 (3) Subject to appropriation, the [conservation ]commission may use money in the account
+1908 to:
+1909 (a) issue grants in accordance with Section 73-10g-206 to improve agricultural water
+1910 optimization; and
+1911 (b) fund research approved by the committee under Subsection 73-10g-205(7).
+1912 (4)(a) The department shall maintain the account and record the debits and credits made
+1913 to the account by the department.
+1914 (b) The Office of the Treasurer shall deposit interest and other earnings derived from
+1915 investment of money in the account into the account.
+1916 (5) The department and the Department of Natural Resources may use money in the
+1917 account for the administration of this part, except that the aggregate amount expended
+1918 under this Subsection (5) may not exceed 1.5% of the money appropriated to the grant
+1919 program described in Section 73-10g-206.
+1920 Section 42. Section 73-10g-206 is amended to read:
+1921 73-10g-206 (Effective 05/05/27) (Repealed 07/01/28). Agricultural water
+1922 optimization grants -- Demonstration of water savings.
+1923 (1) The [conservation ]commission may issue a grant described in Subsection
+1924 73-10g-204(3) in accordance with the procedures in this section.
+1925 (2)(a) The committee shall establish funding application periods during which a person
+1926 may apply for a grant under this part.
+1927 (b) During a funding application period, a person may file a funding application with the
+1928 department for preliminary screening of eligibility to receive a grant under this part,
+1929 including requisite water savings.
+1930 (c) The department shall screen the funding applications for eligibility.
+1931 (d) If the department determines that an applicant meets eligibility requirements and
+1932 proposes water savings, the department shall provide the applicant preliminary
+1933 approval.
+1934 (e) After receiving preliminary approval under Subsection (2)(d), the applicant may
+- 57 -
+
+H.B. 134 12-15 13:15
+1935 engage in a pre-filing consultation with the Division of Water Rights under
+1936 Subsection 73-3-3(2) to determine whether a change application is required to
+1937 accomplish the project proposed in the funding application or to quantify saved water.
+1938 (f) Once the Division of Water Rights determines whether the person is required to file a
+1939 change application, the person may complete the funding application process and file
+1940 the completed funding application with the committee.
+1941 (g) The committee shall review completed funding applications to rank the funding
+1942 applications and recommend to the [conservation ]commission which applicants
+1943 should receive a grant under this part for the relevant funding application period.
+1944 (h) The [conservation ]commission may issue a grant under this section only after
+1945 receipt of the recommendations of the committee.
+1946 (3) If the [conservation ]commission issues a grant under this part, before the grant
+1947 recipient may receive the grant money, the grant recipient shall:
+1948 (a) enter into a contract with the department that includes:
+1949 (i) the expectations for the grant recipient;
+1950 (ii) the life expectancy of a project;
+1951 (iii) the process of certifying completion; and
+1952 (iv) design requirements;
+1953 (b) file any needed change application and obtain a final order from the state engineer
+1954 approving the change application, including any judicial review of the state
+1955 engineer's order; and
+1956 (c) demonstrate how the grant recipient shall comply with the requirements of the final
+1957 order approving the related change application.
+1958 (4) A grant recipient shall comply with the monitoring and reporting requirements under the
+1959 contract described in Subsection (3)(a).
+1960 (5) The department shall:
+1961 (a) monitor the grant related activities of a grant recipient;
+1962 (b) certify a project funded by a grant once the project is complete;
+1963 (c) determine whether there are funding sources other than the account to fund the grant;
+1964 and
+1965 (d) provide information needed by the division or the Division of Water Rights to fulfill
+1966 the division's or the Division of Water Rights' statutory duties, including those
+1967 designated in this chapter.
+1968 (6) The department may:
+- 58 -
+
+12-15 13:15 H.B. 134
+1969 (a) conduct outreach campaigns related to the grant program, including the program's
+1970 purpose and expectations for grant recipients;
+1971 (b) solicit funding applications and assist persons in applying for a grant under this part;
+1972 (c) assist grant recipients in developing a project; and
+1973 (d) coordinate with federal agencies and the division for evaluation of funding
+1974 applications and for assistance with implementing projects for which funding has
+1975 been provided under this part.
+1976 (7) Grant money may be used by the department or a grant recipient for the hiring of
+1977 third-party consultants as appropriate to complete a project funded by grant money.
+1978 (8) The division, upon request from the committee, may assist with evaluation of funding
+1979 applications and implementation of projects funded under this part.
+1980 Section 43. Repealer.
+1981 This bill repeals:
+1982 Section 4-4-104, Unlawful acts specified.
+1983 Section 4-4-105, Maintenance of candling records -- Inspection of records.
+1984 Section 4-4-107, Exemptions from regulation.
+1985 Section 4-18-104, Conservation Commission created -- Composition -- Appointment --
+1986 Terms -- Compensation -- Attorney general to provide legal assistance.
+1987 Section 4-18-105, Conservation Commission -- Functions and duties.
+1988 Section 44. Effective Date.
+1989 This bill takes effect on May 5, 2027.
+- 59 -

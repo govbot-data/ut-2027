@@ -1,0 +1,1443 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-07 11:57 S.B. 30
+1 DUI and Alcohol Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Don L. Ipson
+House Sponsor: Stephanie Gricius
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Law Enforcement and Criminal Justice Interim Committee recommended this bill.
+6 Legislative Vote: 9 voting for 1 voting against 4 absent
+7 General Description:
+8 This bill amends provisions concerning alcohol and driving under the influence.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ requires a court, if an individual is convicted of an offense of knowingly selling, offering
+12 for sale, or furnishing an alcoholic product to a minor, to order that the individual be
+13 designated as an interdicted person;
+1 4 ▸ requires that a sign that an off-premise beer retailer displays contain language the
+15 Department of Alcoholic Beverage Services (department) establishes by rule;
+1 6 ▸ describes the language that the department shall require each off-premise beer retailer to
+17 display;
+1 8 ▸ requires that the department make a report to the Legislative Management Committee
+19 regarding the language that the department requires an off-premise beer retailer to
+20 display;
+2 1 ▸ lowers the blood or breath alcohol level for an "extreme DUI" from .16 to .10;
+2 2 ▸ expands the scope of offenses committed as a juvenile that may be used as a penalty
+23 enhancement for subsequent driving under the influence violations;
+2 4 ▸ lowers the blood or breath alcohol level from .16 to .10 for certain driving under the
+25 influence sentencing requirements;
+2 6 ▸ requires a court to designate an individual as a interdicted person if the person is
+27 convicted of driving under the influence;
+2 8 ▸ modifies the jail sentence for certain violations of refusal of a chemical test;
+2 9 ▸ requires certain driving or identification licenses, certificates, or cards that are issued to
+30 individuals who are under 21 years old to contain the language "No Alcohol Sale";
+S.B.
+30
+
+S.B. 30 12-07 11:57
+3 1 ▸ creates a new second degree felony penalty level for negligently operating a vehicle
+32 resulting in injury if the relevant injury meets certain criteria;
+3 3 ▸ requires a judge to impose consecutive sentences when sentencing a defendant for:
+34 ● certain violations of negligently operating a vehicle resulting in injury; and
+35 ● violations of negligently operating a vehicle resulting in death;
+3 6 ▸ requires a court, if an individual's probation conditions include a restriction on consuming
+37 alcohol, to order that the individual be designated as an interdicted person for the
+38 duration of the individual's probation;
+3 9 ▸ requires the Board of Pardons and Parole, if an individual's parole conditions include a
+40 restriction on consuming alcohol, to order that the individual be designated as an
+41 interdicted person for the duration of the individual's parole; and
+4 2 ▸ makes technical and conforming changes.
+43 Money Appropriated in this Bill:
+44 None
+45 Other Special Clauses:
+46 None
+47 Utah Code Sections Affected:
+48 AMENDS:
+49 32B-4-403, as last amended by Laws of Utah 2022, Chapter 447
+50 32B-7-202, as last amended by Laws of Utah 2026, Chapter 362
+51 41-6a-501, as last amended by Laws of Utah 2026, Chapter 362
+52 41-6a-505, as last amended by Laws of Utah 2026, Chapter 337
+53 41-6a-520.1, as last amended by Laws of Utah 2024, Chapter 197
+54 53-3-207, as last amended by Laws of Utah 2026, Chapter 344
+55 53-3-806, as last amended by Laws of Utah 2019, Chapter 232
+56 76-5-102.1, as last amended by Laws of Utah 2026, Chapter 291
+57 76-5-207, as last amended by Laws of Utah 2026, Chapter 291
+58 77-18-105, as last amended by Laws of Utah 2026, Chapter 291
+59 77-27-10, as last amended by Laws of Utah 2026, Chapter 291
+60
+61 Be it enacted by the Legislature of the state of Utah:
+62 Section 1. Section 32B-4-403 is amended to read:
+63 32B-4-403 . Unlawful sale, offer for sale, or furnishing to minor.
+64 (1) A person may not sell, offer for sale, or furnish an alcoholic product to a minor.
+- 2 -
+
+12-07 11:57 S.B. 30
+65 (2)(a)(i) Except as provided in Subsection (3), a person is guilty of a class B
+66 misdemeanor if the person who violates Subsection (1) negligently or recklessly
+67 fails to determine whether the recipient of the alcoholic product is a minor.
+68 (ii) As used in this Subsection (2)(a), "negligently" means with simple negligence.
+69 (b) Except as provided in Subsection (3), a person is guilty of a class A misdemeanor if
+70 the person who violates Subsection (1) knows the recipient of the alcoholic product is
+71 a minor.
+72 (3) This section does not apply to the furnishing of an alcoholic product to a minor in
+73 accordance with this title:
+74 (a) for medicinal purposes by:
+75 (i) the parent or guardian of the minor; or
+76 (ii) the health care practitioner of the minor, if the health care practitioner is
+77 authorized by law to write a prescription; or
+78 (b) as part of a religious organization's religious services.
+79 (4) A court shall designate an individual convicted under Subsection (2)(b) as an interdicted
+80 person for a period of 364 days and require the individual to surrender the individual's
+81 Utah driver license or Utah identification card.
+82 Section 2. Section 32B-7-202 is amended to read:
+83 32B-7-202 . General operational requirements for off-premise beer retailer.
+84 (1)(a) An off-premise beer retailer or staff of the off-premise beer retailer shall comply
+85 with the provisions of this title and any applicable rules made by the commission.
+86 (b) Failure to comply with this section may result in a suspension or revocation of a
+87 local license and, on or after July 1, 2018, disciplinary action in accordance with
+88 Chapter 3, Disciplinary Actions and Enforcement Act.
+89 (2)(a)(i) An off-premise beer retailer may not purchase, acquire, possess for the
+90 purpose of resale, or sell beer, except beer that the off-premise beer retailer
+91 lawfully purchases from:
+92 (A) a beer wholesaler licensee; or
+93 (B) a small brewer that manufactures the beer.
+94 (ii) A violation of Subsection (2)(a)(i) is a class A misdemeanor.
+95 (b)(i) If an off-premise beer retailer purchases beer under this Subsection (2) from a
+96 beer wholesaler licensee, the off-premise beer retailer shall purchase beer only
+97 from a beer wholesaler licensee who is designated by the manufacturer to sell beer
+98 in the geographical area in which the off-premise beer retailer is located, unless an
+- 3 -
+
+S.B. 30 12-07 11:57
+99 alternate wholesaler is authorized by the department to sell to the off-premise beer
+100 retailer as provided in Section 32B-13-301.
+101 (ii) A violation of Subsection (2)(b)(i) is a class B misdemeanor.
+102 (3) An off-premise beer retailer may not possess, sell, offer for sale, or furnish beer in a
+103 container larger than two liters.
+104 (4)(a) Staff of an off-premise beer retailer, while on duty, may not:
+105 (i) consume an alcoholic product; or
+106 (ii) be intoxicated.
+107 (b) A minor may not sell beer on the licensed premises of an off-premise beer retailer
+108 unless:
+109 (i) the sale is done under the supervision of a person 21 years old or older who is on
+110 the licensed premises; and
+111 (ii) the minor is at least 16 years old.
+112 (5) An off-premise beer retailer may not sell, offer for sale, or furnish an alcoholic product
+113 to:
+114 (a) a minor;
+115 (b) a person actually, apparently, or obviously intoxicated;
+116 (c) a known interdicted person; or
+117 (d) a known habitual drunkard.
+118 (6)(a) Subject to the other provisions of this Subsection (6), an off-premise beer retailer
+119 shall:
+120 (i) display all beer accessible by and visible to a patron in no more than two locations
+121 on the retail sales floor, each of which is:
+122 (A) a display cabinet, cooler, aisle, floor display, or room where beer is the only
+123 beverage displayed; and
+124 (B) not adjacent to a display of nonalcoholic beverages, unless the location is a
+125 cooler with a door from which the nonalcoholic beverages are not accessible,
+126 or the beer is separated from the display of nonalcoholic beverages by a display
+127 of one or more nonbeverage products or another physical divider; and
+128 (ii) display a sign in the area described in Subsection (6)(a)(i) that:
+129 (A) is prominent;
+130 (B) is easily readable by a consumer;
+131 (C) meets the requirements for format [established by ] that the commission
+132 establishes by rule; and
+- 4 -
+
+12-07 11:57 S.B. 30
+133 (D) [reads in print that is no smaller than .5 inches, bold type, "These beverages
+134 contain alcohol. Please read the label carefully."] meets the requirements the
+135 department establishes by rule in accordance with Subsection (13).
+136 (b) Notwithstanding Subsection (6)(a), a nonalcoholic beer may be displayed with beer
+137 if the nonalcoholic beer is labeled, packaged, or advertised as a nonalcoholic beer.
+138 (c) The requirements of this Subsection (6) apply to beer notwithstanding that it is
+139 labeled, packaged, or advertised as:
+140 (i) a malt cooler; or
+141 (ii) a beverage that may provide energy.
+142 (d) A violation of this Subsection (6) is an infraction.
+143 (e)(i) Except as provided in Subsection (6)(e)(ii), the provisions of Subsection
+144 (6)(a)(i) apply on and after May 9, 2017.
+145 (ii) For a beer retailer that operates two or more off-premise beer retailers, the
+146 provisions of Subsection (6)(a)(i) apply on and after August 1, 2017.
+147 (7)(a) Staff of an off-premise beer retailer who directly supervises the sale of beer or
+148 who sells beer to a patron for consumption off the premises of the off-premise beer
+149 retailer shall wear a unique identification badge:
+150 (i) on the front of the staff's clothing;
+151 (ii) visible above the waist;
+152 (iii) bearing the staff's:
+153 (A) first or last name;
+154 (B) initials; or
+155 (C) unique identification in letters or numbers; and
+156 (iv) with the number or letters on the unique identification badge being sufficiently
+157 large to be clearly visible and identifiable while engaging in or directly
+158 supervising the retail sale of beer.
+159 (b) An off-premise beer retailer shall make and maintain a record of each current staff's
+160 unique identification badge assigned by the off-premise beer retailer that includes the
+161 staff's:
+162 (i) full name;
+163 (ii) address; and
+164 (iii)(A) driver license number; or
+165 (B) similar identification number.
+166 (c) An off-premise beer retailer shall make available a record required to be made or
+- 5 -
+
+S.B. 30 12-07 11:57
+167 maintained under this Subsection (7) for immediate inspection by:
+168 (i) a peace officer;
+169 (ii) a representative of the local authority that issues the off-premise beer retailer
+170 license; or
+171 (iii) for an off-premise beer retailer state license, a representative of the commission
+172 or department.
+173 (d) A local authority may impose a fine of up to $250 against an off-premise beer
+174 retailer that does not comply or require the off-premise beer retailer's staff to comply
+175 with this Subsection (7).
+176 (8)(a) An off-premise beer retailer may sell, offer for sale, or furnish beer:
+177 (i) at a drive-through window;
+178 (ii) at a drive-up loading area, if the drive-up loading area is contiguous to the
+179 off-premise beer retailer's licensed premises; or
+180 (iii) subject to Subsection (8)(b), at a designated parking stall.
+181 (b)(i) An off-premise beer retailer shall ensure that a parking stall described in
+182 Subsection (8)(a)(iii) is:
+183 (A) located on property that the off-premise beer retailer owns or has a legal right
+184 to occupy;
+185 (B) designated for picking up pre-ordered items from the off-premise beer retailer;
+186 and
+187 (C) labeled in a conspicuous manner that communicates the purpose described in
+188 Subsection (8)(b)(i)(B).
+189 (ii) An off-premise beer retailer may not sell, offer for sale, or furnish beer at a
+190 designated parking stall described in Subsection (8)(a)(iii) unless:
+191 (A) the off-premise beer retailer ensures that the individual purchasing the beer
+192 purchases the beer before parking in the designated parking stall;
+193 (B) the off-premise beer retailer delivers the beer directly from the off-premise
+194 beer retailer's licensed premises to the designated parking stall;
+195 (C) at the designated parking stall, staff of the off-premise beer retailer verifies the
+196 purchaser's age in accordance with Section 32B-1-407; and
+197 (D) the off-premise beer retailer maintains video surveillance of the designated
+198 parking stall.
+199 (c) Nothing in this Subsection (8) modifies the other requirements of this section.
+200 (d) Staff of an off-premise beer retailer that sells, offers for sale, or furnishes beer in
+- 6 -
+
+12-07 11:57 S.B. 30
+201 accordance with this Subsection (8) shall comply with the training requirements
+202 described in Section 32B-1-703.
+203 (9) An off-premise beer retailer may not on the licensed premises:
+204 (a) engage in or permit any form of:
+205 (i) gambling, as defined in Section 76-9-1401; or
+206 (ii) fringe gambling, as defined in Section 76-9-1401;
+207 (b) have any fringe gaming device, video gaming device, or gambling device or record
+208 as defined in Section 76-9-1401; or
+209 (c) engage in or permit a contest, game, gaming scheme, or gaming device that requires
+210 the risking of something of value for a return or for an outcome when the return or
+211 outcome is based upon an element of chance, excluding the playing of an amusement
+212 device that confers only an immediate and unrecorded right of replay not
+213 exchangeable for value.
+214 (10) An off-premise beer retailer may not knowingly allow a person on the licensed
+215 premises to, in violation of Title 58, Chapter 37, Controlled Substances, or Title 76,
+216 Chapter 18, Part 2, Offenses Concerning Controlled Substances, or Part 3, Offenses
+217 Concerning Drug Paraphernalia:
+218 (a) sell, distribute, possess, or use a controlled substance, as defined in Section 58-37-101;
+219 or
+220 (b) use, deliver, or possess, with the intent to deliver, drug paraphernalia, as defined in
+221 Section 76-18-301.
+222 (11) An off-premise beer retailer may not sell, offer for sale, or furnish a beer that is
+223 intended to be frozen and consumed in a manner other than as a beverage, including beer
+224 in the form of a freeze pop, popsicle, ice cream, or sorbet.
+225 (12)(a) Before the sale or furnishing of an alcoholic product to an individual, an
+226 off-premise beer retailer shall require that the individual provide proof of age.
+227 (b) If the proof of age provided required by Subsection (12)(a) is a Utah driver license or
+228 an identification card, the off-premise beer retailer shall verify that the individual is
+229 not an interdicted person.
+230 (13)(a) The department shall make rules, in accordance with Title 63G, Chapter 3, Utah
+231 Administrative Rulemaking Act, that establish the language that a sign described in
+232 Subsection (6)(a)(ii) shall contain.
+233 (b) The department's rules for a sign described in Subsection (13)(a) shall include
+234 requirements for:
+- 7 -
+
+S.B. 30 12-07 11:57
+235 (i) the words, in no smaller than .5 inches, bold font, "These beverages contain
+236 alcohol. Please read the label carefully.";
+237 (ii) a notice of the risk an individual incurs by operating a motor vehicle while under
+238 the influence of alcohol;
+239 (iii) a notice of the general health risks associated with consuming alcohol; and
+240 (iv) any other language the department deems necessary.
+241 (c) Once during each even-numbered year, the department shall submit a report to the
+242 Legislative Management Committee that states:
+243 (i) the current language the department requires in accordance with this Subsection
+244 (13);
+245 (ii) each change the department has made to the language since the department's
+246 immediately preceding report; and
+247 (iii) any legislative changes that the department recommends that relate to Subsection
+248 (6).
+249 Section 3. Section 41-6a-501 is amended to read:
+250 41-6a-501 . Definitions.
+251 (1) As used in this part:
+252 (a) "Actual physical control" is determined by a consideration of the totality of the
+253 circumstances, but does not include a circumstance in which:
+254 (i) the person is asleep inside the vehicle;
+255 (ii) the person is not in the driver's seat of the vehicle;
+256 (iii) the engine of the vehicle is not running;
+257 (iv) the vehicle is lawfully parked; and
+258 (v) under the facts presented, it is evident that the person did not drive the vehicle to
+259 the location while under the influence of alcohol, a drug, or the combined
+260 influence of alcohol and any drug.
+261 (b) "Assessment" means an in-depth clinical interview with a licensed mental health
+262 therapist:
+263 (i) used to determine if a person is in need of:
+264 (A) substance abuse treatment that is obtained at a substance abuse program;
+265 (B) an educational series; or
+266 (C) a combination of Subsections (1)(b)(i)(A) and (B); and
+267 (ii) that is approved by the Division of Integrated Healthcare in accordance with
+268 Section 26B-5-104.
+- 8 -
+
+12-07 11:57 S.B. 30
+269 (c) "Driving under the influence court" means a court that is approved as a driving under
+270 the influence court by the Judicial Council according to standards established by the
+271 Judicial Council.
+272 (d) "Drug" or "drugs" means:
+273 (i) a controlled substance as defined in Section 58-37-101;
+274 (ii) a drug as defined in Section 58-17b-102; or
+275 (iii) a substance that, when knowingly, intentionally, or recklessly taken into the
+276 human body, can impair the ability of a person to safely operate a motor vehicle.
+277 (e) "Educational series" means an educational series obtained at a substance abuse
+278 program that is approved by the Division of Integrated Healthcare in accordance with
+279 Section 26B-5-104.
+280 (f) "Extreme DUI" means an offense of driving under the influence under Section [
+281 41-1a-502] 41-6a-502 where there is admissible evidence that the individual:
+282 (i) had a blood or breath alcohol level of [.16 ] .10 or higher;
+283 (ii) had a blood or breath alcohol level of .05 or higher in addition to any measurable
+284 controlled substance; or
+285 (iii) had a combination of two or more controlled substances in the individual's body
+286 that were not:
+287 (A) recommended in accordance with Title 26B, Chapter 4, Part 2, Cannabinoid
+288 Research and Medical Cannabis; or
+289 (B) prescribed.
+290 (g) "Negligence" means simple negligence, the failure to exercise that degree of care
+291 that an ordinarily reasonable and prudent person exercises under like or similar
+292 circumstances.
+293 (h) "Novice learner driver" means an individual who:
+294 (i) has applied for a Utah driver license;
+295 (ii) has not previously held a driver license in this state or another state; and
+296 (iii) has not completed the requirements for issuance of a Utah driver license.
+297 (i) "Screening" means a preliminary appraisal of a person:
+298 (i) used to determine if the person is in need of:
+299 (A) an assessment; or
+300 (B) an educational series; and
+301 (ii) that is approved by the Division of Integrated Healthcare in accordance with
+302 Section 26B-5-104.
+- 9 -
+
+S.B. 30 12-07 11:57
+303 (j) "Serious bodily injury" means bodily injury that creates or causes:
+304 (i) serious permanent disfigurement;
+305 (ii) protracted loss or impairment of the function of any bodily member or organ; or
+306 (iii) a substantial risk of death.
+307 (k) "Substance abuse treatment" means treatment obtained at a substance abuse program
+308 that is approved by the Division of Integrated Healthcare in accordance with Section
+309 26B-5-104.
+310 (l) "Substance abuse treatment program" means a state licensed substance abuse
+311 program.
+312 (m)(i) "Vehicle" or "motor vehicle" means a vehicle or motor vehicle as defined in
+313 Section 41-6a-102[; and] .
+314 (ii) "Vehicle" or "motor vehicle" includes:
+315 (A) an off-highway vehicle as defined under Section 41-22-2; and
+316 (B) a motorboat as defined in Section 73-18-2.
+317 (2) As used in Sections 41-6a-502 and 41-6a-520.1:
+318 (a) "Conviction" means any conviction arising from a separate episode of driving for a
+319 violation of:
+320 (i) driving under the influence under Section 41-6a-502;
+321 (ii)(A) for an offense committed before July 1, 2008, alcohol, any drug, or a
+322 combination of both-related reckless driving under Sections 41-6a-512 and
+323 41-6a-528; or
+324 (B) for an offense committed on or after July 1, 2008, impaired driving under
+325 Section 41-6a-502.5;
+326 (iii) driving with any measurable controlled substance that is taken illegally in the
+327 body under Section 41-6a-517;
+328 (iv) local ordinances similar to Section 41-6a-502, alcohol, any drug, or a
+329 combination of both-related reckless driving, or impaired driving under Section
+330 41-6a-502.5 adopted in compliance with Section 41-6a-510;
+331 (v) Section 76-5-207;
+332 (vi) operating a motor vehicle with any amount of a controlled substance in an
+333 individual's body and causing serious bodily injury or death, as codified before
+334 May 4, 2022, Laws of Utah 2021, Chapter 236, Section 1, Subsection
+335 58-37-8(2)(g);
+336 (vii) negligently operating a vehicle resulting in injury under Section 76-5-102.1;
+- 10 -
+
+12-07 11:57 S.B. 30
+337 (viii) a violation described in Subsections (2)(a)(i) through (vii), which judgment of
+338 conviction is reduced under Section 76-3-402;
+339 (ix) refusal of a chemical test under Subsection 41-6a-520.1(1); or
+340 (x) statutes or ordinances previously in effect in this state or in effect in any other
+341 state, the United States, or any district, possession, or territory of the United States
+342 which would constitute a violation of Section 41-6a-502 or alcohol, any drug, or a
+343 combination of both-related reckless driving if committed in this state, including
+344 punishments administered under 10 U.S.C. Sec. 815.
+345 (b) A plea of guilty or no contest to a violation described in Subsections (2)(a)(i)
+346 through (x) which plea was held in abeyance under Title 77, Chapter 2a, Pleas in
+347 Abeyance, prior to July 1, 2008, is the equivalent of a conviction, even if the charge
+348 has been subsequently reduced or dismissed in accordance with the plea in abeyance
+349 agreement, for purposes of:
+350 (i) enhancement of penalties under this part; and
+351 (ii) expungement under Title 77, Chapter 40a, Expungement of Criminal Records.
+352 (c) An admission in juvenile court to a violation of Section 41-6a-502[ in juvenile court] ,
+353 41-6a-502.5, 41-6a-517, or 41-6a-520.1, arising from a separate episode of driving, is
+354 the equivalent of a conviction, even if the [charge] petition has been subsequently
+355 dismissed in accordance with the Utah Rules of Juvenile Procedure, for the purposes
+356 of enhancement of penalties under:
+357 (i) this part;
+358 (ii) negligently operating a vehicle resulting in injury under Section 76-5-102.1; and
+359 (iii) automobile homicide under Section 76-5-207.
+360 (3) As used in Section 41-6a-505, "controlled substance" does not include an inactive
+361 metabolite of a controlled substance.
+362 Section 4. Section 41-6a-505 is amended to read:
+363 41-6a-505 . Sentencing requirements for driving under the influence of alcohol,
+364 drugs, or a combination of both violations.
+365 (1) As part of any sentence for a first conviction of extreme DUI:
+366 (a) the court shall:
+367 (i)(A) impose a jail sentence of not less than five days; or
+368 (B) impose a jail sentence of not less than two days in addition to home
+369 confinement of not fewer than 30 consecutive days through the use of
+370 electronic monitoring that includes a substance abuse testing instrument in
+- 11 -
+
+S.B. 30 12-07 11:57
+371 accordance with Section 41-6a-506;
+372 (ii) order the individual to participate in a screening;
+373 (iii) order the individual to participate in an assessment, if it is found appropriate by a
+374 screening under Subsection (1)(a)(ii);
+375 (iv) order the individual to participate in an educational series if the court does not
+376 order substance abuse treatment as described under Subsection (1)(b);
+377 (v) impose a fine of not less than $700;
+378 (vi) order probation for the individual in accordance with Section 41-6a-507;
+379 (vii)(A) order the individual to pay the administrative impound fee described in
+380 Section 41-6a-1406; or
+381 (B) if the administrative impound fee was paid by a party described in Subsection
+382 41-6a-1406(6)(a), other than the individual sentenced, order the individual
+383 sentenced to reimburse the party;
+384 (viii)(A) order the individual to pay the towing and storage fees described in
+385 Section 72-9-603; or
+386 (B) if the towing and storage fees were paid by a party described in Subsection
+387 41-6a-1406(6)(a), other than the individual sentenced, order the individual
+388 sentenced to reimburse the party;
+389 (ix) unless the court determines and states on the record that an ignition interlock
+390 system is not necessary for the safety of the community and in the best interest of
+391 justice, order the installation of an ignition interlock system as described in
+392 Section 41-6a-518; and
+393 (x) designate the individual as an interdicted person for [a period of time not to
+394 exceed ]the entirety of the individual's probationary period, unless the court finds
+395 good cause to order a shorter or longer time, and require the individual to
+396 surrender the individual's Utah driver license or Utah identification card; and
+397 (b) the court may:
+398 (i) order the individual to obtain substance abuse treatment if the substance abuse
+399 treatment program determines that substance abuse treatment is appropriate;
+400 (ii) order the individual to participate in a 24-7 sobriety program as defined in
+401 Section 41-6a-515.5 if the individual is 21 years old or older; or
+402 (iii) order a combination of Subsections (1)(b)(i) and (ii).
+403 (2)(a) If an individual described in Subsection (1) is participating in a 24-7 sobriety
+404 program as defined in Section 41-6a-515.5, the court may suspend the jail sentence
+- 12 -
+
+12-07 11:57 S.B. 30
+405 imposed under Subsection (1)(a).
+406 (b) If an individual described in Subsection (1) fails to successfully complete all of the
+407 requirements of the 24-7 sobriety program, the court shall impose the suspended jail
+408 sentence described in Subsection (2)(a).
+409 (3) As part of any sentence for any first conviction of Section 41-6a-502 not described in
+410 Subsection (1):
+411 (a) the court shall:
+412 (i)(A) impose a jail sentence of not less than two days; or
+413 (B) require the individual to work in a compensatory-service work program for
+414 not less than 48 hours;
+415 (ii) order the individual to participate in a screening;
+416 (iii) order the individual to participate in an assessment, if it is found appropriate by a
+417 screening under Subsection (3)(a)(ii);
+418 (iv) order the individual to participate in an educational series if the court does not
+419 order substance abuse treatment as described under Subsection (3)(b);
+420 (v) impose a fine of not less than $700;
+421 (vi)(A) order the individual to pay the administrative impound fee described in
+422 Section 41-6a-1406; or
+423 (B) if the administrative impound fee was paid by a party described in Subsection
+424 41-6a-1406(6)(a), other than the individual sentenced, order the individual
+425 sentenced to reimburse the party;[ and]
+426 (vii)(A) order the individual to pay the towing and storage fees described in
+427 Section 72-9-603; or
+428 (B) if the towing and storage fees were paid by a party described in Subsection
+429 41-6a-1406(6)(a), other than the individual sentenced, order the individual
+430 sentenced to reimburse the party; and
+431 (viii) designate the individual as an interdicted person for the entirety of the
+432 individual's probationary period, unless the court finds good cause to order a
+433 shorter or longer time, and require the individual to surrender the individual's Utah
+434 driver license or Utah identification card; and
+435 (b) the court may:
+436 (i) order the individual to obtain substance abuse treatment if the substance abuse
+437 treatment program determines that substance abuse treatment is appropriate;
+438 (ii) order probation for the individual in accordance with Section 41-6a-507;
+- 13 -
+
+S.B. 30 12-07 11:57
+439 (iii) order the individual to participate in a 24-7 sobriety program as defined in
+440 Section 41-6a-515.5 if the individual is 21 years old or older; or
+441 (iv) order a combination of Subsections (3)(b)(i) through (iii)[; or] .
+442 [(v) designate the individual as an interdicted person for a period of time not to
+443 exceed the probationary period, unless the court finds good cause to order a
+444 shorter or longer time, and require the individual to surrender the individual's Utah
+445 driver license or Utah identification card.]
+446 (4)(a) If an individual described in Subsection (3) is participating in a 24-7 sobriety
+447 program as defined in Section 41-6a-515.5, the court may suspend the jail sentence
+448 imposed under Subsection (3)(a).
+449 (b) If an individual described in Subsection (4)(a) fails to successfully complete all of
+450 the requirements of the 24-7 sobriety program, the court shall impose the suspended
+451 jail sentence described in Subsection (4)(a).
+452 (5) If an individual has a prior conviction as defined in Section 41-6a-501 that is within 10
+453 years of the current conviction under Section 41-6a-502 or the commission of the
+454 offense upon which the current conviction amounts to extreme DUI:
+455 (a) the court shall:
+456 (i)(A) impose a jail sentence of not less than 20 days;
+457 (B) impose a jail sentence of not less than 10 days in addition to home
+458 confinement of not fewer than 60 consecutive days through the use of
+459 electronic monitoring that includes a substance abuse testing instrument in
+460 accordance with Section 41-6a-506; or
+461 (C) impose a jail sentence of not less than 10 days in addition to ordering the
+462 individual to obtain substance abuse treatment, if the court finds that substance
+463 abuse treatment is more likely to reduce recidivism and is in the interests of
+464 public safety;
+465 (ii) order the individual to participate in a screening;
+466 (iii) order the individual to participate in an assessment, if it is found appropriate by a
+467 screening under Subsection (5)(a)(ii);
+468 (iv) order the individual to participate in an educational series if the court does not
+469 order substance abuse treatment as described under Subsection (5)(b);
+470 (v) impose a fine of not less than $800;
+471 (vi) order probation for the individual in accordance with Section 41-6a-507;
+472 (vii) order the installation of an ignition interlock system as described in Section
+- 14 -
+
+12-07 11:57 S.B. 30
+473 41-6a-518;
+474 (viii)(A) order the individual to pay the administrative impound fee described in
+475 Section 41-6a-1406; or
+476 (B) if the administrative impound fee was paid by a party described in Subsection
+477 41-6a-1406(6)(a), other than the individual sentenced, order the individual
+478 sentenced to reimburse the party;
+479 (ix)(A) order the individual to pay the towing and storage fees described in
+480 Section 72-9-603; or
+481 (B) if the towing and storage fees were paid by a party described in Subsection
+482 41-6a-1406(6)(a), other than the individual sentenced, order the individual
+483 sentenced to reimburse the party; and
+484 (x) designate the individual as an interdicted person for [a period of time not to
+485 exceed ]the entirety of the individual's probationary period, unless the court finds
+486 good cause to order a shorter or longer time, and require the individual to
+487 surrender the individual's Utah driver license or Utah identification card; and
+488 (b) the court may:
+489 (i) order the individual to obtain substance abuse treatment if the substance abuse
+490 treatment program determines that substance abuse treatment is appropriate;
+491 (ii) order the individual to participate in a 24-7 sobriety program as defined in
+492 Section 41-6a-515.5 if the individual is 21 years old or older; or
+493 (iii) order a combination of Subsections (5)(b)(i) and (ii).
+494 (6)(a) If an individual described in Subsection (5) is participating in a 24-7 sobriety
+495 program as defined in Section 41-6a-515.5, the court may suspend the jail sentence
+496 imposed under Subsection (5)(a) after the individual has served a minimum of:
+497 (i) five days of the jail sentence for a second offense; or
+498 (ii) 10 days of the jail sentence for a third or subsequent offense.
+499 (b) If an individual described in Subsection (6)(a) fails to successfully complete all of
+500 the requirements of the 24-7 sobriety program, the court shall impose the suspended
+501 jail sentence described in Subsection (6)(a).
+502 (7) If an individual has a prior conviction as defined in Section 41-6a-501 that is within 10
+503 years of the current conviction under Section 41-6a-502 or the commission of the
+504 offense upon which the current conviction is based and that does not qualify under
+505 Subsection (5):
+506 (a) the court shall:
+- 15 -
+
+S.B. 30 12-07 11:57
+507 (i)(A) impose a jail sentence of not less than 10 days; or
+508 (B) impose a jail sentence of not less than 5 days in addition to home confinement
+509 of not fewer than 30 consecutive days through the use of electronic monitoring
+510 that includes a substance abuse testing instrument in accordance with Section
+511 41-6a-506;
+512 (ii) order the individual to participate in a screening;
+513 (iii) order the individual to participate in an assessment, if it is found appropriate by a
+514 screening under Subsection (7)(a)(ii);
+515 (iv) order the individual to participate in an educational series if the court does not
+516 order substance abuse treatment as described under Subsection (7)(b);
+517 (v) impose a fine of not less than $800;
+518 (vi) order probation for the individual in accordance with Section 41-6a-507;
+519 (vii)(A) order the individual to pay the administrative impound fee described in
+520 Section 41-6a-1406; or
+521 (B) if the administrative impound fee was paid by a party described in Subsection
+522 41-6a-1406(6)(a), other than the individual sentenced, order the individual
+523 sentenced to reimburse the party;[ and]
+524 (viii)(A) order the individual to pay the towing and storage fees described in
+525 Section 72-9-603; or
+526 (B) if the towing and storage fees were paid by a party described in Subsection
+527 41-6a-1406(6)(a), other than the individual sentenced, order the individual
+528 sentenced to reimburse the party; and
+529 (ix) designate the individual as an interdicted person for the entirety of the
+530 individual's probationary period, unless the court finds good cause to order a
+531 shorter or longer time, and require the individual to surrender the individual's Utah
+532 driver license or Utah identification card; and
+533 (b) the court may:
+534 (i) order the individual to obtain substance abuse treatment if the substance abuse
+535 treatment program determines that substance abuse treatment is appropriate;
+536 (ii) order the individual to participate in a 24-7 sobriety program as defined in
+537 Section 41-6a-515.5 if the individual is 21 years old or older; or
+538 (iii) order a combination of Subsections (7)(b)(i) and (ii)[; or] .
+539 [(iv) designate the individual as an interdicted person for a period of time not to
+540 exceed the probationary period, unless the court finds good cause to order a
+- 16 -
+
+12-07 11:57 S.B. 30
+541 shorter or longer time, and require the individual to surrender the individual's Utah
+542 driver license or Utah identification card.]
+543 (8)(a) If an individual described in Subsection (7) is participating in a 24-7 sobriety
+544 program as defined in Section 41-6a-515.5, the court may suspend the jail sentence
+545 imposed under Subsection (7)(a) after the individual has served a minimum of:
+546 (i) five days of the jail sentence for a second offense; or
+547 (ii) 10 days of the jail sentence for a third or subsequent offense.
+548 (b) If an individual described in Subsection (8)(a) fails to successfully complete all of
+549 the requirements of the 24-7 sobriety program, the court shall impose the suspended
+550 jail sentence described in Subsection (8)(a).
+551 (9) Under Subsection 41-6a-502(2)(c), if the court suspends the execution of a prison
+552 sentence and places the defendant on probation for a conviction of extreme DUI, the
+553 court shall:
+554 (a) impose a fine of not less than $1,500;
+555 (b) impose a jail sentence of not less than 120 days;
+556 (c) order home confinement of not fewer than 120 consecutive days through the use of
+557 electronic monitoring that includes a substance abuse testing instrument in
+558 accordance with Section 41-6a-506;
+559 (d) order supervised probation; and
+560 (e) designate the individual as an interdicted person for [a period of time not to exceed ]
+561 the entirety of the individual's probationary period, unless the court finds good cause
+562 to order a shorter or longer time, and require the individual to surrender the
+563 individual's Utah driver license or Utah identification card.
+564 (10)(a) For Subsection (9) or Subsection 41-6a-502(2)(c)(i), the court:
+565 (i) shall impose an order requiring the individual to obtain a screening and
+566 assessment for alcohol and substance abuse, and treatment as appropriate; and
+567 (ii) may impose an order requiring the individual to participate in a 24-7 sobriety
+568 program as defined in Section 41-6a-515.5 if the individual is 21 years old or
+569 older.
+570 (b) If an individual described in Subsection (10)(a)(ii) fails to successfully complete all
+571 of the requirements of the 24-7 sobriety program, the court shall impose the
+572 suspended prison sentence described in Subsection (9).
+573 (11) Under Subsection 41-6a-502(2)(c), if the court suspends the execution of a prison
+574 sentence and places the defendant on probation with a sentence not described in
+- 17 -
+
+S.B. 30 12-07 11:57
+575 Subsection (9), the court shall impose:
+576 (a) a fine of not less than $1,500;
+577 (b) a jail sentence of not less than 60 days;
+578 (c) home confinement of not fewer than 60 consecutive days through the use of
+579 electronic monitoring that includes a substance abuse testing instrument in
+580 accordance with Section 41-6a-506; and
+581 (d) supervised probation.
+582 (12)(a)(i) Except as described in Subsection (12)(a)(ii), a court may not suspend the
+583 requirements of this section.
+584 (ii) A court may suspend requirements as described in Subsection (2), (4), (6), or (8).
+585 (b) A court, with stipulation of both parties and approval from the judge, may convert a
+586 jail sentence required in this section to electronic home confinement.
+587 (c) A court may order a jail sentence imposed as a condition of misdemeanor probation
+588 under this section to be served in multiple two-day increments at weekly intervals if
+589 the court determines that separate jail increments are necessary to ensure the
+590 defendant can serve the statutorily required jail term and maintain employment.
+591 (13) If an individual is convicted of a violation of Section 41-6a-502 and there is admissible
+592 evidence that the individual had a blood or breath alcohol level of [.16] .10 or higher, the
+593 court shall order the following, or describe on record why the order or orders are not
+594 appropriate:
+595 (a) treatment as described under Subsection (1)(b), (3)(b), (5)(b), or (7)(b); and
+596 (b) one or more of the following:
+597 (i) the installation of an ignition interlock system as a condition of probation for the
+598 individual in accordance with Section 41-6a-518;
+599 (ii) the imposition of an ankle attached continuous transdermal alcohol monitoring
+600 device or remote alcohol monitor as a condition of probation for the individual; or
+601 (iii) the imposition of home confinement through the use of electronic monitoring in
+602 accordance with Section 41-6a-506.
+603 (14) If a court enters a class A misdemeanor or felony conviction that meets the definition
+604 of extreme DUI:
+605 (a) the sentencing court shall note the extreme DUI in the judgment of commitment; and
+606 (b) the Board of Pardons and Parole shall consider the extreme DUI when calculating
+607 the sentencing guideline.
+608 Section 5. Section 41-6a-520.1 is amended to read:
+- 18 -
+
+12-07 11:57 S.B. 30
+609 41-6a-520.1 . Refusing a chemical test.
+610 (1) An actor commits refusing a chemical test if:
+611 (a) a peace officer issues the warning required in Subsection 41-6a-520(2)(a);
+612 (b) a court issues a warrant to draw and test the blood; and
+613 (c) after Subsections (1)(a) and (b), the actor refuses to submit to a test of the actor's
+614 blood.
+615 (2)(a) A violation of Subsection (1) is a class B misdemeanor.
+616 (b) Notwithstanding Subsection (2)(a), a violation of Subsection (1) is a class A
+617 misdemeanor if the actor:
+618 (i) has a passenger younger than 16 years old in the vehicle at the time the officer had
+619 grounds to believe the actor was driving under the influence;
+620 (ii) is 21 years old or older and has a passenger younger than 18 years old in the
+621 vehicle at the time the officer had grounds to believe the actor was driving under
+622 the influence;
+623 (iii) also violated Section 41-6a-712 or 41-6a-714 at the time of the offense; or
+624 (iv) has one prior conviction within 10 years of:
+625 (A) the current conviction under Subsection (1); or
+626 (B) the commission of the offense upon which the current conviction is based.
+627 (c) Notwithstanding Subsection (2)(a), a violation of Subsection (1) is a third degree
+628 felony if:
+629 (i) the actor has two or more prior convictions, each of which is within 10 years of:
+630 (A) the current conviction; or
+631 (B) the commission of the offense upon which the current conviction is based; or
+632 (ii) the current conviction is at any time after:
+633 (A) a felony conviction; or
+634 (B) any conviction described in Subsection (2)(c)(ii)(A) for which judgment of
+635 conviction is reduced under Section 76-3-402.
+636 (3) As part of any sentence for a conviction of violating this section, the court shall impose
+637 the same sentencing as outlined for driving under the influence violations in Section
+638 41-6a-505, based on whether this is a first, second, or subsequent conviction, with the
+639 following modifications:
+640 (a) any jail sentence shall be 24 consecutive hours more than is required for an extreme
+641 DUI under Section 41-6a-505;
+642 (b) any fine imposed shall be $100 more than is required under Section 41-6a-505; and
+- 19 -
+
+S.B. 30 12-07 11:57
+643 (c) the court shall order one or more of the following:
+644 (i) the installation of an ignition interlock system as a condition of probation for the
+645 individual, in accordance with Section 41-6a-518;
+646 (ii) the imposition of an ankle attached continuous transdermal alcohol monitoring
+647 device as a condition of probation for the individual; or
+648 (iii) the imposition of home confinement through the use of electronic monitoring, in
+649 accordance with Section 41-6a-506.
+650 (4)(a) The offense of refusing a chemical test under this section does not merge with any
+651 violation of Section 32B-4-409, 41-6a-502, 41-6a-517, or 41-6a-530.
+652 (b) In accordance with Subsection 77-2a-3(8), a guilty or no contest plea to an offense of
+653 refusal to submit to a chemical test under this section may not be held in abeyance.
+654 (5) An actor is guilty of a separate offense under Subsection (1) for each passenger in the
+655 vehicle that is younger than 16 years old at the time the officer had grounds to believe
+656 the actor was driving under the influence.
+657 Section 6. Section 53-3-207 is amended to read:
+658 53-3-207 . License certificates or driving privilege cards issued to drivers by class
+659 of motor vehicle -- Contents -- Release of anatomical gift information -- Temporary
+660 licenses or driving privilege cards -- Minors' licenses, cards, and permits -- Violation.
+661 (1) As used in this section:
+662 (a) "Authorized guardian" means:
+663 (i) the parent or legal guardian of a child who:
+664 (A) is under 18 years old; and
+665 (B) has an invisible condition; or
+666 (ii) the legal guardian or conservator of an adult who:
+667 (A) is 18 years old or older; and
+668 (B) has an invisible condition.
+669 (b) "Driving privilege" means the privilege granted under this chapter to drive a motor
+670 vehicle.
+671 (c) "First responder" means:
+672 (i) a law enforcement officer, as defined in Section 53-13-103;
+673 (ii) an emergency medical technician, as defined in Section 53-2e-101;
+674 (iii) an advanced emergency medical technician, as defined in Section 53-2e-101;
+675 (iv) a paramedic, as defined in Section 53-2e-101;
+676 (v) a firefighter, as defined in Section 53H-11-306; or
+- 20 -
+
+12-07 11:57 S.B. 30
+677 (vi) a dispatcher, as defined in Section 53-6-102.
+678 (d) "Governmental entity" means the state or a political subdivision of the state.
+679 (e) "Health care professional" means:
+680 (i) a licensed physician, physician assistant, nurse practitioner, or mental health
+681 therapist; or
+682 (ii) any other licensed health care professional the division designates by rule made in
+683 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act.
+684 (f) "Invisible condition" means a physical or mental condition that may interfere with an
+685 individual's ability to communicate with a first responder, including:
+686 (i) a communication impediment;
+687 (ii) hearing loss;
+688 (iii) blindness or a visual impairment;
+689 (iv) autism spectrum disorder;
+690 (v) a drug allergy;
+691 (vi) Alzheimer's disease or dementia;
+692 (vii) post-traumatic stress disorder;
+693 (viii) traumatic brain injury;
+694 (ix) schizophrenia;
+695 (x) epilepsy;
+696 (xi) a developmental disability;
+697 (xii) Down syndrome;
+698 (xiii) diabetes;
+699 (xiv) a heart condition; or
+700 (xv) any other condition approved by the department.
+701 (g) "Invisible condition identification symbol" means a symbol or alphanumeric code
+702 that indicates that an individual is an individual with an invisible condition.
+703 (h) "Political subdivision" means any county, city, town, school district, public transit
+704 district, community reinvestment agency, special improvement or taxing district,
+705 special district, special service district, an entity created by an interlocal agreement
+706 adopted under Title 11, Chapter 13, Interlocal Cooperation Act, or other
+707 governmental subdivision or public corporation.
+708 (i) "State" means this state, and includes any office, department, agency, authority,
+709 commission, board, institution, hospital, college, university, children's justice center,
+710 or other instrumentality of the state.
+- 21 -
+
+S.B. 30 12-07 11:57
+711 (2)(a) The division shall issue to every individual privileged to drive a motor vehicle, a
+712 regular license certificate, a limited-term license certificate, or a driving privilege
+713 card indicating the type or class of motor vehicle the individual may drive.
+714 (b) An individual may not drive a class of motor vehicle unless granted the privilege in
+715 that class.
+716 (3)(a) Every regular license certificate, limited-term license certificate, or driving
+717 privilege card shall bear:
+718 (i) the distinguishing number assigned to the individual by the division;
+719 (ii) the name, birth date, and Utah residence address of the individual;
+720 (iii) a brief description of the individual for the purpose of identification;
+721 (iv) any restrictions imposed on the license under Section 53-3-208;
+722 (v) a photograph of the individual;
+723 (vi) a photograph or other facsimile of the individual's signature;
+724 (vii) an indication whether the individual intends to make an anatomical gift under
+725 Title 26B, Chapter 8, Part 3, Revised Uniform Anatomical Gift Act, unless the
+726 driving privilege is extended under Subsection 53-3-214(3); and
+727 (viii) except as provided in Subsection (3)(b), if the individual states that the
+728 individual is a veteran of the United States military on the application for a driver
+729 license in accordance with Section 53-3-205 and provides verification that the
+730 individual was granted an honorable or general discharge from the United States
+731 armed forces, an indication that the individual is a United States military veteran
+732 for a regular license certificate or limited-term license certificate issued on or after
+733 July 1, 2011.
+734 (b) A regular license certificate or limited-term license certificate issued to an individual
+735 younger than 21 years old on a portrait-style format as required in Subsection (7)(b)
+736 is not required to include an indication that the individual is a United States military
+737 veteran under Subsection (3)(a)(viii).
+738 (c) A new license certificate issued by the division may not bear the individual's social
+739 security number.
+740 (d)(i) The regular license certificate, limited-term license certificate, or driving
+741 privilege card shall be of an impervious material, resistant to wear, damage, and
+742 alteration.
+743 (ii) The size, form, and color of the regular license certificate, limited-term license
+744 certificate, or driving privilege card shall be as prescribed by the commissioner.
+- 22 -
+
+12-07 11:57 S.B. 30
+745 (iii) The commissioner may also prescribe the issuance of a special type of limited
+746 regular license certificate, limited-term license certificate, or driving privilege card
+747 under Subsection 53-3-220(4).
+748 (e) The commissioner shall consult with and obtain approval from the design review
+749 board created in Section 41-1a-1611 regarding format and design of each type of
+750 license certificate.
+751 (4)(a) The division shall include or affix an invisible condition identification symbol on
+752 an individual's regular license certificate, limited-term license certificate, or driving
+753 privilege card if the individual or the individual's authorized guardian, on a form
+754 prescribed by the department:
+755 (i) requests the division to include the invisible condition identification symbol;
+756 (ii) provides written verification from a health care professional that the individual is
+757 an individual with an invisible condition; and
+758 (iii) signs a waiver of liability for the release of any medical information to:
+759 (A) the department;
+760 (B) any person who has access to the individual's medical information as recorded
+761 on the individual's driving record or the Utah Criminal Justice Information
+762 System under this chapter;
+763 (C) any other person who may view or receive notice of the individual's medical
+764 information by seeing the individual's regular license certificate, limited-term
+765 license certificate, or driving privilege card or the individual's information in
+766 the Utah Criminal Justice Information System;
+767 (D) a local law enforcement agency that receives a copy of the form described in
+768 this Subsection (4)(a) and enters the contents of the form into the local law
+769 enforcement agency's record management system or computer-aided dispatch
+770 system; and
+771 (E) a dispatcher who accesses the information regarding the individual's invisible
+772 condition through the use of a local law enforcement agency's record
+773 management system or computer-aided dispatch system.
+774 (b) As part of the form described in Subsection (4)(a), the department shall advise the
+775 individual or the individual's authorized guardian that by submitting the signed
+776 waiver, the individual or the individual's authorized guardian consents to the release
+777 of the individual's medical information to any person described in Subsections
+778 (4)(a)(iii)(A) through (E), even if the person is otherwise ineligible to access the
+- 23 -
+
+S.B. 30 12-07 11:57
+779 individual's medical information under state or federal law.
+780 (c) The division may not:
+781 (i) charge a fee to include the invisible condition identification symbol on the
+782 individual's regular license certificate, limited-term license certificate, or driving
+783 privilege card; or
+784 (ii) after including the invisible condition identification symbol on the individual's
+785 previously issued regular license certificate, limited-term license certificate, or
+786 driving privilege card, require the individual to provide subsequent written
+787 verification described in Subsection (4)(a)(ii) to include the invisible condition
+788 identification symbol on the individual's renewed or extended regular license
+789 certificate, limited-term license certificate, or driving privilege card.
+790 (d) The division shall confirm with the Division of Professional Licensing that the health
+791 care professional described in Subsection (4)(a)(ii) holds a current state license.
+792 (e) The inclusion of an invisible condition identification symbol on an individual's
+793 license certificate, limited-term license certificate, or driving privilege card in
+794 accordance with Subsection (4)(a) does not confer any legal rights or privileges on
+795 the individual, including parking privileges for individuals with disabilities under
+796 Section 41-1a-414.
+797 (f) For each individual issued a regular license certificate, limited-term license
+798 certificate, or driving privilege card under this section that includes an invisible
+799 condition identification symbol, the division shall include in the division's database a
+800 brief description of the nature of the individual's invisible condition in the
+801 individual's record and provide the brief description to the Utah Criminal Justice
+802 Information System.
+803 (g) Except as provided in this section, the division may not release the information
+804 described in Subsection (4)(f).
+805 (h) Within 30 days after the day on which the division receives an individual's or the
+806 individual's authorized guardian's written request, the division shall:
+807 (i) remove from the individual's record in the division's database the invisible
+808 condition identification symbol and the brief description described in Subsection
+809 (4)(f); and
+810 (ii) provide the individual's updated record to the Utah Criminal Justice Information
+811 System.
+812 (5) As provided in Section 63G-2-302, the information described in Subsection (4)(a) is a
+- 24 -
+
+12-07 11:57 S.B. 30
+813 private record for purposes of Title 63G, Chapter 2, Government Records Access and
+814 Management Act.
+815 (6)(a)(i) The division, upon determining after an examination that an applicant is
+816 mentally and physically qualified to be granted a driving privilege, may issue to
+817 an applicant a receipt for the fee if the applicant is eligible for a regular license
+818 certificate or limited-term license certificate.
+819 (ii)(A) The division shall issue a temporary regular license certificate or
+820 temporary limited-term license certificate allowing the individual to drive a
+821 motor vehicle while the division is completing the division's investigation to
+822 determine whether the individual is entitled to be granted a driving privilege.
+823 (B) A temporary regular license certificate or a temporary limited-term license
+824 certificate issued under this Subsection (6) shall be recognized and have the
+825 same rights and privileges as a regular license certificate or a limited-term
+826 license certificate.
+827 (b) The temporary regular license certificate or temporary limited-term license
+828 certificate shall be in the individual's immediate possession while driving a motor
+829 vehicle, and the temporary regular license certificate or temporary limited-term
+830 license certificate is invalid when the individual's regular license certificate or
+831 limited-term license certificate has been issued or when, for good cause, the privilege
+832 has been refused.
+833 (c) The division shall indicate on the temporary regular license certificate or temporary
+834 limited-term license certificate a date after which the temporary regular license
+835 certificate or temporary limited-term license certificate is not valid as a temporary
+836 license.
+837 (d)(i) Except as provided in Subsection (6)(d)(ii), the division may not issue a
+838 temporary driving privilege card or other temporary permit to an applicant for a
+839 driving privilege card.
+840 (ii) The division may issue a learner permit issued in accordance with Section
+841 53-3-210.5 to an applicant for a driving privilege card.
+842 (7)(a) The division shall distinguish learner permits, temporary permits, regular license
+843 certificates, limited-term license certificates, and driving privilege cards issued to any
+844 individual younger than 21 years old by use of plainly printed information or the use
+845 of a color or other means not used for other regular license certificates, limited-term
+846 license certificates, or driving privilege cards.
+- 25 -
+
+S.B. 30 12-07 11:57
+847 (b) The division shall distinguish a regular license certificate, limited-term license
+848 certificate, or driving privilege card issued to an individual younger than 21 years old
+849 by[ use of ] :
+850 (i) using a portrait-style format not used for other regular license certificates,
+851 limited-term license certificates, or driving privilege cards[ and by ] ;
+852 (ii) plainly printing the date the regular license certificate, limited-term license
+853 certificate, or driving privilege card holder is 21 years old; and
+854 (iii) including the language "No Alcohol Sale."[.]
+855 (8) The division shall distinguish a limited-term license certificate by clearly indicating on
+856 the document:
+857 (a) that the limited-term license certificate is temporary; and
+858 (b) the limited-term license certificate's expiration date.
+859 (9)(a) The division shall only issue a driving privilege card to an individual whose
+860 privilege was obtained without providing evidence of lawful presence in the United
+861 States as required under Subsection 53-3-205(8).
+862 (b) The division shall distinguish a driving privilege card from a license certificate by:
+863 (i) use of a format, color, font, or other means; and
+864 (ii) clearly displaying on the front of the driving privilege card a phrase substantially
+865 similar to "FOR DRIVING PRIVILEGES ONLY -- NOT VALID FOR
+866 IDENTIFICATION."
+867 (10) [The] Except for the requirement to include the language described in Subsection
+868 (7)(b)(iii), the provisions of Subsection (7)(b) do not apply to a learner permit,
+869 temporary permit, temporary regular license certificate, temporary limited-term license
+870 certificate, or any other temporary permit.
+871 (11) The division shall issue temporary license certificates of the same nature, except as to
+872 duration, as the license certificates that they temporarily replace, as are necessary to
+873 implement applicable provisions of this section and Section 53-3-223.
+874 (12)(a) A governmental entity may not accept a driving privilege card as proof of
+875 personal identification.
+876 (b) A driving privilege card may not be used as a document providing proof of an
+877 individual's age for any government required purpose.
+878 (13) An individual who violates Subsection (2)(b) is guilty of an infraction.
+879 (14) Unless otherwise provided, the provisions, requirements, classes, endorsements, fees,
+880 restrictions, and sanctions under this code apply to a:
+- 26 -
+
+12-07 11:57 S.B. 30
+881 (a) driving privilege in the same way as a license or limited-term license issued under
+882 this chapter; and
+883 (b) limited-term license certificate or driving privilege card in the same way as a regular
+884 license certificate issued under this chapter.
+885 Section 7. Section 53-3-806 is amended to read:
+886 53-3-806 . Portrait-style format -- Minor's card distinguishable.
+887 (1) The division shall use a portrait-style format for all identification cards, similar to the
+888 format used for license certificates issued to an individual younger than 21 years old
+889 under Section 53-3-207.
+890 (2) The identification card issued to an individual younger than 21 years old shall[ ] :
+891 (a) be distinguished by use of plainly printed information or by the use of a color or
+892 other means not used for the identification card issued to an individual 21 years old
+893 or older; and
+894 (b) include the language "No Alcohol Sale."[.]
+895 (3) The division shall distinguish an identification card issued to an individual younger than
+896 21 years old by plainly printing the date the identification card holder is 21 years old.
+897 (4) The division shall distinguish a limited-term identification card by clearly indicating on
+898 the card:
+899 (a) that it is temporary; and
+900 (b) its expiration date.
+901 Section 8. Section 76-5-102.1 is amended to read:
+902 76-5-102.1 . Negligently operating a vehicle resulting in injury.
+903 (1)(a) As used in this section:
+904 (i) "Controlled substance" means the same as that term is defined in Section
+905 58-37-101.
+906 (ii) "Drug" means the same as that term is defined in Section 76-5-207.
+907 (iii) "Negligent" or "negligence" means the same as that term is defined in Section
+908 76-5-207.
+909 (iv) "Vehicle" means the same as that term is defined in Section 41-6a-501.
+910 (b) Terms defined in Section 76-1-101.5 apply to this section.
+911 (2) An actor commits negligently operating a vehicle resulting in injury if the actor:
+912 (a)(i) operates a vehicle in a negligent manner causing bodily injury to another; and
+913 (ii)(A) has sufficient alcohol in the actor's body such that a subsequent chemical
+914 test shows that the actor has a blood or breath alcohol concentration of .05
+- 27 -
+
+S.B. 30 12-07 11:57
+915 grams or greater at the time of the test;
+916 (B) is under the influence of alcohol, a drug, or the combined influence of alcohol
+917 and a drug to a degree that renders the actor incapable of safely operating a
+918 vehicle; or
+919 (C) has a blood or breath alcohol concentration of .05 grams or greater at the time
+920 of operation; or
+921 (b)(i) operates a vehicle in a criminally negligent manner causing bodily injury to
+922 another; and
+923 (ii) has in the actor's body any measurable amount of a controlled substance.
+924 (3) Except as provided in Subsection (4), a violation of Subsection (2) is:
+925 (a)(i) a class A misdemeanor;
+926 (ii) a third degree felony if the actor has two or more driving under the influence
+927 related convictions under Subsection 41-6a-501(2)(a), each of which is within 10
+928 years of:
+929 (A) the current conviction; or
+930 (B) the commission of the offense upon which the current conviction is based;
+931 (iii) a third degree felony, if the current conviction is at any time after the conviction
+932 of:
+933 (A) a conviction, as the term conviction is defined in Subsection 41-6a-501(2),
+934 that is a felony; or
+935 (B) any conviction described in Subsection (3)(a)(iii)(A) for which judgment of
+936 conviction is reduced under Section 76-3-402;[ or]
+937 (iv) except as provided in Subsection (3)(a)(v), a third degree felony if the bodily
+938 injury is serious bodily injury; or
+939 (v) a second degree felony, punishable by a term of imprisonment of not less than
+940 two years and not more than 15 years, if the bodily injury is a serious bodily
+941 injury in which the victim suffers the permanent loss of, or the permanent
+942 significant impairment of the function of, a bodily member or organ; and
+943 (b) a separate offense for each victim suffering bodily injury as a result of the actor's
+944 violation of this section, regardless of whether the injuries arise from the same
+945 episode of driving.
+946 (4) An actor is not guilty of negligently operating a vehicle resulting in injury under
+947 Subsection (2)(b) if:
+948 (a) the controlled substance was obtained under a valid prescription or order, directly
+- 28 -
+
+12-07 11:57 S.B. 30
+949 from a practitioner while acting in the course of the practitioner's professional
+950 practice, or as otherwise authorized by Title 58, Occupations and Professions;
+951 (b) the controlled substance is 11-nor-9-carboxy-tetrahydrocannabinol; or
+952 (c) the actor possessed, in the actor's body, a controlled substance listed in Section
+953 58-37-109 if:
+954 (i) the actor is the subject of medical research conducted by a holder of a valid license
+955 to possess controlled substances under Section 58-37-105 or 58-37-113; and
+956 (ii) the substance was administered to the actor by the medical researcher.
+957 (5)(a) A judge imposing a sentence under this section may consider:
+958 (i) the adult sentencing and supervision length guidelines, as defined in Section
+959 75E-4-101;
+960 (ii) the defendant's history;
+961 (iii) the facts of the case;
+962 (iv) aggravating and mitigating factors; or
+963 (v) any other relevant fact.
+964 (b) The judge may not impose a lesser sentence than would be required for a conviction
+965 based on the defendant's history under Section 41-6a-505.
+966 (c) The standards for chemical breath analysis under Section 41-6a-515 and the
+967 provisions for the admissibility of chemical test results under Section 41-6a-516
+968 apply to determination and proof of blood alcohol content under this section.
+969 (d) A calculation of blood or breath alcohol concentration under this section shall be
+970 made in accordance with Subsection 41-6a-502(3).
+971 (e) Except as provided in Subsection (4), the fact that an actor charged with violating
+972 this section is or has been legally entitled to use alcohol or a drug is not a defense.
+973 (f) Evidence of a defendant's blood or breath alcohol content or drug content is
+974 admissible except if prohibited by the Utah Rules of Evidence, the United States
+975 Constitution, or the Utah Constitution.
+976 (g) In accordance with Subsection 77-2a-3(8), a guilty or no contest plea to an offense
+977 described in this section may not be held in abeyance.
+978 (h) If, when imposing a sentence under Subsection (3)(a)(v), the court finds that the
+979 interests of justice would be best served by not imposing the prison term described in
+980 Subsection (3)(a)(v), the court shall detail the court's findings for doing so on the
+981 record.
+982 (i) Subject to Section 76-3-401, a court imposing a sentence for a violation of
+- 29 -
+
+S.B. 30 12-07 11:57
+983 Subsection (3)(a)(iv) or (v) shall order the sentence to be served consecutively with
+984 any other sentence imposed for a violation of:
+985 (i) Subsection (3)(a)(iv) or (v); and
+986 (ii) Section 76-5-207.
+987 (6)(a) A judge imposing a sentence under this section shall designate the defendant as an
+988 interdicted person, as that term is defined in Section 32B-1-102, for [a period of time
+989 not to exceed ]the entirety of the individual's probationary period, unless the court
+990 finds good cause to order a shorter or longer time.
+991 (b) If a court designates a person as an interdicted person as described in Subsection
+992 (6)(a), the court shall:
+993 (i) require the person to surrender the person's Utah identification card or Utah driver
+994 license;
+995 (ii) notify the Driver License Division that the person is an interdicted person; and
+996 (iii) provide the person's identification card or driver license to the Driver License
+997 Division.
+998 (7) If a minor who is under 18 years old is found by a court to have violated Subsection
+999 (2)(b), the court may order the minor to complete:
+1000 (a) a screening as defined in Section 41-6a-501;
+1001 (b) an assessment as defined in Section 41-6a-501 if the screening described in
+1002 Subsection (7)(a) indicates that an assessment is appropriate; and
+1003 (c) an educational series as defined in Section 41-6a-501 or substance use disorder
+1004 treatment as indicated by an assessment described in Subsection (7)(b).
+1005 Section 9. Section 76-5-207 is amended to read:
+1006 76-5-207 . Automobile homicide -- Penalties -- Evidence.
+1007 (1)(a) As used in this section:
+1008 (i) "Controlled substance" means the same as that term is defined in Section
+1009 58-37-101.
+1010 (ii) "Criminally negligent" means the same as that term is described in Subsection
+1011 76-2-103(4).
+1012 (iii) "Drug" means:
+1013 (A) a controlled substance;
+1014 (B) a drug as defined in Section 58-37-101; or
+1015 (C) a substance that, when knowingly, intentionally, or recklessly taken into the
+1016 human body, can impair the ability of an individual to safely operate a vehicle.
+- 30 -
+
+12-07 11:57 S.B. 30
+1017 (iv) "Negligent" or "negligence" means simple negligence, the failure to exercise that
+1018 degree of care that reasonable and prudent persons exercise under like or similar
+1019 circumstances.
+1020 (v) "Vehicle" means the same as that term is defined in Section 41-6a-501.
+1021 (b) Terms defined in Section 76-1-101.5 apply to this section.
+1022 (2) An actor commits automobile homicide if the actor:
+1023 (a)(i) operates a vehicle in a negligent or criminally negligent manner causing the
+1024 death of another individual; and
+1025 (ii)(A) has sufficient alcohol in the actor's body such that a subsequent chemical
+1026 test shows that the actor has a blood or breath alcohol concentration of .05
+1027 grams or greater at the time of the test;
+1028 (B) is under the influence of alcohol, any drug, or the combined influence of
+1029 alcohol and any drug to a degree that renders the actor incapable of safely
+1030 operating a vehicle; or
+1031 (C) has a blood or breath alcohol concentration of .05 grams or greater at the time
+1032 of operation; or
+1033 (b)(i) operates a vehicle in a criminally negligent manner causing death to another;
+1034 and
+1035 (ii) has in the actor's body any measurable amount of a controlled substance.
+1036 (3) Except as provided in Subsection (4), an actor who violates Subsection (2) is guilty of:
+1037 (a) a second degree felony, punishable by a term of imprisonment of not less than five
+1038 years nor more than 15 years; and
+1039 (b) a separate offense for each victim suffering death as a result of the actor's violation
+1040 of this section, regardless of whether the deaths arise from the same episode of
+1041 driving.
+1042 (4) An actor is not guilty of a violation of automobile homicide under Subsection (2)(b) if:
+1043 (a) the controlled substance was obtained under a valid prescription or order, directly
+1044 from a practitioner while acting in the course of the practitioner's professional
+1045 practice, or as otherwise authorized by Title 58, Occupations and Professions;
+1046 (b) the controlled substance is 11-nor-9-carboxy-tetrahydrocannabinol; or
+1047 (c) the actor possessed, in the actor's body, a controlled substance listed in Section
+1048 58-37-109 if:
+1049 (i) the actor is the subject of medical research conducted by a holder of a valid license
+1050 to possess controlled substances under Section 58-37-105 or 58-37-113; and
+- 31 -
+
+S.B. 30 12-07 11:57
+1051 (ii) the substance was administered to the actor by the medical researcher.
+1052 (5)(a) A judge imposing a sentence under this section may consider:
+1053 (i) the adult sentencing and supervision length guidelines, as defined in Section
+1054 75E-4-101;
+1055 (ii) the defendant's history;
+1056 (iii) the facts of the case;
+1057 (iv) aggravating and mitigating factors; or
+1058 (v) any other relevant fact.
+1059 (b) The judge may not impose a lesser sentence than would be required for a conviction
+1060 based on the defendant's history under Section 41-6a-505.
+1061 (c) The standards for chemical breath analysis under Section 41-6a-515 and the
+1062 provisions for the admissibility of chemical test results under Section 41-6a-516
+1063 apply to determination and proof of blood alcohol content under this section.
+1064 (d) A calculation of blood or breath alcohol concentration under this section shall be
+1065 made in accordance with Subsection 41-6a-502(3).
+1066 (e) Except as provided in Subsection (4), the fact that an actor charged with violating
+1067 this section is or has been legally entitled to use alcohol or a drug is not a defense.
+1068 (f) Evidence of a defendant's blood or breath alcohol content or drug content is
+1069 admissible except when prohibited by the Utah Rules of Evidence, the United States
+1070 Constitution, or the Utah Constitution.
+1071 (g) In accordance with Subsection 77-2a-3(8), a guilty or no contest plea to an offense
+1072 described in this section may not be held in abeyance.
+1073 (h) Subject to Section 76-3-401, a court imposing a sentence for a violation of this
+1074 section shall order the sentence to be served consecutively with any other sentence
+1075 imposed for a violation of:
+1076 (i) this section; and
+1077 (ii) Subsection 76-5-102.1(3)(a)(iv) or (v).
+1078 (6) If, when imposing a sentence under this section, the court finds that it is in the interest
+1079 of justice to suspend the imposition of prison, the court shall detail the finding on the
+1080 record, including why a suspended prison sentence is in the interest of justice.
+1081 (7) Notwithstanding Subsection (3)(a), the court may impose a sentence of not less than
+1082 three years nor more than 15 years if the court details on the record why it is in the
+1083 interest of justice.
+1084 (8)(a) A judge imposing a sentence under this section shall designate the defendant as an
+- 32 -
+
+12-07 11:57 S.B. 30
+1085 interdicted person, as that term is defined in Section 32B-1-102, for [a period of time
+1086 not to exceed ]the entirety of the individual's probationary period, unless the court
+1087 finds good cause to order a shorter or longer time.
+1088 (b) If a court designates a person as an interdicted person as described in Subsection
+1089 (8)(a), the court shall:
+1090 (i) require the person to surrender the person's Utah identification card or Utah driver
+1091 license;
+1092 (ii) notify the Driver License Division that the person is an interdicted person; and
+1093 (iii) provide the person's identification card or driver license to the Driver License
+1094 Division.
+1095 (9) If a minor who is under 18 years old is found by a court to have violated Subsection
+1096 (2)(b), the court may order the minor to complete:
+1097 (a) a screening as defined in Section 41-6a-501;
+1098 (b) an assessment as defined in Section 41-6a-501 if the screening described in
+1099 Subsection (9)(a) indicates that an assessment is appropriate; and
+1100 (c) an educational series as defined in Section 41-6a-501 or substance use disorder
+1101 treatment as indicated by an assessment described in Subsection (9)(b).
+1102 Section 10. Section 77-18-105 is amended to read:
+1103 77-18-105 . Pleas held in abeyance -- Suspension of a sentence -- Probation --
+1104 Supervision -- Terms and conditions of probation -- Time periods for probation -- Bench
+1105 supervision for payments on criminal accounts receivable.
+1106 (1) If a defendant enters a plea of guilty or no contest in conjunction with a plea in
+1107 abeyance agreement, the court may hold the plea in abeyance:
+1108 (a) in accordance with Chapter 2a, Pleas in Abeyance; and
+1109 (b) under the terms of the plea in abeyance agreement.
+1110 (2) If a defendant is convicted, the court:
+1111 (a) shall impose a sentence in accordance with Section 76-3-201; and
+1112 (b) subject to Subsection (5), may suspend the execution of the sentence and place the
+1113 defendant:
+1114 (i) on probation under the supervision of the division;
+1115 (ii) on probation under the supervision of an agency of a local government or a
+1116 private organization; or
+1117 (iii) on court probation under the jurisdiction of the sentencing court.
+1118 (3)(a) The legal custody of all probationers under the supervision of the division is with
+- 33 -
+
+S.B. 30 12-07 11:57
+1119 the department.
+1120 (b) The legal custody of all probationers under the jurisdiction of the sentencing court is
+1121 vested as ordered by the court.
+1122 (c) The court has continuing jurisdiction over all probationers.
+1123 (4)(a) Court probation may include an administrative level of services, including
+1124 notification to the sentencing court of scheduled periodic reviews of the probationer's
+1125 compliance with conditions.
+1126 (b) Supervised probation services provided by the division, an agency of a local
+1127 government, or a private organization shall specifically address the defendant's risk
+1128 of reoffending as identified by a screening or an assessment.
+1129 (c) If a court orders supervised probation and determines that a public probation
+1130 provider is unavailable or inappropriate to supervise the defendant, the court shall
+1131 make available to the defendant the list of private probation providers prepared by a
+1132 criminal justice coordinating council under Section 17E-2-201.
+1133 (5)(a) Before ordering supervised probation, the court shall consider the supervision
+1134 costs to the defendant for each entity that can supervise the defendant.
+1135 (b)(i) A court may order an agency of a local government to supervise the probation
+1136 for an individual convicted of any crime if:
+1137 (A) the agency has the capacity to supervise the individual; and
+1138 (B) the individual's supervision needs will be met by the agency.
+1139 (ii) A court may only order:
+1140 (A) except as provided in Subsection (5)(b)(iii), the division to supervise the
+1141 probation for an individual convicted of a class A misdemeanor or any felony;
+1142 or
+1143 (B) a private organization to supervise the probation for an individual convicted of
+1144 a class A, B, or C misdemeanor or an infraction.
+1145 (iii) A court may order the division to supervise the probation for an individual
+1146 convicted of a class B misdemeanor if:
+1147 (A) the individual has previously been convicted of five or more class B
+1148 misdemeanors;
+1149 (B) the court determines the individual is currently homeless; and
+1150 (C) the division consents to supervise the individual.
+1151 (c) A court may not order a specific private organization to supervise an individual
+1152 unless there is only one private organization that can provide the specific supervision
+- 34 -
+
+12-07 11:57 S.B. 30
+1153 services required to meet the individual's supervision needs.
+1154 (6)(a) If a defendant is placed on probation, the court may order the defendant as a
+1155 condition of the defendant's probation:
+1156 (i) to provide for the support of persons for whose support the defendant is legally
+1157 liable;
+1158 (ii) to participate in available treatment programs, including any treatment program in
+1159 which the defendant is currently participating if the program is acceptable to the
+1160 court;
+1161 (iii) be voluntarily admitted to the custody of the Division of Substance Use and
+1162 Mental Health for treatment at the Utah State Hospital in accordance with Section
+1163 77-18-106;
+1164 (iv) if the defendant is on probation for a felony offense, to serve a period of time as
+1165 an initial condition of probation that does not exceed one year in a county jail
+1166 designated by the department, after considering any recommendation by the court
+1167 as to which jail the court finds most appropriate;
+1168 (v) to serve a term of home confinement in accordance with Section 77-18-107;
+1169 (vi) to participate in compensatory service programs, including the compensatory
+1170 service program described in Section 76-3-410;
+1171 (vii) to pay for the costs of investigation, probation, or treatment services;
+1172 (viii) to pay restitution to a victim with interest in accordance with Chapter 38b,
+1173 Crime Victims Restitution Act; or
+1174 (ix) to comply with other terms and conditions the court considers appropriate to
+1175 ensure public safety or increase a defendant's likelihood of success on probation.
+1176 (b) If a defendant is placed on probation and a condition of the defendant's probation is
+1177 routine or random drug testing, the defendant shall sign a waiver, in compliance with
+1178 federal health information disclosure laws, that allows the treatment provider
+1179 conducting the drug testing to share the results of the defendant's drug testing with:
+1180 (i) the defendant's supervising probation officer; and
+1181 (ii) treatment staff employed by or working under a contract with the department.
+1182 (c)(i) Notwithstanding Subsection (6)(a)(iv), the court may modify the probation of a
+1183 defendant to include a period of time that is served in a county jail immediately
+1184 before the termination of probation as long as that period of time does not exceed
+1185 one year.
+1186 (ii) If a defendant is ordered to serve time in a county jail as a sanction for a
+- 35 -
+
+S.B. 30 12-07 11:57
+1187 probation violation, the one-year limitation described in Subsection (6)(a)(iv) or
+1188 (6)(c)(i) does not apply to the period of time that the court orders the defendant to
+1189 serve in a county jail under this Subsection (6)(c)(ii).
+1190 (7)(a) Except as provided in Subsection (7)(b), probation of an individual placed on
+1191 probation after December 31, 2018:
+1192 (i) may not exceed the individual's maximum sentence;
+1193 (ii) shall be for a period of time that is in accordance with the adult sentencing and
+1194 supervision length guidelines, as defined in Section 75E-4-101, to the extent the
+1195 guidelines are consistent with the requirements of the law; and
+1196 (iii) shall be terminated in accordance with the adult sentencing and supervision
+1197 length guidelines, as defined in Section 75E-4-101, to the extent the guidelines are
+1198 consistent with the requirements of the law.
+1199 (b) Probation of an individual placed on probation after December 31, 2018, whose
+1200 maximum sentence is one year or less, may not exceed 36 months.
+1201 (c) Probation of an individual placed on probation on or after October 1, 2015, but
+1202 before January 1, 2019, may be terminated at any time at the discretion of the court
+1203 or upon completion without violation of 36 months probation in felony or class A
+1204 misdemeanor cases, 12 months in cases of class B or C misdemeanors or infractions,
+1205 or as allowed in accordance with Section 64-14-204 regarding earned credits.
+1206 (d) This Subsection (7) does not apply to the probation of an individual convicted of an
+1207 offense for criminal nonsupport under Section 76-7-201.
+1208 (8)(a) Notwithstanding Subsection (7), if there is an unpaid balance of the criminal
+1209 accounts receivable for the defendant upon termination of the probation period for
+1210 the defendant under Subsection (7), the court may require the defendant to continue
+1211 to make payments towards the criminal accounts receivable in accordance with the
+1212 payment schedule established by the court under Section 77-32b-103.
+1213 (b) A court may not require the defendant to make payments as described in Subsection
+1214 (8)(a) beyond the expiration of the defendant's sentence.
+1215 (c) If the court requires a defendant to continue to pay in accordance with the payment
+1216 schedule for the criminal accounts receivable under this Subsection (8) and the
+1217 defendant defaults on the criminal accounts receivable, the court shall proceed with
+1218 an order for a civil judgment of restitution and a civil accounts receivable for the
+1219 defendant as described in Section 77-18-114.
+1220 (d)(i) Upon a motion from the prosecuting attorney, the victim, or upon the court's
+- 36 -
+
+12-07 11:57 S.B. 30
+1221 own motion, the court may require a defendant to show cause as to why the
+1222 defendant's failure to pay in accordance with the payment schedule should not be
+1223 treated as contempt of court.
+1224 (ii) A court may hold a defendant in contempt for failure to make payments for a
+1225 criminal accounts receivable in accordance with Title 78B, Chapter 6, Part 3,
+1226 Contempt.
+1227 (e) This Subsection (8) does not apply to the probation of an individual convicted of an
+1228 offense for criminal nonsupport under Section 76-7-201.
+1229 (9) When making any decision regarding probation:
+1230 (a) the court shall consider information provided by the Department of Corrections
+1231 regarding a defendant's individual case action plan, including any progress the
+1232 defendant has made in satisfying the case action plan's completion requirements; and
+1233 (b) the court may not rely solely on an algorithm or a risk assessment tool score.
+1234 (10) If a defendant's conditions of probation include a restriction on consuming alcohol, the
+1235 court shall order that the defendant:
+1236 (a) be designated as an interdicted person for the duration of the defendant's probation;
+1237 and
+1238 (b) obtain the appropriate license or identification that contains the interdicted person
+1239 identifier as that term is defined in Section 53-3-102.
+1240 Section 11. Section 77-27-10 is amended to read:
+1241 77-27-10 . Conditions of parole -- Inmate agreement to warrant -- Rulemaking --
+1242 Intensive early release parole program.
+1243 (1)(a) When the Board of Pardons and Parole releases an offender on parole, it shall, in
+1244 accordance with Section 64-14-204, issue to the parolee a certificate setting forth the
+1245 conditions of parole, including the graduated and evidence-based responses to a
+1246 violation of a condition of parole established in the adult sentencing and supervision
+1247 length guidelines, as defined in Section 75E-4-101, which the offender shall accept
+1248 and agree to as evidenced by the offender's signature affixed to the agreement.
+1249 (b) The parole agreement shall require that the inmate agree in writing that the board
+1250 may issue a warrant and conduct a parole revocation hearing if:
+1251 (i) the board determines after the grant of parole that the inmate willfully provided to
+1252 the board false or inaccurate information that the board finds was significant in the
+1253 board's determination to grant parole; or
+1254 (ii)(A) the inmate has engaged in criminal conduct before the granting of parole;
+- 37 -
+
+S.B. 30 12-07 11:57
+1255 and
+1256 (B) the board did not have information regarding the conduct at the time parole
+1257 was granted.
+1258 (c)(i) A copy of the agreement shall be delivered to the Department of Corrections
+1259 and a copy shall be given to the parolee.
+1260 (ii) The original agreement shall remain with the board's file.
+1261 (2)(a) If an offender convicted of violating or attempting to violate Section 76-5-301.1,
+1262 76-5-302, 76-5-402, 76-5-402.1, 76-5-402.2, 76-5-402.3, 76-5-403, 76-5-403.1,
+1263 76-5-404, 76-5-404.1, 76-5-404.3, or 76-5-405, is released on parole, the board shall
+1264 order outpatient mental health counseling and treatment as a condition of parole.
+1265 (b) The board shall develop standards and conditions of parole under this Subsection (2)
+1266 in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act.
+1267 (c) This Subsection (2) does not apply to intensive early release parole.
+1268 (3)(a)(i) In addition to the conditions set out in Subsection (1), the board may place
+1269 offenders in an intensive early release parole program.
+1270 (ii) The board shall determine the conditions of parole which are reasonably
+1271 necessary to protect the community as well as to protect the interests of the
+1272 offender and to assist the offender to lead a law-abiding life.
+1273 (b) The offender is eligible for this program only if the offender:
+1274 (i) has not been convicted of a sexual offense; or
+1275 (ii) has not been sentenced in accordance with Section 76-3-406.
+1276 (c) The department shall:
+1277 (i) make rules in accordance with Title 63G, Chapter 3, Utah Administrative
+1278 Rulemaking Act, for operation of the program;
+1279 (ii) adopt and implement internal management policies for operation of the program;
+1280 (iii) determine whether to refer an offender into this program within 120 days from
+1281 the date the offender is committed to prison by the sentencing court; and
+1282 (iv) make the final recommendation to the board regarding the placement of an
+1283 offender into the program.
+1284 (d) The department may not consider credit for time served in a county jail awaiting trial
+1285 or sentencing when calculating the 120-day period.
+1286 (e) The prosecuting attorney or sentencing court may refer an offender for consideration
+1287 by the department for participation in the program.
+1288 (f) The board shall determine whether to place an offender into this program within 30
+- 38 -
+
+12-07 11:57 S.B. 30
+1289 days of receiving the department's recommendation.
+1290 (4) This program shall be implemented by the department within the existing budget.
+1291 (5) In addition to the conditions of parole described in this section, and if a condition of the
+1292 offender's parole is routine or random drug testing, the board shall order the offender to
+1293 sign a waiver, in compliance with federal health information disclosure laws, that allows
+1294 the treatment provider conducting the drug testing to share the results of the offender's
+1295 drug testing with:
+1296 (a) the defendant's supervising parole officer; and
+1297 (b) treatment staff employed by or working under a contract with the department.
+1298 (6) During the time the offender is on parole, the department shall collect from the offender
+1299 the monthly supervision fee authorized by Section 64-14-204.
+1300 (7) When a parolee commits a violation of the parole agreement, the department may:
+1301 (a) respond in accordance with the graduated and evidence-based responses established
+1302 in accordance with Section 64-14-204; or
+1303 (b) when the graduated and evidence-based responses established in accordance with
+1304 Section 64-14-204 indicate, refer the parolee to the Board of Pardons and Parole for
+1305 revocation of parole.
+1306 (8) If an offender's conditions of parole include a restriction on consuming alcohol, the
+1307 board shall order that the offender:
+1308 (a) be designated as an interdicted person for the duration of the offender's parole; and
+1309 (b) obtain the appropriate license or identification that contains the interdicted person
+1310 identifier as that term is defined in Section 53-3-102.
+1311 Section 12. Effective Date.
+1312 This bill takes effect on May 5, 2027.
+- 39 -

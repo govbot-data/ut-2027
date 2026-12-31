@@ -1,0 +1,1288 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-09 11:54 H.B. 72
+1 Unlawful Materials or Performances Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Colin W. Jack
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses criminal offenses relating to unlawful performances or materials.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ removes unlawful pornographic performances from the offense of distributing
+9 pornographic material and places the conduct into a new stand-alone offense;
+1 0 ▸ removes aiding or abetting a minor in an unlawful pornographic performance from the
+11 offense of aiding or abetting a minor in distributing pornographic material or obscene
+12 animal abuse material and places the conduct into a new stand-alone offense;
+1 3 ▸ removes engaging in a performance that is harmful to minors while in the presence of a
+14 minor from the offense of distributing material harmful to minors and places the conduct
+15 into a new stand-alone offense;
+1 6 ▸ changes the mental state required to be convicted of engaging in a performance that is
+17 harmful to minors while in the presence of a minor;
+1 8 ▸ removes aiding or abetting a minor to engage in a performance that is harmful to minors
+19 while in the presence of another minor from the offense of aiding or abetting a minor in
+20 distributing material harmful to minors and places the conduct into a new stand-alone
+21 offense;
+2 2 ▸ revises the criminal conduct referenced above for clarity, including penalty provisions;
+2 3 ▸ adds the new stand-alone offenses to statutes in which the current offenses are referenced,
+24 including:
+25 ● the offense of creating, viewing, or accessing pornographic or indecent material on
+26 school property; and
+27 ● statutes concerning patterns of unlawful activity, property subject to forfeiture, court
+28 orders for criminal investigations, and civil enforcement actions; and
+2 9 ▸ makes technical and conforming changes.
+30 Money Appropriated in this Bill:
+H.B.
+72
+
+H.B. 72 12-09 11:54
+31 None
+32 Other Special Clauses:
+33 None
+34 Utah Code Sections Affected:
+35 AMENDS:
+36 76-5c-202 (Effective 05/05/27), as renumbered and amended by Laws of Utah 2025,
+37 Chapter 173
+38 76-5c-203 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 255
+39 76-5c-205 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 26
+40 76-5c-206 (Effective 05/05/27), as enacted by Laws of Utah 2025, Chapter 173
+41 76-5c-208 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 255
+42 76-17-401 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 330
+43 76-17-403 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 255
+44 76-17-407 (Effective 05/05/27), as renumbered and amended by Laws of Utah 2025,
+45 Chapter 173
+46 77-11b-102 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 362
+47 77-22-2.5 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 445
+48 78B-6-2105 (Effective 05/05/27) (Repealed 07/01/36), as last amended by Laws of Utah
+49 2026, Chapter 291
+50 ENACTS:
+51 76-5c-202.2 (Effective 05/05/27), Utah Code Annotated 1953
+52 76-5c-203.2 (Effective 05/05/27), Utah Code Annotated 1953
+53 76-5c-205.2 (Effective 05/05/27), Utah Code Annotated 1953
+54 76-5c-206.2 (Effective 05/05/27), Utah Code Annotated 1953
+55
+56 Be it enacted by the Legislature of the state of Utah:
+57 Section 1. Section 76-5c-202 is amended to read:
+58 76-5c-202 (Effective 05/05/27). Distributing pornographic material.
+59 (1) Terms defined in Sections 76-1-101.5, 76-5c-101, and 76-5c-201 apply to this section.
+60 (2) An actor commits distributing pornographic material if the actor knowingly:
+61 (a) sends or brings pornographic material into the state with intent to distribute or exhibit
+62 the pornographic material to another individual;
+63 (b) prepares, publishes, prints, or possesses pornographic material with intent to
+64 distribute or exhibit the pornographic material to another individual;
+- 2 -
+
+12-09 11:54 H.B. 72
+65 (c) distributes or offers to distribute, or exhibits or offers to exhibit, pornographic
+66 material to another individual;
+67 (d) writes, creates, or solicits the publication or advertising of pornographic material; or
+68 (e) promotes the distribution or exhibition of material the actor represents to be
+69 pornographic[; or] .
+70 [(f) presents or directs a pornographic performance in a public place or a place exposed
+71 to public view or participates in that portion of the performance which makes the
+72 performance pornographic.]
+73 (3)(a) [Except as provided in Subsection (3)(b) or (c), a] A violation of Subsection (2) is
+74 a third degree felony if the actor is 18 years old or older and is subject to:
+75 (i) a minimum mandatory fine of not less than $1,000, plus $10 for each article
+76 exhibited up to the maximum allowed by law; and
+77 (ii) incarceration[, without suspension of sentence in any way,] for a term of not less
+78 than 30 days, which may not be suspended.
+79 (b) [Except as provided in Subsection (3)(c), a ] A violation of Subsection (2) is a class A
+80 misdemeanor if the actor is 16 or 17 years old.
+81 (c) A violation of Subsection (2) is a class B misdemeanor if the actor is younger than
+82 16 years old.
+83 (4) It is a separate offense under this section for:
+84 (a) each day's exhibition of a pornographic motion picture film;
+85 (b) each day in which a pornographic publication is displayed or exhibited in a public
+86 place with intent to distribute or exhibit the publication to another individual; or
+87 (c) each act of distributing of pornographic material described in Subsection (2).
+88 (5)(a) This section does not apply to an [Internet] internet service provider if:
+89 (i) the distribution of pornographic material by the [Internet] internet service provider
+90 occurs only incidentally through the [Internet] internet service provider's function
+91 of:
+92 (A) transmitting or routing data from one person to another person; or
+93 (B) providing a connection between one person and another person;
+94 (ii) the [Internet] internet service provider does not intentionally aid or abet in the
+95 distribution of the pornographic material; and
+96 (iii) the [Internet] internet service provider does not knowingly receive funds from or
+97 through a person who distributes the pornographic material in exchange for
+98 permitting the person to distribute the pornographic material.
+- 3 -
+
+H.B. 72 12-09 11:54
+99 (b) This section does not apply to a hosting company if:
+100 (i) the distribution of pornographic material by the hosting company occurs only
+101 incidentally through the hosting company's function of providing data storage
+102 space or data caching to a person;
+103 (ii) the hosting company does not intentionally engage, aid, or abet in the distribution
+104 of the pornographic material; and
+105 (iii) the hosting company does not knowingly receive funds from or through a person
+106 who distributes the pornographic material in exchange for permitting the person to
+107 distribute, store, or cache the pornographic material.
+108 [(6) Subsection (3)(a) supersedes Section 77-18-105.]
+109 Section 2. Section 76-5c-202.2 is enacted to read:
+110 76-5c-202.2 (Effective 05/05/27). Unlawful pornographic performance.
+111 (1) Terms defined in Sections 76-1-101.5, 76-5c-101, and 76-5c-201 apply to this section.
+112 (2) An actor commits unlawful pornographic performance if the actor knowingly presents
+113 or directs a pornographic performance in a public place or a place exposed to public
+114 view or participates in a portion of the performance that makes the performance
+115 pornographic.
+116 (3)(a) A violation of Subsection (2) is a third degree felony if the actor is 18 years old or
+117 older and is subject to:
+118 (i) a minimum mandatory fine of not less than $1,000; and
+119 (ii) incarceration for a term of not less than 30 days, which may not be suspended.
+120 (b) A violation of Subsection (2) is a class A misdemeanor if the actor is 16 or 17 years
+121 old.
+122 (c) A violation of Subsection (2) is a class B misdemeanor if the actor is younger than
+123 16 years old.
+124 Section 3. Section 76-5c-203 is amended to read:
+125 76-5c-203 (Effective 05/05/27). Aiding or abetting a minor in distributing
+126 pornographic material or obscene animal abuse material.
+127 (1) Terms defined in Sections 76-1-101.5, 76-5c-101, and 76-5c-201 apply to this section.
+128 (2) An actor commits aiding or abetting a minor in distributing pornographic material or
+129 obscene animal abuse material if the actor:
+130 (a) is 18 years old or older; and
+131 (b) knowingly solicits, requests, commands, encourages, or intentionally aids a minor in:
+132 (i) sending or bringing pornographic material or obscene animal abuse material into
+- 4 -
+
+12-09 11:54 H.B. 72
+133 the state with intent to distribute or exhibit the material to another individual;
+134 (ii) preparing, publishing, printing, or possessing pornographic material or obscene
+135 animal abuse material with intent to distribute or exhibit the material to another
+136 individual;
+137 (iii) distributing or offering to distribute, or exhibiting or offering to exhibit,
+138 pornographic material or obscene animal abuse material to another individual;
+139 (iv) writing, creating, or soliciting the publication or advertising of pornographic
+140 material or obscene animal abuse material; or
+141 (v) promoting the distribution or exhibition of obscene animal abuse material or
+142 material the minor represents to be pornographic or obscene animal abuse material[;
+143 or] .
+144 [(vi) presenting or directing a pornographic performance in a public place or a place
+145 exposed to public view or participates in that portion of the performance which
+146 makes the performance pornographic.]
+147 (3) A violation of Subsection (2) is a third degree felony subject to:
+148 (a) a minimum mandatory fine of not less than $1,000, plus $10 for each article
+149 exhibited up to the maximum allowed by law; and
+150 (b) incarceration[, without suspension of sentence in any way,] for a term of not less
+151 than 30 days, which may not be suspended.
+152 (4)(a) Each act of distributing pornographic material or obscene animal abuse material
+153 described in Subsection (2) is a separate offense.
+154 (b) It is a separate offense under this section for:
+155 (i) each day's exhibition of any pornographic motion picture film or obscene animal
+156 abuse material motion picture film; and
+157 (ii) each day in which any pornographic publication or obscene animal abuse material
+158 publication is displayed or exhibited in a public place with intent to distribute or
+159 exhibit the publication to another individual.
+160 (5)(a) This section does not apply to an internet service provider if:
+161 (i) the distribution of pornographic material or obscene animal abuse material by the
+162 internet service provider occurs only incidentally through the internet service
+163 provider's function of:
+164 (A) transmitting or routing data from one person to another person; or
+165 (B) providing a connection between one person and another person;
+166 (ii) the internet service provider does not intentionally aid or abet in the distribution
+- 5 -
+
+H.B. 72 12-09 11:54
+167 of the pornographic material or obscene animal abuse material; and
+168 (iii) the internet service provider does not knowingly receive funds from or through a
+169 person who distributes the pornographic material or obscene animal abuse
+170 material in exchange for permitting the person to distribute the pornographic
+171 material or obscene animal abuse material.
+172 (b) This section does not apply to a hosting company if:
+173 (i) the distribution of pornographic material or obscene animal abuse material by the
+174 hosting company occurs only incidentally through the hosting company's function
+175 of providing data storage space or data caching to a person;
+176 (ii) the hosting company does not intentionally engage, aid, or abet in the distribution
+177 of the pornographic material or obscene animal abuse material; and
+178 (iii) the hosting company does not knowingly receive funds from or through a person
+179 who distributes the pornographic material or obscene animal abuse material in
+180 exchange for permitting the person to distribute, store, or cache the pornographic
+181 material or obscene animal abuse material.
+182 [(6) Subsection (3) supersedes Section 77-18-105.]
+183 Section 4. Section 76-5c-203.2 is enacted to read:
+184 76-5c-203.2 (Effective 05/05/27). Aiding or abetting a minor in an unlawful
+185 pornographic performance.
+186 (1) Terms defined in Sections 76-1-101.5, 76-5c-101, and 76-5c-201 apply to this section.
+187 (2) An actor commits aiding or abetting a minor in an unlawful pornographic performance
+188 if the actor:
+189 (a) is 18 years old or older; and
+190 (b) knowingly solicits, requests, commands, encourages, or intentionally aids a minor in
+191 presenting or directing a pornographic performance in a public place or a place
+192 exposed to public view or participating in that portion of the performance that makes
+193 the performance pornographic.
+194 (3) A violation of Subsection (2) is a third degree felony subject to:
+195 (a) a minimum mandatory fine of not less than $1,000; and
+196 (b) incarceration for a term of not less than 30 days, which may not be suspended.
+197 Section 5. Section 76-5c-205 is amended to read:
+198 76-5c-205 (Effective 05/05/27). Distributing material harmful to minors.
+199 (1) Terms defined in Sections 76-1-101.5, 76-5c-101, and 76-5c-201 apply to this section.
+200 (2) An actor commits distributing material harmful to minors if the actor:
+- 6 -
+
+12-09 11:54 H.B. 72
+201 (a)[(i)] intentionally distributes or offers to distribute, or exhibits or offers to exhibit,
+202 material harmful to minors to an individual; and
+203 [(ii) intentionally produces, performs, or directs any performance, before an
+204 individual that is harmful to minors; or]
+205 [(iii) intentionally participates in a performance before an individual that is harmful
+206 to minors; and]
+207 (b)(i) knows or believes the individual described in Subsection (2)(a) is a minor; or
+208 (ii) negligently fails to determine if the individual described in Subsection (2)(a) is a
+209 minor and the individual is a minor.
+210 (3)(a) Except as provided in Subsection (3)(b)(iii), a violation of Subsection (2) is a
+211 second degree felony if the actor is 18 years old or older and has previously been
+212 convicted or adjudicated of a violation of Subsection (2) and is subject to:
+213 (i) a minimum mandatory fine of not less than $5,000, plus $10 for each article
+214 exhibited up to the maximum allowed by law; and
+215 (ii) incarceration[, without suspension of sentence,] for a term of not less than one
+216 year, which may not be suspended.
+217 (b) A violation of Subsection (2) is a third degree felony if:
+218 (i) except as provided in Subsection (3)(c), the actor is 18 years old or older and is
+219 subject to:
+220 (A) a minimum mandatory fine of not less than $1,000, plus $10 for each article
+221 exhibited up to the maximum allowed by law; and
+222 (B) incarceration[, without suspension of sentence,] for a term of not less than 14
+223 days, which may not be suspended;
+224 (ii) the actor is younger than 18 years old and has previously been convicted or
+225 adjudicated of a violation of Subsection (2); or
+226 (iii)(A) the actor is 18 years old or older;
+227 (B) the minor or the individual the actor believed to be a minor described in
+228 Subsection (2) is 16 years old or older, and the actor is less than seven years
+229 older than the minor or the individual the actor believed to be a minor at the
+230 time of the offense; and
+231 (C) the actor has previously been convicted or adjudicated of a violation of
+232 Subsection (2).
+233 (c) Except as provided in Subsection (3)(b)(iii), a violation of Subsection (2) is a class A
+234 misdemeanor if the actor is 18 years old or older and the minor or the individual the
+- 7 -
+
+H.B. 72 12-09 11:54
+235 actor believed to be a minor described in Subsection (2) is 16 years old or older, and
+236 the actor is less than seven years older than the minor or the individual the actor
+237 believed to be a minor at the time of the offense.
+238 (d) Except as provided in Subsection (3)(b)(ii), a violation of Subsection (2) is a class A
+239 misdemeanor if the actor is 16 years old or 17 years old.
+240 (e) Except as provided in Subsection (3)(b)(ii), a violation of Subsection (2) is a class B
+241 misdemeanor if the actor is younger than 16 years old.
+242 (4)(a) This section does not apply to an [Internet] internet service provider, a provider of
+243 an electronic communications service as defined in 18 U.S.C. Sec. 2510, a
+244 telecommunications service, information service, or mobile service as defined in 47
+245 U.S.C. Sec. 153, including a commercial mobile service as defined in 47 U.S.C. Sec.
+246 332(d), or a cable operator as defined in 47 U.S.C. Sec. 522, if:
+247 (i) the distribution of pornographic material by the [Internet] internet service provider
+248 occurs only incidentally through the provider's function of:
+249 (A) transmitting or routing data from one person to another person; or
+250 (B) providing a connection between one person and another person;
+251 (ii) the provider does not intentionally aid or abet in the distribution of the
+252 pornographic material; and
+253 (iii) the provider does not knowingly receive from or through a person who
+254 distributes the pornographic material a fee greater than the fee generally charged
+255 by the provider, as a specific condition for permitting the person to distribute the
+256 pornographic material.
+257 (b) This section does not apply to a hosting company if:
+258 (i) the distribution of pornographic material by the hosting company occurs only
+259 incidentally through the hosting company's function of providing data storage
+260 space or data caching to a person;
+261 (ii) the hosting company does not intentionally engage, aid, or abet in the distribution
+262 of the pornographic material; and
+263 (iii) the hosting company does not knowingly receive from or through a person who
+264 distributes the pornographic material a fee greater than the fee generally charged
+265 by the provider, as a specific condition for permitting the person to distribute,
+266 store, or cache the pornographic material.
+267 (5) An [Internet] internet service provider is not negligent under this section if the [Internet]
+268 internet service provider complies with Section 76-5c-402.
+- 8 -
+
+12-09 11:54 H.B. 72
+269 (6) It is an affirmative defense to a prosecution for a violation of this section if the violation
+270 arises from displaying or exhibiting an outer portion of material that the material is:
+271 (a) in a sealed opaque wrapper that covers at least the lower 2/3 of the material so that
+272 the lower 2/3 of the material is concealed from view;
+273 (b) placed behind a blinder rack; or
+274 (c)(i) displayed in an area from which a minor is physically excluded; and
+275 (ii) the material cannot be viewed by the minor from an area where the minor is
+276 allowed.
+277 [(7) Subsections (3)(a) and (3)(b)(i) supersede Section 77-18-105.]
+278 Section 6. Section 76-5c-205.2 is enacted to read:
+279 76-5c-205.2 (Effective 05/05/27). Engaging in a performance that is harmful to
+280 minors while in the presence of a minor.
+281 (1) Terms defined in Sections 76-1-101.5, 76-5c-101, and 76-5c-201 apply to this section.
+282 (2) An actor commits engaging in a performance that is harmful to minors while in the
+283 presence of a minor if the actor:
+284 (a) intentionally produces, performs, directs, or participates in a performance that is
+285 harmful to minors; and
+286 (b) undertakes the action described in Subsection (2)(a) while:
+287 (i) knowingly in the presence of a minor or an individual who the actor believes is a
+288 minor; or
+289 (ii)(A) being reckless as to whether a minor is present or able to view the
+290 performance described in Subsection (2)(a); and
+291 (B) a minor is present or able to view the performance described in Subsection
+292 (2)(a).
+293 (3)(a) Except as provided in Subsection (3)(b)(iii), a violation of Subsection (2) is a
+294 second degree felony if the actor is 18 years old or older and has previously been
+295 convicted or adjudicated of a violation of Subsection (2) and is subject to:
+296 (i) a minimum mandatory fine of not less than $5,000; and
+297 (ii) incarceration for a term of not less than one year, which may not be suspended.
+298 (b) A violation of Subsection (2) is a third degree felony if:
+299 (i) except as provided in Subsection (3)(c), the actor is 18 years old or older and is
+300 subject to:
+301 (A) a minimum mandatory fine of not less than $1,000; and
+302 (B) incarceration for a term of not less than 14 days, which may not be suspended;
+- 9 -
+
+H.B. 72 12-09 11:54
+303 (ii) the actor is younger than 18 years old and has previously been convicted or
+304 adjudicated of a violation of Subsection (2); or
+305 (iii)(A) the actor is 18 years old or older;
+306 (B) the minor or the individual the actor believed to be a minor described in
+307 Subsection (2) is 16 years old or older and the actor is less than seven years
+308 older than the minor or the individual the actor believed to be a minor at the
+309 time of the offense; and
+310 (C) the actor has previously been convicted or adjudicated of a violation of
+311 Subsection (2).
+312 (c) Except as provided in Subsection (3)(b)(iii), a violation of Subsection (2) is a class A
+313 misdemeanor if the actor is 18 years old or older and the minor or the individual the
+314 actor believed to be a minor described in Subsection (2) is 16 years old or older, and
+315 the actor is less than seven years older than the minor or the individual who the actor
+316 believed to be a minor at the time of the offense.
+317 (d) Except as provided in Subsection (3)(b)(ii), a violation of Subsection (2) is a class A
+318 misdemeanor if the actor is 16 years old or 17 years old.
+319 (e) Except as provided in Subsection (3)(b)(ii), a violation of Subsection (2) is a class B
+320 misdemeanor if the actor is younger than 16 years old.
+321 (4) It is an affirmative defense to a prosecution for a violation of this section if the conduct:
+322 (a) occurs in an area from which a minor is physically excluded; and
+323 (b) cannot be viewed by a minor from an area where the minor is allowed.
+324 Section 7. Section 76-5c-206 is amended to read:
+325 76-5c-206 (Effective 05/05/27). Aiding or abetting a minor in distributing
+326 material harmful to minors.
+327 (1) Terms defined in Sections 76-1-101.5, 76-5c-101, and 76-5c-201 apply to this section.
+328 (2) An actor commits aiding or abetting a minor in distributing material harmful to minors
+329 if:
+330 (a) the actor is 18 years old or older; [and]
+331 (b) the actor knowingly solicits, requests, commands, encourages, or intentionally aids a
+332 minor to[:]
+333 [(i)] intentionally distribute or offer to distribute, or exhibit or offer to exhibit,
+334 material harmful to minors to an individual; and
+335 [(ii) intentionally produce, perform, or direct any performance, before an individual
+336 that is harmful to minors; or]
+- 10 -
+
+12-09 11:54 H.B. 72
+337 [(iii) intentionally participate in any performance, before an individual that is harmful
+338 to minors; and]
+339 (c)(i) the minor described in Subsection (2)(b) knows or believes the individual
+340 described in [Subsections (2)(b)(i) through (iii) ] Subsection (2)(b) is [a] another
+341 minor; or
+342 (ii) the minor described in Subsection (2)(b):
+343 (A) [ ]negligently fails to determine if the individual described in [Subsections
+344 (2)(b)(i) through (iii)] Subsection (2)(b) is [a] another minor; and
+345 (B) the individual described in Subsection (2)(b) is a minor.
+346 (3) A violation of Subsection (2) is a third degree felony subject to:
+347 (a) a minimum mandatory fine of not less than $5,000, plus $10 for each article
+348 exhibited up to the maximum allowed by law; and
+349 (b) incarceration[, without suspension of sentence,] for a term of not less than one year,
+350 which may not be suspended.
+351 (4)(a) This section does not apply to an [Internet] internet service provider, a provider of
+352 an electronic communications service as defined in 18 U.S.C. Sec. 2510, a
+353 telecommunications service, information service, or mobile service as defined in 47
+354 U.S.C. Sec. 153, including a commercial mobile service as defined in 47 U.S.C. Sec.
+355 332(d), or a cable operator as defined in 47 U.S.C. Sec. 522, if:
+356 (i) the distribution of pornographic material by the [Internet] internet service provider
+357 occurs only incidentally through the provider's function of:
+358 (A) transmitting or routing data from one person to another person; or
+359 (B) providing a connection between one person and another person;
+360 (ii) the provider does not intentionally aid or abet in the distribution of the
+361 pornographic material; and
+362 (iii) the provider does not knowingly receive from or through a person who
+363 distributes the pornographic material a fee greater than the fee generally charged
+364 by the provider, as a specific condition for permitting the person to distribute the
+365 pornographic material.
+366 (b) This section does not apply to a hosting company if:
+367 (i) the distribution of pornographic material by the hosting company occurs only
+368 incidentally through the hosting company's function of providing data storage
+369 space or data caching to a person;
+370 (ii) the hosting company does not intentionally engage, aid, or abet in the distribution
+- 11 -
+
+H.B. 72 12-09 11:54
+371 of the pornographic material; and
+372 (iii) the hosting company does not knowingly receive from or through a person who
+373 distributes the pornographic material a fee greater than the fee generally charged
+374 by the provider, as a specific condition for permitting the person to distribute,
+375 store, or cache the pornographic material.
+376 (5) An [Internet] internet service provider is not negligent under this section if the [Internet]
+377 internet service provider complies with Section 76-5c-402.
+378 (6) It is an affirmative defense to prosecution for a violation of this section if the violation
+379 arises from displaying or exhibiting an outer portion of material that the material is:
+380 (a) in a sealed opaque wrapper that covers at least the lower 2/3 of the material so that
+381 the lower 2/3 of the material is concealed from view;
+382 (b) placed behind a blinder rack; or
+383 (c)(i) displayed in an area from which a minor is physically excluded; and
+384 (ii) the material cannot be viewed by the minor from an area where the minor is
+385 allowed.
+386 [(7) Subsection (3) supersedes Section 77-18-105.]
+387 Section 8. Section 76-5c-206.2 is enacted to read:
+388 76-5c-206.2 (Effective 05/05/27). Aiding or abetting a minor to engage in a
+389 performance that is harmful to minors while in the presence of another minor.
+390 (1) Terms defined in Sections 76-1-101.5, 76-5c-101, and 76-5c-201 apply to this section.
+391 (2) An actor commits aiding or abetting a minor to engage in a performance that is harmful
+392 to minors while in the presence of another minor if:
+393 (a) the actor is 18 years old or older;
+394 (b) the actor knowingly solicits, requests, commands, encourages, or intentionally aids a
+395 minor to intentionally produce, perform, direct, or participate in a performance that is
+396 harmful to minors;
+397 (c) the minor undertakes the action described in Subsection (2)(b) while:
+398 (i) knowingly in the presence of another minor or an individual who the minor
+399 believes is another minor; or
+400 (ii)(A) being reckless as to whether another minor is present or able to view the
+401 performance described in Subsection (2)(b); and
+402 (B) another minor is present or able to view the performance described in
+403 Subsection (2)(b).
+404 (3) A violation of Subsection (2) is a third degree felony subject to:
+- 12 -
+
+12-09 11:54 H.B. 72
+405 (a) a minimum mandatory fine of not less than $5,000; and
+406 (b) incarceration for a term of not less than one year, which may not be suspended.
+407 (4) It is an affirmative defense to prosecution for a violation of this section if the conduct:
+408 (a) occurs in an area from which a minor is physically excluded; and
+409 (b) cannot be viewed by a minor from an area where the minor is allowed.
+410 Section 9. Section 76-5c-208 is amended to read:
+411 76-5c-208 (Effective 05/05/27). Pornographic or indecent material on school
+412 property.
+413 (1)(a) As used in this section:
+414 (i) "Description or depiction of illicit sex or sexual immorality" means the same as
+415 that term is defined in Section 76-5c-207.
+416 (ii) "Nude or partially denuded figure" means the same as that term is defined in
+417 Section 76-5c-207.
+418 (iii) "Pornographic or indecent material" means any material that:
+419 (A) is harmful to minors;
+420 (B) is pornographic;
+421 (C) is a description of or depiction of illicit sex or sexual immorality;
+422 (D) contains a nude or partially denuded figure; or
+423 (E) is obscene animal abuse material.
+424 (iv) "School property" means property, including land and improvements, that a
+425 school district or charter school owns, leases, or occupies.
+426 (b) Terms defined in Sections 76-1-101.5, 76-5c-101, and 76-5c-201 apply to this
+427 section.
+428 (2) Under circumstances not amounting to an offense listed in Subsection (4), an actor
+429 commits pornographic or indecent material on school property if:
+430 (a) the actor intentionally or knowingly creates, views, or otherwise gains access to
+431 pornographic or indecent material; and
+432 (b) the actor is present on school property when creating, viewing, or otherwise gaining
+433 access to the material described in Subsection (2)(a).
+434 (3)(a) Except as provided in Subsection (3)(b), a violation of Subsection (2) is a class A
+435 misdemeanor if the actor is 18 years old or older.
+436 (b) A violation of Subsection (2) is a class B misdemeanor if the actor is younger than
+437 18 years old.
+438 (4) The offenses referred to in Subsection (2) are:
+- 13 -
+
+H.B. 72 12-09 11:54
+439 (a) distributing pornographic material as described in Section 76-5c-202;
+440 (b) unlawful pornographic performance as described in Section 76-5c-202.2;
+441 [(b)] (c) aiding or abetting a minor in distributing pornographic material or obscene
+442 animal abuse material as described in Section 76-5c-203;
+443 (d) aiding or abetting a minor in an unlawful pornographic performance as described in
+444 Section 76-5c-203.2;
+445 [(c)] (e) inducing acceptance of pornographic material or obscene animal abuse material
+446 as described in Section 76-5c-204;
+447 [(d)] (f) distributing material harmful to minors as described in Section 76-5c-205;
+448 (g) engaging in a performance that is harmful to minors while in the presence of a minor
+449 as described in Section 76-5c-205.2;
+450 [(e)] (h) aiding or abetting a minor in distributing material harmful to minors as
+451 described in Section 76-5c-206;
+452 (i) aiding or abetting a minor to engage in a performance that is harmful to minors while
+453 in the presence of another minor as described in Section 76-5c-206.2;
+454 [(f)] (j) indecent public display in the presence of a minor as described in Section
+455 76-5c-207; or
+456 [(g)] (k) distributing obscene animal abuse material as described in Section 76-5c-215.
+457 (5) This section does not:
+458 (a) prohibit disciplinary action for actions that violate this section; or
+459 (b) apply to school or law enforcement personnel when the school or law enforcement
+460 personnel views or otherwise gains access to pornographic or indecent material while
+461 on school property for the limited purpose of:
+462 (i) investigating a violation of this section; or
+463 (ii) enforcing this section.
+464 Section 10. Section 76-17-401 is amended to read:
+465 76-17-401 (Effective 05/05/27). Definitions.
+466 As used in this part:
+467 (1)(a) "Enterprise" means an individual, sole proprietorship, partnership, corporation,
+468 business trust, association, or other legal entity, and a union or group of individuals
+469 associated in fact although not a legal entity.
+470 (b) "Enterprise" includes illicit as well as licit entities.
+471 (2) "Pattern of unlawful activity" means engaging in conduct that constitutes the
+472 commission of at least three episodes of unlawful activity, which episodes are not
+- 14 -
+
+12-09 11:54 H.B. 72
+473 isolated, but have the same or similar purposes, results, participants, victims, or methods
+474 of commission, or otherwise are interrelated by distinguishing characteristics. Taken
+475 together, the episodes shall demonstrate continuing unlawful conduct and be related
+476 either to each other or to the enterprise. At least one of the episodes comprising a
+477 pattern of unlawful activity shall have occurred after July 31, 1981. The most recent act
+478 constituting part of a pattern of unlawful activity as defined by this part shall have
+479 occurred within five years of the commission of the next preceding act alleged as part of
+480 the pattern.
+481 (3) "Person" includes an individual or entity capable of holding a legal or beneficial interest
+482 in property, including state, county, and local governmental entities.
+483 (4) "Unlawful activity" means to directly engage in conduct or to solicit, request, command,
+484 encourage, or intentionally aid another person to engage in conduct that would constitute
+485 an offense described by the following crimes or categories of crimes, or to attempt or
+486 conspire to engage in an act that would constitute any of those offenses, regardless of
+487 whether the act is in fact charged or indicted by an authority or is classified as a
+488 misdemeanor or a felony:
+489 (a) an act prohibited by the criminal provisions under Title 13, Chapter 10, Unauthorized
+490 Recording Practices Act;
+491 (b) an act prohibited by the criminal provisions under Title 19, Environmental Quality
+492 Code, Sections 19-1-102 through 19-7-109;
+493 (c) taking, destroying, or possessing wildlife or parts of wildlife for the primary purpose
+494 of sale, trade, or other pecuniary gain under Title 23A, Wildlife Resources Act, or
+495 Section 23A-5-311;
+496 (d) false claims for medical benefits, kickbacks, or other acts prohibited under Title 26B,
+497 Chapter 3, Part 11, Utah False Claims Act, Sections 26B-3-1101 through 26B-3-1112;
+498 (e) an act prohibited by the criminal provisions under Title 32B, Chapter 4, Criminal
+499 Offenses and Procedure Act;
+500 (f) unlawful marking of a handgun under Section 53-5a-105;
+501 (g) alteration of number or mark on a handgun under Section 53-5a-106;
+502 (h) an act prohibited by the criminal provisions under Title 57, Chapter 11, Utah
+503 Uniform Land Sales Practices Act;
+504 (i) an act prohibited by the criminal provisions under Chapter 18, Part 2, Offenses
+505 Concerning Controlled Substances, Part 4, Offenses Concerning Imitation Controlled
+506 Substances, Part 5, Clandestine Drug Labs, Title 58, Chapter 37, Controlled
+- 15 -
+
+H.B. 72 12-09 11:54
+507 Substances, or Title 58, Chapter 37c, Controlled Substance Precursors;
+508 (j) an act prohibited by the criminal provisions under Title 61, Chapter 1, Utah Uniform
+509 Securities Act;
+510 (k) an act prohibited by the criminal provisions under Title 63G, Chapter 6a, Utah
+511 Procurement Code;
+512 (l) assault under Section 76-5-102;
+513 (m) aggravated assault under Section 76-5-103;
+514 (n) terrorism under Section 76-5-107.3;
+515 (o) a criminal homicide offense under Section 76-5-201;
+516 (p) kidnapping under Section 76-5-301;
+517 (q) aggravated kidnapping under Section 76-5-302;
+518 (r) human trafficking for labor under Section 76-5-308;
+519 (s) human trafficking for commercial sexual exploitation under Section 76-5-308.1;
+520 (t) human trafficking of a child for labor under Section 76-5-308.5;
+521 (u) human trafficking of a child for commercial sexual exploitation under Section
+522 76-5-308.6;
+523 (v) aggravated human trafficking for labor under Section 76-5-310;
+524 (w) aggravated human trafficking for commercial sexual exploitation under Section
+525 76-5-310.2;
+526 (x) human trafficking of a vulnerable adult for labor under Section 76-5-311;
+527 (y) human trafficking of a vulnerable adult for commercial sexual exploitation under
+528 Section 76-5-312;
+529 (z) human smuggling under Section 76-5-316;
+530 (aa) aggravated human smuggling under Section 76-5-317;
+531 (bb) sexual exploitation of a minor under Section 76-5b-201;
+532 (cc) aggravated sexual exploitation of a minor under Section 76-5b-201.1;
+533 (dd) sexual extortion under Section 76-5b-204;
+534 (ee) aggravated sexual extortion under Section 76-5b-204.1;
+535 (ff) possession of apparent child sexual abuse material under Section 76-5b-207;
+536 (gg) distribution of apparent child sexual abuse material under Section 76-5b-208;
+537 (hh) unlawful activity regarding obscene material depicting the sexual abuse of a minor
+538 under Section 76-5b-209;
+539 (ii) arson under Section 76-6-102;
+540 (jj) aggravated arson under Section 76-6-103;
+- 16 -
+
+12-09 11:54 H.B. 72
+541 (kk) causing a catastrophe under Section 76-6-105;
+542 (ll) burglary under Section 76-6-202;
+543 (mm) aggravated burglary under Section 76-6-203;
+544 (nn) burglary of a vehicle under Section 76-6-204;
+545 (oo) manufacture or possession of an instrument for burglary or theft under Section
+546 76-6-205;
+547 (pp) robbery under Section 76-6-301;
+548 (qq) aggravated robbery under Section 76-6-302;
+549 (rr) theft under Section 76-6-404;
+550 (ss) theft by deception under Section 76-6-405;
+551 (tt) theft by extortion under Section 76-6-406;
+552 (uu) theft by receiving stolen property under Section 76-6-408;
+553 (vv) theft of service under Section 76-6-409;
+554 (ww) forgery under Section 76-6-501;
+555 (xx) unlawful use of financial transaction card under Section 76-6-506.2;
+556 (yy) unlawful acquisition, possession, or transfer of financial transaction card under
+557 Section 76-6-506.3;
+558 (zz) financial transaction card offenses under Section 76-6-506.6;
+559 (aaa) deceptive business practices under Section 76-6-507;
+560 (bbb) bribery or receiving bribe by person in the business of selection, appraisal, or
+561 criticism of goods or services under Section 76-6-508;
+562 (ccc) bribery of a labor official under Section 76-6-509;
+563 (ddd) defrauding of creditors under Section 76-6-511;
+564 (eee) acceptance of deposit by insolvent financial institution under Section 76-6-512;
+565 (fff) unlawful dealing of property by fiduciary under Section 76-6-513;
+566 (ggg) unlawful influence of a contest under Section 76-6-514;
+567 (hhh) making a false credit report under Section 76-6-517;
+568 (iii) criminal simulation under Section 76-6-518;
+569 (jjj) criminal usury under Section 76-6-520;
+570 (kkk) insurance fraud under Section 76-6-521;
+571 (lll) retail theft under Section 76-6-602;
+572 (mmm) unlawful computer technology access or action or denial of service attack under
+573 Section 76-6-703;
+574 (nnn) identity fraud under Section 76-6-1102;
+- 17 -
+
+H.B. 72 12-09 11:54
+575 (ooo) mortgage fraud under Section 76-6-1203;
+576 (ppp) sale of child under Section 76-7-203;
+577 (qqq) bribery or offering a bribe under Section 76-8-103;
+578 (rrr) threat to influence official or political action under Section 76-8-104;
+579 (sss) receiving or soliciting bribe or bribery by public servant under Section 76-8-105;
+580 (ttt) receiving bribe for endorsement of person as a public servant under Section
+581 76-8-106;
+582 (uuu) bribery for endorsement of person as public servant under Section 76-8-106.1;
+583 (vvv) official misconduct based on unauthorized acts or failure of duty under Section
+584 76-8-201;
+585 (www) official misconduct concerning inside information under Section 76-8-202;
+586 (xxx) obstruction of justice in a criminal investigation or proceeding under Section
+587 76-8-306;
+588 (yyy) acceptance of bribe or bribery to prevent criminal prosecution under Section
+589 76-8-308;
+590 (zzz) harboring or concealing an offender who has escaped from official custody under
+591 Section 76-8-309.2;
+592 (aaaa) unlawfully advancing foreign organizations and governments under Section
+593 76-8-321;
+594 (bbbb) making a false or inconsistent material statement under Section 76-8-502;
+595 (cccc) making a false or inconsistent statement under Section 76-8-503;
+596 (dddd) making a written false statement under Section 76-8-504;
+597 (eeee) tampering with a witness under Section 76-8-508;
+598 (ffff) retaliation against a witness, victim, or informant under Section 76-8-508.3;
+599 (gggg) receiving or soliciting a bribe as a witness under Section 76-8-508.7;
+600 (hhhh) extortion or bribery to dismiss a criminal proceeding under Section 76-8-509;
+601 (iiii) tampering with evidence under Section 76-8-510.5;
+602 (jjjj) falsification or alteration of a government record under Section 76-8-511, if the
+603 record is a record described in Title 20A, Election Code, or Title 36, Chapter 11,
+604 Lobbyist Disclosure and Regulation Act;
+605 (kkkk) public assistance fraud by an applicant for public assistance under Section
+606 76-8-1203.1;
+607 (llll) public assistance fraud relating to obtaining or using public assistance under
+608 Section 76-8-1203.3;
+- 18 -
+
+12-09 11:54 H.B. 72
+609 (mmmm) public assistance fraud by a provider under Section 76-8-1203.5;
+610 (nnnn) fraudulently misappropriating public assistance funds under Section 76-8-1203.7;
+611 (oooo) public assistance fraud by a person facilitating an inaccurate public assistance
+612 application under Section 76-8-1203.9;
+613 (pppp) false statement to obtain or increase unemployment compensation under Section
+614 76-8-1301;
+615 (qqqq) false statement to prevent or reduce unemployment compensation or liability
+616 under Section 76-8-1302;
+617 (rrrr) unlawful failure to comply with the Employment Security Act requirement under
+618 Section 76-8-1303;
+619 (ssss) unlawful use or disclosure of employment information under Section 76-8-1304;
+620 (tttt) intentionally or knowingly causing one animal to fight with another under
+621 Subsection 76-13-202(2)(d) or (e), or Section 76-13-205 or 76-13-206 concerning
+622 dog fighting;
+623 (uuuu) aggravated disorderly conduct on a street or highway under Section 76-9-102.1;
+624 (vvvv) soliciting, recruiting, enticing, or intimidating a minor to join a criminal street
+625 gang under Section 76-9-803;
+626 (wwww) aggravated soliciting, recruiting, enticing, or intimidating a minor to join a
+627 criminal street gang under Section 76-9-803.1;
+628 (xxxx) intimidating a minor to remain in a criminal street gang under Section 76-9-803.2;
+629 (yyyy) aggravated intimidating a minor to remain in a criminal street gang under Section
+630 76-9-803.3;
+631 (zzzz) unlawful conduct involving an explosive, chemical, or incendiary device under
+632 Section 76-15-210;
+633 (aaaaa) unlawful conduct involving an explosive, chemical, or incendiary part under
+634 Section 76-15-211;
+635 (bbbbb) unlawful delivery or mailing of an explosive, chemical, or incendiary device
+636 under Section 76-15-209;
+637 (ccccc) forging or counterfeiting a trademark, trade name, or trade device under Section
+638 76-16-302;
+639 (ddddd) selling goods under a counterfeited trademark, trade name, or trade device
+640 under Section 76-16-303;
+641 (eeeee) sale in a container bearing a registered trademark of a substituted article under
+642 Section 76-16-304;
+- 19 -
+
+H.B. 72 12-09 11:54
+643 (fffff) selling, trafficking, or withholding an article bearing a registered trademark or
+644 service mark with intent to defraud under Section 76-16-306;
+645 (ggggg) participating in gambling under Section 76-9-1402;
+646 (hhhhh) permitting gambling under Section 76-9-1403;
+647 (iiiii) online gambling promotion under Section 76-9-1404;
+648 (jjjjj) general gambling promotion under Section 76-9-1405;
+649 (kkkkk) gambling fraud under Section 76-9-1406;
+650 (lllll) possessing a gambling device or record under Section 76-9-1407;
+651 (mmmmm) obtaining a benefit from a confidence game under Section 76-9-1410;
+652 (nnnnn) distributing pornographic material under Section 76-5c-202;
+653 (ooooo) unlawful pornographic performance under Section 76-5c-202.2;
+654 [(ooooo)] (ppppp) aiding or abetting a minor in distributing pornographic material under
+655 Section 76-5c-203;
+656 (qqqqq) aiding or abetting a minor in an unlawful pornographic performance under
+657 Section 76-5c-203.2;
+658 [(ppppp)] (rrrrr) inducing acceptance of pornographic material under Section 76-5c-204;
+659 [(qqqqq)] (sssss) distributing material harmful to minors under Section 76-5c-205;
+660 (ttttt) engaging in a performance that is harmful to minors while in the presence of a
+661 minor under Section 76-5c-205.2;
+662 [(rrrrr)] (uuuuu) aiding or abetting a minor in distributing material harmful to minors
+663 under Section 76-5c-206;
+664 (vvvvv) aiding or abetting a minor to engage in a performance that is harmful to minors
+665 while in the presence of another minor under Section 76-5c-206.2;
+666 [(sssss)] (wwwww) distributing obscene animal abuse material under Section 76-5c-215;
+667 [(ttttt)] (xxxxx) distribution of a pornographic film for exhibition under Section
+668 76-5c-305;
+669 [(uuuuu)] (yyyyy) indecent public display in the presence of a minor under Section
+670 76-5c-207;
+671 [(vvvvv)] (zzzzz) engaging in prostitution under Section 76-5d-202;
+672 [(wwwww)] (aaaaaa) aiding prostitution under Section 76-5d-206;
+673 [(xxxxx)] (bbbbbb) exploitation of prostitution under Section 76-5d-207;
+674 [(yyyyy)] (cccccc) aggravated exploitation of prostitution under Section 76-5d-208;
+675 [(zzzzz)] (dddddd) communications fraud under Section 76-6-525;
+676 [(aaaaaa)] (eeeeee) possession of a dangerous weapon with criminal intent under Section
+- 20 -
+
+12-09 11:54 H.B. 72
+677 76-11-208;
+678 [(bbbbbb)] (ffffff) an act prohibited by the criminal provisions of Chapter 9, Part 16,
+679 Money Laundering and Currency Transaction Reporting;
+680 [(cccccc)] (gggggg) vehicle compartment for contraband under Section 76-9-1902;
+681 [(dddddd)] (hhhhhh) unlawful creation, installation, or attachment of a contraband
+682 compartment under Section 76-9-1903;
+683 [(eeeeee)] (iiiiii) an act prohibited by the criminal provisions of the laws governing
+684 taxation in this state; or
+685 [(ffffff)] (jjjjjj) an act illegal under the laws of the United States and enumerated in 18
+686 U.S.C. Secs. 1961(1)(B), (C), and (D).
+687 Section 11. Section 76-17-403 is amended to read:
+688 76-17-403 (Effective 05/05/27). Remedies of person injured by a pattern of
+689 unlawful activity -- Double damages -- Costs, including attorney fees -- Arbitration --
+690 Agency -- Burden of proof -- Actions by attorney general or county attorney -- Dismissal
+691 -- Statute of limitations -- Authorized orders of a court.
+692 (1)[(a)] A person injured in the person's person, business, or property by a person
+693 engaged in conduct forbidden by Section 76-17-407 may bring an action in a court
+694 with jurisdiction under Title 78A, Judiciary and Judicial Administration, to recover
+695 twice the damages that the person sustains, regardless of whether:
+696 [(i)] (a) the injury is separate or distinct from the injury suffered as a result of the acts or
+697 conduct constituting the pattern of unlawful conduct alleged as part of the cause of
+698 action; or
+699 [(ii)] (b) the conduct has been adjudged criminal by a court of the state or of the United
+700 States.
+701 (2) A party who prevails on a cause of action brought under this section recovers the cost of
+702 the suit, including reasonable attorney fees.
+703 (3) All actions arising under this section that are grounded in fraud are subject to arbitration
+704 under Title 78B, Chapter 11, Utah Uniform Arbitration Act.
+705 (4)(a) In all actions under this section, a principal is liable for actual damages for harm
+706 caused by an agent acting within the scope of either the agent's employment or
+707 apparent authority.
+708 (b) A principal is liable for double damages only if the pattern of unlawful activity
+709 alleged and proven as part of the cause of action was authorized, solicited, requested,
+710 commanded, undertaken, performed, or recklessly tolerated by the board of directors
+- 21 -
+
+H.B. 72 12-09 11:54
+711 or a high managerial agent acting within the scope of the agent's employment.
+712 (5) In all actions arising under this section, the burden of proof is clear and convincing
+713 evidence.
+714 (6) The attorney general, county attorney, or, if within a prosecution district, the district
+715 attorney may maintain an action under this section on behalf of the state, the county, or
+716 any person injured by a person engaged in conduct forbidden by Section 76-17-407, to
+717 prevent, restrain, or remedy injury as defined in this section and may recover the
+718 damages and costs allowed by this section.
+719 (7) In all actions under this section, the elements of each claim or cause of action shall be
+720 stated with particularity against each defendant.
+721 (8) If an action, claim, or counterclaim brought or asserted by a private party under this
+722 section is dismissed before trial or disposed of on summary judgment, or if it is
+723 determined at trial that there is no liability, the prevailing party shall recover from the
+724 party who brought the action or asserted the claim or counterclaim the amount of the
+725 prevailing party's reasonable expenses incurred because of the defense against the
+726 action, claim, or counterclaim, including a reasonable attorney fee.
+727 (9)(a) An action or proceeding brought under this section shall be commenced within
+728 three years after the conduct prohibited by Section 76-17-407 terminates or the cause
+729 of action accrues, whichever is later.
+730 (b) Subsection (9)(a) supersedes any limitation to the contrary.
+731 (10)(a) In any action brought under this section, the court may prevent, restrain, or
+732 remedy injury as defined by this section by issuing appropriate orders after making
+733 provisions for the rights of innocent persons.
+734 (b) Before liability is determined in any action brought under this section, the court may:
+735 (i) issue restraining orders and injunctions;
+736 (ii) require satisfactory performance bonds or any other bond the court considers
+737 appropriate and necessary in connection with any property or requirement
+738 imposed upon a party by the court; and
+739 (iii) enter any other order the court considers necessary and proper.
+740 (c) After a determination of liability, the court may, in addition to granting the relief
+741 allowed in Subsection (1), do any one or all of the following:
+742 (i) order a person to divest the person's self of any interest in or any control, direct or
+743 indirect, of an enterprise;
+744 (ii) impose reasonable restrictions on the future activities or investments of a person,
+- 22 -
+
+12-09 11:54 H.B. 72
+745 including prohibiting a person from engaging in the same type of endeavor as the
+746 enterprise engaged in, to the extent the Utah Constitution and the Constitution of
+747 the United States permit; or
+748 (iii) order the dissolution or reorganization of an enterprise.
+749 (d)(i) However, if an action is brought to obtain any relief provided by this section,
+750 and if the conduct prohibited by Section 76-17-407 has for its pattern of unlawful
+751 activity acts or conduct illegal under Section 76-5c-202, 76-5c-202.2, 76-5c-203,
+752 76-5c-203.2, 76-5c-204, 76-5c-205, 76-5c-205.2, 76-5c-206, 76-5c-206.2,
+753 76-5c-215, or 76-5c-305, the court may not enter an order that would amount to a
+754 prior restraint on the exercise of an affected party's rights under the First
+755 Amendment to the Constitution of the United States, or Article I, Sec. 15 of the
+756 Utah Constitution.
+757 (ii) The court shall, upon the request of an affected party, and upon the notice to all
+758 parties, before the issuance of an order provided for in this subsection, and at any
+759 later time, hold hearings as necessary to determine whether any materials at issue
+760 are obscene or pornographic and to determine if there is probable cause to believe
+761 that any act or conduct alleged violates Section 76-5c-202, 76-5c-202.2, 76-5c-203,
+762 76-5c-203.2, 76-5c-204, 76-5c-205, 76-5c-205.2, 76-5c-206, 76-5c-206.2,
+763 76-5c-215, or 76-5c-305.
+764 (iii) In making the court's findings, the court shall be guided by the same
+765 considerations required of a court making similar findings in criminal cases
+766 brought under Section 76-5c-202, 76-5c-202.2, 76-5c-203, 76-5c-203.2, 76-5c-204,
+767 76-5c-205, 76-5c-205.2, 76-5c-206, 76-5c-206.2, 76-5c-215, or 76-5c-305,
+768 including, but not limited to, the definitions in Sections 76-5c-101 and 76-5c-301,
+769 and the exemptions in Section 76-5c-302.
+770 Section 12. Section 76-17-407 is amended to read:
+771 76-17-407 (Effective 05/05/27). Prohibited conduct concerning a pattern of
+772 unlawful activity.
+773 (1)(a) As used in this section, "net proceeds" of a violation of this section means
+774 property acquired as a result of the violation minus the direct costs of acquiring the
+775 property.
+776 (b) Terms defined in Sections 76-1-101.5, 76-17-101, and 76-17-401 apply to this
+777 section.
+778 (2) An actor commits prohibited conduct concerning a pattern of unlawful activity if the
+- 23 -
+
+H.B. 72 12-09 11:54
+779 actor:
+780 (a)(i) has received proceeds derived, whether directly or indirectly, from a pattern of
+781 unlawful activity in which the actor has participated as a principal; and
+782 (ii) uses or invests, directly or indirectly, any part of the income described in
+783 Subsection (2)(a)(i), or the proceeds of the income, or the proceeds derived from
+784 the investment or use of those proceeds, in the acquisition of an interest in, or the
+785 establishment or operation of, an enterprise;
+786 (b) acquires or maintains, directly or indirectly, through a pattern of unlawful activity, an
+787 interest in or control of an enterprise;
+788 (c)(i) is employed by or associated with an enterprise; and
+789 (ii) conducts or participates, whether directly or indirectly, in the conduct of the
+790 enterprise's affairs through a pattern of unlawful activity; or
+791 (d) conspires to violate Subsection (2)(a), (b), or (c).
+792 (3) A violation of Subsection (2) is a second degree felony.
+793 (4) In addition to penalties prescribed by law, the court may order an actor to pay to the
+794 state, if the attorney general brought the action, or to the county, if the county attorney
+795 or district attorney brought the action, the costs of investigating and prosecuting the
+796 offense and the costs of securing the forfeitures provided for in this section.
+797 (5) In lieu of a fine otherwise authorized by law for a violation of this section, an actor who
+798 derives net proceeds from a conduct prohibited by this section may be fined not more
+799 than twice the amount of the net proceeds.
+800 (6) Upon a conviction for a violation of this section, and in addition to a penalty prescribed
+801 by law, the court may do any or all of the following:
+802 (a) order restitution to any victim or rightful owner of property obtained, directly or
+803 indirectly, from:
+804 (i) the conduct constituting the pattern of unlawful activity; or
+805 (ii) any act or conduct constituting the pattern of unlawful activity that is proven as
+806 part of the violation of this section;
+807 (b) order the actor to divest the actor of any interest in or any control, direct or indirect,
+808 of an enterprise;
+809 (c) impose reasonable restrictions on the future activities or investments of any person,
+810 including prohibiting the person from engaging in the same type of endeavor as the
+811 enterprise engaged in, to the extent the Utah Constitution and the Constitution of the
+812 United States permit; or
+- 24 -
+
+12-09 11:54 H.B. 72
+813 (d) order the dissolution or reorganization of an enterprise.
+814 (7) If a violation of this section is based on a pattern of unlawful activity consisting of acts
+815 or conduct in violation of Section 76-5c-202, 76-5c-202.2, 76-5c-203, 76-5c-203.2,
+816 76-5c-204, 76-5c-205, 76-5c-205.2, 76-5c-206, 76-5c-206.2, or 76-5c-305, the court
+817 may not enter an order that would amount to a prior restraint on the exercise of an
+818 affected party's rights under the First Amendment to the Constitution of the United
+819 States or Utah Constitution, Article I, Section 15.
+820 Section 13. Section 77-11b-102 is amended to read:
+821 77-11b-102 (Effective 05/05/27). Property subject to forfeiture.
+822 (1)(a) Except as provided in Subsection (2), (3), (4), or (5), an agency may seek to
+823 forfeit:
+824 (i) seized property that was used to facilitate the commission of an offense that is a
+825 violation of federal or state law; or
+826 (ii) seized proceeds.
+827 (b) An agency, or the prosecuting attorney, may not forfeit the seized property of an
+828 innocent owner or an interest holder.
+829 (2) If seized property is used to facilitate an offense that is a violation of Section 76-5c-202,
+830 76-5c-202.2, 76-5c-203, 76-5c-203.2, 76-5c-204, 76-5c-205, 76-5c-205.2, 76-5c-206,
+831 76-5c-206.2, or 76-5c-305, an agency may not forfeit the property if the forfeiture would
+832 constitute a prior restraint on the exercise of an affected party's rights under the First
+833 Amendment to the Constitution of the United States or Utah Constitution, Article I,
+834 Section 15, or would otherwise unlawfully interfere with the exercise of the party's
+835 rights under the First Amendment to the Constitution of the United States or Utah
+836 Constitution, Article I, Section 15.
+837 (3) If a motor vehicle is used in an offense that is a violation of Section 41-6a-502,
+838 41-6a-517, a local ordinance that complies with the requirements of Subsection
+839 41-6a-510(1), Subsection 76-5-102.1(2)(b), or Section 76-5-207, an agency may not
+840 seek forfeiture of the motor vehicle, unless:
+841 (a) the operator of the vehicle has previously been convicted of an offense committed
+842 after May 12, 2009, that is:
+843 (i) a felony driving under the influence violation under Section 41-6a-502 or
+844 Subsection 76-5-102.1(2)(a);
+845 (ii) a felony violation under Subsection 76-5-102.1(2)(b);
+846 (iii) a violation under Section 76-5-207; or
+- 25 -
+
+H.B. 72 12-09 11:54
+847 (iv) operating a motor vehicle with any amount of a controlled substance in an
+848 individual's body and causing serious bodily injury or death, as codified before
+849 May 4, 2022, Laws of Utah 2021, Chapter 236, Section 1, Subsection
+850 58-37-8(2)(g); or
+851 (b) the operator of the vehicle was driving on a denied, suspended, revoked, or
+852 disqualified license and:
+853 (i) the denial, suspension, revocation, or disqualification under Subsection (3)(b)(ii)
+854 was imposed because of a violation under:
+855 (A) Section 41-6a-502;
+856 (B) Section 41-6a-517;
+857 (C) a local ordinance that complies with the requirements of Subsection
+858 41-6a-510(1);
+859 (D) Section 41-6a-520.1;
+860 (E) operating a motor vehicle with any amount of a controlled substance in an
+861 individual's body and causing serious bodily injury or death, as codified before
+862 May 4, 2022, Laws of Utah 2021, Chapter 236, Section 1, Subsection
+863 58-37-8(2)(g);
+864 (F) Section 76-5-102.1;
+865 (G) Section 76-5-207; or
+866 (H) a criminal prohibition as a result of a plea bargain after having been originally
+867 charged with violating one or more of the sections or ordinances described in
+868 Subsections (3)(b)(i)(A) through (G); or
+869 (ii) the denial, suspension, revocation, or disqualification described in Subsection
+870 (3)(b)(i):
+871 (A) is an extension imposed under Subsection 53-3-220(2) of a denial, suspension,
+872 revocation, or disqualification; and
+873 (B) the original denial, suspension, revocation, or disqualification was imposed
+874 because of a violation described in Subsection (3)(b)(i).
+875 (4) If a peace officer seizes property incident to an arrest solely for possession of a
+876 controlled substance under Section 76-18-207 but not Subsection 76-18-207(3)(a), an
+877 agency may not seek to forfeit the property that was seized in accordance with the arrest.
+878 (5) If a peace officer seizes an individual's firearm as the result of an offense under Section
+879 76-11-218, an agency may not seek to forfeit the individual's firearm if the individual
+880 may lawfully possess the firearm.
+- 26 -
+
+12-09 11:54 H.B. 72
+881 Section 14. Section 77-22-2.5 is amended to read:
+882 77-22-2.5 (Effective 05/05/27). Court orders for criminal investigations for
+883 records concerning an electronic communications system or service or remote computing
+884 service -- Content -- Fee for providing information.
+885 (1) As used in this section:
+886 (a)(i) "Electronic communication" means any transfer of signs, signals, writing,
+887 images, sounds, data, or intelligence of any nature transmitted in whole or in part
+888 by a wire, radio, electromagnetic, photoelectronic, or photooptical system.
+889 (ii) "Electronic communication" does not include:
+890 (A) a wire or oral communication;
+891 (B) a communication made through a tone-only paging device;
+892 (C) a communication from a tracking device; or
+893 (D) electronic funds transfer information stored by a financial institution in a
+894 communications system used for the electronic storage and transfer of funds.
+895 (b) "Electronic communications service" means a service which provides for users the
+896 ability to send or receive wire or electronic communications.
+897 (c) "Electronic communications system" means a wire, radio, electromagnetic,
+898 photooptical, or photoelectronic facilities for the transmission of wire or electronic
+899 communications, and a computer facilities or related electronic equipment for the
+900 electronic storage of the communication.
+901 (d) "Internet service provider" means the same as that term is defined in Section
+902 76-5c-401.
+903 (e) "Prosecutor" means the same as that term is defined in Section 77-22-4.5.
+904 (f) "Remote computing service" means the provision to the public of computer storage
+905 or processing services by means of an electronic communications system.
+906 (g) "Sexual offense against a minor" means:
+907 (i) sexual exploitation of a minor or attempted sexual exploitation of a minor in
+908 violation of Section 76-5b-201;
+909 (ii) aggravated sexual exploitation of a minor or attempted aggravated sexual
+910 exploitation of a minor in violation of Section 76-5b-201.1;
+911 (iii) a sexual offense or attempted sexual offense committed against a minor in
+912 violation of Title 76, Chapter 5, Part 4, Sexual Offenses;
+913 (iv) dealing in or attempting to deal in material or performances harmful to a minor in
+914 violation of Section 76-5c-205[ or] , 76-5c-205.2, 76-5c-206, or 76-5c-206.2;
+- 27 -
+
+H.B. 72 12-09 11:54
+915 (v) human trafficking of a child for commercial sexual exploitation in violation of
+916 Section 76-5-308.6; or
+917 (vi) aggravated sexual extortion of a child in violation of Section 76-5b-204.1.
+918 (2) When a law enforcement agency is investigating a sexual offense against a minor, an
+919 offense of stalking under Section 76-5-106.5, or an offense of child kidnapping under
+920 Section 76-5-301.1, and has reasonable suspicion that an electronic communications
+921 system or service or remote computing service has been used in the commission of a
+922 criminal offense, a law enforcement agent shall:
+923 (a) articulate specific facts showing reasonable grounds to believe that the records or
+924 other information sought, as designated in Subsections (2)(c)(i) through (v), are
+925 relevant and material to an ongoing investigation;
+926 (b) present the request to a prosecutor for review and authorization to proceed; and
+927 (c) submit the request to a magistrate for a court order, in accordance with 18 U.S.C.
+928 Sec. 2703 and 18 U.S.C. Sec. 2702, to the electronic communications system or
+929 service or remote computing service provider that owns or controls the internet
+930 protocol address, websites, email address, or service to a specific telephone number,
+931 requiring the production of the following information, if available, upon providing in
+932 the court order the internet protocol address, email address, telephone number, or
+933 other identifier, and the dates and times the address, telephone number, or other
+934 identifier is suspected of being used in the commission of the offense:
+935 (i) names of subscribers, service customers, and users;
+936 (ii) addresses of subscribers, service customers, and users;
+937 (iii) records of session times and durations;
+938 (iv) length of service, including the start date and types of service utilized; and
+939 (v) telephone or other instrument subscriber numbers or other subscriber identifiers,
+940 including a temporarily assigned network address.
+941 (3) A court order issued under this section shall state that the electronic communications
+942 system or service or remote computing service provider shall produce a record under
+943 Subsections (2)(c)(i) through (v) that is reasonably relevant to the investigation of the
+944 suspected criminal activity or offense as described in the court order.
+945 (4)(a) An electronic communications system or service or remote computing service
+946 provider that provides information in response to a court order issued under this
+947 section may charge a fee, not to exceed the actual cost, for providing the information.
+948 (b) The law enforcement agency conducting the investigation shall pay the fee.
+- 28 -
+
+12-09 11:54 H.B. 72
+949 (5) The electronic communications system or service or remote computing service provider
+950 served with or responding to the court order may not disclose the court order to the
+951 account holder identified in accordance with the court order for a period of 90 days.
+952 (6) If the electronic communications system or service or remote computing service
+953 provider served with the court order does not own or control the internet protocol
+954 address, websites, or email address, or provide service for the telephone number that is
+955 the subject of the court order, the provider shall notify the investigating law enforcement
+956 agency that the provider does not have the information.
+957 (7) There is no cause of action against a provider or wire or electronic communication
+958 service, or the provider or service's officers, employees, agents, or other specified
+959 persons, for providing information, facilities, or assistance in accordance with the terms
+960 of the court order issued under this section or statutory authorization.
+961 (8)(a) A court order issued under this section is subject to the provisions of Chapter 23b,
+962 Access to Electronic Communications.
+963 (b) Rights and remedies for providers and subscribers under Chapter 23b, Access to
+964 Electronic Communications, apply to providers and subscribers subject to a court
+965 order issued under this section.
+966 (9) A prosecutorial agency shall annually on or before February 15 report to the
+967 Department of Criminal Justice:
+968 (a) the number of requests for court orders authorized by the prosecutorial agency;
+969 (b) the number of orders issued by the court and the criminal offense, described in
+970 Subsection (2), each order was used to investigate; and
+971 (c) if the court order led to criminal charges being filed, the type and number of offenses
+972 charged.
+973 Section 15. Section 78B-6-2105 is amended to read:
+974 78B-6-2105 (Effective 05/05/27) (Repealed 07/01/36). Civil action for
+975 enforcement -- Penalties.
+976 (1) A person who distributes or otherwise provides obscene animal abuse material or
+977 pornographic material to consumers may not distribute any obscene material or
+978 performance as defined in Section 76-5c-101 without first giving a clear and reasonable
+979 warning of the harmful impact of exposing minors to the material or performance.
+980 (2) The warning of the harm shall be prominently displayed in the following form:
+981 STATE OF UTAH WARNING
+982 Exposing minors to obscene material may damage or negatively impact minors.
+- 29 -
+
+H.B. 72 12-09 11:54
+983 (3)(a) For print publications created after May 12, 2020, the warning in Subsection (2)
+984 shall be placed in clear, readable type on the cover of each publication which
+985 includes material as defined in Section 76-5c-101.
+986 (b) For digital publications:
+987 (i) the warning in Subsection (2) shall be displayed in searchable text format and for
+988 at least five seconds before the display of any video or each image which includes
+989 material as defined in Section 76-5c-101; or
+990 (ii) if the website complies with Subsection 78B-6-2103(3), it is not required to
+991 display the warning in Subsection (2) before each video or image contained on the
+992 website.
+993 (4) A person who violates this section shall be liable for a civil penalty not to exceed
+994 $2,500 per violation, plus filing fees and attorney fees, in addition to any other penalty
+995 established by law, and enjoined from further violations.
+996 (5) The civil penalty may be assessed and recovered in a civil action brought in any court of
+997 competent jurisdiction.
+998 (6) Each of the following violations shall create a separate liability per violation:
+999 (a) the sale or display of potentially harmful content without the warning required in
+1000 Subsection (2), in accordance with Subsection (3); or
+1001 (b) the absence of the following searchable text within the website's metadata -
+1002 utahobscenitywarning.
+1003 (7)(a) The determination by a court as to whether a person is distributing material the
+1004 state considers to be obscene material or performance as defined in Section 76-5c-101
+1005 shall be proven by clear and convincing evidence.
+1006 (b) All other elements of proof shall be proven by a preponderance of the evidence.
+1007 (8) The court, in ordering payment, shall specify each amount for the civil penalty, filing
+1008 fees, and attorney fees.
+1009 (9) In assessing the amount of a civil penalty for a violation of this chapter, the court shall
+1010 consider all of the following:
+1011 (a) the nature and extent of the violation;
+1012 (b) the number and severity of the violations;
+1013 (c) the economic effect of the penalty on the violator;
+1014 (d) whether the violator took good faith measures to comply with this chapter and when
+1015 those measures were taken;
+1016 (e) the willfulness of the violator's misconduct;
+- 30 -
+
+12-09 11:54 H.B. 72
+1017 (f) the deterrent effect that the imposition of the penalty would have on both the violator
+1018 and the regulated community as a whole; and
+1019 (g) any other factor that the court determines justice requires.
+1020 (10) Actions described in this section may be brought by the attorney general's office in the
+1021 name of the people of the state or by a private person in accordance with Subsection (11).
+1022 (11) A private person may bring an action in the public interest in accordance with this
+1023 section if:
+1024 (a) the person has served notice of an alleged violation of Section 78B-6-2103 on the
+1025 alleged violator and the attorney general's office;
+1026 (b) the attorney general's office has not provided a letter to the noticing party within 60
+1027 days of receipt of the notice of an alleged violation indicating that:
+1028 (i) an action is currently being pursued or will be pursued by the attorney general's
+1029 office regarding the violation; or
+1030 (ii) the attorney general believes that there is no merit to the action; and
+1031 (c) the alleged violator has not responded to the notice of alleged violation or returned
+1032 the proof of compliance form provided in Subsection (17).
+1033 (12) If a lawsuit is commenced, the plaintiff may include additional violations in the claim
+1034 that are discovered through the discovery process.
+1035 (13)(a) Notice of the alleged violation shall be executed by the attorney for the noticing
+1036 party, or by the noticing party, if the noticing party is not represented by an attorney,
+1037 and include a notice of alleged violation.
+1038 (b) The notice of alleged violation shall:
+1039 (i) state that the person executing the notice believes that there is a violation; and
+1040 (ii) provide factual information sufficient to establish the basis for the alleged
+1041 violation.
+1042 (14)(a) A person who serves a notice of alleged violation described in Subsection (13)
+1043 shall complete and provide to the alleged violator at the time the notice of alleged
+1044 violation is served, a notice of special compliance procedure and proof of compliance
+1045 form described in Subsection (17).
+1046 (b) The person may file an action against the alleged violator, or recover from the
+1047 alleged violator if:
+1048 (i) the notice of alleged violation alleges that the alleged violator failed to provide a
+1049 clear and reasonable warning as required under Subsection (1); and
+1050 (ii) within 14 days after receipt of the notice of alleged violation, the alleged violator
+- 31 -
+
+H.B. 72 12-09 11:54
+1051 has not:
+1052 (A) corrected the alleged violation and all similar violations known to the alleged
+1053 violator;
+1054 (B) agreed to pay a penalty for the alleged violation in the amount of $500 per
+1055 violation; and
+1056 (C) notified, in writing, the noticing party that the violation has been corrected.
+1057 (15)(a) The written notice required in Subsection (14)(b)(ii)(C) shall be the notice of
+1058 special compliance procedure and proof of compliance form specified in Subsection
+1059 (17).
+1060 (b) The alleged violator shall deliver the civil penalty to the noticing party within 30
+1061 days of receipt of the notice of alleged violation.
+1062 (16)(a) The attorney general shall review the notice of alleged violation and may confer
+1063 with the noticing party.
+1064 (b) If the attorney general believes there is no merit to the action, the attorney general
+1065 shall, within 45 days of receipt of the notice of alleged violation, provide a letter to
+1066 the noticing party and the alleged violator stating that the attorney general believes
+1067 there is no merit to the action.
+1068 (17) The notice required to be provided to an alleged violator in accordance with Subsection
+1069 (14) shall be presented as follows:
+1070 Date:
+1071 Name of Noticing Party or attorney for Noticing Party:
+1072 Address:
+1073 Phone number:
+1074 SPECIAL COMPLIANCE PROCEDURE
+1075 PROOF OF COMPLIANCE
+1076 You are receiving this form because the Noticing Party listed above has alleged that you
+1077 are in violation of Utah Code Section 78B-6-2103.
+1078 The Noticing Party may bring legal proceedings against you for the alleged violation
+1079 checked below if:
+1080 (1) you have not actually taken the corrective steps that you have certified in this form;
+1081 (2) the Noticing Party has not received this form at the address shown above, accurately
+1082 completed by you, postmarked within 14 days of your receiving this notice; and
+1083 (3) the Noticing Party does not receive the required $500 penalty payment for each
+1084 violation alleged from you at the address shown above postmarked within 30 days of your
+- 32 -
+
+12-09 11:54 H.B. 72
+1085 receiving this notice.
+1086 PART 1: TO BE COMPLETED BY THE NOTICING PARTY OR ATTORNEY FOR
+1087 THE NOTICING PARTY
+1088 This notice of alleged violation is for failure to warn against an exposure to minors of
+1089 materials considered harmful to minors. (provide complete description of violation, including
+1090 when and where observed)
+1091 Date:
+1092 Name of Noticing Party or attorney for Noticing Party:
+1093 Address:
+1094 Phone number:
+1095 PART 2: TO BE COMPLETED BY THE ALLEGED VIOLATOR OR AUTHORIZED
+1096 REPRESENTATIVE
+1097 Certification of Compliance
+1098 Accurate completion of this form will demonstrate that you are now in compliance with
+1099 Utah Code Section 78B-6-2103, for the alleged violation listed above. You must complete and
+1100 submit the form below to the Noticing Party at the address shown above, postmarked within 14
+1101 days of you receiving this notice.
+1102 I hereby agree to pay, within 30 days of receipt of this notice, a penalty of $500 for each
+1103 violation alleged to the Noticing Party only and certify that I have complied with by (check
+1104 only one of the following):
+1105 [ ] Posting a warning or warnings, and attaching a copy of that warning and a
+1106 photograph accurately showing its placement on the print or digital publication.
+1107 [ ] Eliminating the alleged exposure, and attaching a statement accurately describing
+1108 how the alleged exposure has been eliminated.
+1109 CERTIFICATION
+1110 My statements on this form, and on any attachments to it, are true, complete, and correct
+1111 to the best of my knowledge and belief and are made in good faith. I have carefully read the
+1112 instructions to complete this form. I understand that if I make a false statement on this form, I
+1113 may be subject to additional penalties under Utah Code Sections 76-5c-205[ and] , 76-5c-205.2,
+1114 76-5c-206, and 76-5c-206.2.
+1115 Signature of alleged violator or authorized representative:
+1116 Date:
+1117 Name and title of signatory:
+1118 (18) An alleged violator may satisfy the conditions set forth in Subsection (17) only one
+- 33 -
+
+H.B. 72 12-09 11:54
+1119 time for a specific violation.
+1120 (19) Notwithstanding Subsection (17), the attorney general may file an action in accordance
+1121 with Subsection (10) against an alleged violator. In any action, the amount of any civil
+1122 penalty for a violation shall be reduced to reflect any payment made by the alleged
+1123 violator to a private person in accordance with Subsection (17) for the same alleged
+1124 violation.
+1125 (20) Payments shall be made in accordance with this section.
+1126 (a) A civil penalty ordered by the court shall be paid to the plaintiff as directed by the
+1127 court.
+1128 (b) A penalty paid in accordance with the special compliance procedure in Subsection
+1129 (17) shall be made directly to the noticing party.
+1130 (21)(a) The Office for Victims of Crime shall receive 50% of any penalty paid in
+1131 accordance with this section.
+1132 (b) Funds received shall be deposited into the Crime Victim Compensation Fund created
+1133 in Section 75E-5-302.
+1134 (c) The penalty amount upon which the 50% is calculated may not include attorney fees
+1135 or costs awarded by the court.
+1136 (d) If the penalty is paid to a noticing party in accordance with Subsection (17), the
+1137 noticing party shall remit the required amount along with a copy of the Special
+1138 Compliance Procedure document.
+1139 (e) If a civil penalty is ordered by the court, the plaintiff shall remit the required amount
+1140 along with a copy of the court order.
+1141 (22) The attorney general's office shall provide to the Office for Victims of Crime a copy of
+1142 all notices of alleged violations to which the attorney general's office did not respond
+1143 with a letter of no merit in accordance with Subsection (16).
+1144 (23) The court shall provide to the Office for Victims of Crime a copy of the court's order
+1145 for payment.
+1146 (24) The Office for Victims of Crime shall:
+1147 (a) maintain a record of documents and payments submitted in accordance with
+1148 Subsections (21), (22), and (23); and
+1149 (b) create and provide to the Legislature in odd-numbered years beginning November
+1150 2021, a report containing the following for the previous two years:
+1151 (i) the number of notices of alleged violations received from the attorney general's
+1152 office;
+- 34 -
+
+12-09 11:54 H.B. 72
+1153 (ii) the number of court orders received; and
+1154 (iii) the total amount received and deposited into the Crime Victim Compensation
+1155 Fund.
+1156 (25) This section does not apply to:
+1157 (a) a person portrayed in obscene animal abuse material or pornographic material that is
+1158 created, duplicated, or distributed without the person's knowledge or consent; or
+1159 (b) a person who is coerced or blackmailed into distributing obscene animal abuse
+1160 material or pornographic material.
+1161 (26)(a) Beginning May 1, 2025, and at each five-year interval, the dollar amount of the
+1162 civil penalty provided in Subsection (4) shall be adjusted by the Judicial Council
+1163 based on the change in the annual Consumer Price Index for the most recent five-year
+1164 period ending on December 31 of the previous year, and rounded to the nearest five
+1165 dollars.
+1166 (b) The attorney general shall publish the dollar amount of the civil penalty together
+1167 with the date of the next scheduled adjustment.
+1168 Section 16. Effective Date.
+1169 This bill takes effect on May 5, 2027.
+- 35 -

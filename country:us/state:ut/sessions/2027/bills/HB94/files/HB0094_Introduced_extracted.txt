@@ -1,0 +1,46 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-14 08:23 H.B. 94
+1 Stray Voltage and Current Reporting Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Nicholeen P. Peck
+Senate Sponsor: David P. Hinkins
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Public Utilities, Energy, and Technology Interim Committee recommended this bill.
+6 Legislative Vote: 11 voting for 0 voting against 7 absent
+7 General Description:
+8 This bill repeals a requirement that the Public Utilities, Energy, and Technology Interim
+9 Committee review industry standards and peer reviewed research regarding levels of stray
+1 0 current and voltage and impacts to livestock.
+11 Highlighted Provisions:
+12 This bill:
+1 3 ▸ repeals a requirement that the Public Utilities, Energy, and Technology Interim
+14 Committee review industry standards and peer reviewed research regarding levels of
+15 stray current and voltage and impacts to livestock.
+16 Money Appropriated in this Bill:
+17 None
+18 Other Special Clauses:
+19 None
+20 Utah Code Sections Affected:
+21 REPEALS:
+22 54-22-204, as enacted by Laws of Utah 2018, Chapter 230
+23
+24 Be it enacted by the Legislature of the state of Utah:
+25 Section 1. Repealer.
+26 This bill repeals:
+27 Section 54-22-204, Committee review requirements.
+28 Section 2. Effective Date.
+29 This bill takes effect on May 5, 2027.
+H.B.
+94

@@ -1,0 +1,281 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-07 16:46 H.B. 48
+1 General Oversight Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Ryan D. Wilcox
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The General Oversight Committee recommended this bill.
+6 Legislative Vote: 9 voting for 0 voting against 3 absent
+7 General Description:
+8 This bill addresses legislative oversight of administrative rulemaking.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ clarifies that an agency may not file an administrative rule with a substantial fiscal impact
+12 if the anticipated net cost to the state budget is $2,000,000 or more over a five-year
+13 period; and
+1 4 ▸ makes technical and conforming changes.
+15 Money Appropriated in this Bill:
+16 None
+17 Other Special Clauses:
+18 None
+19 Utah Code Sections Affected:
+20 AMENDS:
+21 26B-3-143, as enacted by Laws of Utah 2026, Chapter 167
+22 63G-3-102, as last amended by Laws of Utah 2026, Chapter 487
+23 63G-3-304.1, as enacted by Laws of Utah 2025, Chapter 463
+24
+25 Be it enacted by the Legislature of the state of Utah:
+26 Section 1. Section 26B-3-143 is amended to read:
+27 26B-3-143 . Medicaid provider quality measures -- Reporting -- Eligibility for
+28 incentive payments.
+29 (1) As used in this section:
+30 (a) "Incentive payment" means a one-time fee-for-services payment to a participating
+H.B.
+48
+
+H.B. 48 12-07 16:46
+31 Medicaid provider, including a managed care entity or a Medicaid provider that is
+32 paid under a fee-for-service arrangement, based on the Medicaid provider's
+33 performance as evaluated by the department as described in this section.
+34 (b) "Managed care entity" means a person that contracts with the Medicaid program to
+35 manage the provision of health care services in a managed care delivery system on a
+36 capitated basis.
+37 (c) "Medicaid provider" means any person, individual, corporation, institution, or
+38 organization that:
+39 (i) is currently enrolled in the Medicaid program;
+40 (ii) provides Medicaid-covered services under the Medicaid program;
+41 (iii) has entered into a provider agreement with the Medicaid program; and
+42 (iv) is reimbursed:
+43 (A) through a managed care entity; or
+44 (B) fee-for-service.
+45 (d) "Participating Medicaid provider" means a Medicaid provider:
+46 (i) that is in a group of Medicaid providers selected by the Legislature and that the
+47 Legislature directs the department to evaluate in a fiscal year as described in
+48 Subsection (5)(a); and
+49 (ii) that submits verifying documentation of the Medicaid provider's completion or
+50 progress toward quality measures in accordance with rules made by the
+51 department under this section.
+52 (e) "Quality measures" means the metrics the department establishes to evaluate a
+53 Medicaid provider's performance as described in Subsection (2).
+54 (2)(a) The department shall make rules in accordance with Title 63G, Chapter 3, Utah
+55 Administrative Rulemaking Act, to establish quality measures.
+56 (b) Quality measures may include:
+57 (i) improved health outcomes and care experience for enrollees;
+58 (ii) care coordination, data sharing, and value-based delivery;
+59 (iii) workforce stability and evidence-based clinical practices; and
+60 (iv) any other metrics or performance areas the department deems appropriate.
+61 (c) The department shall establish separate quality measures for each Medicaid provider
+62 type selected for participation in accordance with the process described in
+63 Subsections (4) and (5).
+64 (3)(a) The department shall make rules in accordance with Title 63G, Chapter 3, Utah
+- 2 -
+
+12-07 16:46 H.B. 48
+65 Administrative Rulemaking Act, to establish:
+66 (i) a process for a participating Medicaid provider to submit documentation verifying
+67 the participating Medicaid provider's completion or progress toward the quality
+68 measures established for the Medicaid provider's provider type;
+69 (ii) a methodology for evaluating a participating Medicaid provider's progress toward
+70 quality measures; and
+71 (iii) exclusions for a Medicaid provider's participation based on adverse findings or
+72 disciplinary actions by a certifying, licensing, or accrediting entity.
+73 (b) The department shall report to the [Rules Review and ]General Oversight Committee
+74 on rules the department makes in accordance with this Subsection (3).
+75 (4)(a) The department shall annually, before October 31, submit a report to the Social
+76 Services Appropriations Subcommittee of the department's evaluation of:
+77 (i) Medicaid provider types to assist the Legislature in selecting and prioritizing
+78 Medicaid providers eligible for incentive payments under Subsection (6) in the
+79 following fiscal year; and
+80 (ii) participating Medicaid providers' completion or progress toward quality measures
+81 as described in Subsection (3)(a)(ii), if any.
+82 (b) The report described in Subsection (4)(a)(i) shall include:
+83 (i) a comparative analysis of current Medicaid reimbursement rates and rates paid by
+84 other comparable payers, including Medicare, where applicable;
+85 (ii) the length of time since the last rate increase for the Medicaid provider type; and
+86 (iii) an analysis of the impact of inventive payments on the Medicaid provider type.
+87 (c) In each year in which incentive payments are distributed as described in this section,
+88 the department shall annually, before October 31, report to the Social Services
+89 Appropriations Subcommittee on the distribution of incentive payments as described
+90 in Subsection (6), including on what percentage of an appropriation under this section
+91 was distributed directly to Medicaid providers.
+92 (5)(a) Subject to appropriations from the Legislature for this purpose, and the
+93 Legislature's determination of eligible Medicaid provider types for the following
+94 fiscal year, a participating Medicaid provider may be eligible for incentive payments
+95 based on the participating Medicaid provider's performance as evaluated by the
+96 department as described in Subsection (3)(a)(ii).
+97 (b) The department may use up to 2% of an appropriation under this section for costs
+98 related to the administration of the provisions of this section.
+- 3 -
+
+H.B. 48 12-07 16:46
+99 (6) The department shall ensure that incentive payments are distributed:
+100 (a) proportionally to participating Medicaid providers;
+101 (b) in accordance with legislative appropriations; and
+102 (c) in accordance with CMS rules and regulations.
+103 (7) The department may apply for necessary CMS authority to implement this section.
+104 Section 2. Section 63G-3-102 is amended to read:
+105 63G-3-102 . Definitions.
+106 As used in this chapter:
+107 (1) "Administrative record" means information an agency relies upon when making a rule
+108 under this chapter including:
+109 (a) the proposed rule, change in the proposed rule, and the rule analysis form;
+110 (b) the public comment received and recorded by the agency during the public comment
+111 period;
+112 (c) the agency's response to the public comment;
+113 (d) the agency's analysis of the public comment; and
+114 (e) the agency's report of the agency's decision-making process.
+115 (2)(a) "Agency" means:
+116 (i) any state board, authority, commission, institution, department, division, or
+117 officer; or
+118 (ii) any entity that is authorized or required by law to make rules, adjudicate, grant or
+119 withhold licenses, grant or withhold relief from legal obligations, or perform other
+120 similar actions or duties delegated by law.
+121 (b) "Agency" does not include:
+122 (i) the Legislature;
+123 (ii) the Legislature's committees;
+124 (iii) the political subdivisions of the state; or
+125 (iv) the courts.
+126 (3) "Best available science" means science that:
+127 (a) is reliable, unbiased, and subject to independent verification;
+128 (b) maximizes the quality, objectivity, relevance, completeness, and integrity of
+129 information, including:
+130 (i) statistical information;
+131 (ii) human, animal, and other relevant scientific studies; and
+132 (iii) if applicable, human health risk-based assessments; and
+- 4 -
+
+12-07 16:46 H.B. 48
+133 (c) involves the use of scientifically defensible and quality-assured supporting studies
+134 that are conducted in accordance with generally accepted scientific or technical
+135 practices utilizing data collected by generally accepted methods or best available
+136 methods.
+137 (4) "Bulletin" means the Utah State Bulletin.
+138 (5) "Catchline" means a short summary of each section, rule, or title of the code that
+139 follows the section, rule, or title reference placed before the text of the rule and serves
+140 the same function as boldface in legislation as described in Section 68-3-13.
+141 (6) "Code" means the body of all effective rules as compiled and organized by the office
+142 and entitled "Utah Administrative Code."
+143 (7) "Department" means the Department of Government Operations created in Section
+144 63A-1-104.
+145 (8) "Director" means the director of the office.
+146 (9) "Effective" means operative and enforceable.
+147 (10) "Executive director" means the executive director of the department.
+148 (11) "File" means to submit a document to the office as prescribed by the office.
+149 (12) "Filing date" means the day and time the document is recorded as received by the
+150 office.
+151 (13) "Generally accepted scientific or technical practices" means scientific methods,
+152 principles, or protocols that:
+153 (a) are broadly acknowledged and routinely applied by the relevant scientific
+154 community; and
+155 (b) have been tested for reliability and validity.
+156 (14) "Initiate rulemaking proceedings" means the agency's filing of a proposed rule for the
+157 purposes of publication in accordance with Subsection 63G-3-301(4).
+158 (15) "Interested person" means any person affected by or interested in a proposed rule,
+159 amendment to an existing rule, or a nonsubstantive change made under Section
+160 63G-3-402.
+161 (16) "Manifest bodily harm" means a physical disease or injury that is:
+162 (a) presently existing and diagnosable;
+163 (b) not based solely on the presence or detection of a substance in the human body; and
+164 (c) not based solely on an increased risk of disease.
+165 (17) "Office" means the Office of Administrative Rules created in Section 63G-3-401.
+166 (18) "Order" means an agency action that determines the legal rights, duties, privileges,
+- 5 -
+
+H.B. 48 12-07 16:46
+167 immunities, or other interests of one or more specific persons, but not a class of persons.
+168 (19) "Person" means any individual, partnership, corporation, association, governmental
+169 entity, or public or private organization of any character other than an agency.
+170 (20) "Publication" or "publish" means making a rule available to the public by including the
+171 rule or a summary of the rule in the bulletin.
+172 (21) "Publication date" means the inscribed date of the bulletin.
+173 (22) "Refereed journal" means a publication that:
+174 (a) uses an editorial board or critical review panel of subject matter experts in the
+175 relevant scientific or technical disciplines who critically and objectively assess the
+176 methodology and analysis of submitted scientific studies in a nonpartisan fashion and
+177 provide editorial services before publication; and
+178 (b) takes meaningful steps to avoid biases in the journal's scientific review process.
+179 (23) "Regulated material" means an individual chemical substance, mixture, contaminant,
+180 pollutant, hazardous substance, solid waste, hazardous constituent, or hazardous waste.
+181 (24)(a) "Rule" means an agency's written statement that:
+182 (i) is explicitly or implicitly required by state or federal statute or other applicable
+183 law;
+184 (ii) implements or interprets a state or federal legal mandate; and
+185 (iii) applies to a class of persons or another agency.
+186 (b) "Rule" includes the amendment or repeal of an existing rule.
+187 (c) "Rule" does not mean:
+188 (i) orders;
+189 (ii) an agency's written statement that applies only to internal management and that
+190 does not restrict the legal rights of a public class of persons or another agency;
+191 (iii) the governor's executive orders or proclamations;
+192 (iv) opinions issued by the attorney general's office;
+193 (v) declaratory rulings issued by the agency according to Section 63G-4-503 except
+194 as required by Section 63G-3-201;
+195 (vi) rulings by an agency in adjudicative proceedings, except as required by
+196 Subsection 63G-3-201(6); or
+197 (vii) an agency written statement that is in violation of any state or federal law.
+198 (25) "Rule analysis" means the format prescribed by the office to summarize and analyze
+199 rules.
+200 (26) "Rule involving environmental health and waste management" means a rule that
+- 6 -
+
+12-07 16:46 H.B. 48
+201 relates to drinking water, water pollution control, hazardous substances, contaminated
+202 site remediation, air quality, solid waste handling, or hazardous waste handling.
+203 (27) "Small business" means a business employing fewer than 50 persons.
+204 (28) "Substantial fiscal impact" means [the anticipated cost] an anticipated net cost to the
+205 state budget of a proposed rule of at least $2,000,000 over a five-year period as
+206 calculated under Subsection 63G-3-301(8)(d).
+207 (29) "Substantive change" means a change in a rule that affects the application or results of
+208 agency actions.
+209 (30) "Weight of scientific evidence" means an approach to scientific evaluation in which
+210 each piece of relevant information:
+211 (a) is considered based on the evidence's quality and relevance, including the
+212 consideration of study design, fitness for purpose, replicability, peer review, and
+213 transparency and reliability of data; and
+214 (b) is transparently integrated with other relevant information to inform the scientific
+215 evaluation before making a judgment about the scientific evaluation.
+216 Section 3. Section 63G-3-304.1 is amended to read:
+217 63G-3-304.1 . Delaying the effective date of a proposed rule.
+218 (1) Upon a majority vote of the members of the committee, the [Rules Review and ]General
+219 Oversight Committee may delay the effective date of a proposed rule promulgated by
+220 the State Board of Education to a date determined by the committee.
+221 (2) The [Rules Review and ]General Oversight Committee:
+222 (a) may choose to delay the effective date of an entire proposed rule, a single section, or
+223 any complete paragraph of a rule; and
+224 (b) may not delay the effective day beyond May 15 of the calendar year after the day the
+225 vote is taken.
+226 (3)(a) Upon a majority vote of the members of the committee, the [Rules Review and ]
+227 General Oversight Committee may remove the delay of effective date described in
+228 Subsection (1).
+229 (b) A rule or section or paragraph of a rule that has had the delay of effective date
+230 removed under Subsection (3)(a) goes into effect on a day designated by the State
+231 Board of Education.
+232 (4) The [Rules Review and ]General Oversight Committee shall notify the State Board of
+233 Education and the office of the delay of the effective date.
+234 (5) A State Board of Education proposed rule's effective date may not be delayed if:
+- 7 -
+
+H.B. 48 12-07 16:46
+235 (a) the rule is explicitly mandated by a federal law or regulation;
+236 (b) a provision of Utah's constitution vests the State Board of Education with specific
+237 constitutional authority to promulgate the rule; or
+238 (c) the rule is an emergency rule filed under Section 63G-3-304.
+239 (6) The office shall make rules in accordance with this chapter to determine how to
+240 bifurcate a rule that has had a section or paragraph's effective date delayed under this
+241 section.
+242 Section 4. Effective Date.
+243 This bill takes effect on May 5, 2027.
+- 8 -

@@ -1,0 +1,137 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-09 11:43 H.B. 71
+1 Educator Salary Adjustment
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: John Arthur
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions regarding the educator salary adjustment.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ amends a definition;
+9 ▸ repeals a provision that makes the amount of the educator salary adjustment dependent on
+10 the operation of the Utah Fits All Scholarship Program; and
+1 1 ▸ makes technical changes.
+12 Money Appropriated in this Bill:
+13 None
+14 Other Special Clauses:
+15 This bill provides a special effective date.
+16 Utah Code Sections Affected:
+17 AMENDS:
+18 53F-2-405, as last amended by Laws of Utah 2026, Chapter 475
+19
+20 Be it enacted by the Legislature of the state of Utah:
+21 Section 1. Section 53F-2-405 is amended to read:
+22 53F-2-405 . Educator salary adjustments.
+23 (1) As used in this section, "educator" means a person employed by an LEA or regional
+24 education service agency who holds:
+25 (a)(i) a license issued by the state board; and
+26 (ii) a position as a:
+27 (A) classroom teacher;
+28 (B) speech pathologist;
+29 (C) librarian or media specialist;
+30 (D) preschool teacher;
+H.B.
+71
+
+H.B. 71 12-09 11:43
+31 (E) mentor teacher;
+32 (F) teacher specialist or teacher leader;
+33 (G) [guidance] school counselor;
+34 (H) audiologist;
+35 (I) psychologist; or
+36 (J) social worker; or
+37 (b)(i) a license issued by the Division of Professional Licensing; and
+38 (ii) a position as:
+39 (A) a social worker;
+40 (B) audiologist; or
+41 (C) speech language pathologist.
+42 (2) In recognition of the need to attract and retain highly skilled and dedicated educators,
+43 the Legislature shall annually appropriate money for educator salary adjustments,
+44 subject to future budget constraints.
+45 (3)(a) The state board shall distribute to each school district, each charter school, each
+46 regional education service agency, and the Utah Schools for the Deaf and the Blind
+47 money that the Legislature appropriates for educator salary adjustments based on the
+48 number of educator positions described in Subsection (1) in the school district, the
+49 charter school, each regional education service agency, or the Utah Schools for the
+50 Deaf and the Blind.
+51 (b) Notwithstanding Subsection (3)(a), if appropriations are insufficient to provide the
+52 full amount of educator salary adjustments described in this section, the state board
+53 shall distribute money appropriated for educator salary adjustments to school
+54 districts, charter schools, each regional education service agency, and the Utah
+55 Schools for the Deaf and the Blind in proportion to the number of
+56 full-time-equivalent educator positions in a school district, a charter school, each
+57 regional education service agency, or the Utah Schools for the Deaf and the Blind as
+58 compared to the total number of full-time-equivalent educator positions in school
+59 districts, charter schools, each regional education service agency, and the Utah
+60 Schools for the Deaf and the Blind.
+61 (4) A school district, a charter school, each regional education service agency, or the Utah
+62 Schools for the Deaf and the Blind shall award bonuses to educators as follows:
+63 (a) for fiscal year 2026, the amount of the salary adjustment for each
+64 full-time-equivalent educator is[:]
+- 2 -
+
+12-09 11:43 H.B. 71
+65 [(i) if Chapter 6, Part 4, Utah Fits All Scholarship Program, is funded and in effect,]
+66 $10,350;[ or]
+67 [(ii) if Chapter 6, Part 4, Utah Fits All Scholarship Program, is not funded and in
+68 effect, $5,175;]
+69 (b) an individual who is not a full-time educator shall receive a partial salary adjustment
+70 based on the number of hours the individual works as an educator;
+71 (c) a salary adjustment may not be awarded if an educator has received an unsatisfactory
+72 rating on the educator's three most recent evaluations; and
+73 (d) the amount of the salary adjustment is equal to:
+74 (i) the amount of salary adjustment in the preceding fiscal year; and
+75 (ii) a percentage increase that is equal to the percentage increase for the lesser of the:
+76 (A) value of the WPU in the preceding fiscal year; or
+77 (B) the percent change in the value of the Consumer Price Index in the preceding
+78 fiscal year compared to the current fiscal year.
+79 (5) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+80 state board:
+81 (a) shall make rules to ensure that the LEAs do not:
+82 (i) reduce or supplant a compensation increase from an increase in the WPU value
+83 with an increase from the salary supplement in this section; or
+84 (ii) reduce or artificially limit a teacher's salary to convert the salary supplement in
+85 this section into a windfall to the LEA; and
+86 (b) may make rules as necessary to administer this section.
+87 (6)(a) Subject to future budget constraints, the Legislature shall appropriate sufficient
+88 money each year to:
+89 (i) maintain educator salary adjustments provided in prior years; and
+90 (ii) provide educator salary adjustments to new employees.
+91 (b) Money appropriated for educator salary adjustments shall include money for the
+92 following employer-paid benefits:
+93 (i) retirement;
+94 (ii) worker's compensation;
+95 (iii) social security; and
+96 (iv) Medicare.
+97 (7)(a) Subject to future budget constraints, the Legislature shall:
+98 (i) maintain the salary adjustments provided to school administrators in the 2007-08
+- 3 -
+
+H.B. 71 12-09 11:43
+99 school year; and
+100 (ii) provide salary adjustments for new school administrators in the same amount as
+101 provided for existing school administrators.
+102 (b) The appropriation provided for educator salary adjustments described in this section
+103 shall include salary adjustments for school administrators as specified in Subsection
+104 (7)(a).
+105 (c) In distributing and awarding salary adjustments for school administrators, the state
+106 board, a school district, a charter school, each regional education service agency, or
+107 the Utah Schools for the Deaf and the Blind shall comply with the requirements for
+108 the distribution and award of educator salary adjustments as provided in Subsections
+109 (3) and (4).
+110 Section 2. Effective Date.
+111 This bill takes effect on July 1, 2027.
+- 4 -

@@ -1,0 +1,41 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-09 09:46 H.B. 64
+1 County Clerk Payment Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Nicholeen P. Peck
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill allows a county clerk to round up a fee when a person pays the fee with cash.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ allows a county clerk to round up a fee to the nearest five cents when a person pays the
+9 fee with cash.
+10 Money Appropriated in this Bill:
+11 None
+12 Other Special Clauses:
+13 None
+14 Utah Code Sections Affected:
+15 ENACTS:
+16 17-70-305, Utah Code Annotated 1953
+17
+18 Be it enacted by the Legislature of the state of Utah:
+19 Section 1. Section 17-70-305 is enacted to read:
+20 17-70-305 . Rounding of cash payment of fees.
+21 If necessary to make exact change for a cash payment of a fee to a county clerk, the
+22 county clerk may round the total fee up to the nearest five cents.
+23 Section 2. Effective Date.
+24 This bill takes effect on May 5, 2027.
+H.B.
+64

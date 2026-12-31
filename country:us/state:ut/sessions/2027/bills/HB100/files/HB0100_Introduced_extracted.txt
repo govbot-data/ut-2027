@@ -1,0 +1,114 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-11 11:13 H.B. 100
+1 Teacher National Board Certification
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: John Arthur
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill enacts provisions related to salary supplements for National Board-certified
+6 teachers.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ defines terms;
+1 0 ▸ enacts provisions establishing salary supplements for certain National Board-certified
+11 teachers;
+1 2 ▸ requires the State Board of Education to administer the salary supplement program,
+13 including an application and appeal process;
+1 4 ▸ requires an LEA to provide salary supplements to qualifying teachers; and
+1 5 ▸ establishes requirements for administering and distributing the salary supplements.
+16 Money Appropriated in this Bill:
+17 None
+18 Other Special Clauses:
+19 None
+20 Utah Code Sections Affected:
+21 ENACTS:
+22 53F-2-528, Utah Code Annotated 1953
+23
+24 Be it enacted by the Legislature of the state of Utah:
+25 Section 1. Section 53F-2-528 is enacted to read:
+26 53F-2-528 . Salary supplement for National Board-certified teachers.
+27 (1) As used in this section:
+28 (a) "National Board certification" means the same as that term is defined in Section
+29 53E-6-102.
+30 (b) "National Board-certified teacher" or "board-certified teacher" means a teacher who:
+H.B.
+100
+
+H.B. 100 12-11 11:13
+31 (i) holds a National Board certification; and
+32 (ii) has an assignment to teach in an LEA.
+33 (c) "Salary supplement" means a salary supplement for a board-certified or Title I school
+34 board-certified teacher described in this section.
+35 (d) "Title I school" means a school that receives funds under Title I of the Elementary
+36 and Secondary Education Act of 1965, 20 U.S.C. Sec. 6301 et seq.
+37 (e) "Title I school board-certified teacher" means a board-certified teacher whose
+38 teaching assignment is at a Title I school.
+39 (2)(a) Subject to future budget constraints, the Legislature shall:
+40 (i) annually appropriate money to maintain annual salary supplements provided in
+41 previous years; and
+42 (ii) provide salary supplements to new recipients.
+43 (b) Money the Legislature appropriates for salary supplements shall include money for
+44 the following employer-paid benefits:
+45 (i) retirement;
+46 (ii) workers' compensation;
+47 (iii) Social Security; and
+48 (iv) Medicare.
+49 (3)(a) The annual salary supplement for a board-certified teacher is $1,000.
+50 (b) The annual salary supplement for a Title I school board-certified teacher is $2,000.
+51 (c) A board-certified teacher who qualifies for a salary supplement under Subsections
+52 (3)(a) and (b) may only receive the salary supplement that is greater in value.
+53 (d) The employer-paid benefits described in Subsection (2)(b) are in addition to the
+54 applicable salary supplement described in Subsection (3)(a) or (b).
+55 (4) The state board shall:
+56 (a) create an online application system for a teacher to apply to receive a salary
+57 supplement;
+58 (b) establish a deadline by which a teacher is required to apply in order to receive a
+59 salary supplement;
+60 (c) determine whether a teacher who applies for a salary supplement is a board-certified
+61 teacher or a Title I school board-certified teacher;
+62 (d) verify, as needed, a determination made under Subsection (4)(c) with LEA or school
+63 administrators;
+64 (e) certify a list of board-certified teachers and Title I school board-certified teachers;
+- 2 -
+
+12-11 11:13 H.B. 100
+65 (f) distribute money appropriated for salary supplements to LEAs in accordance with the
+66 provisions of this section;
+67 (g) include the cost of employer-paid benefits described in Subsection (2)(b) in the
+68 amount distributed to an LEA for each salary supplement; and
+69 (h) establish and administer an appeal process that allows a teacher who applies for but
+70 does not receive a salary supplement to establish the teacher's eligibility by providing
+71 the state board evidence:
+72 (i) of the teacher's National Board certification; or
+73 (ii)(A) of the teacher's National Board certification; and
+74 (B) that the teacher's teaching assignment is at a Title I school.
+75 (5) To receive a salary supplement, a board-certified teacher or a Title I school
+76 board-certified teacher shall apply to the state board before the deadline described in
+77 Subsection (4)(b).
+78 (6)(a) An LEA shall use money received under this section to provide a salary
+79 supplement to each board-certified teacher and Title I school board-certified teacher
+80 in an amount equal to the amount described in Subsection (3).
+81 (b) A salary supplement is part of a teacher's base pay, subject to the teacher's
+82 qualification as a board-certified teacher or Title I school board-certified teacher
+83 every:
+84 (i) year;
+85 (ii) semester; or
+86 (iii) trimester.
+87 (7) Notwithstanding this section, if an annual appropriation for salary supplements is not
+88 sufficient to cover the costs associated with salary supplements, the state board shall
+89 distribute the funds on a pro rata basis.
+90 Section 2. Effective Date.
+91 This bill takes effect on May 5, 2027.
+- 3 -

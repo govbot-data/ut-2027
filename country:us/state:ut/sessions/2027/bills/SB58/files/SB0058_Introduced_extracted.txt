@@ -1,0 +1,78 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-10 15:24 S.B. 58
+1 Educational Data Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Lincoln Fillmore
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses the collection of household data through statewide assessments.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ requires the State Board of Education to collect household data through certain statewide
+9 assessments;
+1 0 ▸ provides for parental notification and an opt-out; and
+1 1 ▸ addresses the collection and handling of the data.
+12 Money Appropriated in this Bill:
+13 None
+14 Other Special Clauses:
+15 None
+16 Utah Code Sections Affected:
+17 ENACTS:
+18 53E-4-316, Utah Code Annotated 1953
+19
+20 Be it enacted by the Legislature of the state of Utah:
+21 Section 1. Section 53E-4-316 is enacted to read:
+22 53E-4-316 . Data collection through statewide assessments.
+23 (1) As used in this section, "household data" means information collected from a student,
+24 through an assessment described in Subsection (2), regarding:
+25 (a) the individuals who live in the student's home;
+26 (b) the student's family or household composition; and
+27 (c) any other information necessary to identify the household arrangement in which the
+28 student resides.
+29 (2) Except as provided in Subsection (4), the state board shall collect household data from a
+30 student to whom the English language arts portion of the standards assessment described
+S.B.
+58
+
+S.B. 58 12-10 15:24
+31 in Section 53E-4-303 is administered.
+32 (3) In collecting household data, the state board shall:
+33 (a) use questions that are substantially similar to the questions used by the National
+34 Assessment of Educational Progress; and
+35 (b) include questions, substantially similar to questions used by the National Assessment
+36 of Educational Progress, that allow a student's household or family arrangement to be
+37 identified for reporting purposes.
+38 (4)(a) The state board shall require an LEA to notify a student's parent, as part of the
+39 LEA's beginning of the school year disclosure, that:
+40 (i) the state board will collect household data from the student under this section; and
+41 (ii) the parent may opt the student out of the collection.
+42 (b) A parent may opt a student out of the collection of household data before the
+43 assessment is administered to the student.
+44 (c) The state board may not collect household data from a student whose parent has
+45 opted the student out under this Subsection (4).
+46 (5)(a) The state board shall collect and compile household data in a simple, aggregated
+47 format.
+48 (b) The state board shall maintain and make available the household data, including in
+49 the state board's data repository available on the state board's website.
+50 (c) This section does not require the state board to analyze the household data.
+51 (6) The state board shall ensure that household data is collected, used, stored, and shared in
+52 compliance with the requirements of Chapter 9, Student Privacy and Data Protection.
+53 (7) When the state board administers the National Assessment of Educational Progress, the
+54 state board may not request, elect, or otherwise cause the exclusion of a survey
+55 questionnaire item that collects information on the same subject as the household data
+56 collected under Subsection (1).
+57 Section 2. Effective Date.
+58 This bill takes effect on May 5, 2027.
+- 2 -

@@ -1,0 +1,262 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-10 15:38 H.B. 84
+1 Penalty Adjustments for Controlled Substances in Correctional Facilities
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Doug Welton
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses controlled substances in a correctional facility.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ clarifies that an existing criminal offense enhancement for distributing a controlled
+9 substance applies when the distribution occurs in or on the grounds of a correctional
+10 facility;
+1 1 ▸ enhances a class B misdemeanor possession of a controlled substance conviction to a
+12 class A misdemeanor if the possession occurs inside the boundaries of a correctional
+13 facility, public jail, or another place of confinement; and
+1 4 ▸ makes technical and conforming changes.
+15 Money Appropriated in this Bill:
+16 None
+17 Other Special Clauses:
+18 None
+19 Utah Code Sections Affected:
+20 AMENDS:
+21 76-18-204, as enacted by Laws of Utah 2026, Chapter 362
+22 76-18-207, as enacted by Laws of Utah 2026, Chapter 362
+23
+24 Be it enacted by the Legislature of the state of Utah:
+25 Section 1. Section 76-18-204 is amended to read:
+26 76-18-204 . Enhanced penalties and sentencing for certain drug offenses.
+27 (1)(a) As used in this section, "correctional facility" means the same as that term is
+28 defined in Section 76-8-311.3.
+29 (b) Terms defined in Sections 58-37-101, 76-1-101.5, 76-18-101, and 76-18-201 apply
+30 to this section.
+H.B.
+84
+
+H.B. 84 12-10 15:38
+31 (2)(a) An actor not authorized under this part or Title 58, Chapter 37, Controlled
+32 Substances, who commits any act that is unlawful under Subsection (2)(b) is, upon
+33 conviction, subject to the penalties and classifications under Subsection (3) if the trier
+34 of fact finds that the act is committed:
+35 (i) in a public or private elementary or secondary school or on the grounds of a public
+36 or private elementary or secondary school during the hours of 6 a.m. through 10
+37 p.m.;
+38 (ii) in a public or private vocational school or postsecondary institution or on the
+39 grounds of a public or private vocational school or postsecondary institution
+40 during the hours of 6 a.m. through 10 p.m.;
+41 (iii) in or on the grounds of a preschool or child-care facility during the preschool's or
+42 child-care facility's hours of operation;
+43 (iv) in a public park, amusement park, arcade, or recreation center when the public or
+44 amusement park, arcade, or recreation center is open to the public;
+45 (v) in or on the grounds of a house of worship as defined in Section 76-11-201;
+46 (vi) in or on the grounds of a library when the library is open to the public;
+47 (vii) within an area that is within 100 feet of a structure, facility, or grounds included
+48 in Subsections (2)(a)(i) through (vi);
+49 (viii) in the presence of a person younger than 18 years old, regardless of where the
+50 act occurs;[ or]
+51 (ix) for the purpose of facilitating, arranging, or causing the transport, delivery, or
+52 distribution of a substance in violation of an offense listed in Subsection (2)(b) to
+53 an inmate; or
+54 (x) in or on the grounds of a correctional facility.
+55 (b) The offenses described in Subsection (2)(a) are:
+56 (i) unlawfully producing, manufacturing, or dispensing a controlled substance or
+57 counterfeit substance under Section 76-18-208;
+58 (ii) unlawfully distributing or agreeing to distribute a controlled substance or
+59 counterfeit substance under Section 76-18-209;
+60 (iii) unlawfully possessing a controlled substance or counterfeit substance with intent
+61 to distribute under Section 76-18-210;
+62 (iv) unlawfully engaging in a continuing criminal enterprise involving drugs under
+63 Section 76-18-211;
+64 (v) unlawful manufacture of an imitation controlled substance under Section
+- 2 -
+
+12-10 15:38 H.B. 84
+65 76-18-404; and
+66 (vi) unlawful distribution or possession with intent to distribute an imitation
+67 controlled substance under Section 76-18-405.
+68 (3)(a) Except as provided in Subsection (3)(b) or (c), an actor who is convicted of an
+69 enhancement under this section is guilty of one degree more than the maximum
+70 penalty prescribed for the offense described in Subsection (2)(b).
+71 (b)(i) The court shall sentence an actor who is convicted of a first degree felony
+72 under this section, who would have been convicted of a first degree felony under
+73 an offense listed in Subsection (2)(b) regardless of the application of this section,
+74 for a term of imprisonment of not less than five years.
+75 (ii) Imposition or execution of the sentence described in Subsection (3)(b)(i) may not
+76 be suspended, and the actor is not eligible for probation.
+77 (c) If the violation is of Subsection (2)(a)(ix):
+78 (i)(A) the actor may be sentenced to imprisonment for an indeterminate term as
+79 provided by law, and the court shall additionally sentence the actor for a term
+80 of one year to run consecutively and not concurrently; and
+81 (B) the court may additionally sentence the actor for an indeterminate term not to
+82 exceed five years to run consecutively and not concurrently; and
+83 (ii) the penalties under Subsection (3)(c)(i) also apply to an actor who, acting with the
+84 mental state required for the commission of an offense, directly or indirectly
+85 solicits, requests, commands, coerces, encourages, or intentionally aids another
+86 person to commit a violation of Subsection (2)(a)(ix).
+87 (4) It is not a defense to a sentencing enhancement under Subsection (3) that:
+88 (a) if the enhancement is for a violation of Subsection (2)(a)(viii), the actor mistakenly
+89 believed the individual to be 18 years old or older at the time of the offense or was
+90 unaware of the individual's true age; or
+91 (b) the actor mistakenly believed that the location where the act occurred was not as
+92 described in Subsection (2)(a) or was unaware that the location where the act
+93 occurred was as described in Subsection (2)(a).
+94 Section 2. Section 76-18-207 is amended to read:
+95 76-18-207 . Unlawfully possessing or using a controlled substance or controlled
+96 substance analog.
+97 (1)(a) As used in this section:
+98 (i) "Correctional facility" means the same as that term is defined in Section 64-13-1.
+- 3 -
+
+H.B. 84 12-10 15:38
+99 (ii) "Good faith" does not include seeking medical assistance under this section
+100 during the course of a law enforcement agency's execution of a search warrant,
+101 execution of an arrest warrant, or other lawful search.
+102 (b) Terms defined in Sections 58-37-101, 76-1-101.5, 76-18-101, and 76-18-201 apply
+103 to this section.
+104 (2) An actor commits unlawfully possessing or using a controlled substance or a controlled
+105 substance analog if the actor knowingly and intentionally possesses or uses a controlled
+106 substance or a controlled substance analog, unless the controlled substance or controlled
+107 substance analog was obtained:
+108 (a) under a valid prescription or order;
+109 (b) directly from a practitioner while acting in the course of the practitioner's
+110 professional practice; or
+111 (c) as otherwise authorized by this part or Title 58, Chapter 37, Controlled Substances.
+112 (3) Subject to Subsection (4), a violation of Subsection (2) is:
+113 (a) a second degree felony if the substance is marijuana and the amount is 100 pounds or
+114 more;
+115 (b) a third degree felony if:
+116 (i)(A) the substance is a substance classified in Schedule I or II or a controlled
+117 substance analog, not including marijuana; and
+118 (B) the actor's current violation results in the actor receiving at least a third
+119 conviction under this section and each of the actor's previous convictions were
+120 based on a violation committed within seven years before the date of the
+121 violation upon which the current conviction is based; or
+122 (ii) the violation would otherwise qualify under Subsection (3)(d), but the actor's
+123 current violation results in the actor receiving at least a fourth conviction under
+124 this section and each of the actor's previous convictions were based on a violation
+125 committed within seven years before the date of the violation upon which the
+126 current conviction is based;
+127 (c) a class A misdemeanor if:
+128 (i)(A) the substance is a substance classified in Schedule I or II or a controlled
+129 substance analog, not including marijuana; and
+130 (B) the current violation is the actor's first or second conviction under this section
+131 or does not qualify as a third degree felony under Subsection (3)(b); or
+132 (ii) the violation would otherwise qualify under Subsection (3)(d), but the actor's
+- 4 -
+
+12-10 15:38 H.B. 84
+133 current violation results in the actor receiving at least a third conviction under this
+134 section and each of the actor's previous convictions were based on a violation
+135 committed within seven years before the date of the violation upon which the
+136 current conviction is based; or
+137 (d) if Subsection (3)(a), (b), or (c) does not apply, a class B misdemeanor, including a
+138 substance listed in Section 58-37-109 or marijuana.
+139 (4)(a) Except as provided in Subsection (4)(c) and subject to Subsection (5), upon an
+140 actor's conviction of a violation of this section, if the actor has previously been
+141 convicted of a violation of Section 76-18-208, 76-18-209, 76-18-210, or 76-18-211,
+142 the court shall sentence the actor to a penalty that is one degree higher than the
+143 applicable penalty provided in Subsection (3).
+144 (b)(i) Except as provided in Subsection (4)(c) and subject to Subsection (5), the court
+145 shall sentence an actor convicted of violating this section to a penalty that is one
+146 degree higher than the applicable penalty provided in Subsection (3)(a), (3)(b)(i), [
+147 or ](3)(c)(i), or (3)(d), if the violation of this section occurs while the actor is
+148 inside the exterior boundaries of property occupied by:
+149 (A) a correctional facility;
+150 (B) a public jail; or
+151 (C) another place of confinement.
+152 (ii) Except as provided in Subsection (4)(c) and subject to Subsection (5), if an actor
+153 is subject to an enhanced penalty under Subsection (4)(b)(i) and the violation of
+154 this section is based on a controlled substance listed in Subsection (3)(a) or
+155 (3)(b)(i), the actor may be sentenced to imprisonment for an indeterminate term as
+156 provided by law, and:
+157 (A) the court shall additionally sentence the actor to a term of one year to run
+158 consecutively and not concurrently; and
+159 (B) the court may additionally sentence the actor for an indeterminate term not to
+160 exceed five years to run consecutively and not concurrently.
+161 (iii) Except as provided in Subsection (4)(c) and subject to Subsection (5), if an actor
+162 is subject to an enhanced penalty under Subsection (4)(b)(i) and the violation of
+163 this section is based on a controlled substance that would qualify for punishment
+164 under Subsection (3)(d), the actor may be sentenced to imprisonment for an
+165 indeterminate term as provided by law and the court shall additionally sentence
+166 the actor to a term of six months to run consecutively and not concurrently.
+- 5 -
+
+H.B. 84 12-10 15:38
+167 (5) The application of any increase in penalty under this section may not result in any
+168 greater penalty than a second degree felony.
+169 (6)(a) For purposes of a penalty enhancement, a plea of guilty or no contest to a
+170 violation or attempted violation of this section or a plea that is held in abeyance under
+171 Title 77, Chapter 2a, Pleas in Abeyance, is the equivalent of a conviction, even if the
+172 charge has been subsequently reduced or dismissed in accordance with the plea in
+173 abeyance agreement.
+174 (b) A previous conviction used for a penalty enhancement under this section may only
+175 be a conviction that:
+176 (i) is from a separate criminal episode than the current conviction under this section;
+177 and
+178 (ii) has not already been used under a separate penalty enhancement provision to
+179 enhance the conviction under this section.
+180 (c) A previous conviction used for a penalty enhancement under this section includes a
+181 conviction for an offense described in a statute previously in effect in this state that is
+182 the same or substantially similar to a violation of this section.
+183 (7)(a) An actor may be charged and sentenced for a violation of this section,
+184 notwithstanding a charge and sentence for a violation of any other section of this part
+185 or Title 58, Chapter 37, Controlled Substances.
+186 (b) A penalty imposed for a violation of this section is in addition to, and not in lieu of, a
+187 civil or administrative penalty or sanction authorized by law.
+188 (c) Defenses and exemptions in Section 76-18-203 apply to this section.
+189 (8) The Administrative Office of the Courts shall report to the Division of Professional
+190 Licensing the name, case number, date of conviction, and if known, the date of birth of
+191 each actor convicted of violating this section.
+192 (9) If a minor who is under 18 years old is found by a court to have violated this section, the
+193 court may order the minor to complete:
+194 (a) a screening as defined in Section 41-6a-501;
+195 (b) an assessment as defined in Section 41-6a-501 if the screening described in
+196 Subsection (9)(a) indicates that an assessment is appropriate; and
+197 (c) an educational series as defined in Section 41-6a-501 or substance use disorder
+198 treatment as indicated by an assessment described in Subsection (9)(b).
+199 (10)(a) It is an affirmative defense to a violation of Subsection (2) if the circumstances
+200 listed in Subsection (10)(b) apply and the actor or bystander:
+- 6 -
+
+12-10 15:38 H.B. 84
+201 (i) reasonably believes that the actor or another individual is experiencing an
+202 overdose event due to the ingestion, injection, inhalation, or other introduction
+203 into the human body of a controlled substance or other substance;
+204 (ii) reports, or assists an individual who reports, in good faith, the overdose event to a
+205 medical provider, an emergency medical service provider as defined in Section
+206 53-2d-101, a law enforcement officer, a 911 emergency call system, or an
+207 emergency dispatch system, or the actor is the subject of a report made under this
+208 section;
+209 (iii) provides, in the report described in Subsection (10)(a)(ii), a functional
+210 description of the actual location of the overdose event that facilitates responding
+211 to the individual experiencing the overdose event;
+212 (iv) remains at the location of the individual experiencing the overdose event until a
+213 responding law enforcement officer or emergency medical service provider
+214 arrives, or remains at the medical care facility where the individual experiencing
+215 an overdose event is located until a responding law enforcement officer arrives;
+216 (v) cooperates with the responding medical provider, emergency medical service
+217 provider, and law enforcement officer, including providing information regarding
+218 the individual experiencing the overdose event and any substances the individual
+219 may have injected, inhaled, or otherwise introduced into the individual's body; and
+220 (vi) is alleged to have committed the offense in the same course of events from which
+221 the reported overdose arose.
+222 (b) The circumstances referred to in Subsection (10)(a) are:
+223 (i) the possession or use of less than 16 ounces of marijuana; or
+224 (ii) the possession or use of a scheduled or listed controlled substance other than
+225 marijuana.
+226 Section 3. Effective Date.
+227 This bill takes effect on May 5, 2027.
+- 7 -

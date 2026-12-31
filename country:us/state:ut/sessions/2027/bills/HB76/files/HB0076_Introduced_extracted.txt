@@ -1,0 +1,78 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-10 11:49 H.B. 76
+1 Students with Lice Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Doug Welton
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill requires a local education agency to adopt a policy related to head lice.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ defines terms; and
+9 ▸ requires a local education agency to:
+10 ● adopt a policy relating to head lice and school attendance;
+11 ● prohibit a student with head lice from attending school in certain instances;
+12 ● protect the privacy of a student; and
+13 ● provide a student that remains home under the head lice policy certain continued
+14 learning opportunities.
+15 Money Appropriated in this Bill:
+16 None
+17 Other Special Clauses:
+18 This bill provides a special effective date.
+19 Utah Code Sections Affected:
+20 ENACTS:
+21 53G-9-217, Utah Code Annotated 1953
+22
+23 Be it enacted by the Legislature of the state of Utah:
+24 Section 1. Section 53G-9-217 is enacted to read:
+25 53G-9-217 . Head lice policy.
+26 (1) As used in this section:
+27 (a) "Head lice" means a human infestation of the human scalp or hair by live head lice,
+28 Pediculus humanus capitis, or viable eggs attached to hair shafts within close
+29 proximity to the scalp.
+30 (b) "Treatment" means the use of a product, method, or procedure that is intended to
+H.B.
+76
+
+H.B. 76 12-10 11:49
+31 eliminate head lice.
+32 (2) An LEA shall:
+33 (a) adopt a policy that governs school attendance for a student who has head lice;
+34 (b) ensure that the policy described in Subsection (2)(a):
+35 (i) allows a student that an LEA has identified with head lice to attend school if the
+36 student's parent provides to a school nurse, or other employee the LEA designates,
+37 written acknowledgment or other proof that the student has begun treatment;
+38 (ii) prohibits a student an LEA identifies with head lice from attending school if the
+39 student's parent does not satisfy the requirements described in Subsection (2)(b)(i);
+40 (iii) allow a student an LEA identifies with head lice to return to school immediately
+41 after the student's parent satisfies the requirements of Subsection (2)(b)(i);
+42 (iv) protects the privacy of a student an LEA identifies with head lice in accordance
+43 with:
+44 (A) Title 53E, Chapter 9, Student Privacy and Data Protection; and
+45 (B) the Family Educational Rights and Privacy Act and related provisions under
+46 20 U.S.C. Secs. 1232g and 1232h; and
+47 (v) describes a process an LEA shall use to communicate with a parent regarding
+48 head lice identification and treatment requirements; and
+49 (c) for a student that remains home under Subsection (2)(b)(ii), provide the student with
+50 continued learning opportunities an LEA normally provides to a student who misses
+51 school because of a health condition, including access to:
+52 (i) classwork;
+53 (ii) assignments; and
+54 (iii) other educational materials.
+55 (3) Nothing in this section requires an LEA to perform a medical diagnosis or provide
+56 medical treatment.
+57 Section 2. Effective Date.
+58 This bill takes effect on July 1, 2027.
+- 2 -

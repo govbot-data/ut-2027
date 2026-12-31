@@ -1,0 +1,619 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-15 11:04 S.B. 65
+1 Animal Control First Responder Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Jen Plumb
+House Sponsor: Verona Mauga
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions related to animal control officers.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ classifies animal control officers as first responders in certain instances.
+9 Money Appropriated in this Bill:
+10 None
+11 Other Special Clauses:
+12 None
+13 Utah Code Sections Affected:
+14 AMENDS:
+15 26B-5-121, as last amended by Laws of Utah 2026, Chapter 396
+16 34A-2-102, as last amended by Laws of Utah 2023, Chapters 310, 328
+17 53-3-207, as last amended by Laws of Utah 2026, Chapter 344
+18 53-21-101, as last amended by Laws of Utah 2026, Chapter 469
+19 53H-11-411, as renumbered and amended by Laws of Utah 2025, First Special Session,
+20 Chapter 8
+21 78B-4-501, as last amended by Laws of Utah 2023, Chapters 310, 330
+22
+23 Be it enacted by the Legislature of the state of Utah:
+24 Section 1. Section 26B-5-121 is amended to read:
+25 26B-5-121 . Voluntary referrals to substance use and mental health services by
+26 first responders -- Immunity from liability -- Reporting -- Rulemaking.
+27 (1) As used in this section:
+28 (a) "First responder" means:
+29 (i) a law enforcement officer, as that term is defined in Section 53-13-103;
+30 (ii) emergency medical service personnel, as that term is defined in Section 53-2d-101;
+S.B.
+65
+
+S.B. 65 12-15 11:04
+31 (iii) an emergency medical technician, as that term is defined in Section 53-2e-101;
+32 (iv) an advanced emergency medical technician, as that term is defined in Section
+33 53-2e-101;
+34 (v) a firefighter, as that term is defined in Section 53H-11-306; [or]
+35 (vi) a dispatcher, as that term is defined in Section 53-6-102[.] ; or
+36 (vii) an animal control officer, as that term is defined in Section 11-46-102.
+37 (b) "Local services list" means a comprehensive list of local substance use or mental
+38 health services, as described in Subsections 17-77-201(5)(b)(iii) and 17-77-301(5)(c).
+39 (2) As and when appropriate, a first responder is encouraged to offer a referral to substance
+40 use or mental health services to an individual who experiences an intentional or
+41 accidental overdose.
+42 (3) If an individual expresses interest in substance use or mental health services, a first
+43 responder may, as appropriate:
+44 (a) facilitate a real-time connection with an appropriate local service provider;
+45 (b) contact the statewide 988 crisis line for assistance; or
+46 (c) if the individual does not wish to speak with a service provider at that time, provide
+47 the individual with a physical copy or electronic copy of a local services list.
+48 (4)(a) This section does not create a duty for a first responder to offer or provide a
+49 referral to substance use or mental health services.
+50 (b) A first responder and an employer of a first responder are not liable under this
+51 section for a first responder's action or failure to act in regards to offering or
+52 providing a referral to substance use or mental health services as described in this
+53 section.
+54 (c) This section does not affect any privilege or immunity from liability, exemption from
+55 law, ordinance, or rule, or any other benefit that applies to a first responder or an
+56 employer of a first responder.
+57 (5)(a) If a first responder offers a referral to substance use or mental health services as
+58 described in this section, the first responder's employer shall report annually to the
+59 division the total number of individuals who accepted a referral from all first
+60 responders employed by the employer.
+61 (b) The division shall make rules, in accordance with Title 63G, Chapter 3, Utah
+62 Administrative Rulemaking Act, specifying how the reports required by Subsection
+63 (5)(a) shall be submitted.
+64 Section 2. Section 34A-2-102 is amended to read:
+- 2 -
+
+12-15 11:04 S.B. 65
+65 34A-2-102 . Definition of terms.
+66 (1) As used in this chapter:
+67 (a) "Average weekly wages" means the average weekly wages as determined under
+68 Section 34A-2-409.
+69 (b) "Award" means a final order of the commission as to the amount of compensation
+70 due:
+71 (i) an injured employee; or
+72 (ii) a dependent of a deceased employee.
+73 (c) "Compensation" means the payments and benefits provided for in this chapter or
+74 Chapter 3, Utah Occupational Disease Act.
+75 (d)(i) "Decision" means a ruling of:
+76 (A) an administrative law judge; or
+77 (B) in accordance with Section 34A-2-801:
+78 (I) the commissioner; or
+79 (II) the Appeals Board.
+80 (ii) "Decision" includes:
+81 (A) an award or denial of a medical, disability, death, or other related benefit
+82 under this chapter or Chapter 3, Utah Occupational Disease Act; or
+83 (B) another adjudicative ruling in accordance with this chapter or Chapter 3, Utah
+84 Occupational Disease Act.
+85 (e) "Director" means the director of the division, unless the context requires otherwise.
+86 (f) "Disability" means an administrative determination that may result in an entitlement
+87 to compensation as a consequence of becoming medically impaired as to function.[ ]
+88 Disability can be total or partial, temporary or permanent, industrial or nonindustrial.
+89 (g) "Division" means the Division of Industrial Accidents.
+90 (h) "First responder" means:
+91 (i) a law enforcement officer, as defined in Section 53-13-103;
+92 (ii) an emergency medical technician, as defined in Section 53-2e-101;
+93 (iii) an advanced emergency medical technician, as defined in Section 53-2e-101;
+94 (iv) a paramedic, as defined in Section 53-2e-101;
+95 (v) a firefighter, as defined in Section 34A-3-113;
+96 (vi) a dispatcher, as defined in Section 53-6-102; [or]
+97 (vii) a correctional officer, as defined in Section 53-13-104[.] ; or
+98 (viii) an animal control officer, as defined in Section 11-46-102.
+- 3 -
+
+S.B. 65 12-15 11:04
+99 (i) "Impairment" is a purely medical condition reflecting an anatomical or functional
+100 abnormality or loss. Impairment may be either temporary or permanent, industrial or
+101 nonindustrial.
+102 (j) "Order" means an action of the commission that determines the legal rights, duties,
+103 privileges, immunities, or other interests of one or more specific persons, but not a
+104 class of persons.
+105 (k)(i) "Personal injury by accident arising out of and in the course of employment"
+106 includes an injury caused by the willful act of a third person directed against an
+107 employee because of the employee's employment.
+108 (ii) "Personal injury by accident arising out of and in the course of employment" does
+109 not include a disease, except as the disease results from the injury.
+110 (l) "Safe" and "safety," as applied to employment or a place of employment, means the
+111 freedom from danger to the life or health of employees reasonably permitted by the
+112 nature of the employment.
+113 (2) As used in this chapter and Chapter 3, Utah Occupational Disease Act:
+114 (a) "Brother or sister" includes a half brother or sister.
+115 (b) "Child" includes:
+116 (i) a posthumous child; or
+117 (ii) a child legally adopted [prior to] before an injury.
+118 Section 3. Section 53-3-207 is amended to read:
+119 53-3-207 . License certificates or driving privilege cards issued to drivers by class
+120 of motor vehicle -- Contents -- Release of anatomical gift information -- Temporary
+121 licenses or driving privilege cards -- Minors' licenses, cards, and permits -- Violation.
+122 (1) As used in this section:
+123 (a) "Authorized guardian" means:
+124 (i) the parent or legal guardian of a child who:
+125 (A) is under 18 years old; and
+126 (B) has an invisible condition; or
+127 (ii) the legal guardian or conservator of an adult who:
+128 (A) is 18 years old or older; and
+129 (B) has an invisible condition.
+130 (b) "Driving privilege" means the privilege granted under this chapter to drive a motor
+131 vehicle.
+132 (c) "First responder" means:
+- 4 -
+
+12-15 11:04 S.B. 65
+133 (i) a law enforcement officer, as defined in Section 53-13-103;
+134 (ii) an emergency medical technician, as defined in Section 53-2e-101;
+135 (iii) an advanced emergency medical technician, as defined in Section 53-2e-101;
+136 (iv) a paramedic, as defined in Section 53-2e-101;
+137 (v) a firefighter, as defined in Section 53H-11-306; [or]
+138 (vi) a dispatcher, as defined in Section 53-6-102[.] ; or
+139 (vii) an animal control officer, as defined in Section 11-46-102.
+140 (d) "Governmental entity" means the state or a political subdivision of the state.
+141 (e) "Health care professional" means:
+142 (i) a licensed physician, physician assistant, nurse practitioner, or mental health
+143 therapist; or
+144 (ii) any other licensed health care professional the division designates by rule made in
+145 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act.
+146 (f) "Invisible condition" means a physical or mental condition that may interfere with an
+147 individual's ability to communicate with a first responder, including:
+148 (i) a communication impediment;
+149 (ii) hearing loss;
+150 (iii) blindness or a visual impairment;
+151 (iv) autism spectrum disorder;
+152 (v) a drug allergy;
+153 (vi) Alzheimer's disease or dementia;
+154 (vii) post-traumatic stress disorder;
+155 (viii) traumatic brain injury;
+156 (ix) schizophrenia;
+157 (x) epilepsy;
+158 (xi) a developmental disability;
+159 (xii) Down syndrome;
+160 (xiii) diabetes;
+161 (xiv) a heart condition; or
+162 (xv) any other condition approved by the department.
+163 (g) "Invisible condition identification symbol" means a symbol or alphanumeric code
+164 that indicates that an individual is an individual with an invisible condition.
+165 (h) "Political subdivision" means any county, city, town, school district, public transit
+166 district, community reinvestment agency, special improvement or taxing district,
+- 5 -
+
+S.B. 65 12-15 11:04
+167 special district, special service district, an entity created by an interlocal agreement
+168 adopted under Title 11, Chapter 13, Interlocal Cooperation Act, or other
+169 governmental subdivision or public corporation.
+170 (i) "State" means this state, and includes any office, department, agency, authority,
+171 commission, board, institution, hospital, college, university, children's justice center,
+172 or other instrumentality of the state.
+173 (2)(a) The division shall issue to every individual privileged to drive a motor vehicle, a
+174 regular license certificate, a limited-term license certificate, or a driving privilege
+175 card indicating the type or class of motor vehicle the individual may drive.
+176 (b) An individual may not drive a class of motor vehicle unless granted the privilege in
+177 that class.
+178 (3)(a) Every regular license certificate, limited-term license certificate, or driving
+179 privilege card shall bear:
+180 (i) the distinguishing number assigned to the individual by the division;
+181 (ii) the name, birth date, and Utah residence address of the individual;
+182 (iii) a brief description of the individual for the purpose of identification;
+183 (iv) any restrictions imposed on the license under Section 53-3-208;
+184 (v) a photograph of the individual;
+185 (vi) a photograph or other facsimile of the individual's signature;
+186 (vii) an indication whether the individual intends to make an anatomical gift under
+187 Title 26B, Chapter 8, Part 3, Revised Uniform Anatomical Gift Act, unless the
+188 driving privilege is extended under Subsection 53-3-214(3); and
+189 (viii) except as provided in Subsection (3)(b), if the individual states that the
+190 individual is a veteran of the United States military on the application for a driver
+191 license in accordance with Section 53-3-205 and provides verification that the
+192 individual was granted an honorable or general discharge from the United States
+193 armed forces, an indication that the individual is a United States military veteran
+194 for a regular license certificate or limited-term license certificate issued on or after
+195 July 1, 2011.
+196 (b) A regular license certificate or limited-term license certificate issued to an individual
+197 younger than 21 years old on a portrait-style format as required in Subsection (7)(b)
+198 is not required to include an indication that the individual is a United States military
+199 veteran under Subsection (3)(a)(viii).
+200 (c) A new license certificate issued by the division may not bear the individual's social
+- 6 -
+
+12-15 11:04 S.B. 65
+201 security number.
+202 (d)(i) The regular license certificate, limited-term license certificate, or driving
+203 privilege card shall be of an impervious material, resistant to wear, damage, and
+204 alteration.
+205 (ii) The size, form, and color of the regular license certificate, limited-term license
+206 certificate, or driving privilege card shall be as prescribed by the commissioner.
+207 (iii) The commissioner may also prescribe the issuance of a special type of limited
+208 regular license certificate, limited-term license certificate, or driving privilege card
+209 under Subsection 53-3-220(4).
+210 (e) The commissioner shall consult with and obtain approval from the design review
+211 board created in Section 41-1a-1611 regarding format and design of each type of
+212 license certificate.
+213 (4)(a) The division shall include or affix an invisible condition identification symbol on
+214 an individual's regular license certificate, limited-term license certificate, or driving
+215 privilege card if the individual or the individual's authorized guardian, on a form
+216 prescribed by the department:
+217 (i) requests the division to include the invisible condition identification symbol;
+218 (ii) provides written verification from a health care professional that the individual is
+219 an individual with an invisible condition; and
+220 (iii) signs a waiver of liability for the release of any medical information to:
+221 (A) the department;
+222 (B) any person who has access to the individual's medical information as recorded
+223 on the individual's driving record or the Utah Criminal Justice Information
+224 System under this chapter;
+225 (C) any other person who may view or receive notice of the individual's medical
+226 information by seeing the individual's regular license certificate, limited-term
+227 license certificate, or driving privilege card or the individual's information in
+228 the Utah Criminal Justice Information System;
+229 (D) a local law enforcement agency that receives a copy of the form described in
+230 this Subsection (4)(a) and enters the contents of the form into the local law
+231 enforcement agency's record management system or computer-aided dispatch
+232 system; and
+233 (E) a dispatcher who accesses the information regarding the individual's invisible
+234 condition through the use of a local law enforcement agency's record
+- 7 -
+
+S.B. 65 12-15 11:04
+235 management system or computer-aided dispatch system.
+236 (b) As part of the form described in Subsection (4)(a), the department shall advise the
+237 individual or the individual's authorized guardian that by submitting the signed
+238 waiver, the individual or the individual's authorized guardian consents to the release
+239 of the individual's medical information to any person described in Subsections
+240 (4)(a)(iii)(A) through (E), even if the person is otherwise ineligible to access the
+241 individual's medical information under state or federal law.
+242 (c) The division may not:
+243 (i) charge a fee to include the invisible condition identification symbol on the
+244 individual's regular license certificate, limited-term license certificate, or driving
+245 privilege card; or
+246 (ii) after including the invisible condition identification symbol on the individual's
+247 previously issued regular license certificate, limited-term license certificate, or
+248 driving privilege card, require the individual to provide subsequent written
+249 verification described in Subsection (4)(a)(ii) to include the invisible condition
+250 identification symbol on the individual's renewed or extended regular license
+251 certificate, limited-term license certificate, or driving privilege card.
+252 (d) The division shall confirm with the Division of Professional Licensing that the health
+253 care professional described in Subsection (4)(a)(ii) holds a current state license.
+254 (e) The inclusion of an invisible condition identification symbol on an individual's
+255 license certificate, limited-term license certificate, or driving privilege card in
+256 accordance with Subsection (4)(a) does not confer any legal rights or privileges on
+257 the individual, including parking privileges for individuals with disabilities under
+258 Section 41-1a-414.
+259 (f) For each individual issued a regular license certificate, limited-term license
+260 certificate, or driving privilege card under this section that includes an invisible
+261 condition identification symbol, the division shall include in the division's database a
+262 brief description of the nature of the individual's invisible condition in the
+263 individual's record and provide the brief description to the Utah Criminal Justice
+264 Information System.
+265 (g) Except as provided in this section, the division may not release the information
+266 described in Subsection (4)(f).
+267 (h) Within 30 days after the day on which the division receives an individual's or the
+268 individual's authorized guardian's written request, the division shall:
+- 8 -
+
+12-15 11:04 S.B. 65
+269 (i) remove from the individual's record in the division's database the invisible
+270 condition identification symbol and the brief description described in Subsection
+271 (4)(f); and
+272 (ii) provide the individual's updated record to the Utah Criminal Justice Information
+273 System.
+274 (5) As provided in Section 63G-2-302, the information described in Subsection (4)(a) is a
+275 private record for purposes of Title 63G, Chapter 2, Government Records Access and
+276 Management Act.
+277 (6)(a)(i) The division, upon determining after an examination that an applicant is
+278 mentally and physically qualified to be granted a driving privilege, may issue to
+279 an applicant a receipt for the fee if the applicant is eligible for a regular license
+280 certificate or limited-term license certificate.
+281 (ii)(A) The division shall issue a temporary regular license certificate or
+282 temporary limited-term license certificate allowing the individual to drive a
+283 motor vehicle while the division is completing the division's investigation to
+284 determine whether the individual is entitled to be granted a driving privilege.
+285 (B) A temporary regular license certificate or a temporary limited-term license
+286 certificate issued under this Subsection (6) shall be recognized and have the
+287 same rights and privileges as a regular license certificate or a limited-term
+288 license certificate.
+289 (b) The temporary regular license certificate or temporary limited-term license
+290 certificate shall be in the individual's immediate possession while driving a motor
+291 vehicle, and the temporary regular license certificate or temporary limited-term
+292 license certificate is invalid when the individual's regular license certificate or
+293 limited-term license certificate has been issued or when, for good cause, the privilege
+294 has been refused.
+295 (c) The division shall indicate on the temporary regular license certificate or temporary
+296 limited-term license certificate a date after which the temporary regular license
+297 certificate or temporary limited-term license certificate is not valid as a temporary
+298 license.
+299 (d)(i) Except as provided in Subsection (6)(d)(ii), the division may not issue a
+300 temporary driving privilege card or other temporary permit to an applicant for a
+301 driving privilege card.
+302 (ii) The division may issue a learner permit issued in accordance with Section
+- 9 -
+
+S.B. 65 12-15 11:04
+303 53-3-210.5 to an applicant for a driving privilege card.
+304 (7)(a) The division shall distinguish learner permits, temporary permits, regular license
+305 certificates, limited-term license certificates, and driving privilege cards issued to any
+306 individual younger than 21 years old by use of plainly printed information or the use
+307 of a color or other means not used for other regular license certificates, limited-term
+308 license certificates, or driving privilege cards.
+309 (b) The division shall distinguish a regular license certificate, limited-term license
+310 certificate, or driving privilege card issued to an individual younger than 21 years old
+311 by use of a portrait-style format not used for other regular license certificates,
+312 limited-term license certificates, or driving privilege cards and by plainly printing the
+313 date the regular license certificate, limited-term license certificate, or driving
+314 privilege card holder is 21 years old.
+315 (8) The division shall distinguish a limited-term license certificate by clearly indicating on
+316 the document:
+317 (a) that the limited-term license certificate is temporary; and
+318 (b) the limited-term license certificate's expiration date.
+319 (9)(a) The division shall only issue a driving privilege card to an individual whose
+320 privilege was obtained without providing evidence of lawful presence in the United
+321 States as required under Subsection 53-3-205(8).
+322 (b) The division shall distinguish a driving privilege card from a license certificate by:
+323 (i) use of a format, color, font, or other means; and
+324 (ii) clearly displaying on the front of the driving privilege card a phrase substantially
+325 similar to "FOR DRIVING PRIVILEGES ONLY -- NOT VALID FOR
+326 IDENTIFICATION."
+327 (10) The provisions of Subsection (7)(b) do not apply to a learner permit, temporary permit,
+328 temporary regular license certificate, temporary limited-term license certificate, or any
+329 other temporary permit.
+330 (11) The division shall issue temporary license certificates of the same nature, except as to
+331 duration, as the license certificates that they temporarily replace, as are necessary to
+332 implement applicable provisions of this section and Section 53-3-223.
+333 (12)(a) A governmental entity may not accept a driving privilege card as proof of
+334 personal identification.
+335 (b) A driving privilege card may not be used as a document providing proof of an
+336 individual's age for any government required purpose.
+- 10 -
+
+12-15 11:04 S.B. 65
+337 (13) An individual who violates Subsection (2)(b) is guilty of an infraction.
+338 (14) Unless otherwise provided, the provisions, requirements, classes, endorsements, fees,
+339 restrictions, and sanctions under this code apply to a:
+340 (a) driving privilege in the same way as a license or limited-term license issued under
+341 this chapter; and
+342 (b) limited-term license certificate or driving privilege card in the same way as a regular
+343 license certificate issued under this chapter.
+344 Section 4. Section 53-21-101 is amended to read:
+345 53-21-101 . Definitions.
+346 As used in this chapter:
+347 (1) "Crime scene investigator technician" means an individual employed by a law
+348 enforcement agency to collect and analyze evidence from crime scenes and
+349 crime-related incidents.
+350 (2) "Designated mental health resources liaison" means a non-leadership human resources
+351 or other administrative employee designated by a first responder agency who receives
+352 and processes a request for mental health resources on behalf of the first responder
+353 agency under this chapter.
+354 (3) "First responder" means:
+355 (a) a law enforcement officer, as defined in Section 53-13-103;
+356 (b) an emergency medical technician, as defined in Section 53-2e-101;
+357 (c) an advanced emergency medical technician, as defined in Section 53-2e-101;
+358 (d) a paramedic, as defined in Section 53-2e-101;
+359 (e) a firefighter, as defined in Section 34A-3-101;
+360 (f) a dispatcher, as defined in Section 53-6-102;
+361 (g) a correctional officer, as defined in Section 53-13-104;
+362 (h) a special function officer, as defined in Section 53-13-105, employed by a local
+363 sheriff;
+364 (i) an animal control officer, as defined in Section 11-46-102;
+365 [(i)] (j) a search and rescue worker under the supervision of a local sheriff;
+366 [(j)] (k) a forensic interviewer or victim advocate employed by a Children's Justice
+367 Center established in accordance with Section 67-5b-102;
+368 [(k)] (l) a credentialed criminal justice system victim advocate as defined in Section
+369 77-38-403 who responds to incidents with a law enforcement officer;
+370 [(l)] (m) a crime scene investigator technician;
+- 11 -
+
+S.B. 65 12-15 11:04
+371 [(m)] (n) a wildland firefighter;
+372 [(n)] (o) an investigator or prosecutor of cases involving sexual crimes against children;
+373 or
+374 [(o)] (p) a civilian employee of a first responder agency who has been authorized to view
+375 or otherwise access information concerning crimes, accidents, or other traumatic
+376 events.
+377 (4) "First responder agency" means:
+378 (a) a special district, municipality, interlocal entity, or other political subdivision that
+379 employs a first responder to provide fire protection, paramedic, law enforcement, or
+380 emergency services; or
+381 (b) a certified private law enforcement agency as defined in Section 53-19-102.
+382 (5)(a) "Mental health resources" means:
+383 (i) an assessment to determine appropriate mental health treatment that is performed
+384 by a mental health therapist;
+385 (ii) outpatient mental health treatment provided by a mental health therapist; or
+386 (iii) peer support services provided by a peer support specialist who is qualified to
+387 provide peer support services under Subsection 26B-5-102(2)(gg).
+388 (b) "Mental health resources" includes, at a minimum, the following services:
+389 (i) regular periodic screenings for all employees within the first responder agency;
+390 (ii) assessments and availability to mental health services for personnel directly
+391 involved in a critical incident within 48 hours of the incident; and
+392 (iii) regular and continuing access to the mental health program for:
+393 (A) spouses and children of first responders;
+394 (B) first responders who have retired or separated from the agency; and
+395 (C) spouses of first responders who have retired or separated from the agency.
+396 (6) "Mental health therapist" means the same as that term is defined in Section 58-60-102.
+397 (7) "Plan" means a plan to implement or expand a program that provides mental health
+398 resources to first responders for which the division awards a grant under this chapter.
+399 (8) "Retired" means the status of an individual who has become eligible, applies for, and
+400 may receive an allowance under Title 49, Utah State Retirement and Insurance Benefit
+401 Act.
+402 (9) "Separated" means the status of an individual who has separated from employment as a
+403 first responder from a first responder agency, except as a result of misconduct or
+404 disciplinary action.
+- 12 -
+
+12-15 11:04 S.B. 65
+405 (10) "Small first responder agency" means a first responder agency that:
+406 (a) has 10 or fewer employees;
+407 (b) is primarily staffed by volunteers; or
+408 (c) is located in:
+409 (i) a county of the fifth or sixth class;
+410 (ii) a city of the fifth or sixth class; or
+411 (iii) a town.
+412 Section 5. Section 53H-11-411 is amended to read:
+413 53H-11-411 . First Responder Mental Health Services Grant Program.
+414 (1) As used in this section:
+415 (a) "First responder" means an individual who works in Utah as:
+416 (i) a law enforcement officer, as defined in Section 53-13-103;
+417 (ii) an emergency medical technician, as defined in Section 53-2e-101;
+418 (iii) an advanced emergency medical technician, as defined in Section 53-2e-101;
+419 (iv) a paramedic, as defined in Section 53-2e-101;
+420 (v) a firefighter, as defined in Section 53H-11-306;
+421 (vi) a dispatcher, as defined in Section 53-6-102;
+422 (vii) a correctional officer, as defined in Section 53-13-104;
+423 (viii) an animal control officer, as defined in Section 11-46-102;
+424 [(viii)] (ix) a special function officer, as defined in Section 53-13-105, employed by a
+425 local sheriff;
+426 [(ix)] (x) a search and rescue worker under the supervision of a local sheriff;
+427 [(x)] (xi) a forensic interviewer or victim advocate employed by a [children's justice
+428 center] Children's Justice Center established in accordance with Section 67-5b-102;
+429 [(xi)] (xii) a credentialed criminal justice system victim advocate as defined in Section
+430 77-38-403 who responds to incidents with a law enforcement officer;
+431 [(xii)] (xiii) a crime scene investigator technician;
+432 [(xiii)] (xiv) a wildland firefighter;
+433 [(xiv)] (xv) an investigator or prosecutor of cases involving sexual crimes against
+434 children; or
+435 [(xv)] (xvi) a civilian employee of a first responder agency who has been authorized
+436 to view or otherwise access information concerning crimes, accidents, or other
+437 traumatic events.
+438 (b) "First responder agency" means the same as that term is defined in Section 53-21-101.
+- 13 -
+
+S.B. 65 12-15 11:04
+439 (c) "First responder volunteer" means:
+440 (i) an individual who donates services as a first responder to a first responder agency
+441 located in Utah without pay or other compensation except:
+442 (A) expenses that the individual actually and reasonably incurs as the supervising
+443 first responder agency approves; and
+444 (B) health insurance that a participant in the Volunteer Emergency Medical
+445 Service Personnel [Health] Insurance Program described in Section 53-2d-703
+446 receives; or
+447 (ii) a volunteer firefighter who is not regularly employed as a firefighter service
+448 employee, but who:
+449 (A) has received training in firefighter techniques and skills;
+450 (B) continues to receive regular firefighter training; and
+451 (C) is on the rolls of a legally organized volunteer fire department that provides
+452 ongoing training and serves a political subdivision of the state.
+453 (d) "Retiree" means the same as that term is defined in Section 49-11-102.
+454 (2) This section creates the First Responder Mental Health Services Grant Program.
+455 (3) Subject to legislative appropriations and Subsection (8), the board shall award a grant to
+456 an applicant who:
+457 (a) is a first responder, a first responder volunteer, or a retiree who worked as a first
+458 responder in the state; and
+459 (b) is seeking a post-secondary degree or certification to become a mental health
+460 therapist, as that term is defined in Section 58-60-102, from:
+461 (i) an institution of higher education described in Section 53H-1-102; or
+462 (ii) a private postsecondary educational institution.
+463 (4)(a) Subject to Subsection (4)(b), the board may award a qualified applicant a grant in
+464 an amount that is equal to the difference between:
+465 (i) the total cost of tuition and fees for the program in which the recipient is enrolled;
+466 and
+467 (ii) the total value of all other grants, tuition waivers, fee waivers, and scholarships
+468 that the recipient receives to attend the institution.
+469 (b) A grant award under Subsection (4)(a) is limited to:
+470 (i) a maximum of $6,000 each academic year; and
+471 (ii) a maximum of four academic years.
+472 (5) The board shall design the program to ensure that institutions combine loans, grants,
+- 14 -
+
+12-15 11:04 S.B. 65
+473 employment, and family and individual contributions toward financing the cost of
+474 attendance.
+475 (6) The board shall:
+476 (a) select two periods during each calendar year to accept applications for the program;
+477 and
+478 (b) accept applications for no fewer than 30 days during each period described in
+479 Subsection (6)(a).
+480 (7)(a) The board shall make rules in accordance with Title 63G, Chapter 3, Utah
+481 Administrative Rulemaking Act, to:
+482 (i) set deadlines for receiving grant applications and supporting documentation; and
+483 (ii) establish the application process and an appeal process for the First Responder
+484 Mental Health Services Grant Program.
+485 (b) The board shall include a disclosure on all applications and related materials that the
+486 amount of the awarded grants may be subject to funding or be reduced, in accordance
+487 with Subsection (8).
+488 (8)(a) Subject to future budget constraints, the Legislature shall make an annual
+489 appropriation from the Income Tax Fund to the board for the costs associated with
+490 the First Responder Mental Health Services Grant Program authorized under this
+491 section.
+492 (b) Notwithstanding the provisions of this section, if the appropriation under this section
+493 is insufficient to cover the costs associated with the First Responder Mental Health
+494 Services Grant Program, the board may:
+495 (i) reduce the amount of a grant; or
+496 (ii) distribute grants on a pro rata basis to all eligible applicants who submitted a
+497 complete application before the application deadline.
+498 Section 6. Section 78B-4-501 is amended to read:
+499 78B-4-501 . Good Samaritan Law.
+500 (1) As used in this section:
+501 (a) "Child" means an individual of such an age that a reasonable person would perceive
+502 the individual as unable to open the door of a locked motor vehicle, but in any case
+503 younger than 18 years[ of age] old.
+504 (b) "Emergency" means an unexpected occurrence involving injury, threat of injury, or
+505 illness to a person or the public, including motor vehicle accidents, disasters, actual
+506 or threatened discharges, removal or disposal of hazardous materials, and other
+- 15 -
+
+S.B. 65 12-15 11:04
+507 accidents or events of a similar nature.
+508 (c) "Emergency care" includes actual assistance or advice offered to avoid, mitigate, or
+509 attempt to mitigate the effects of an emergency.
+510 (d) "First responder" means a state or local:
+511 (i) law enforcement officer, as defined in Section 53-13-103;
+512 (ii) firefighter, as defined in Section 34A-3-113; [or]
+513 (iii) emergency medical service provider, as defined in Section 53-2d-101[.] ; or
+514 (iv) animal control officer, as defined in Section 11-46-102.
+515 (e) "Motor vehicle" means the same as that term is defined in Section 41-1a-102.
+516 (2) A person who renders emergency care at or near the scene of, or during, an emergency,
+517 gratuitously and in good faith, is not liable for any civil damages or penalties as a result
+518 of any act or omission by the person rendering the emergency care, unless the person is
+519 grossly negligent or caused the emergency.
+520 (3)(a) A person who gratuitously, and in good faith, assists a governmental agency or
+521 political subdivision in an activity described in Subsections (3)(a)(i) through (iii) is
+522 not liable for any civil damages or penalties as a result of any act or omission, unless
+523 the person rendering assistance is grossly negligent in:
+524 (i) implementing measures to control the causes of epidemic and communicable
+525 diseases and other conditions significantly affecting the public health, or
+526 necessary to protect the public health as set out in Title 26A, Chapter 1, Local
+527 Health Departments;
+528 (ii) investigating and controlling suspected bioterrorism and disease as set out in Title
+529 26B, Chapter 7, Part 3, Treatment, Isolation, and Quarantine Procedures for
+530 Communicable Diseases; and
+531 (iii) responding to a national, state, or local emergency, a public health emergency as
+532 defined in Section 26B-7-301, or a declaration by the president of the United
+533 States or other federal official requesting public health-related activities.
+534 (b) The immunity in this Subsection (3) is in addition to any immunity or protection in
+535 state or federal law that may apply.
+536 (4)(a) A person who uses reasonable force to enter a locked and unattended motor
+537 vehicle to remove a confined child is not liable for damages in a civil action if all of
+538 the following apply:
+539 (i) the person has a good faith belief that the confined child is in imminent danger of
+540 suffering physical injury or death unless the confined child is removed from the
+- 16 -
+
+12-15 11:04 S.B. 65
+541 motor vehicle;
+542 (ii) the person determines that the motor vehicle is locked and there is no reasonable
+543 manner in which the person can remove the confined child from the motor vehicle;
+544 (iii) before entering the motor vehicle, the person notifies a first responder of the
+545 confined child;
+546 (iv) the person does not use more force than is necessary under the circumstances to
+547 enter the motor vehicle and remove the confined child from the vehicle; and
+548 (v) the person remains with the child until a first responder arrives at the motor
+549 vehicle.
+550 (b) A person is not immune from civil liability under this Subsection (4) if the person
+551 fails to abide by any of the provisions of Subsection (4)(a) or commits any
+552 unnecessary or malicious damage to the motor vehicle.
+553 Section 7. Effective Date.
+554 This bill takes effect on May 5, 2027.
+- 17 -

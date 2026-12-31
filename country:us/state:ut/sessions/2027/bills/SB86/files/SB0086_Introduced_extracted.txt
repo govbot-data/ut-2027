@@ -1,0 +1,888 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-17 14:22 S.B. 86
+1 Department of Cultural and Community Engagement Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Tamara Tran
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses provisions within the Department of Cultural and Community
+6 Engagement.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ modifies the State Library Division's functions and director's duties;
+1 0 ▸ directs a public library to amend the public library's background policy to allow the public
+11 library to offer employment to certain individuals pending a criminal background check;
+1 2 ▸ modifies certain provisions related to the Utah Historical Society (society);
+1 3 ▸ modifies definitions and amends certain provisions of the Utah Division of Indian Affairs
+14 Act, including adding the lieutenant governor as a possible participant in meetings with
+15 tribal leaders;
+1 6 ▸ modifies the statute of limitations for certain reposited materials in the society;
+1 7 ▸ modifies certain definitions and amends certain provisions regarding the One Utah
+18 Service Fellowship Program;
+1 9 ▸ replaces the term "State Library Board" with "State Library Division";
+2 0 ▸ repeals the following:
+21 ● Section 9-7-204, State Library Board;
+22 ● Section 9-8-204, Board of State History;
+23 ● Section 9-8-205, Board duties and powers; and
+24 ● Section 9-9-408, Burial of ancient Native American remains in state parks;
+2 5 ▸ extends the sunset date for the:
+26 ● One Utah Service Fellowship Program reporting requirement;
+27 ● National Register Review Committee; and
+28 ● Utah Commission on Service and Volunteerism Act; and
+2 9 ▸ makes technical and conforming changes.
+30 Money Appropriated in this Bill:
+S.B.
+86
+
+S.B. 86 12-17 14:22
+31 None
+32 Other Special Clauses:
+33 None
+34 Utah Code Sections Affected:
+35 AMENDS:
+36 9-7-101 (Effective 05/05/27), as last amended by Laws of Utah 2025, Chapter 44
+37 9-7-201 (Effective 05/05/27), as last amended by Laws of Utah 2025, Chapter 44
+38 9-7-202 (Effective 05/05/27), as last amended by Laws of Utah 2019, Chapter 221
+39 9-7-205 (Effective 05/05/27), as last amended by Laws of Utah 2025, Chapter 44
+40 9-7-211 (Effective 05/05/27), as renumbered and amended by Laws of Utah 1992,
+41 Chapter 241
+42 9-7-212 (Effective 05/05/27), as renumbered and amended by Laws of Utah 1992,
+43 Chapter 241
+44 9-7-213 (Effective 05/05/27), as last amended by Laws of Utah 2025, Chapter 44
+45 9-7-218 (Effective 05/05/27), as enacted by Laws of Utah 2023, Chapter 157
+46 9-7-406 (Effective 05/05/27), as last amended by Laws of Utah 2019, Chapter 221
+47 9-7-506 (Effective 05/05/27), as last amended by Laws of Utah 2019, Chapter 221
+48 9-8-102 (Effective 05/05/27), as last amended by Laws of Utah 2023, Chapter 160
+49 9-8-201 (Effective 05/05/27), as last amended by Laws of Utah 2023, Chapter 160
+50 9-8-202 (Effective 05/05/27), as last amended by Laws of Utah 2023, Chapter 160
+51 9-8-206 (Effective 05/05/27), as last amended by Laws of Utah 2023, Chapter 160
+52 9-8-804 (Effective 05/05/27), as last amended by Laws of Utah 2025, Chapter 302
+53 9-8-805 (Effective 05/05/27), as last amended by Laws of Utah 2023, Chapter 435
+54 9-8a-101 (Effective 05/05/27) (Partially Repealed 07/01/27), as renumbered and
+55 amended by Laws of Utah 2023, Chapter 160
+56 9-8a-201 (Effective 05/05/27), as renumbered and amended by Laws of Utah 2023,
+57 Chapter 160
+58 9-8a-306 (Effective 05/05/27), as renumbered and amended by Laws of Utah 2023,
+59 Chapter 160
+60 9-8a-403 (Effective 05/05/27), as renumbered and amended by Laws of Utah 2023,
+61 Chapter 160
+62 9-9-101 (Effective 05/05/27), as last amended by Laws of Utah 1999, Chapter 50
+63 9-9-103 (Effective 05/05/27), as last amended by Laws of Utah 1999, Chapter 50
+64 9-9-104.5 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 393
+- 2 -
+
+12-17 14:22 S.B. 86
+65 9-9-104.6 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 343
+66 9-9-402 (Effective 05/05/27), as last amended by Laws of Utah 2025, First Special
+67 Session, Chapter 9
+68 9-20-301 (Effective 05/05/27) (Repealed 07/01/27), as last amended by Laws of Utah
+69 2025, First Special Session, Chapter 9
+70 63I-1-209 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 242
+71 63O-2-601 (Effective 05/05/27), as renumbered and amended by Laws of Utah 2024,
+72 Chapter 425
+73 REPEALS:
+74 9-7-204 (Effective 05/05/27), as last amended by Laws of Utah 2019, Chapter 221
+75 9-8-204 (Effective 05/05/27), as last amended by Laws of Utah 2024, Chapter 529
+76 9-8-205 (Effective 05/05/27), as last amended by Laws of Utah 2023, Chapter 160
+77 9-9-408 (Effective 05/05/27), as last amended by Laws of Utah 2023, Chapter 160
+78
+79 Be it enacted by the Legislature of the state of Utah:
+80 Section 1. Section 9-7-101 is amended to read:
+81 9-7-101 (Effective 05/05/27). Definitions.
+82 As used in this chapter:
+83 [(1) "Board" means the State Library Board created in Section 9-7-204.]
+84 [(2)] (1) "Division" means the State Library Division.
+85 [(3)] (2) "Internet policy" means the public library online access policy required in Section
+86 9-7-215.
+87 [(4)] (3) "Library board" means the library board of directors appointed locally as authorized
+88 by Section 9-7-402 or 9-7-502 and which exercises general policy authority for library
+89 services within a city or county of the state, regardless of the title by which the board is
+90 known locally.
+91 [(5)] (4) "Political subdivision" means a county, city, town, school district, public transit
+92 district, redevelopment agency, or special improvement or taxing district.
+93 Section 2. Section 9-7-201 is amended to read:
+94 9-7-201 (Effective 05/05/27). State Library Division -- Creation -- Purpose.
+95 (1) There is created within the department the State Library Division under the
+96 administration and general supervision of the executive director or the designee of the
+97 executive director.
+98 [(2) The division shall be under the policy direction of the board.]
+- 3 -
+
+S.B. 86 12-17 14:22
+99 [(3)] (2) The division shall function as the library authority for:
+100 (a) general library services;
+101 (b) mobile library services;
+102 (c) blind and print disabled library services; and
+103 [(c)] (d) other services considered proper for a state library.
+104 Section 3. Section 9-7-202 is amended to read:
+105 9-7-202 (Effective 05/05/27). Appointment of director.
+106 The executive director[, in consultation with the board, ] shall appoint a director of the
+107 division:
+108 (1) to serve as the chief administrative officer of the division; and
+109 (2) who has a degree from an accredited institution in library science and has demonstrated
+110 administrative ability.
+111 Section 4. Section 9-7-205 is amended to read:
+112 9-7-205 (Effective 05/05/27). Duties of the director.
+113 [(1)] The [board] director shall:
+114 [(a)] (1) promote, develop, and organize a state library and make provisions for the state
+115 library's housing;
+116 [(b)] (2) promote and develop library services throughout the state in cooperation with other
+117 state or municipal libraries, schools, or other agencies wherever practical;
+118 [(c)] (3) promote the establishment of district, regional, or multicounty libraries as
+119 conditions within particular areas of the state may require;
+120 [(d)] (4) supervise the books and materials of the state library and require the keeping of
+121 careful and complete records of the condition and affairs of the state library;
+122 [(e)] (5) establish policies:
+123 (a) for the administration of the division; and
+124 (b) for the control, distribution, and lending of books and materials to [those] the
+125 libraries, institutions, groups, or individuals entitled to[ them ] the books and
+126 materials described in this Subsection (5) under this chapter;
+127 [(f)] (6) serve as the agency of the state for the administration of state or federal funds that
+128 may be appropriated to further library development within the state;
+129 [(g)] (7) aid and provide general advisory assistance in the development of [statewide school ]
+130 library service throughout the state and encourage [contractual and ]cooperative
+131 relations between school and public libraries;
+132 [(h)] (8) give assistance, advice, and counsel to all tax-supported libraries within the state
+- 4 -
+
+12-17 14:22 S.B. 86
+133 and to all communities or persons proposing to establish a tax-supported library[ and] ;
+134 (9) conduct courses and institutes on the approved methods of operation, selection of books,
+135 or other activities necessary to the proper administration of a library;
+136 [(i)] (10) furnish or contract for the furnishing of library or information service to state
+137 officials, state departments, counties, municipalities, or any groups that in the opinion of
+138 the director warrant the furnishing of those services, particularly through the facilities of
+139 traveling or mobile libraries to those parts of the state otherwise inadequately supplied
+140 by libraries;
+141 [(j)] (11) where sufficient need exists and if the director considers it advisable, establish and
+142 maintain special departments in the state library to provide services for [the blind,
+143 visually impaired, persons with disabilities] individuals who are blind, visually impaired,
+144 print disabled, or physically disabled, and professional, occupational, and other groups;
+145 [(k)] (12) require the collection of information and statistics necessary to the work of the
+146 state library and the distribution of findings and reports;
+147 [(l)] (13) make any report concerning the activities of the state library to the governor as the
+148 governor may require; and
+149 [(m)] (14) develop standards for public libraries.
+150 [(2) The director shall, under the policy direction of the board, carry out the responsibilities
+151 under Subsection (1).]
+152 Section 5. Section 9-7-211 is amended to read:
+153 9-7-211 (Effective 05/05/27). Local libraries -- Annual reports.
+154 All municipal, city, county, and public [school ]libraries shall submit an annual report to
+155 the director of the division on the condition and affairs of each library as required by the [State
+156 Library Board] division.
+157 Section 6. Section 9-7-212 is amended to read:
+158 9-7-212 (Effective 05/05/27). Contracts with nonpublic libraries.
+159 The director of the division[, subject to the direction and approval of the State Library
+160 Board,] may contract with nonpublic libraries to receive [their] state library services[ and to
+161 otherwise coordinate the state library program with those libraries].
+162 Section 7. Section 9-7-213 is amended to read:
+163 9-7-213 (Effective 05/05/27). Rulemaking.
+165 (1) The division may make rules in accordance with Title 63G, Chapter 3, Utah
+166 Administrative Rulemaking Act, necessary to implement and administer the provisions
+167 of this chapter, including:
+- 5 -
+
+S.B. 86 12-17 14:22
+168 [(1)] (a) the method by which grants are made to individual libraries[, but not including
+169 appropriations made directly to any other agency or institution];
+170 [(2)] (b) standards for the certification of public [librarians] libraries; and
+171 [(3)] (c) standards for the public library online access policy required in Section 9-7-215.
+172 (2) The grants described in Subsection (1)(a) do not include appropriations made directly to
+173 any other agency or institution for library purposes.
+174 Section 8. Section 9-7-218 is amended to read:
+175 9-7-218 (Effective 05/05/27). Criminal background check policy required --
+176 Scope and content -- Dissemination.
+177 (1) As used in this section:
+178 (a) "Minor" means an individual who is under 18 years old.
+179 (b) "Public library" means a library established under Section 9-7-402 or 9-7-501.
+180 (c) "Qualifying position" means any paid or unpaid employment position with a public
+181 library, including a volunteer position, that involves significant contact with minors,
+182 as determined by the public library's library board.
+183 (d) "Qualifying prospective employee" means an individual who:
+184 (i) is 18 years old or older; and
+185 (ii) applies for a qualifying position with a public library.
+186 (2) State funds may not be provided to a public library unless the public library implements
+187 a criminal background check policy that:
+188 (a) meets the requirements of Subsection (3); and
+189 (b) is adopted by:
+190 (i) the library board in an open meeting; or
+191 (ii) the county or city in which the public library is located.
+192 (3) The criminal background check policy shall:
+193 (a) identify each qualifying position with the public library;
+194 (b) require each qualifying prospective employee to submit to a criminal background
+195 check as a condition of employment in a qualifying position;
+196 (c) establish procedures for:
+197 (i) gathering, submitting, and reviewing criminal background checks for qualifying
+198 prospective employees[ before making any offer of employment];
+199 (ii) offering employment to a qualifying prospective employee for a qualifying
+200 position pending the qualifying prospective employee's successful criminal
+201 background check;
+- 6 -
+
+12-17 14:22 S.B. 86
+202 [(ii)] (iii) disqualifying a qualifying prospective employee from employment based on
+203 information received as a result of a criminal background check; and
+204 [(iii)] (iv) allowing a qualifying prospective employee to respond to information
+205 received as a result of a criminal background check;
+206 (d) ensure that a qualifying prospective employee who is disqualified from employment
+207 because of information obtained through a criminal background check receives:
+208 (i) written notice of the reasons for the disqualification; and
+209 (ii) an opportunity to respond to the reasons following the procedures established
+210 under Subsection [(3)(c)(iii)] (3)(c)(iv); and
+211 (e) include an effective date that is stated in the criminal background check policy.
+212 (4)(a) The criminal background check policy shall be distributed to qualifying
+213 prospective employees and posted in a prominent location in the public library.
+214 (b) A criminal background check policy adopted by a library board shall be reviewed by
+215 the library board at least every three years.
+216 (5) Within appropriations made by the Legislature for this purpose, the [State Library Board]
+217 division shall reimburse a county of the fourth, fifth, or sixth class, and a city of the
+218 fourth, fifth, or sixth class, for the costs of conducting criminal background checks under
+219 this section.
+220 Section 9. Section 9-7-406 is amended to read:
+221 9-7-406 (Effective 05/05/27). Reports to governing body and director of the
+222 division.
+223 The library board of directors shall:
+224 (1) provide an annual report to the city governing body on the condition and operation of
+225 the library, including a financial statement; and
+226 (2) provide an annual report to the director of the division that contains the information
+227 required by the [State Library Board] division under this chapter.
+228 Section 10. Section 9-7-506 is amended to read:
+229 9-7-506 (Effective 05/05/27). Annual reports.
+230 The library board of directors shall:
+231 (1) provide an annual report to the county executive and county legislative body on the
+232 condition and operation of the library, including a financial statement; and
+233 (2) provide an annual report to the director of the division that contains the information
+234 required by the [State Library Board] division under this chapter.
+235 Section 11. Section 9-8-102 is amended to read:
+- 7 -
+
+S.B. 86 12-17 14:22
+236 9-8-102 (Effective 05/05/27). Definitions.
+237 As used in this chapter:
+238 [(1) "Board" means the Board of State History.]
+239 [(2)] (1) "Director" means the director of the Utah Historical Society.
+240 [(3)] (2) "Documentary materials" means written or documentary information contained in
+241 published materials, manuscript collections, archival materials, photographs, sound
+242 recordings, motion pictures, and other written, visual, and aural materials, except
+243 government records.
+244 [(4)] (3) "Historical artifacts" means objects produced or shaped by human efforts, a natural
+245 object deliberately selected and used by a human, an object of aesthetic interest, and any
+246 human-made objects produced, used, or valued by the historic peoples of Utah.
+247 [(5)] (4) "Museum of Utah" means the Museum of Utah created in Section 9-8-209.
+248 [(6)] (5) "Society" means the Utah Historical Society created in Section 9-8-201.
+249 Section 12. Section 9-8-201 is amended to read:
+250 9-8-201 (Effective 05/05/27). Utah Historical Society -- Creation -- Purpose.
+251 (1) There is created within the department the Utah Historical Society under the
+252 administration and general supervision of the executive director or the designee of the
+253 executive director.
+254 (2) The[ division, with the advisement of the board,] society shall be the authority of the
+255 state for state history and shall perform [those duties set forth] the duties described in
+256 statute.
+257 Section 13. Section 9-8-202 is amended to read:
+258 9-8-202 (Effective 05/05/27). Appointment of director.
+259 The executive director[, in consultation with the board,] shall appoint a director of the
+260 society:
+261 (1) to serve as the chief administrative officer of the society; and
+262 (2) who is experienced in administration and is qualified by education or training in the
+263 field of state history.
+264 Section 14. Section 9-8-206 is amended to read:
+265 9-8-206 (Effective 05/05/27). Historical magazine, books, documents, and
+266 microfilms -- Proceeds.
+267 (1) The society shall, under the direction of the [board] director:
+268 (a) compile and publish an historical magazine to be furnished to supporting members of
+269 the society in accordance with membership subscriptions or to be sold independently
+- 8 -
+
+12-17 14:22 S.B. 86
+270 of membership; and
+271 (b) publish and sell other books, documents, and microfilms at reasonable prices [to be ]
+272 approved by the director.
+273 (2) Proceeds from sales under this section shall be deposited into the General Fund as a
+274 dedicated credit.
+275 Section 15. Section 9-8-804 is amended to read:
+276 9-8-804 (Effective 05/05/27). Statute of limitations for claiming reposited
+277 materials from a collecting institution.
+278 (1) Any reposited materials in a collecting institution that are not accompanied by a transfer
+279 of title to those materials are considered a gift to the collecting institution [when more
+280 than 25 years have passed from the date of the last written contact between the depositor
+281 or the depositor's successors and the collecting institution] if 10 years or more have
+282 passed after the day on which the materials are reposited and:
+283 (a) no person makes a valid claim to the materials at the collecting institution; or
+284 (b) there is no written contact between any person with a claim to the materials and the
+285 collecting institution.
+286 (2) The absence of a valid claim or written contact described in Subsection (1) shall be
+287 verified by the collecting institution's written records.
+288 [(2)] (3) [No depositor or any of the depositor's successors] A person described in Subsection
+289 (1) may not bring an action against the collecting institution to recover the reposited
+290 materials from the collecting institution after [25 years have passed from the date of the
+291 last written contact between the depositor or the depositor's successors and the collecting
+292 institution] the time period described in Subsection (1) has expired.
+293 Section 16. Section 9-8-805 is amended to read:
+294 9-8-805 (Effective 05/05/27). Collecting institutions -- Perfecting title -- Notice.
+295 (1)(a) A collecting institution [wishing] that wants to perfect title in any reposited
+296 materials held by [it] the collecting institution before the time described in Section
+297 9-8-804 shall send, by registered mail, a notice containing the information required
+298 by Subsection (2) to the last-known address of the last-known owner of the property.
+299 (b) In addition to the requirements of Subsection (1)(a), a collecting institution shall
+300 publish a notice containing the information required by Subsection (2) if:
+301 (i) the owner or the address of the owner of the reposited materials is unknown;
+302 (ii) the mailed notice is returned to the collecting institution without a forwarding
+303 address; or
+- 9 -
+
+S.B. 86 12-17 14:22
+304 (iii) the owner does not claim the reposited materials within 90 days after the day on
+305 which the notice was mailed.
+306 (c) If required to publish a notice under Subsection (1)(b), the collecting institution shall
+307 publish the notice for two weeks:
+308 (i) for the county where the collecting institution is located, as a class A notice under
+309 Section 63G-30-102; and
+310 (ii) as required in Section 45-1-101.
+311 (2) Each notice required by this section shall include:
+312 (a) the name, if known, and the last-known address, if any, of the last-known owner of
+313 the reposited materials;
+314 (b) a description of the reposited materials;
+315 (c) the name of the collecting institution that has possession of the reposited materials
+316 and a person within that institution whom the owner may contact; and
+317 (d) a statement that if the reposited materials are not claimed within 90 days [from] after
+318 the day on which the notice is published in accordance with Subsection (1)(b), the
+319 reposited materials are considered abandoned and become the property of the
+320 collecting institution.
+321 (3) If no one claims reposited materials within 90 days after the day on which notice is
+322 published in accordance with Subsection (1)(b), the reposited materials are considered
+323 abandoned and are the property of the collecting institution.
+324 Section 17. Section 9-8a-101 is amended to read:
+325 9-8a-101 (Effective 05/05/27) (Partially Repealed 07/01/27). Definitions.
+326 As used in this chapter:
+327 [(1) "Board" means the Board of State History created in Section 9-8-204.]
+328 [(2)] (1) "Committee" means the National Register Review Committee created in Section
+329 9-8a-204.
+330 [(3)] (2) "Office" means the State Historic Preservation Office created in Section 9-8a-201.
+331 [(4)] (3) "Officer" means the state historic preservation officer, appointed in accordance
+332 with Section 9-8a-202.
+333 Section 18. Section 9-8a-201 is amended to read:
+334 9-8a-201 (Effective 05/05/27). State Historic Preservation Office -- Creation --
+335 Purpose.
+336 (1) There is created within the department the State Historic Preservation Office under the
+337 administration and supervision of the executive director or the designee of the executive
+- 10 -
+
+12-17 14:22 S.B. 86
+338 director.
+339 (2) The office shall be under the policy direction of the [board] officer.
+340 (3) The office shall be the authority in the state for state history preservation and shall
+341 perform those duties set forth in statute.
+342 Section 19. Section 9-8a-306 is amended to read:
+343 9-8a-306 (Effective 05/05/27). Archaeological or anthropological landmarks.
+344 (1)(a) Sites of significance may be recommended to and approved by the [board] office
+345 as state archaeological or anthropological landmarks.
+346 (b) [No ] A privately owned site or site on school or institutional trust lands may not be [
+347 so ]designated as a landmark described in Subsection (1)(a) without the written
+348 consent of the owner.
+349 (2) A person may not excavate upon a privately owned designated landmark without a
+350 permit from the office.
+351 (3) [Before any alteration is commenced on a designated landmark, three months' notice of
+352 intent to alter the site shall be provided to the office] A person who intends to alter a
+353 designated landmark shall provide the office notice of the intent to alter the site at least
+354 90 days before the day on which the person begins the alteration.
+355 Section 20. Section 9-8a-403 is amended to read:
+356 9-8a-403 (Effective 05/05/27). Placement on State or National Register.
+357 The[ board ] office shall notify owners of sites, buildings, structures, or objects before
+358 placing [those] the sites, buildings, structures, or objects on the State Register or nominating
+359 them to the National Register.
+360 Section 21. Section 9-9-101 is amended to read:
+361 9-9-101 (Effective 05/05/27). Title -- Definitions.
+362 (1) This chapter is known as the "Utah Division of Indian Affairs Act."
+363 (2)(a) As used in this chapter, "division" means the Utah Division of Indian Affairs
+364 created in Section 9-9-102.
+365 (b) As used in this part, "Indian tribe" or "tribe" means a tribe, band, nation, or other
+366 organized group or community of Indians that is recognized by the state and the
+367 federal government as eligible for the special programs and services provided by the
+368 United States to Indians because of their status as Indians.
+369 Section 22. Section 9-9-103 is amended to read:
+370 9-9-103 (Effective 05/05/27). Purpose.
+371 The division shall:
+- 11 -
+
+S.B. 86 12-17 14:22
+372 (1) develop programs that will allow Indian citizens residing on or off reservations an
+373 opportunity to share in the progress of Utah;
+374 (2) promote an atmosphere in which Indian citizens are provided alternatives [so that
+375 individual citizens may choose for themselves the kinds of lives they will live, both
+376 socially and economically] that enable each Indian citizen to choose the kind of life to
+377 live, both socially and economically;
+378 (3) promote programs to help the tribes and Indian communities find and implement
+379 solutions to [their community problems] the problems of the tribes and Indian
+380 communities and assist state agencies with liaison training; and
+381 (4) promote government-to-government relations between the state and tribal governments.
+382 Section 23. Section 9-9-104.5 is amended to read:
+383 9-9-104.5 (Effective 05/05/27). Meetings with tribal leaders and Native American
+384 Indian organizations.
+385 (1) The division shall meet regularly with:
+386 (a) elected officials of Indian Tribal Nations located in whole or in part in the state; or
+387 (b) individuals designated by elected officials of the Indian Tribal Nations described in
+388 Subsection (1)(a).
+389 (2)(a) Subject to Section 9-9-104.6, at least six times each year, the division shall
+390 coordinate and attend a joint meeting of the representatives of tribal governments
+391 listed in Subsection (2)(b) for the purpose of coordinating the efforts of state and
+392 tribal governments in meeting the needs of the Native American Indians residing in
+393 Utah.
+394 (b)(i) The representatives to be included in the meeting described in Subsection (2)(a)
+395 shall be elected officials, serve as representatives for the entire elected term, and
+396 be selected as follows:
+397 (A) an elected Navajo Nation [council] Council delegate who resides in Utah or
+398 Arizona and represents at least one Utah Navajo Chapter, as defined in Section
+399 63N-24-701, selected by the [president] speaker of the Navajo Nation Council;
+400 (B) an elected official of the Ute Indian Tribe of the Uintah and Ouray
+401 Reservation selected by the Uintah and Ouray Tribal Business Committee;
+402 (C) an elected official of the Paiute Indian Tribe of Utah selected by the Paiute
+403 Indian Tribe of Utah Tribal Council;
+404 (D) an elected official of the Northwestern Band of the Shoshone Nation [that] who
+405 resides in Utah or Idaho selected by the Northwestern Band of the Shoshone
+- 12 -
+
+12-17 14:22 S.B. 86
+406 Nation Tribal Council;
+407 (E) an elected official of the Confederated Tribes of the Goshute selected by the
+408 Confederated Tribes of the Goshute Reservation Tribal Council;
+409 (F) an elected official of the Skull Valley Band of Goshute Indians selected by the
+410 Skull Valley Band of Goshute Indian Tribal Executive Committee;
+411 (G) an elected official of the Ute Mountain Ute Tribe [that] who resides in Utah or
+412 Colorado selected by the Ute Mountain Ute Tribal Council; and
+413 (H) an elected official of the San Juan Southern Paiute Tribe, residing in Utah or
+414 Arizona, selected by the San Juan Southern Paiute Tribal Council.
+415 (ii) Notwithstanding Subsection (2)(b)(i), if an elected official of an Indian Tribal
+416 Nation provides notice to the division, the Indian Tribal Nation may designate an
+417 individual other than the elected official selected under Subsection (2)(b)(i) to
+418 represent the Indian Tribal Nation at an individual meeting held under Subsection
+419 (2)(a).
+420 (iii) A majority of members listed in Subsection (2)(b)(i) constitutes a quorum for
+421 purposes of a meeting held under Subsection (2)(a).
+422 (iv) An action of a majority of members present when a quorum is present constitutes
+423 action of the representatives for purposes of a meeting described in Subsection
+424 (2)(a).
+425 (c)(i) A meeting held in accordance with Subsection (2)(a) is subject to Title 52,
+426 Chapter 4, Open and Public Meetings Act.
+427 (ii) A meeting of representatives listed in Subsection (2)(b) is not subject to the
+428 requirements of Title 52, Chapter 4, Open and Public Meetings Act, whether the
+429 meeting is held on the same day as a meeting held in accordance with Subsection
+430 (2)(a) if:
+431 (A) the division does not coordinate the meeting described in this Subsection
+432 (2)(c)(ii);
+433 (B) no state agency participates in the meeting described in this Subsection
+434 (2)(c)(ii);
+435 (C) a representative receives no per diem or expenses under this section for
+436 attending the meeting described in this Subsection (2)(c)(ii) that is in addition
+437 to any per diem or expenses the representative receives under Subsection (2)(d)
+438 for attending a meeting described in Subsection (2)(a); and
+439 (D) the meeting described in this Subsection (2)(c)(ii) is not held:
+- 13 -
+
+S.B. 86 12-17 14:22
+440 (I) after a meeting described in Subsection (2)(a) begins; and
+441 (II) before the meeting described in Subsection [(2)(c)(ii)(D)(I)] (2)(a) adjourns.
+442 (d) A representative of a tribal government [that] who attends a meeting held in
+443 accordance with Subsection (2)(a) may not receive compensation or benefits for the
+444 representative's service, but may receive per diem and travel expenses in accordance
+445 with:
+446 (i) Section 63A-3-106;
+447 (ii) Section 63A-3-107; and
+448 (iii) rules made by the Division of Finance [pursuant to ] in accordance with Sections
+449 63A-3-106 and 63A-3-107.
+450 (e) For a meeting described in Subsection (2)(a), only the individuals described in
+451 Subsection (2)(b) may receive per diem and expenses, as provided in Subsection
+452 (2)(d).
+453 (3) The division may meet as necessary with Native American Indian groups other than
+454 tribal governments representing the interests of Native American Indians who are
+455 citizens of the state residing on or off reservation land.
+456 Section 24. Section 9-9-104.6 is amended to read:
+457 9-9-104.6 (Effective 05/05/27). Participation of state agencies in meetings with
+458 tribal leaders -- Contact information.
+459 (1) For at least three of the joint meetings described in Subsection 9-9-104.5(2)(a), the
+460 division shall coordinate with representatives of tribal governments and the entities
+461 listed in Subsection (2) to provide for the broadest participation possible in the joint
+462 meetings.
+463 (2) The following may participate in all meetings described in Subsection (1):
+464 (a) the chairs of the Native American Legislative Liaison Committee created in Section
+465 36-22-1;
+466 (b) the governor, lieutenant governor, or the governor's designee;
+467 (c) the American Indian-Alaska Native Public Education Liaison appointed in
+468 accordance with Section 53F-5-604; and
+469 (d) a representative appointed by the chief administrative officer of the following:
+470 (i) the Department of Health and Human Services;
+471 (ii) the Department of Natural Resources;
+472 (iii) the Department of Workforce Services;
+473 (iv) the Governor's Office of Economic Development;
+- 14 -
+
+12-17 14:22 S.B. 86
+474 (v) the State Board of Education; and
+475 (vi) the Utah Board of Higher Education.
+476 (3)(a) The chief administrative officer of the agencies listed in Subsection (3)(b) shall:
+477 (i) designate the name of a contact person for that agency [that] who can assist in
+478 coordinating the efforts of state and tribal governments in meeting the needs of the
+479 Native Americans residing in the state; and
+480 (ii) notify the division:
+481 (A) [who is the designated ] of the name of the individual designated as the contact
+482 person described in Subsection (3)(a)(i); and
+483 (B) [of any change in who is the designated] if the individual named under
+484 Subsection (3)(a)(ii)(A) changes, of the name of the individual newly
+485 designated as the contact person described in Subsection (3)(a)(i).
+486 (b) This Subsection (3) applies to:
+487 (i) the Department of Agriculture and Food;
+488 (ii) the Department of Cultural and Community Engagement;
+489 (iii) the Department of Corrections;
+490 (iv) the Department of Environmental Quality;
+491 (v) the Department of Public Safety;
+492 (vi) the Department of Transportation;
+493 (vii) the Office of the Attorney General;
+494 (viii) the State Tax Commission; and
+495 (ix) any individual or agency described in Subsections (2)(c) [through] and (d).
+496 (c) At the request of the division, a contact person listed in Subsection (3)(a)(i) may
+497 participate in a meeting described in Subsection (1).
+498 (4)(a) A participant under this section who is not a legislator may not receive
+499 compensation or benefits for the participant's service, but may receive per diem and
+500 travel expenses as allowed in:
+501 (i) Section 63A-3-106;
+502 (ii) Section 63A-3-107; and
+503 (iii) rules made by the Division of Finance [according to] in accordance with Sections
+504 63A-3-106 and 63A-3-107.
+505 (b) Compensation and expenses of a participant who is a legislator are governed by
+506 Section 36-2-2 and Legislative Joint Rules, Title 5, Legislative Compensation and
+507 Expenses.
+- 15 -
+
+S.B. 86 12-17 14:22
+508 Section 25. Section 9-9-402 is amended to read:
+509 9-9-402 (Effective 05/05/27). Definitions.
+510 As used in this part:
+511 (1) "Antiquities Section" means the Antiquities Section of the State Historic Preservation
+512 Office.
+513 (2) "Burial site" means a natural or prepared physical location, whether originally below,
+514 on, or above the surface of the earth, into which as a part of the death rite or ceremony of
+515 a culture individual human remains are deposited.
+516 (3) "Cultural affiliation" means that there is a relationship of shared group identity that can
+517 be reasonably traced historically or prehistorically between a present day Indian tribe
+518 and an identifiable earlier group.
+519 (4) "Director" means the director of the Division of Indian Affairs.
+520 (5) "Division" means the Division of Indian Affairs.
+521 (6) "Indian tribe" means a tribe, band, nation, or other organized group or community of
+522 Indians that is recognized by the state and federal government as eligible for the special
+523 programs and services provided by the United States to Indians because of their status as
+524 Indians.
+525 (7) "Lineal descendant" means the genealogical descendant established by oral or written
+526 record.
+527 (8) "Native American" means of or relating to a tribe, people, or culture that is indigenous
+528 to the United States.
+529 (9) "Native American remains" means remains that are Native American.
+530 (10)(a) "Nonfederal land" means land in the state that is not owned, controlled, or held
+531 in trust by the federal government.
+532 (b) "Nonfederal land" includes:
+533 (i) land owned or controlled by:
+534 (A) the state;
+535 (B) a county, city, or town;
+536 (C) an Indian tribe, if the land is not held in trust by the United States for the
+537 Indian tribe or the Indian tribe's members; or
+538 (D) a person other than the federal government; or
+539 (ii) school and institutional trust lands as defined in Section 53C-1-103.
+540 (11) "Partner agency" means an agency of the state or a tribal agency that participates in the
+541 remains repatriation process.
+- 16 -
+
+12-17 14:22 S.B. 86
+542 (12) "Remains" means all or part of a physical individual and objects on or attached to the
+543 physical individual that are placed there as part of the death rite or ceremony of a culture.
+544 (13) "Review committee" means the Native American Remains Review Committee created
+545 by Section 9-9-405.
+546 (14)(a) "State land" means land owned by the state including the state's:
+547 (i) legislative and judicial branches;
+548 (ii) departments, divisions, agencies, boards, commissions, councils, and committees;
+549 and
+550 (iii) institutions of higher education as defined under Section 53H-1-101.
+551 (b) "State land" does not include:
+552 (i) land owned by a political subdivision of the state;
+553 (ii) land owned by a school district;
+554 (iii) private land; or
+555 (iv) school and institutional trust lands as defined in Section 53C-1-103.
+556 (15) "Tribal consultation" means the state and the tribes exchanging views and information,
+557 in writing or in person, regarding implementing proposed state action under this part that
+558 has or may have substantial implications for tribes including impacts on:
+559 (a) tribal cultural practices;
+560 (b) tribal lands;
+561 (c) tribal resources;
+562 (d) access to traditional areas of tribal cultural or religious importance; or
+563 (e) the consideration of the state's responsibilities to Indian tribes.
+564 Section 26. Section 9-20-301 is amended to read:
+565 9-20-301 (Effective 05/05/27) (Repealed 07/01/27). One Utah Service Fellowship
+566 Program.
+567 (1) As used in this section:
+568 (a) "Education expense" means:
+569 (i) tuition or student fees at an institution of higher education that participates in the
+570 federal student assistance programs under the Higher Education Act of 1965, Title
+571 IV, 20 U.S.C. Sec. 1070 et seq.;
+572 (ii) repayment of a student loan; or
+573 (iii) other costs of attending an institution of higher education described in
+574 Subsection (1)(a)(i), as determined by the institution of higher education, for a
+575 degree or certificate program, including:
+- 17 -
+
+S.B. 86 12-17 14:22
+576 (A) books;
+577 (B) supplies;
+578 (C) transportation; and
+579 (D) room and board.
+580 (b) "Eligible recipient" means an individual who:
+581 (i) is a resident of the state; and
+582 (ii) successfully completes a fellowship under the program created in this section[;
+583 and] .
+584 [(iii) is a citizen of the United States, a United States national, or a lawful permanent
+585 resident of the United States.]
+586 (c) "Federal requirements for the AmeriCorps program" means:
+587 (i) relevant provisions of:
+588 (A) the National and Community Service Act of 1990, as amended, 42 U.S.C.
+589 Sec. 12501 et seq., and corresponding federal regulations;
+590 (B) the Domestic Volunteer Service Act of 1973, as amended, 42 U.S.C. Sec.
+591 4950 et seq., and corresponding federal regulations;
+592 (C) the Federal Grant and Cooperative Agreement Act, as amended, 31 U.S.C.
+593 Secs. 6301 through 6308, and corresponding federal regulations; and
+594 (D) [AmeriCorps' ] Corporation for National and Community Service, 45 C.F.R.
+595 Chapters XII and XXV; and
+596 (ii) any terms and conditions associated with AmeriCorps federal grant funding.
+597 (d) "Institution of higher education" means the same as that term is defined in Section
+598 53H-1-101.
+599 (e) "Participant" means an individual who[:] meets the eligibility requirements described
+600 in 45 C.F.R. Sec. 2522.200.
+601 [(i) is at least 17 years old;]
+602 [(ii) has received a high school diploma or its equivalent; and]
+603 [(iii) the program matches with a qualified partner organization to participate in a
+604 program fellowship.]
+605 (f) "Program" means the One Utah Service Fellowship Program created in Subsection (2).
+606 (g) "Qualified partner organization" means a nonprofit organization or government
+607 entity that:
+608 (i) agrees to supervise a participant for the total number of hours outlined in an
+609 agreement with the commission;
+- 18 -
+
+12-17 14:22 S.B. 86
+610 (ii) except as provided in Subsection (4)(d) or (6), agrees to provide the commission
+611 or third-party administrator with a matching living allowance amount, as
+612 described in Subsection (5); and
+613 (iii) provides a valuable service to the community, as determined by the commission
+614 or commission rule.
+615 (h) "State funds" means funds that are owned, held, or administered by the department to
+616 administer the program as described in this section.
+617 (i) "Supervise" means the act of overseeing the work of an eligible recipient, including
+618 some component of in-person interaction.
+619 (j) "Third-party administrator" means an entity that:
+620 (i) enters into an agreement with the department, as described in Subsection (8)(b);
+621 (ii) is a nonprofit organization or subsidiary or affiliate of an institution of higher
+622 education;
+623 (iii) has experience managing programs and funds; and
+624 (iv) operates under the direction of the commission.
+625 (k) "Tuition award" means an amount of money, a tuition waiver provided by an
+626 institution of higher education, or a Segal AmeriCorps Education Award to be used
+627 for an eligible education expense, as described in Subsection (7).
+628 (2) There is created a One Utah Service Fellowship Program to provide meaningful service
+629 opportunities to young adults in the state to:
+630 (a) prepare young adults for additional educational, training, and career opportunities;
+631 (b) address high-priority needs within the state; and
+632 (c) provide a living allowance to a participant, a tuition award to an eligible recipient, or
+633 both, in accordance with this section.
+634 (3)(a) Subject to appropriations from the Legislature, the commission shall administer
+635 the program as described in this section.
+636 (b) Except as otherwise provided in an agreement authorized by Subsection (8)(b), the
+637 commission:
+638 (i) shall create and maintain a list of high-priority policy needs in the state where
+639 program service opportunities can provide the most value to the state;
+640 (ii) shall receive an application from a potential participant;
+641 (iii) shall match a participant to a qualified partner organization for participation in
+642 the program;
+643 (iv) shall approve a potential qualified partner organization to participate in the
+- 19 -
+
+S.B. 86 12-17 14:22
+644 program;
+645 (v) shall prioritize the placement of participants with qualified partner organizations
+646 that address the high-priority policy needs identified under Subsection (3)(b)(i);
+647 (vi) shall create and maintain, or contract with a third-party administrator to create
+648 and maintain, an online portal that:
+649 (A) provides information about the program, including required qualifications for
+650 participation, tuition awards, and living allowances;
+651 (B) lists all service opportunities with qualified partner organizations that are
+652 available through the program; and
+653 (C) allows a potential participant to apply for placement with a qualified partner
+654 organization;
+655 (vii) shall determine the metrics of success of the program, including metrics
+656 regarding whether an eligible recipient:
+657 (A) matriculates at an institution of higher education after completing a One Utah
+658 Service Fellowship; and
+659 (B) graduates from, or otherwise completes a program at, an institution of higher
+660 education;
+661 (viii) shall measure the success of the program according to the metrics determined
+662 under this Subsection (3);
+663 (ix) shall coordinate with institutions of higher education to:
+664 (A) connect an eligible recipient with additional educational, training,
+665 certification, and apprenticeship opportunities; and
+666 (B) explore options to award an eligible recipient with academic credit for the
+667 completion of a One Utah Service Fellowship, in addition to the living
+668 allowance or tuition award;
+669 (x) may solicit private donations to supplement the program, including to offset a
+670 matching amount required of a qualified partner organization as described in
+671 Subsection (4)(d);
+672 (xi) shall market and provide outreach for the program; and
+673 (xii) shall ensure the program complies with federal requirements for the AmeriCorps
+674 program administered by the commission where applicable.
+675 (c) The commission may make rules in accordance with Title 63G, Chapter 3, Utah
+676 Administrative Rulemaking Act, to implement this section.
+677 (4)(a) Before a participant begins providing service through the program, the
+- 20 -
+
+12-17 14:22 S.B. 86
+678 commission or third-party administrator shall enter into an agreement with the
+679 participant that outlines the mutual expectations of the program and the participant.
+680 (b) The agreement described in Subsection (4)(a) shall detail the requirements of the
+681 participant, including:
+682 (i) the total number of hours of service required under the agreement;
+683 (ii) the exact living allowance amount promised to the participant in consideration of
+684 service, as described in Subsection (5);
+685 (iii) the exact tuition award amount promised to the participant upon successful
+686 completion of a fellowship, as described in Subsection (7);
+687 (iv) qualifications for and acceptable uses of the tuition award, as described in
+688 Subsection (7); and
+689 (v) the circumstances under which the agreement may be amended, including for
+690 participant hardship or compelling personal circumstance.
+691 (c)(i) Subject to Subsection (4)(c)(ii), before a qualified partner organization accepts
+692 service from a participant, the commission or third-party administrator shall enter
+693 into an agreement with the qualified partner organization that outlines the mutual
+694 expectations of the program and qualified partner organization, including the
+695 exact amount of matching funds the qualified partner organization shall provide to
+696 the commission or third-party administrator to contribute to a participant's living
+697 allowance.
+698 (ii) A qualified partner organization shall agree to contribute no less than $5 per hour
+699 to a participant's living allowance, except as provided in Subsection (4)(d) or (6).
+700 (d) The agreement described in Subsection (4)(c) may include a provision that the
+701 program is reducing the qualified partner organization's matching fund requirement
+702 due to the receipt of private donations or eligible federal funds, as described in
+703 Subsection (5)(c)(ii).
+704 (5)(a) The commission may issue, and a participant may receive, a living allowance for
+705 participating in the program.
+706 (b) The commission or third-party administrator shall establish the exact living
+707 allowance for a participant on a case-by-case basis in an agreement described in
+708 Subsection (4)(a) based on:
+709 (i) available program funds; and
+710 (ii) any matching funds provided by:
+711 (A) the qualified partner organization with which the participant is paired;
+- 21 -
+
+S.B. 86 12-17 14:22
+712 (B) private donations to the program; or
+713 (C) eligible federal funds.
+714 (c)(i) Except as provided in Subsection (5)(c)(v) or (6), the commission or third-party
+715 administrator shall contribute no less than $5 per hour and no more than $8,500 of
+716 the living allowance for the term of the agreement, from state funds.
+717 (ii) The commission or third-party administrator shall supplement the remaining
+718 balance of a participant's exact living allowance from other funds, including:
+719 (A) matching funds provided to the commission or third-party administrator by a
+720 qualified partner organization;
+721 (B) private donations to the program; or
+722 (C) eligible federal funds.
+723 (iii) The commission or third-party administrator shall prioritize a participant's
+724 placement with a qualified partner organization based on the amount of matching
+725 funds the qualified partner organization proposes to provide to the commission or
+726 third-party administrator under Subsection (5)(c)(ii)(A), with preference going to
+727 qualified partner organizations that offer to provide a larger living allowance.
+728 (iv)(A) The living allowance and matching fund amounts shall be established
+729 based on the participant's total committed number of hours over the term of the
+730 agreement described in Subsection (4).
+731 (B) The commission or third-party administrator shall disburse the living
+732 allowance to a participant in equal installments over the term of the agreement,
+733 no less than on a monthly basis.
+734 (v) The commission or third-party administrator may contribute less than $5 per hour
+735 of the living allowance from state funds when another source of eligible funding,
+736 including funding from federal programs, covers all or part of the living allowance
+737 for the term of the agreement.
+738 (6)(a) A qualified partner organization that is an institution of higher education[, as
+739 defined in Section 53H-1-101,] may enter into an agreement with a participant for a
+740 tuition-only award under the program.
+741 (b) The agreement described in Subsection (6)(a) shall comply with the requirements
+742 described in Subsections (4)(a), (4)(b)(i), and (4)(b)(iii) through (v).
+743 [(c)(i) The director shall review the participation data collected under Subsection
+744 (6)(a) to determine whether the participation data supports continuing the
+745 tuition-only award under the program.]
+- 22 -
+
+12-17 14:22 S.B. 86
+746 [(ii) If the participation data fails to support a tuition-only award under the program,
+747 the director may discontinue the tuition-only award under the program.]
+748 (7)(a) The commission or third-party administrator shall provide or approve the issuance
+749 of a tuition award to an eligible recipient, according to the terms of the agreement
+750 described in Subsection (4), upon the successful completion of a fellowship.
+751 (b) The commission or third-party administrator shall establish the exact tuition award
+752 for an eligible recipient on a case-by-case basis in an agreement described in
+753 Subsection (4)(a).
+754 (c) The commission or third-party administrator shall base the tuition award described in
+755 Subsection (7)(b) on federal requirements for the AmeriCorps program, including:
+756 (i) a maximum tuition award for 1,700 hours of service during the term of service; and
+757 (ii) a reduced tuition award for a reduced number of hours of service during the term
+758 of service.
+759 (d) An eligible recipient may use a tuition award:
+760 (i) for an eligible education expense;
+761 (ii) over a seven-year period beginning the day on which the eligible recipient
+762 receives the tuition award; and
+763 (iii) subject to the requirements of Subsection (7)(e).
+764 (e) If the program uses state funds to supplement a tuition award:
+765 (i) the commission or third-party administrator shall detail that information in an
+766 agreement described in Subsection (4)(a); and
+767 (ii) an eligible recipient may [only ]use the state[ ] -funded portion of the tuition
+768 award only after the eligible recipient has exhausted any scholarship, education
+769 grant, or financial aid.
+770 (8) The department:
+771 (a) shall provide staff support to the commission to implement the program; and
+772 (b) may enter into an agreement with one or more third-party administrators to
+773 administer and implement the program under the direction of the commission,
+774 including by fulfilling one or more of the responsibilities described in Subsection (3).
+775 Section 27. Section 63I-1-209 is amended to read:
+776 63I-1-209 (Effective 05/05/27). Repeal dates: Title 9.
+777 (1) Subsection 9-1-208(5), regarding the One Utah Service Fellowship Program, is repealed
+778 July 1, [2027] 2037.
+779 (2) Section 9-6-301, Utah Arts and Museums Advisory Board, is repealed July 1, 2029.
+- 23 -
+
+S.B. 86 12-17 14:22
+780 (3) Section 9-6-302, Arts and museums board powers and duties, is repealed July 1, 2029.
+781 (4) Subsection 9-8a-101(2), regarding the National Register Review Committee, is repealed
+782 July 1, [2027] 2037.
+783 (5) Section 9-8a-204, National Register Review Committee, is repealed July 1, [2027] 2037.
+784 (6) Section 9-9-112, Bears Ears Visitor Center Advisory Committee, is repealed December
+785 31, 2028.
+786 (7) Section 9-9-405, Review committee, is repealed July 1, 2030.
+787 (8) Title 9, Chapter 20, Utah Commission on Service and Volunteerism Act, is repealed
+788 July 1, [2027] 2037.
+789 Section 28. Section 63O-2-601 is amended to read:
+790 63O-2-601 (Effective 05/05/27). Responsibility for items.
+791 Furniture, furnishings, fixtures, works of art, and decorative objects for which the board
+792 has responsibility under this chapter are not subject to the custody or control of the [State
+793 Library Board, the ]State Library Division, the Division of Archives and Records Service, the
+794 Utah Historical Society, the Division of Arts and Museums, the arts collection committee of
+795 the State of Utah Alice Merrill Horne Art Collection, or any other state agency.
+796 Section 29. Repealer.
+797 This bill repeals:
+798 Section 9-7-204, State Library Board -- Members -- Meetings -- Expenses.
+799 Section 9-8-204, Board of State History.
+800 Section 9-8-205, Board duties and powers.
+801 Section 9-9-408, Burial of ancient Native American remains in state parks.
+802 Section 30. Effective Date.
+803 This bill takes effect on May 5, 2027.
+- 24 -

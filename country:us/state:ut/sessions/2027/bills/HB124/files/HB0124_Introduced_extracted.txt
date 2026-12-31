@@ -1,0 +1,223 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-14 15:20 H.B. 124
+1 Employee Protection Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Sahara Hayes
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill prohibits retaliatory action against an employee who seeks emergency assistance.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ defines terms;
+9 ▸ prohibits an employer from taking retaliatory action against an employee who, in good
+10 faith, seeks emergency assistance for an individual experiencing a medical emergency or
+11 imminent threat of serious bodily injury;
+1 2 ▸ prohibits an employer from requiring an employee to obtain supervisory approval before
+13 seeking emergency assistance;
+1 4 ▸ permits an employer to require reasonable notice after an employee seeks emergency
+15 assistance and to enforce certain workplace safety and coverage procedures;
+1 6 ▸ creates a right of action for an employee against an employer that violates this chapter;
+1 7 ▸ authorizes employment-related and monetary relief, attorney fees, and costs for a
+18 violation of this chapter;
+1 9 ▸ extends similar protections to an employee covered by the Utah Protection of Public
+20 Employees Act; and
+2 1 ▸ makes technical and conforming changes.
+22 Money Appropriated in this Bill:
+23 None
+24 Other Special Clauses:
+25 None
+26 Utah Code Sections Affected:
+27 AMENDS:
+28 67-21-3, as last amended by Laws of Utah 2025, First Special Session, Chapter 9
+29 ENACTS:
+30 34A-12-101, Utah Code Annotated 1953
+H.B.
+124
+
+H.B. 124 12-14 15:20
+31 34A-12-102, Utah Code Annotated 1953
+32 34A-12-201, Utah Code Annotated 1953
+33
+34 Be it enacted by the Legislature of the state of Utah:
+35 Section 1. Section 34A-12-101 is enacted to read:
+36 CHAPTER 12. Workplace Emergency Assistance Protections
+37 Part 1. General Provisions
+38 34A-12-101 . Definitions.
+39 As used in this chapter:
+40 (1) "Damages" means general and special damages for injury or loss caused by a violation
+41 of this chapter.
+42 (2) "Emergency assistance" means assistance provided by:
+43 (a) a 911 emergency dispatch service;
+44 (b) emergency medical services;
+45 (c) a fire department; or
+46 (d) a law enforcement agency.
+47 (3) "Employee" means an individual employed by an employer.
+48 (4)(a) "Employer" means a person that conducts business in the state and employs one or
+49 more employees.
+50 (b) "Employer" includes an individual, corporation, partnership, association, limited
+51 liability company, or other legal entity.
+52 (c) "Employer" does not include an employer subject to Title 67, Chapter 21, Utah
+53 Protection of Public Employees Act.
+54 (5) "Good faith" means:
+55 (a) the employee believes, based on the information available to the employee at the
+56 time, that an individual is experiencing a medical emergency or facing an imminent
+57 threat of serious bodily injury; and
+58 (b) a reasonable person, based on the same information, would hold the same belief.
+59 (6)(a) "Retaliatory action" means to do any of the following to an employee:
+60 (i) dismiss the employee;
+61 (ii) reduce the employee's compensation;
+62 (iii) fail to provide an increase in compensation to which the employee is otherwise
+63 entitled or that the employer promised the employee;
+- 2 -
+
+12-14 15:20 H.B. 124
+64 (iv) fail to promote the employee if, but for the protected conduct, the employer
+65 would have promoted the employee;
+66 (v) make a complaint against the employee to a person that licenses the employee to
+67 practice a profession or perform other types of work;
+68 (vi) discriminate in the terms, conditions, or privileges of employment; or
+69 (vii) threaten to take an action described in Subsections (6)(i) through (vi).
+70 (b) "Retaliatory action" does not include an action that an employer takes for a
+71 legitimate, nonretaliatory reason unrelated to the employee's conduct protected under
+72 this chapter.
+73 Section 2. Section 34A-12-102 is enacted to read:
+74 34A-12-102 . Emergency assistance protections.
+75 (1) An employer may not take retaliatory action against an employee because the employee,
+76 in good faith, seeks emergency assistance for an individual:
+77 (a) experiencing a medical emergency; or
+78 (b) facing an imminent threat of serious bodily injury.
+79 (2) An employer may not require an employee to obtain approval from a supervisor or other
+80 representative of the employer before engaging in conduct protected under Subsection
+81 (1).
+82 (3) This section does not prohibit an employer from:
+83 (a) requiring an employee to provide reasonable notice to the employer as soon as
+84 practicable after the employee seeks emergency assistance; or
+85 (b) establishing and enforcing reasonable workplace safety or coverage procedures that
+86 do not prevent or unreasonably delay an employee from seeking emergency
+87 assistance.
+88 Section 3. Section 34A-12-201 is enacted to read:
+89 Part 2. Enforcement
+90 34A-12-201 . Right of action -- Remedies -- Limitation.
+91 (1) An employee has a right of action against an employer if the employer's violation of
+92 Section 34A-12-102 damages the employee.
+93 (2) An employee may only start an action described in Subsection (1) within 180 days after
+94 the day on which the employer violates Section 34A-12-102.
+95 (3) If a court determines that an employer violated Section 34A-12-102, the court may:
+96 (a) enjoin the employer from continuing the violation;
+97 (b) reinstate the employee;
+- 3 -
+
+H.B. 124 12-14 15:20
+98 (c) restore the employee's fringe benefits;
+99 (d) restore the employee's seniority rights; and
+100 (e) award the employee damages, including lost wages, benefits, or other remuneration
+101 resulting from the violation.
+102 (4) A prevailing employee may recover:
+103 (a) reasonable costs; and
+104 (b) reasonable attorney fees.
+105 (5) The remedy provided under this section is in addition to a remedy available under
+106 another provision of law.
+107 Section 4. Section 67-21-3 is amended to read:
+108 67-21-3 . Protected employee conduct -- Employer action -- Exceptions.
+109 (1)(a) An employer may not take retaliatory action against an employee because the
+110 employee, or a person authorized to act on behalf of the employee, communicates in
+111 good faith:
+112 (i) the waste or misuse of public funds, property, or manpower;
+113 (ii) a violation or suspected violation of a law, rule, or regulation adopted under the
+114 law of this state, a political subdivision of this state, or any recognized entity of
+115 the United States; or[ or]
+116 (iii) as it relates to a state government employer:
+117 (A) gross mismanagement;
+118 (B) abuse of authority; or
+119 (C) unethical conduct.
+120 (b) For purposes of Subsection (1)(a), an employee is presumed to have communicated
+121 in good faith if the employee gives written notice or otherwise formally
+122 communicates the conduct described in Subsection (1)(a) to:
+123 (i) a person in authority over the person alleged to have engaged in the conduct
+124 described in Subsection (1)(a);
+125 (ii) the attorney general's office;
+126 (iii) law enforcement, if the conduct is criminal in nature;
+127 (iv) if the employee is a public entity employee, public body employee, legislative
+128 employee, or a judicial employee:
+129 (A) the state auditor's office;
+130 (B) the president of the Senate;
+131 (C) the speaker of the House of Representatives;
+- 4 -
+
+12-14 15:20 H.B. 124
+132 (D) the Office of the Legislative Auditor General;
+133 (E) the governor's office;
+134 (F) the state court administrator; or
+135 (G) the Division of Finance;
+136 (v) if the employee is a public entity employee, but not an employee of an institution
+137 of higher education, the director of the Division of Purchasing and General
+138 Services;
+139 (vi) if the employee is a political subdivision employee:
+140 (A) the legislative body, or a member of the legislative body, of the political
+141 subdivision;
+142 (B) the governing body, or a member of the governing body, of the political
+143 subdivision;
+144 (C) the top executive of the political subdivision; or
+145 (D) any government official with authority to audit the political subdivision or the
+146 applicable part of the political subdivision; or
+147 (vii) if the employee is an employee of an institution of higher education:
+148 (A) the Utah Board of Higher Education or a member of the Utah Board of Higher
+149 Education;
+150 (B) the commissioner of higher education;
+151 (C) the president of the institution of higher education where the employee is
+152 employed; or
+153 (D) the entity that conducts audits of the institution of higher education where the
+154 employee is employed.
+155 (c) The presumption described in Subsection (1)(b) may be rebutted by showing that the
+156 employee knew or reasonably ought to have known that the report is malicious, false,
+157 or frivolous.
+158 (2) An employer may not take retaliatory action against an employee because an employee
+159 participates or gives information in an investigation, hearing, court proceeding,
+160 legislative or other inquiry, or other form of administrative review held by the public
+161 body.
+162 (3) An employer may not take retaliatory action against an employee because the employee
+163 has objected to or refused to carry out a directive that the employee reasonably believes
+164 violates a law of this state, a political subdivision of this state, or the United States, or a
+165 rule or regulation adopted under the authority of the laws of this state, a political
+- 5 -
+
+H.B. 124 12-14 15:20
+166 subdivision of this state, or the United States.
+167 (4) An employer may not implement rules or policies that unreasonably restrict an
+168 employee's ability to document:
+169 (a) the waste or misuse of public funds, property, or manpower;
+170 (b) a violation or suspected violation of any law, rule, or regulation; or
+171 (c) as it relates to a state government employer:
+172 (i) gross mismanagement;
+173 (ii) abuse of authority; or
+174 (iii) unethical conduct.
+175 (5)(a) An employer may not take retaliatory action against an employee because the
+176 employee, in good faith, as that term is defined in Section 34A-12-101, seeks
+177 emergency assistance, as that term is defined in Section 34A-12-101, for an
+178 individual:
+179 (i) experiencing a medical emergency; or
+180 (ii) facing an imminent threat of serious bodily injury.
+181 (b) An employer may not require an employee to obtain approval from a supervisor or
+182 other representative of the employer before engaging in conduct protected under
+183 Subsection (5)(a).
+184 (c) This section does not prohibit an employer from:
+185 (i) requiring an employee to provide reasonable notice to the employer as soon as
+186 practicable after the employee seeks emergency assistance; or
+187 (ii) establishing and enforcing reasonable workplace safety or coverage procedures
+188 that do not prevent or unreasonably delay an employee from seeking emergency
+189 assistance.
+190 Section 5. Effective Date.
+191 This bill takes effect on May 5, 2027.
+- 6 -

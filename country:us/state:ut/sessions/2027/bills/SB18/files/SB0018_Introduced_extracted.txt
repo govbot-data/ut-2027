@@ -1,0 +1,236 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-04 12:18 S.B. 18
+1 Department of Financial Institutions Fee Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Tamara Tran
+House Sponsor: Verona Mauga
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Business and Labor Interim Committee recommended this bill.
+6 Legislative Vote: 11 voting for 0 voting against 9 absent
+7 General Description:
+8 This bill modifies fees administered by the Department of Financial Institutions.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ modifies the annual fee paid by a depository institution;
+1 2 ▸ modifies annual fees, application fees, original registration fees, and original license fees
+13 administered by the Department of Financial Institutions;
+1 4 ▸ modifies fees for examinations conducted by the Department of Financial Institutions; and
+1 5 ▸ makes technical and conforming changes.
+16 Money Appropriated in this Bill:
+17 None
+18 Other Special Clauses:
+19 None
+20 Utah Code Sections Affected:
+21 AMENDS:
+22 7-1-401, as last amended by Laws of Utah 2026, Chapter 112
+23 7-22-103, as last amended by Laws of Utah 2015, Chapter 284
+24 70C-8-203, as last amended by Laws of Utah 2024, Chapter 114
+25 70D-2-203, as last amended by Laws of Utah 2015, Chapter 284
+26
+27 Be it enacted by the Legislature of the state of Utah:
+28 Section 1. Section 7-1-401 is amended to read:
+29 7-1-401 . Fees payable to commissioner.
+30 (1) Except for an out-of-state depository institution with a branch in Utah, a depository
+S.B.
+18
+
+S.B. 18 12-04 12:18
+31 institution under the jurisdiction of the department shall pay an annual fee:
+32 (a) computed by averaging the total assets of the depository institution shown on each
+33 quarterly report of condition [for the depository institution ]for the calendar year
+34 immediately [preceding] before the date on which the annual fee is due under Section
+35 7-1-402; and
+36 [(b) at the following rates:]
+37 [(i) on the first $5,000,000 of these assets, the greater of:]
+38 [(A) 65 cents per $1,000; or]
+39 [(B) $500;]
+40 [(ii) on the next $10,000,000 of these assets, 35 cents per $1,000;]
+41 [(iii) on the next $35,000,000 of these assets, 15 cents per $1,000;]
+42 [(iv) on the next $50,000,000 of these assets, 12 cents per $1,000;]
+43 [(v) on the next $200,000,000 of these assets, 10 cents per $1,000;]
+44 [(vi) on the next $300,000,000 of these assets, 6 cents per $1,000; and]
+45 [(vii) on all amounts over $600,000,000 of these assets, 2 cents per $1,000.]
+46 (b) at the following rates:
+47 (i) if the average total assets are not more than $10,000,000, the sum of:
+48 (A) a base fee of $500; and
+49 (B) 50 cents per $1,000 of average total assets;
+50 (ii) if the average total assets are more than $10,000,000 but not more than
+51 $100,000,000, the sum of:
+52 (A) a base fee of $6,000; and
+53 (B) 12.5 cents per $1,000 of the amount by which the average total assets exceed
+54 $10,000,000;
+55 (iii) if the average total assets are more than $100,000,000 but not more than
+56 $250,000,000, the sum of:
+57 (A) a base fee of $18,000; and
+58 (B) 10 cents per $1,000 of the amount by which the average total assets exceed
+59 $100,000,000;
+60 (iv) if the average total assets are more than $250,000,000 but not more than
+61 $1,000,000,000, the sum of:
+62 (A) a base fee of $35,000; and
+63 (B) 7 cents per $1,000 of the amount by which the average total assets exceed
+64 $250,000,000;
+- 2 -
+
+12-04 12:18 S.B. 18
+65 (v) if the average total assets are more than $1,000,000,000 but not more than
+66 $3,000,000,000, the sum of:
+67 (A) a base fee of $90,000; and
+68 (B) 3.3 cents per $1,000 of the amount by which the average total assets exceed
+69 $1,000,000,000;
+70 (vi) if the average total assets are more than $3,000,000,000 but not more than
+71 $9,000,000,000, the sum of:
+72 (A) a base fee of $160,000; and
+73 (B) 2.7 cents per $1,000 of the amount by which the average total assets exceed
+74 $3,000,000,000;
+75 (vii) if the average total assets are more than $9,000,000,000 but not more than
+76 $40,000,000,000, the sum of:
+77 (A) a base fee of $330,000; and
+78 (B) 3.6 cents per $1,000 of the amount by which the average total assets exceed
+79 $9,000,000,000; and
+80 (viii) if the average total assets are more than $40,000,000,000, the sum of:
+81 (A) a base fee of $1,450,000; and
+82 (B) 1.71 cents per $1,000 of the amount by which the average total assets exceed
+83 $40,000,000,000.
+84 (2) A financial institution with a trust department shall pay a fee determined in accordance
+85 with Subsection (7) for each examination of the trust department by a state examiner.
+86 (3) Notwithstanding Subsection (1), a credit union in the credit union's first year of
+87 operation shall pay a basic fee of $25 instead of the fee required under Subsection (1).
+88 (4) A trust company that is not a depository institution or a subsidiary of a depository
+89 institution holding company shall pay:
+90 (a) an annual fee of [$500] $1,500; and
+91 (b) an additional fee determined in accordance with Subsection (7) for each examination
+92 by a state examiner.
+93 [(5) Any person or institution under the jurisdiction of the department that does not pay a
+94 fee under Subsections (1) through (4) shall pay:]
+95 [(a) an annual fee of $200; and]
+96 [(b) an additional fee determined in accordance with Subsection (7) for each
+97 examination by a state examiner.]
+98 (5)(a) Except as provided in Subsection (5)(b), a person or institution under the
+- 3 -
+
+S.B. 18 12-04 12:18
+99 jurisdiction of the department that does not pay a fee under Subsections (1) through
+100 (4) shall pay:
+101 (i) an annual fee of $300; and
+102 (ii) an additional fee determined in accordance with Subsection (7) for each
+103 examination by a state examiner.
+104 (b) A person licensed under Chapter 25, Money Transmitter Act, shall pay:
+105 (i) an annual fee of $1,000; and
+106 (ii) an additional fee determined in accordance with Subsection (7) for each
+107 examination by a state examiner.
+108 (6) A person filing an application or request under Section 7-1-503, 7-1-702, 7-1-703, [
+109 7-1-704, ]7-1-713, 7-5-104, or 7-18a-202 shall pay:
+110 (a)(i) a filing fee of $500 if on the day on which the application or request is filed the
+111 person:
+112 (A) is a person with authority to transact business as a depository institution, a
+113 trust company, or any other person described in Section 7-1-501 as being
+114 subject to the jurisdiction of the department; and
+115 (B) has total assets in an amount less than $5,000,000; or
+116 (ii) a filing fee of $2,500 for any person not described in Subsection (6)(a)(i); and
+117 (b) all reasonable expenses incurred in processing the application.
+118 [(7)(a) Per diem assessments for an examination shall be calculated at the rate of $55
+119 per hour:]
+120 [(i) for each examiner; and]
+121 [(ii) per hour worked.]
+122 [(b) For an examination of a branch or office of a financial institution located outside of
+123 this state, in addition to the per diem assessment under this Subsection (7), the
+124 institution shall pay all reasonable travel, lodging, and other expenses incurred by
+125 each examiner while conducting the examination.]
+126 (7)(a) The department shall calculate a per diem assessment for an examination at the
+127 rate of $75:
+128 (i) for each examiner; and
+129 (ii) for each hour worked.
+130 (b) For an examination of a branch or office of a financial institution located outside the
+131 state, the institution shall pay, in addition to the per diem assessment described in
+132 Subsection (7)(a), all reasonable travel, lodging, and other expenses incurred by each
+- 4 -
+
+12-04 12:18 S.B. 18
+133 examiner conducting the examination.
+134 (8) In addition to a fee under Subsection (5), a person registering under Section 7-23-201,
+135 7-24-201, or 7-27-201 shall pay an original registration fee of [$300] $400.
+136 (9) In addition to a fee under [Subsection (5)] Subsection (5)(b), a person applying for
+137 licensure under Chapter 25, Money Transmitter Act, shall pay an original license fee of [
+138 $300] $1,500.
+139 (10) A person filing an application under Section 7-1-704 shall pay:
+140 (a) an application fee of $7,500; and
+141 (b) all reasonable expenses incurred in processing the application.
+142 Section 2. Section 7-22-103 is amended to read:
+143 7-22-103 . Registration -- Fees -- Qualifications -- Rulemaking.
+144 (1)(a) An escrow agent shall register with the department annually on or before
+145 December 31 [of each year and pay a registration fee of $100] and pay a registration
+146 fee of $200.
+147 (b) Registration of an escrow agent in accordance with this section includes all directors,
+148 officers, employees, and representatives of the escrow agent while acting in the
+149 course of the escrow agent's business.
+150 (2) To register under this chapter an escrow agent shall provide the department:
+151 (a) evidence satisfactory to the commissioner that the person is registered with the
+152 nationwide database;
+153 (b) a financial statement; and
+154 (c) any other information requested by the department.
+155 (3) The commissioner may by rule, made in accordance with Title 63G, Chapter 3, Utah
+156 Administrative Rulemaking Act, provide for the transition of persons registering with
+157 the nationwide database.
+158 Section 3. Section 70C-8-203 is amended to read:
+159 70C-8-203 . Fees -- Examinations.
+160 (1) A party required to file notification under Section 70C-8-202 shall, on or before
+161 December 31 of each year, pay to the department an annual fee of [$100] $200.
+162 (2) In addition to filing notification, a party subject to this part, and a depository institution
+163 subject to this title:
+164 (a) may be required to make a book or record relating to a consumer credit transaction
+165 available to the department or its authorized representative for examination; and
+166 (b) shall pay to the department a fee to be set by the department based on an hourly rate
+- 5 -
+
+S.B. 18 12-04 12:18
+167 per each examiner.
+168 (3) No portion of a fee paid or owed to the department under this part is refundable because
+169 a party voluntarily or involuntarily ceases to extend credit to consumers:
+170 (a) during the period covered by the fee; or
+171 (b) before the time of an examination by the department of a book or record pertaining
+172 to a [preceding] prior consumer credit transaction.
+173 Section 4. Section 70D-2-203 is amended to read:
+174 70D-2-203 . Fees -- Examination.
+175 (1)(a) A person required to register under this part shall pay to the commissioner:
+176 (i) a fee of [$200 ] $300 with the person's initial registration; and
+177 (ii) an annual fee, on or before December 31 of each year, in an amount to be set by
+178 rule of the commissioner subject to Subsection (1)(b).
+179 (b) The commissioner:
+180 (i) subject to Subsection (1)(b)(ii), shall set the annual renewal fee at an amount that
+181 generates sufficient revenue to cover the department's costs of administering this
+182 chapter; and
+183 (ii) may not set an annual renewal fee that exceeds [$100 ] $200 per renewal.
+184 (2)(a) The commissioner may require a lender, broker, or servicer to make a record of
+185 the lender, broker, or servicer relating to its activities as a lender, broker, or servicer
+186 available to the commissioner or the commissioner's authorized representative for
+187 examination.
+188 (b) A lender, broker, or servicer described in Subsection (2)(a) shall:
+189 (i) reimburse the department for travel and other reasonable and necessary costs
+190 incurred in the examination described in Subsection (2)(a); and
+191 (ii) pay [to ]the commissioner a fee set by the commissioner based on an hourly rate
+192 per each examiner, not to exceed [$55 ] $75 per hour for each examiner.
+193 (3) No portion of a fee paid or owed to the commissioner under this section is refundable
+194 because a person voluntarily or involuntarily ceases to do business as a lender, broker, or
+195 servicer:
+196 (a) during the period covered by the fee; or
+197 (b) before the time of an examination by the commissioner of a record pertaining to a
+198 transaction [preceding ] before the day on which the person ceases to do business as
+199 a lender, broker, or servicer.
+200 Section 5. Effective Date.
+- 6 -
+
+12-04 12:18 S.B. 18
+201 This bill takes effect on May 5, 2027.
+- 7 -

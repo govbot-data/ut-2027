@@ -1,0 +1,532 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-15 12:29 S.B. 80
+1 Incident Management Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Karen Kwan
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill modifies provisions related to an incident management team member.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ defines terms;
+9 ▸ modifies the definition of "first responder" in various statutes addressing liability to
+10 include an incident management team member; and
+1 1 ▸ makes technical changes.
+12 Money Appropriated in this Bill:
+13 None
+14 Other Special Clauses:
+15 None
+16 Utah Code Sections Affected:
+17 AMENDS:
+18 26B-5-121 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 396
+19 53-3-207 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 344
+20 72-1-102 (Effective 05/05/27) (Superseded 05/05/27), as last amended by Laws of Utah
+21 2026, Chapter 99
+22 78B-4-501 (Effective 05/05/27), as last amended by Laws of Utah 2023, Chapters 310,
+23 330
+24
+25 Be it enacted by the Legislature of the state of Utah:
+26 Section 1. Section 26B-5-121 is amended to read:
+27 26B-5-121 (Effective 05/05/27). Voluntary referrals to substance use and mental
+28 health services by first responders -- Immunity from liability -- Reporting -- Rulemaking.
+29 (1) As used in this section:
+30 (a) "First responder" means:
+S.B.
+80
+
+S.B. 80 12-15 12:29
+31 (i) a law enforcement officer, as [that term is ]defined in Section 53-13-103;
+32 (ii) emergency medical service personnel, as [that term is ]defined in Section
+33 53-2d-101;
+34 (iii) an emergency medical technician, as [that term is ]defined in Section 53-2e-101;
+35 (iv) an advanced emergency medical technician, as [that term is ]defined in Section
+36 53-2e-101;
+37 (v) an incident management team member, as defined in Section 72-1-102;
+38 [(v)] (vi) a firefighter, as [that term is ]defined in Section 53H-11-306; or
+39 [(vi)] (vii) a dispatcher, as [that term is ]defined in Section 53-6-102.
+40 (b) "Local services list" means a comprehensive list of local substance use or mental
+41 health services, as described in Subsections 17-77-201(5)(b)(iii) and 17-77-301(5)(c).
+42 (2) As and when appropriate, a first responder is encouraged to offer a referral to substance
+43 use or mental health services to an individual who experiences an intentional or
+44 accidental overdose.
+45 (3) If an individual expresses interest in substance use or mental health services, a first
+46 responder may, as appropriate:
+47 (a) facilitate a real-time connection with an appropriate local service provider;
+48 (b) contact the statewide 988 crisis line for assistance; or
+49 (c) if the individual does not wish to speak with a service provider at that time, provide
+50 the individual with a physical copy or electronic copy of a local services list.
+51 (4)(a) This section does not create a duty for a first responder to offer or provide a
+52 referral to substance use or mental health services.
+53 (b) A first responder and an employer of a first responder are not liable under this
+54 section for a first responder's action or failure to act in regards to offering or
+55 providing a referral to substance use or mental health services as described in this
+56 section.
+57 (c) This section does not affect any privilege or immunity from liability, exemption from
+58 law, ordinance, or rule, or any other benefit that applies to a first responder or an
+59 employer of a first responder.
+60 (5)(a) If a first responder offers a referral to substance use or mental health services as
+61 described in this section, the first responder's employer shall report annually to the
+62 division the total number of individuals who accepted a referral from all first
+63 responders employed by the employer.
+64 (b) The division shall make rules, in accordance with Title 63G, Chapter 3, Utah
+- 2 -
+
+12-15 12:29 S.B. 80
+65 Administrative Rulemaking Act, specifying how the reports required by Subsection
+66 (5)(a) shall be submitted.
+67 Section 2. Section 53-3-207 is amended to read:
+68 53-3-207 (Effective 05/05/27). License certificates or driving privilege cards
+69 issued to drivers by class of motor vehicle -- Contents -- Release of anatomical gift
+70 information -- Temporary licenses or driving privilege cards -- Minors' licenses, cards,
+71 and permits -- Violation.
+72 (1) As used in this section:
+73 (a) "Authorized guardian" means:
+74 (i) the parent or legal guardian of a child who:
+75 (A) is under 18 years old; and
+76 (B) has an invisible condition; or
+77 (ii) the legal guardian or conservator of an adult who:
+78 (A) is 18 years old or older; and
+79 (B) has an invisible condition.
+80 (b) "Driving privilege" means the privilege granted under this chapter to drive a motor
+81 vehicle.
+82 (c) "First responder" means:
+83 (i) a law enforcement officer, as defined in Section 53-13-103;
+84 (ii) an emergency medical technician, as defined in Section 53-2e-101;
+85 (iii) an advanced emergency medical technician, as defined in Section 53-2e-101;
+86 (iv) a paramedic, as defined in Section 53-2e-101;
+87 (v) a firefighter, as defined in Section 53H-11-306;[ or]
+88 (vi) a dispatcher, as defined in Section 53-6-102[.] ; or
+89 (vii) an incident management team member, as defined in Section 72-1-102.
+90 (d) "Governmental entity" means the state or a political subdivision of the state.
+91 (e) "Health care professional" means:
+92 (i) a licensed physician, physician assistant, nurse practitioner, or mental health
+93 therapist; or
+94 (ii) any other licensed health care professional the division designates by rule made in
+95 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act.
+96 (f) "Invisible condition" means a physical or mental condition that may interfere with an
+97 individual's ability to communicate with a first responder, including:
+98 (i) a communication impediment;
+- 3 -
+
+S.B. 80 12-15 12:29
+99 (ii) hearing loss;
+100 (iii) blindness or a visual impairment;
+101 (iv) autism spectrum disorder;
+102 (v) a drug allergy;
+103 (vi) Alzheimer's disease or dementia;
+104 (vii) post-traumatic stress disorder;
+105 (viii) traumatic brain injury;
+106 (ix) schizophrenia;
+107 (x) epilepsy;
+108 (xi) a developmental disability;
+109 (xii) Down syndrome;
+110 (xiii) diabetes;
+111 (xiv) a heart condition; or
+112 (xv) any other condition approved by the department.
+113 (g) "Invisible condition identification symbol" means a symbol or alphanumeric code
+114 that indicates that an individual is an individual with an invisible condition.
+115 (h) "Political subdivision" means any county, city, town, school district, public transit
+116 district, community reinvestment agency, special improvement or taxing district,
+117 special district, special service district, an entity created by an interlocal agreement
+118 adopted under Title 11, Chapter 13, Interlocal Cooperation Act, or other
+119 governmental subdivision or public corporation.
+120 (i) "State" means this state, and includes any office, department, agency, authority,
+121 commission, board, institution, hospital, college, university, children's justice center,
+122 or other instrumentality of the state.
+123 (2)(a) The division shall issue to every individual privileged to drive a motor vehicle, a
+124 regular license certificate, a limited-term license certificate, or a driving privilege
+125 card indicating the type or class of motor vehicle the individual may drive.
+126 (b) An individual may not drive a class of motor vehicle unless granted the privilege in
+127 that class.
+128 (3)(a) Every regular license certificate, limited-term license certificate, or driving
+129 privilege card shall bear:
+130 (i) the distinguishing number assigned to the individual by the division;
+131 (ii) the name, birth date, and Utah residence address of the individual;
+132 (iii) a brief description of the individual for the purpose of identification;
+- 4 -
+
+12-15 12:29 S.B. 80
+133 (iv) any restrictions imposed on the license under Section 53-3-208;
+134 (v) a photograph of the individual;
+135 (vi) a photograph or other facsimile of the individual's signature;
+136 (vii) an indication whether the individual intends to make an anatomical gift under
+137 Title 26B, Chapter 8, Part 3, Revised Uniform Anatomical Gift Act, unless the
+138 driving privilege is extended under Subsection 53-3-214(3); and
+139 (viii) except as provided in Subsection (3)(b), if the individual states that the
+140 individual is a veteran of the United States military on the application for a driver
+141 license in accordance with Section 53-3-205 and provides verification that the
+142 individual was granted an honorable or general discharge from the United States
+143 armed forces, an indication that the individual is a United States military veteran
+144 for a regular license certificate or limited-term license certificate issued on or after
+145 July 1, 2011.
+146 (b) A regular license certificate or limited-term license certificate issued to an individual
+147 younger than 21 years old on a portrait-style format as required in Subsection (7)(b)
+148 is not required to include an indication that the individual is a United States military
+149 veteran under Subsection (3)(a)(viii).
+150 (c) A new license certificate issued by the division may not bear the individual's social
+151 security number.
+152 (d)(i) The regular license certificate, limited-term license certificate, or driving
+153 privilege card shall be of an impervious material, resistant to wear, damage, and
+154 alteration.
+155 (ii) The size, form, and color of the regular license certificate, limited-term license
+156 certificate, or driving privilege card shall be as prescribed by the commissioner.
+157 (iii) The commissioner may also prescribe the issuance of a special type of limited
+158 regular license certificate, limited-term license certificate, or driving privilege card
+159 under Subsection 53-3-220(4).
+160 (e) The commissioner shall consult with and obtain approval from the design review
+161 board created in Section 41-1a-1611 regarding format and design of each type of
+162 license certificate.
+163 (4)(a) The division shall include or affix an invisible condition identification symbol on
+164 an individual's regular license certificate, limited-term license certificate, or driving
+165 privilege card if the individual or the individual's authorized guardian, on a form
+166 prescribed by the department:
+- 5 -
+
+S.B. 80 12-15 12:29
+167 (i) requests the division to include the invisible condition identification symbol;
+168 (ii) provides written verification from a health care professional that the individual is
+169 an individual with an invisible condition; and
+170 (iii) signs a waiver of liability for the release of any medical information to:
+171 (A) the department;
+172 (B) any person who has access to the individual's medical information as recorded
+173 on the individual's driving record or the Utah Criminal Justice Information
+174 System under this chapter;
+175 (C) any other person who may view or receive notice of the individual's medical
+176 information by seeing the individual's regular license certificate, limited-term
+177 license certificate, or driving privilege card or the individual's information in
+178 the Utah Criminal Justice Information System;
+179 (D) a local law enforcement agency that receives a copy of the form described in
+180 this Subsection (4)(a) and enters the contents of the form into the local law
+181 enforcement agency's record management system or computer-aided dispatch
+182 system; and
+183 (E) a dispatcher who accesses the information regarding the individual's invisible
+184 condition through the use of a local law enforcement agency's record
+185 management system or computer-aided dispatch system.
+186 (b) As part of the form described in Subsection (4)(a), the department shall advise the
+187 individual or the individual's authorized guardian that by submitting the signed
+188 waiver, the individual or the individual's authorized guardian consents to the release
+189 of the individual's medical information to any person described in Subsections
+190 (4)(a)(iii)(A) through (E), even if the person is otherwise ineligible to access the
+191 individual's medical information under state or federal law.
+192 (c) The division may not:
+193 (i) charge a fee to include the invisible condition identification symbol on the
+194 individual's regular license certificate, limited-term license certificate, or driving
+195 privilege card; or
+196 (ii) after including the invisible condition identification symbol on the individual's
+197 previously issued regular license certificate, limited-term license certificate, or
+198 driving privilege card, require the individual to provide subsequent written
+199 verification described in Subsection (4)(a)(ii) to include the invisible condition
+200 identification symbol on the individual's renewed or extended regular license
+- 6 -
+
+12-15 12:29 S.B. 80
+201 certificate, limited-term license certificate, or driving privilege card.
+202 (d) The division shall confirm with the Division of Professional Licensing that the health
+203 care professional described in Subsection (4)(a)(ii) holds a current state license.
+204 (e) The inclusion of an invisible condition identification symbol on an individual's
+205 license certificate, limited-term license certificate, or driving privilege card in
+206 accordance with Subsection (4)(a) does not confer any legal rights or privileges on
+207 the individual, including parking privileges for individuals with disabilities under
+208 Section 41-1a-414.
+209 (f) For each individual issued a regular license certificate, limited-term license
+210 certificate, or driving privilege card under this section that includes an invisible
+211 condition identification symbol, the division shall include in the division's database a
+212 brief description of the nature of the individual's invisible condition in the
+213 individual's record and provide the brief description to the Utah Criminal Justice
+214 Information System.
+215 (g) Except as provided in this section, the division may not release the information
+216 described in Subsection (4)(f).
+217 (h) Within 30 days after the day on which the division receives an individual's or the
+218 individual's authorized guardian's written request, the division shall:
+219 (i) remove from the individual's record in the division's database the invisible
+220 condition identification symbol and the brief description described in Subsection
+221 (4)(f); and
+222 (ii) provide the individual's updated record to the Utah Criminal Justice Information
+223 System.
+224 (5) As provided in Section 63G-2-302, the information described in Subsection (4)(a) is a
+225 private record for purposes of Title 63G, Chapter 2, Government Records Access and
+226 Management Act.
+227 (6)(a)(i) The division, upon determining after an examination that an applicant is
+228 mentally and physically qualified to be granted a driving privilege, may issue to
+229 an applicant a receipt for the fee if the applicant is eligible for a regular license
+230 certificate or limited-term license certificate.
+231 (ii)(A) The division shall issue a temporary regular license certificate or
+232 temporary limited-term license certificate allowing the individual to drive a
+233 motor vehicle while the division is completing the division's investigation to
+234 determine whether the individual is entitled to be granted a driving privilege.
+- 7 -
+
+S.B. 80 12-15 12:29
+235 (B) A temporary regular license certificate or a temporary limited-term license
+236 certificate issued under this Subsection (6) shall be recognized and have the
+237 same rights and privileges as a regular license certificate or a limited-term
+238 license certificate.
+239 (b) The temporary regular license certificate or temporary limited-term license
+240 certificate shall be in the individual's immediate possession while driving a motor
+241 vehicle, and the temporary regular license certificate or temporary limited-term
+242 license certificate is invalid when the individual's regular license certificate or
+243 limited-term license certificate has been issued or when, for good cause, the privilege
+244 has been refused.
+245 (c) The division shall indicate on the temporary regular license certificate or temporary
+246 limited-term license certificate a date after which the temporary regular license
+247 certificate or temporary limited-term license certificate is not valid as a temporary
+248 license.
+249 (d)(i) Except as provided in Subsection (6)(d)(ii), the division may not issue a
+250 temporary driving privilege card or other temporary permit to an applicant for a
+251 driving privilege card.
+252 (ii) The division may issue a learner permit issued in accordance with Section
+253 53-3-210.5 to an applicant for a driving privilege card.
+254 (7)(a) The division shall distinguish learner permits, temporary permits, regular license
+255 certificates, limited-term license certificates, and driving privilege cards issued to any
+256 individual younger than 21 years old by use of plainly printed information or the use
+257 of a color or other means not used for other regular license certificates, limited-term
+258 license certificates, or driving privilege cards.
+259 (b) The division shall distinguish a regular license certificate, limited-term license
+260 certificate, or driving privilege card issued to an individual younger than 21 years old
+261 by use of a portrait-style format not used for other regular license certificates,
+262 limited-term license certificates, or driving privilege cards and by plainly printing the
+263 date the regular license certificate, limited-term license certificate, or driving
+264 privilege card holder is 21 years old.
+265 (8) The division shall distinguish a limited-term license certificate by clearly indicating on
+266 the document:
+267 (a) that the limited-term license certificate is temporary; and
+268 (b) the limited-term license certificate's expiration date.
+- 8 -
+
+12-15 12:29 S.B. 80
+269 (9)(a) The division shall only issue a driving privilege card to an individual whose
+270 privilege was obtained without providing evidence of lawful presence in the United
+271 States as required under Subsection 53-3-205(8).
+272 (b) The division shall distinguish a driving privilege card from a license certificate by:
+273 (i) use of a format, color, font, or other means; and
+274 (ii) clearly displaying on the front of the driving privilege card a phrase substantially
+275 similar to "FOR DRIVING PRIVILEGES ONLY -- NOT VALID FOR
+276 IDENTIFICATION."
+277 (10) The provisions of Subsection (7)(b) do not apply to a learner permit, temporary permit,
+278 temporary regular license certificate, temporary limited-term license certificate, or any
+279 other temporary permit.
+280 (11) The division shall issue temporary license certificates of the same nature, except as to
+281 duration, as the license certificates that they temporarily replace, as are necessary to
+282 implement applicable provisions of this section and Section 53-3-223.
+283 (12)(a) A governmental entity may not accept a driving privilege card as proof of
+284 personal identification.
+285 (b) A driving privilege card may not be used as a document providing proof of an
+286 individual's age for any government required purpose.
+287 (13) An individual who violates Subsection (2)(b) is guilty of an infraction.
+288 (14) Unless otherwise provided, the provisions, requirements, classes, endorsements, fees,
+289 restrictions, and sanctions under this code apply to a:
+290 (a) driving privilege in the same way as a license or limited-term license issued under
+291 this chapter; and
+292 (b) limited-term license certificate or driving privilege card in the same way as a regular
+293 license certificate issued under this chapter.
+294 Section 3. Section 72-1-102 is amended to read:
+295 72-1-102 (Effective 05/05/27) (Superseded 05/05/27). Definitions.
+296 As used in this title:
+297 (1) "Circulator alley" means a publicly owned passageway:
+298 (a) with a right-of-way width of 20 feet or greater;
+299 (b) located within a master planned community;
+300 (c) established by the city having jurisdictional authority as part of the street network for
+301 traffic circulation that may also be used for:
+302 (i) garbage collection;
+- 9 -
+
+S.B. 80 12-15 12:29
+303 (ii) access to residential garages; or
+304 (iii) access rear entrances to a commercial establishment; and
+305 (d) constructed with a bituminous or concrete pavement surface.
+306 (2) "Commission" means the Transportation Commission created under Section 72-1-301.
+307 (3) "Construction" means the construction, reconstruction, replacement, and improvement
+308 of the highways, including the acquisition of rights-of-way and material sites.
+309 (4) "Department" means the Department of Transportation created in Section 72-1-201.
+310 (5) "Executive director" means the executive director of the department appointed under
+311 Section 72-1-202.
+312 (6) "Farm tractor" means the same as that term is defined in Section 41-1a-102.
+313 (7) "Federal aid primary highway" means that portion of connected main highways located
+314 within this state officially designated by the department and approved by the United
+315 States Secretary of Transportation under Title 23, Highways, U.S.C.
+316 (8) "Fixed guideway" means the same as that term is defined in Section 59-12-102.
+317 (9)(a) "Fixed guideway capital development" means a project to construct or reconstruct
+318 a public transit fixed guideway facility that will add capacity to a fixed guideway
+319 public transit facility.
+320 (b) "Fixed guideway capital development" includes:
+321 (i) a project to strategically double track commuter rail lines; and
+322 (ii) a project to develop and construct public transit facilities and related
+323 infrastructure pertaining to the Point of the Mountain State Land Authority created
+324 in Section 11-59-201.
+325 (10) "Greenfield" means the same as that term is defined in Section 17C-1-102.
+326 (11) "Highway" means any public road, street, alley, lane, court, place, viaduct, tunnel,
+327 culvert, bridge, or structure laid out or erected for public use, or dedicated or abandoned
+328 to the public, or made public in an action for the partition of real property, including the
+329 entire area within the right-of-way.
+330 (12) "Highway authority" means the department or the legislative, executive, or governing
+331 body of a county or municipality.
+332 (13) "Housing and transit reinvestment zone" means the same as that term is defined in
+333 Section 63N-23-101.
+334 (14) "Implement of husbandry" means the same as that term is defined in Section 41-1a-102.
+335 (15) "Incident management team" means employees of the department assigned to:
+336 (a) respond to traffic incidents;
+- 10 -
+
+12-15 12:29 S.B. 80
+337 (b) assist motorists;
+338 (c) provide traffic control; and
+339 (d) facilitate the safe and efficient restoration of traffic flow.
+340 (16) "Incident management team member" means an individual who is a member of the
+341 incident management team.
+342 [(15)] (17) "Interstate system" means any highway officially designated by the department
+343 and included as part of the national interstate and defense highways, as provided in the
+344 Federal Aid Highway Act of 1956 and any supplemental acts or amendments.
+345 [(16)] (18) "Large public transit district" means the same as that term is defined in Section
+346 17B-2a-802.
+347 [(17)] (19) "Limited-access facility" means a highway especially designated for through
+348 traffic, and over, from, or to which neither owners nor occupants of abutting lands nor
+349 other persons have any right or easement, or have only a limited right or easement of
+350 access, light, air, or view.
+351 [(18)] (20) "Master planned community" means a land use development:
+352 (a) designated by the city as a master planned community; and
+353 (b) comprised of a single development agreement for a development larger than 500
+354 acres.
+355 [(19)] (21) "Motor vehicle" means the same as that term is defined in Section 41-1a-102.
+356 [(20)] (22) "Municipality" means the same as that term is defined in Section 10-1-104.
+357 [(21)] (23) "National highway systems highways" means that portion of connected main
+358 highways located within this state officially designated by the department and approved
+359 by the United States Secretary of Transportation under Title 23, Highways, U.S.C.
+360 [(22)] (24)(a) "Port-of-entry" means a fixed or temporary facility constructed, operated,
+361 and maintained by the department where drivers, vehicles, and vehicle loads are
+362 checked or inspected for compliance with state and federal laws as specified in
+363 Section 72-9-501.
+364 (b) "Port-of-entry" includes inspection and checking stations and weigh stations.
+365 [(23)] (25) "Port-of-entry agent" means [a person] an individual employed at a port-of-entry
+366 to perform the duties specified in Section 72-9-501.
+367 [(24)] (26) "Public transit" means the same as that term is defined in Section 17B-2a-802.
+368 [(25)] (27) "Public transit district" means the same as that term is defined in Section
+369 17B-2a-802.
+370 [(26)] (28) "Public transit facility" means a fixed guideway, transit vehicle, transit station,
+- 11 -
+
+S.B. 80 12-15 12:29
+371 depot, passenger loading or unloading zone, parking lot, or other facility:
+372 (a) leased by or operated by or on behalf of a public transit district; and
+373 (b) related to the public transit services provided by the district, including:
+374 (i) railway or other right-of-way;
+375 (ii) railway line; and
+376 (iii) a reasonable area immediately adjacent to a designated stop on a route traveled
+377 by a transit vehicle.
+378 [(27)] (29) "Right-of-way" means real property or an interest in real property, usually in a
+379 strip, acquired for or devoted to state transportation purposes.
+380 [(28)] (30) "Sealed" does not prevent the acceptance of electronically sealed and submitted
+381 bids or proposals in addition to bids or proposals manually sealed and submitted.
+382 [(29)] (31) "Semitrailer" means the same as that term is defined in Section 41-1a-102.
+383 [(30)] (32) "SR" means state route and means the same as the term "state highway" is
+384 defined in this section.
+385 [(31)] (33) "State highway" means those highways designated as state highways in Chapter
+386 4, Designation of State Highways Act.
+387 [(32)] (34) "State transportation purposes" means the same as that term is defined in Section
+388 72-5-102.
+389 [(33)] (35) "State transportation systems" means all streets, alleys, roads, highways,
+390 pathways, and thoroughfares of any kind, including connected structures, airports, aerial
+391 corridor infrastructure, spaceports, public transit facilities, and all other modes and
+392 forms of conveyance used by the public.
+393 [(34)] (36) "Trailer" means the same as that term is defined in Section 41-1a-102.
+394 [(35)] (37)(a) "Transportation corridor" means the path or proposed path of a
+395 transportation facility that exists or that may exist in the future.
+396 (b) "Transportation corridor" may include:
+397 (i) the land occupied or that may be occupied by a transportation facility; and
+398 (ii) any other land that may be needed for expanding, operating, or controlling access
+399 to the transportation facility.
+400 [(36)] (38) "Transportation facility" means:
+401 (a) a highway; or
+402 (b) a fixed guideway.
+403 [(37)] (39) "Transportation reinvestment zone" means a transportation reinvestment zone
+404 created in accordance with Section 63N-23-901.
+- 12 -
+
+12-15 12:29 S.B. 80
+405 [(38)] (40) "Truck tractor" means the same as that term is defined in Section 41-1a-102.
+406 [(39)] (41) "UDOT" means the Utah Department of Transportation.
+407 [(40)] (42)(a) "Utah trail network" means a system of paved or other hard-surface trails
+408 designated by the department that:
+409 (i) serves a regional transportation purpose; and
+410 (ii) is included in the department's Utah Trail Network master plan.
+411 (b) "Utah trail network" includes:
+412 (i) the full width of the trail surface and all land and structures necessary to support
+413 the trail; and
+414 (ii) trailheads and amenities designated by the department that are contiguous to or
+415 adjacent to the designated trail.
+416 [(41)] (43) "Vehicle" means the same as that term is defined in Section 41-1a-102.
+417 Section 4. Section 78B-4-501 is amended to read:
+418 78B-4-501 (Effective 05/05/27). Good Samaritan Law.
+419 (1) As used in this section:
+420 (a) "Child" means an individual of such an age that a reasonable person would perceive
+421 the individual as unable to open the door of a locked motor vehicle, but in any case
+422 younger than 18 years of age.
+423 (b) "Emergency" means an unexpected occurrence involving injury, threat of injury, or
+424 illness to a person or the public, including motor vehicle accidents, disasters, actual
+425 or threatened discharges, removal or disposal of hazardous materials, and other
+426 accidents or events of a similar nature.
+427 (c) "Emergency care" includes actual assistance or advice offered to avoid, mitigate, or
+428 attempt to mitigate the effects of an emergency.
+429 (d) "First responder" means[ a state or local]:
+430 (i) a law enforcement officer, as defined in Section 53-13-103;
+431 (ii) an incident management team member, as defined in Section 72-1-102;
+432 [(ii)] (iii) a firefighter, as defined in Section 34A-3-113; or
+433 [(iii)] (iv) an emergency medical service provider, as defined in Section 53-2d-101.
+434 (e) "Motor vehicle" means the same as that term is defined in Section 41-1a-102.
+435 (2) A person who renders emergency care at or near the scene of, or during, an emergency,
+436 gratuitously and in good faith, is not liable for any civil damages or penalties as a result
+437 of any act or omission by the person rendering the emergency care, unless the person is
+438 grossly negligent or caused the emergency.
+- 13 -
+
+S.B. 80 12-15 12:29
+439 (3)(a) A person who gratuitously, and in good faith, assists a governmental agency or
+440 political subdivision in an activity described in Subsections (3)(a)(i) through (iii) is
+441 not liable for any civil damages or penalties as a result of any act or omission, unless
+442 the person rendering assistance is grossly negligent in:
+443 (i) implementing measures to control the causes of epidemic and communicable
+444 diseases and other conditions significantly affecting the public health, or
+445 necessary to protect the public health as set out in Title 26A, Chapter 1, Local
+446 Health Departments;
+447 (ii) investigating and controlling suspected bioterrorism and disease as set out in Title
+448 26B, Chapter 7, Part 3, Treatment, Isolation, and Quarantine Procedures for
+449 Communicable Diseases; and
+450 (iii) responding to a national, state, or local emergency, a public health emergency as
+451 defined in Section 26B-7-301, or a declaration by the president of the United
+452 States or other federal official requesting public health-related activities.
+453 (b) The immunity in this Subsection (3) is in addition to any immunity or protection in
+454 state or federal law that may apply.
+455 (4)(a) A person who uses reasonable force to enter a locked and unattended motor
+456 vehicle to remove a confined child is not liable for damages in a civil action if all of
+457 the following apply:
+458 (i) the person has a good faith belief that the confined child is in imminent danger of
+459 suffering physical injury or death unless the confined child is removed from the
+460 motor vehicle;
+461 (ii) the person determines that the motor vehicle is locked and there is no reasonable
+462 manner in which the person can remove the confined child from the motor vehicle;
+463 (iii) before entering the motor vehicle, the person notifies a first responder of the
+464 confined child;
+465 (iv) the person does not use more force than is necessary under the circumstances to
+466 enter the motor vehicle and remove the confined child from the vehicle; and
+467 (v) the person remains with the child until a first responder arrives at the motor
+468 vehicle.
+469 (b) A person is not immune from civil liability under this Subsection (4) if the person
+470 fails to abide by any of the provisions of Subsection (4)(a) or commits any
+471 unnecessary or malicious damage to the motor vehicle.
+472 Section 5. Effective Date.
+- 14 -
+
+12-15 12:29 S.B. 80
+473 This bill takes effect on May 5, 2027.
+- 15 -

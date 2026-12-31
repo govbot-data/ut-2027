@@ -1,0 +1,2852 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-14 13:48 S.B. 72
+1 Division of Professional Licensing Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Scott D. Sandall
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill modifies provisions relating to professional licensing.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ expands protections for certain personal contact information of professional licensees;
+9 ▸ modifies the review process for certain emergency actions involving the Utah
+10 Professionals Health Program;
+1 1 ▸ modifies certification qualifications for a psychiatric mental health nurse practitioner;
+1 2 ▸ modifies criminal background check provisions for certain professional licenses;
+1 3 ▸ modifies the period during which certain professional licenses may be reinstated;
+1 4 ▸ modifies unlawful conduct and enforcement provisions relating to licensing examinations;
+1 5 ▸ modifies provisions governing the Utah Professionals Health Program;
+1 6 ▸ modifies cosmetology definitions and online curriculum requirements;
+1 7 ▸ modifies pharmacy education and enforcement funding;
+1 8 ▸ modifies provisions relating to physical therapy and veterinary licensure;
+1 9 ▸ modifies definitions, license classifications, qualifications, scope-of-practice provisions,
+20 and statutory references relating to nursing;
+2 1 ▸ modifies access requirements for the controlled substance database;
+2 2 ▸ extends the duration of certain temporary licenses;
+2 3 ▸ corrects examination and statutory references;
+2 4 ▸ modifies definitions relating to master addiction counseling and associate master
+25 addiction counseling;
+2 6 ▸ modifies education and enforcement funding for physicians and physician assistants;
+2 7 ▸ modifies penalties and administrative enforcement provisions relating to physician
+28 assistants; and
+2 9 ▸ makes technical and conforming changes.
+30 Money Appropriated in this Bill:
+S.B.
+72
+
+S.B. 72 12-14 13:48
+31 None
+32 Other Special Clauses:
+33 None
+34 Utah Code Sections Affected:
+35 AMENDS:
+36 58-1-106 (Effective 05/05/27), as last amended by Laws of Utah 2024, Chapter 420
+37 58-1-108 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 64
+38 58-1-111 (Effective 05/05/27), as last amended by Laws of Utah 2025, First Special
+39 Session, Chapter 17
+40 58-1-301.5 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 42
+41 58-1-308 (Effective 05/05/27), as last amended by Laws of Utah 2024, Chapter 185
+42 58-1-501 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 64
+43 58-1-502 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 64
+44 58-1-602 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 96
+45 58-1-603 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 96
+46 58-4a-102 (Effective 05/05/27), as last amended by Laws of Utah 2024, Chapter 420
+47 58-4a-104 (Effective 05/05/27), as enacted by Laws of Utah 2020, Chapter 107
+48 58-4a-108 (Effective 05/05/27), as enacted by Laws of Utah 2020, Chapter 107
+49 58-11a-102 (Effective 05/05/27), as repealed and reenacted by Laws of Utah 2025,
+50 Chapter 491
+51 58-11a-302.5 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 64
+52 58-17b-505 (Effective 05/05/27), as enacted by Laws of Utah 2004, Chapter 280
+53 58-24b-102 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 362
+54 58-24b-306 (Effective 05/05/27), as enacted by Laws of Utah 2025, Chapter 219
+55 58-28-302 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 144
+56 58-31b-102 (Effective 05/05/27), as repealed and reenacted by Laws of Utah 2026,
+57 Chapter 96
+58 58-31b-301 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 96
+59 58-31b-302 (Effective 05/05/27) (Partially Repealed 07/01/28), as repealed and
+60 reenacted by Laws of Utah 2026, Chapter 96
+61 58-31b-303 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 64
+62 58-31b-401 (Effective 05/05/27), as last amended by Laws of Utah 2023, Chapter 329
+63 58-37f-301 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 64
+64 58-41-304 (Effective 05/05/27) (Repealed 07/01/36), as renumbered and amended by
+- 2 -
+
+12-14 13:48 S.B. 72
+65 Laws of Utah 2026, Chapter 140
+66 58-46a-302 (Effective 05/05/27) (Repealed 07/01/36), as last amended by Laws of Utah
+67 2026, Chapter 140
+68 58-55-101 (Effective 05/05/27), as repealed and reenacted by Laws of Utah 2026,
+69 Chapter 42
+70 58-55-203 (Effective 05/05/27), as enacted by Laws of Utah 2026, Chapter 42
+71 58-57-103 (Effective 05/05/27), as renumbered and amended by Laws of Utah 2026,
+72 Chapter 96
+73 58-60-502 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 64
+74 58-60-603 (Effective 05/05/27), as enacted by Laws of Utah 2024, Chapter 420
+75 58-67a-1 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 362
+76 58-70a-504 (Effective 05/05/27), as enacted by Laws of Utah 1997, Chapter 229
+77
+78 Be it enacted by the Legislature of the state of Utah:
+79 Section 1. Section 58-1-106 is amended to read:
+80 58-1-106 (Effective 05/05/27). Division -- Duties, functions, and responsibilities.
+81 (1) The duties, functions, and responsibilities of the division include the following:
+82 (a) prescribing, adopting, and enforcing rules to administer this title;
+83 (b) investigating the activities of any person whose occupation or profession is regulated
+84 or governed by the laws and rules administered and enforced by the division;
+85 (c) subpoenaing witnesses, taking evidence, and requiring by subpoena duces tecum the
+86 production of any books, papers, documents, records, contracts, recordings, tapes,
+87 correspondence, or information relevant to an investigation upon a finding of
+88 sufficient need by the director or by the director's designee;
+89 (d) taking administrative and judicial action against persons in violation of the laws and
+90 rules administered and enforced by the division, including the issuance of cease and
+91 desist orders;
+92 (e) seeking injunctions and temporary restraining orders to restrain unauthorized activity;
+93 (f) complying with Title 52, Chapter 4, Open and Public Meetings Act;
+94 (g) issuing, refusing to issue, revoking, suspending, renewing, refusing to renew, or
+95 otherwise acting upon any license;
+96 (h) preparing and submitting to the governor and the Legislature an annual report of the
+97 division's operations, activities, and goals;
+98 (i) preparing and submitting to the executive director a budget of the expenses for the
+- 3 -
+
+S.B. 72 12-14 13:48
+99 division;
+100 (j) establishing the time and place for the administration of examinations;
+101 (k) preparing lists of licensees and making these lists available to the public at cost upon
+102 request unless otherwise prohibited by state or federal law; and
+103 (l) considering interstate portability and the preservation of licensing pathways that are
+104 specific to Utah when making recommendations regarding membership in interstate
+105 licensing compacts.
+106 (2) The division may not include[ home telephone numbers or home addresses of licensees]
+107 a licensee's physical home address, personal mailing address, personal email address,
+108 home landline telephone number, or personal mobile telephone number on the lists
+109 prepared under Subsection (1)(k), except as otherwise provided by rules of the division
+110 made in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act.
+111 (3)(a) The division may provide [the home address or home telephone number of a
+112 licensee] a licensee's physical home address, personal mailing address, personal email
+113 address, home landline telephone number, or personal mobile telephone number on a
+114 list prepared under Subsection (1) upon the request of an individual who provides
+115 proper identification and the reason for the request, in writing, to the division.
+116 (b) A request under Subsection (3)(a) is limited to providing information on only one
+117 licensee per request.
+118 (c) The division shall provide, by rule, what constitutes proper identification under
+119 Subsection (3)(a).
+120 (4)(a) Notwithstanding any contrary provisions in Title 63G, Chapter 2, Government
+121 Records Access and Management Act, the division may share licensee information
+122 with:
+123 (i) the division's contracted agents when sharing the information in compliance with
+124 state or federal law; and
+125 (ii) a person who is evaluating the progress or monitoring the compliance of an
+126 individual who has been disciplined by the division under this title.
+127 (b) The division may make rules to implement the provisions of this Subsection (4).
+128 (5) All rules made by the division under this title shall be made in accordance with Title
+129 63G, Chapter 3, Utah Administrative Rulemaking Act.
+130 Section 2. Section 58-1-108 is amended to read:
+131 58-1-108 (Effective 05/05/27). Adjudicative proceedings.
+132 (1) The division and boards created in accordance with this title, including the members of
+- 4 -
+
+12-14 13:48 S.B. 72
+133 a board designated under Subsection 58-1-109(3), shall comply with the procedures and
+134 requirements of Title 13, Chapter 1, Department of Commerce, and Title 63G, Chapter
+135 4, Administrative Procedures Act, in all of their adjudicative proceedings as defined by
+136 Subsection 63G-4-103(1).
+137 (2)(a) [Before proceeding under Section 63G-4-502, the division shall review the
+138 proposed action with a committee of at least three licensees appointed by the
+139 chairperson of the licensing board created under this title for the profession of the
+140 person against whom the action is proposed] Except as provided in Subsection (2)(b),
+141 before proceeding under Section 63G-4-502, the division shall review the proposed
+142 action with a committee of at least three licensees appointed by the chair of the
+143 licensing board created under this title for the profession of the person against whom
+144 the action is proposed.
+145 (b) Before proceeding under Section 63G-4-502 regarding a licensee's participation in
+146 the Utah Professionals Health Program established in Section 58-4a-103, the division
+147 shall review the proposed action with the clinical advisory committee established
+148 under Subsection 58-4a-104(4).
+149 (3) Notwithstanding Title 63G, Chapter 4, Administrative Procedures Act, a warning or
+150 final disposition letter that does not constitute disciplinary action against the addressee,
+151 issued in response to a complaint of unprofessional or unlawful conduct under this title,
+152 does not constitute an adjudicative proceeding.
+153 Section 3. Section 58-1-111 is amended to read:
+154 58-1-111 (Effective 05/05/27). Tax credit certificate -- Psychiatrists and
+155 psychiatric mental health nurse practitioners -- Underserved populations.
+156 (1) As used in this section:
+157 (a) "Average of 30 hours or more per week" means that the quotient calculated when
+158 dividing the claimant's total hours providing licensed services in the state during the
+159 taxable year by the number of weeks in which the claimant is licensed in the state
+160 during the taxable year is greater than or equal to 30.
+161 (b) "Licensed services" means the provision of behavioral health treatment in the state
+162 and within the scope of practice of a psychiatrist, a psychiatric mental health nurse
+163 practitioner, or a volunteer health practitioner.
+164 (c) "Psychiatric mental health nurse practitioner" means an individual who:
+165 (i) is licensed under Chapter 31b, Nurse Practice Act, for the practice of advanced
+166 practice registered nursing as that term is defined in Section 58-31b-102; and
+- 5 -
+
+S.B. 72 12-14 13:48
+167 (ii) holds a certification recognized by[ ] :
+168 (A) the American Nurses Credentialing Center of the American Association of
+169 Colleges of Nursing as a psychiatric mental health nurse practitioner[.] ; or
+170 (B) the American Academy of Nurse Practitioners Certification Board's
+171 psychiatric mental health nurse practitioner certification.
+172 (d) "Psychiatrist" means an individual who:
+173 (i) is licensed as a physician under:
+174 (A) Chapter 67, Utah Medical Practice Act;
+175 (B) Chapter 67b, Interstate Medical Licensure Compact; or
+176 (C) Chapter 68, Utah Osteopathic Medical Practice Act; and
+177 (ii) is board eligible for a psychiatry specialization recognized by the American
+178 Board of Medical Specialists or the American Osteopathic Association's Bureau of
+179 Osteopathic Specialists.
+180 (e) "Underserved population" means:
+181 (i) an individual located in a county of the third, fourth, fifth, or sixth class, as
+182 designated in Section 17-60-104; or
+183 (ii) a Native American Indian.
+184 (f) "Volunteer retired psychiatrist" means an individual:
+185 (i) described in Subsection (1)(d) who, during the calendar year, did not receive
+186 payment for providing licensed services; or
+187 (ii)(A) licensed under Chapter 81, Retired Volunteer Health Care Practitioner Act;
+188 and
+189 (B) previously or currently board certified in psychiatry.
+190 (2)(a) An individual who seeks to obtain a state income tax credit under Subsections
+191 59-10-1111(2) through (4) shall file an application with the division with respect to
+192 each taxable year in which the individual seeks a state income tax credit.
+193 (b) An individual may qualify for a tax credit certificate under this section for no more
+194 than 10 taxable years for each tax credit.
+195 (3) The application for a tax credit certificate under Subsection 59-10-1111(2) shall require
+196 the individual to provide the following to the division:
+197 (a) the date on which the individual obtained a license and the specialization described
+198 in Subsection (1)(c)(ii) or (d)(ii);
+199 (b)(i) an attestation that the individual was licensed on or after January 1, 2017, to
+200 provide licensed services; or
+- 6 -
+
+12-14 13:48 S.B. 72
+201 (ii) if the individual was licensed to provide licensed services prior to January 1,
+202 2017, an attestation:
+203 (A) that the individual did not provide licensed services for the two calendar years
+204 before the date the individual initially applied for the income tax credit under
+205 this subsection; and
+206 (B) the date on which the individual resumed providing licensed services in the
+207 state; and
+208 (c) other information as required by the division by administrative rule adopted in
+209 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act.
+210 (4) An application for a tax credit certificate under Subsection 59-10-1111(3) shall require
+211 the individual to attest to the division:
+212 (a) that the individual averaged 30 or more hours per week during the taxable year
+213 providing licensed services;
+214 (b) that the individual devoted 25% or more of the individual's total hours of licensed
+215 services in the taxable year to an underserved population;
+216 (c) the type of underserved population for which the individual provided services during
+217 the taxable year; and
+218 (d) other information as required by the division by administrative rule adopted in
+219 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act.
+220 (5) An application for a tax credit certificate under Subsection 59-10-1111(4) shall require
+221 the individual to attest to the division:
+222 (a) whether the individual is licensed under Subsection (1)(f)(i) or (ii);
+223 (b) that the individual did not receive payment during the calendar year for providing
+224 licensed services;
+225 (c) that during the calendar year, the individual provided at least 300 hours of licensed
+226 services to an underserved population, the homeless population, or veterans without
+227 receiving payment for providing the licensed services;
+228 (d) a description of the type of population described in Subsection (5)(c) for which the
+229 individual provided licensed services; and
+230 (e) other information as required by the division by administrative rule adopted in
+231 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act.
+232 (6)(a) The division shall issue a tax credit certificate in accordance with this subsection.
+233 (b) The tax credit certificate may state that an individual is entitled to:
+234 (i) a tax credit under Subsection 59-10-1111(2) if the individual meets the
+- 7 -
+
+S.B. 72 12-14 13:48
+235 requirements of Subsection (3);
+236 (ii) a tax credit under Subsection 59-10-1111(3) if the individual meets the
+237 requirements of Subsection (4);
+238 (iii) a tax credit under Subsection 59-10-1111(4) if the individual meets the
+239 requirements of Subsection (5); or
+240 (iv) a tax credit under Subsections 59-10-1111(2) and (3) if the individual meets the
+241 requirements of Subsections (3) and (4).
+242 (7)(a) The division may issue a tax credit certificate to an individual under Subsection
+243 59-10-1111(2) for no more than 10 taxable years after the date on which the
+244 individual resumed services under Subsection (3)(b)(ii).
+245 (b) The division may issue a tax credit certificate to an individual under Subsections
+246 59-10-1111(3) and (4) for no more than 10 taxable years.
+247 (8) The division shall provide a copy of a tax credit certificate issued under this section to
+248 the individual and the State Tax Commission.
+249 Section 4. Section 58-1-301.5 is amended to read:
+250 58-1-301.5 (Effective 05/05/27). Division access to Bureau of Criminal
+251 Identification records -- Criminal background check requirement.
+252 (1) As used in this section, "applicant" means an individual applying for licensure or
+253 certification, for renewal, reinstatement, or relicensure or recertification, as required in:
+254 (a) Section 58-5a-302;
+255 (b) Section 58-16a-302;
+256 (c) Section 58-17b-303;
+257 (d) Section 58-17b-304;
+258 (e) Section 58-17b-305;
+259 (f) Section 58-17b-306;
+260 (g) Section 58-24b-302;
+261 (h) Section 58-31b-302;
+262 (i) Section 58-42a-302;
+263 (j) Section 58-44a-302;
+264 (k) Section 58-47b-302;
+265 (l) Section 58-47b-302.2;
+266 (m) Section 58-49-4;
+267 (n) Section 58-55-203;
+268 (o) Section 58-60-205;
+- 8 -
+
+12-14 13:48 S.B. 72
+269 (p) Section 58-60-305;
+270 (q) Section 58-60-405;
+271 (r) Section 58-60-506;
+272 (s) Section 58-61-304;
+273 (t) Section 58-63-302;
+274 (u) Section 58-64-302;
+275 (v) Section 58-67-302;
+276 (w) Section 58-67-302.8;
+277 [(w)] (x) Section 58-68-302;
+278 (y) Section 58-68-302.5;
+279 [(x)] (z) Section 58-69-302;
+280 [(y)] (aa) Section 58-70a-302;
+281 [(z)] (bb) Section 58-70b-302;
+282 [(aa)] (cc) Section 58-71-302;
+283 [(bb)] (dd) Section 58-73-302;
+284 [(cc)] (ee) Section 58-89-104;
+285 [(dd)] (ff) Section 58-91-103;
+286 [(ee)] (gg) Section 58-92-302;
+287 [(ff)] (hh) Section 58-93-302; or
+288 [(gg)] (ii) Section 58-94-304.
+289 (2) The division shall have direct access to local files the Bureau of Criminal Identification
+290 maintains under Title 53, Chapter 10, Part 2, Bureau of Criminal Identification, for
+291 background screening of an applicant.
+292 (3) The division's access to criminal background information under this section:
+293 (a) shall meet the requirements of Section 53-10-108; and
+294 (b) includes:
+295 (i) convictions, pleas of nolo contendere, pleas of guilty or nolo contendere held in
+296 abeyance, dismissed charges, and charges without a known disposition; and
+297 (ii) criminal background information the Bureau of Criminal Identification maintains
+298 under Title 53, Chapter 10, Part 2, Bureau of Criminal Identification.
+299 (4) The division may not disseminate outside of the division any criminal history record
+300 information that the division obtains from the Bureau of Criminal Identification or the
+301 Federal Bureau of Investigation under the criminal background check requirements of
+302 this section.
+- 9 -
+
+S.B. 72 12-14 13:48
+303 (5) To fulfill an applicable criminal background check requirement, an applicant shall:
+304 (a) submit fingerprints in a form acceptable to the division at the time the applicant files
+305 a license application or a registration; and
+306 (b) consent to a fingerprint background check the Bureau of Criminal Identification and
+307 the Federal Bureau of Investigation conduct regarding the application.
+308 (6)(a) Upon receiving fingerprints from an applicant in accordance with Subsection (5),
+309 the division shall:
+310 (i) collect from each applicant submitting fingerprints in accordance with this section:
+311 (A) the fee that the Bureau of Criminal Identification is authorized to collect for
+312 the services provided under Section 53-10-108; and
+313 (B) the fee the Federal Bureau of Investigation charges for fingerprint processing
+314 for the purpose of obtaining federal criminal history record information;
+315 (ii) submit from each applicant the fingerprints and the fees described in Subsection
+316 (6)(a)(i) to the Bureau of Criminal Identification; and
+317 (iii) obtain and retain in division records a signed waiver the Bureau of Criminal
+318 Identification approves in accordance with Section 53-10-108 for each applicant.
+319 (b) The fees described in Subsection (6)(a)(i) are in addition to other fees this chapter
+320 authorizes.
+321 (7) In accordance with the requirements of Section 53-10-108, the Bureau of Criminal
+322 Identification shall:
+323 (a) check the fingerprints submitted under Subsection (5)(a) against the applicable state
+324 and regional criminal records databases;
+325 (b) forward the fingerprints to the Federal Bureau of Investigation for a national criminal
+326 history background check; and
+327 (c) provide the results from the state, regional, and nationwide criminal history
+328 background checks to the division.
+329 (8)(a)(i) Notwithstanding Title 63G, Chapter 4, Administrative Procedures Act, if the
+330 criminal background check required under this section demonstrates, after the
+331 applicant is licensed or registered, that the applicant failed to accurately disclose a
+332 criminal history, the division may provide notice to the applicant that the license
+333 or registration is immediately and automatically revoked.
+334 (ii) Notwithstanding Title 63G, Chapter 4, Administrative Procedures Act, if a
+335 massage establishment owner has a criminal conviction or pending criminal
+336 charges for any crime under Title 76, Chapter 5, Part 4, Sexual Offenses, or any
+- 10 -
+
+12-14 13:48 S.B. 72
+337 crime the division determines by rule the division makes in collaboration with the
+338 board in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking
+339 Act, the division shall deny an application for registration of a massage
+340 establishment.
+341 (b)(i) An individual whose license has been revoked in accordance with Subsection
+342 (8)(a) is entitled to a hearing to challenge the revocation.
+343 (ii) A registered massage establishment for which the registration has been revoked
+344 in accordance with Subsection (8)(a) is entitled to a hearing to challenge the
+345 revocation.
+346 (c) The division shall conduct the hearing described in this Subsection (8) in accordance
+347 with Title 63G, Chapter 4, Administrative Procedures Act.
+348 Section 5. Section 58-1-308 is amended to read:
+349 58-1-308 (Effective 05/05/27). Term of license -- Expiration of license -- Renewal
+350 of license -- Reinstatement of license -- Application procedures.
+351 (1)(a) Each license issued under this title shall be issued in accordance with a two-year
+352 renewal cycle established by rule.
+353 (b) A renewal period may be extended or shortened by as much as one year to maintain
+354 established renewal cycles or to change an established renewal cycle.
+355 (2)(a) The expiration date of a license shall be shown on the license.
+356 (b) A license that is not renewed prior to the expiration date shown on the license
+357 automatically expires.
+358 (c) A license automatically expires prior to the expiration date shown on the license
+359 upon the death of a licensee who is a natural person, or upon the dissolution of a
+360 licensee that is a partnership, corporation, or other business entity.
+361 (d) If the existence of a dissolved partnership, corporation, or other business entity is
+362 reinstated prior to the expiration date shown upon the entity's expired license issued
+363 by the division, the division shall, upon written application, reinstate the applicant's
+364 license, unless it finds that the applicant no longer meets the qualifications for
+365 licensure.
+366 (e) Expiration of licensure is not an adjudicative proceeding under Title 63G, Chapter 4,
+367 Administrative Procedures Act.
+368 (3)(a) The division shall notify each licensee in accordance with procedures established
+369 by rule that the licensee's license is due for renewal and that unless an application for
+370 renewal is received by the division by the expiration date shown on the license,
+- 11 -
+
+S.B. 72 12-14 13:48
+371 together with the appropriate renewal fee and documentation showing completion of
+372 or compliance with renewal qualifications, the license will not be renewed.
+373 (b) Examples of renewal qualifications which by statute or rule the division may require
+374 the licensee to document completion of or compliance with include:
+375 (i) continuing education;
+376 (ii) continuing competency;
+377 (iii) quality assurance;
+378 (iv) utilization plan and protocol;
+379 (v) financial responsibility;
+380 (vi) certification renewal; and
+381 (vii) calibration of equipment.
+382 (4)(a)(i) An application for renewal that complies with Subsection (3) is complete.
+383 (ii) A renewed license shall be issued to applicants who submit a complete
+384 application, unless it is apparent to the division that the applicant no longer meets
+385 the qualifications for continued licensure.
+386 (b)(i) The division may evaluate or verify documentation showing completion of or
+387 compliance with renewal requirements on an entire population or a random
+388 sample basis, and may be assisted by advisory peer committees.
+389 (ii) If necessary, the division may complete its evaluation or verification subsequent
+390 to renewal and, if appropriate, pursue action to suspend or revoke the license of a
+391 licensee who no longer meets the qualifications for continued licensure.
+392 (c) The application procedures specified in Subsection 58-1-301(2)[,] apply to renewal
+393 applications to the extent they are not in conflict with this section.
+394 (5)(a) Any license that is not renewed may be reinstated:
+395 (i) upon submission of an application for reinstatement, payment of the renewal fee
+396 together with a reinstatement fee determined by the department under Section
+397 63J-1-504, and upon submission of documentation showing completion of or
+398 compliance with renewal qualifications; and
+399 (ii)(A) at any time within two years after nonrenewal; or
+400 (B) between two years and [five] eight years after nonrenewal, if established by
+401 rule made by the division in consultation with the applicable licensing board in
+402 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act.
+403 (b) The application procedures specified in Subsection 58-1-301(2) apply to the
+404 reinstatement applications to the extent they are not in conflict with this section.
+- 12 -
+
+12-14 13:48 S.B. 72
+405 (c) Except as otherwise provided by rule, a license that is reinstated no later than 120
+406 days after it expires shall be retroactively reinstated to the date it expired.
+407 (6)(a) Except as provided in Subsection (5)(a), if not reinstated within two years, the
+408 holder may obtain a license only if the holder meets requirements provided by the
+409 division by rule or by statute for a new license.
+410 (b) Each licensee under this title who has been active in the licensed occupation or
+411 profession while in the full-time employ of the United States government or under
+412 license to practice that occupation or profession in any other state or territory of the
+413 United States may reinstate the licensee's license without taking an examination by
+414 submitting an application for reinstatement, paying the current annual renewal fee
+415 and the reinstatement fee, and submitting documentation showing completion of or
+416 compliance with any renewal qualifications at any time within six months after
+417 reestablishing domicile within Utah or terminating full-time government service.
+418 (7) A service member may reactivate an expired professional or occupational license as
+419 described in Section 71A-8-103.
+420 Section 6. Section 58-1-501 is amended to read:
+421 58-1-501 (Effective 05/05/27). Unlawful and unprofessional conduct.
+422 (1) "Unlawful conduct" means conduct, by any person, that is defined as unlawful under
+423 this title and includes when the person:
+424 (a) practices or engages in, represents oneself to be practicing or engaging in, or
+425 attempts to practice or engage in any profession requiring licensure under this title,
+426 except the behavioral health technician under Chapter 60, Part 6, Behavioral Health
+427 Coach and Technician Licensing Act, if the person is:
+428 (i) not licensed to do so or not exempted from licensure under this title; or
+429 (ii) restricted from doing so by a suspended, revoked, restricted, temporary,
+430 probationary, or inactive license;
+431 (b)(i) impersonates another licensee or [practicing] practices a profession under a false
+432 or assumed name, except as permitted by law; or
+433 (ii) for a licensee who has had a license under this title reinstated following
+434 disciplinary action, practicing the same profession using a different name than the
+435 name used before the disciplinary action, except as permitted by law and after
+436 notice to, and approval by, the division;
+437 (c) knowingly employs any other person to practice or engage in or attempt to practice
+438 or engage in any profession licensed under this title if the employee is not licensed to
+- 13 -
+
+S.B. 72 12-14 13:48
+439 do so under this title;
+440 (d) knowingly permits the person's authority to practice or engage in any profession
+441 licensed under this title to be used by another, except as permitted by law;
+442 (e) [obtains a passing score on a licensure examination, applying for or obtaining a
+443 license, or otherwise dealing with the division or a licensing board through the use of
+444 fraud, forgery, or intentional deception, misrepresentation, misstatement, or omission]
+445 obtains or attempts to obtain a passing score on a licensure examination, applies for
+446 or obtains a license, or otherwise deals with the division or a licensing board through
+447 the use of fraud, forgery, intentional deception, misrepresentation, misstatement, or
+448 omission;
+449 (f)(i) issues, or engages in aiding and abetting in the issuance of, an order or
+450 prescription for a drug or device to a person located in this state:
+451 (A) without prescriptive authority conferred by a license issued under this title, or
+452 by an exemption to licensure under this title; or
+453 (B) with prescriptive authority conferred by an exception issued under this title or
+454 a multistate practice privilege recognized under this title, if the prescription
+455 was issued without first obtaining information, in the usual course of
+456 professional practice, that is sufficient to establish a diagnosis, to identify
+457 underlying conditions, and to identify contraindications to the proposed
+458 treatment; and
+459 (ii) Subsection (1)(f)(i) does not apply to treatment rendered in an emergency, on-call
+460 or cross coverage situation, provided that the person that issues the prescription
+461 has prescriptive authority conferred by a license under this title, or is exempt from
+462 licensure under this title; or
+463 (g) engages in aiding or abetting any other person to violate any statute, rule, or order
+464 regulating a profession under this title.
+465 (2)(a) "Unprofessional conduct" means conduct, by a licensee or applicant, that is
+466 defined as unprofessional conduct under this title or under any rule adopted under
+467 this title and includes when a licensee or applicant:
+468 (i) violates any statute, rule, or order regulating a profession under this title;
+469 (ii) violates or engages in aiding or abetting any other person to violate, any generally
+470 accepted professional or ethical standard applicable to an occupation or profession
+471 regulated under this title;
+472 (iii) subject to the provisions of Subsection (4), engages in conduct that results in
+- 14 -
+
+12-14 13:48 S.B. 72
+473 conviction, a plea of nolo contendere, or a plea of guilty or nolo contendere that is
+474 held in abeyance pending the successful completion of probation with respect to a
+475 crime that, when considered with the functions and duties of the profession for
+476 which the license was issued or is to be issued, bears a substantial relationship to
+477 the licensee's or applicant's ability to safely or competently practice the profession;
+478 (iv) engages in conduct that results in disciplinary action, including reprimand,
+479 censure, diversion, probation, suspension, or revocation, by any other licensing or
+480 regulatory authority having jurisdiction over the licensee or applicant in any
+481 profession if the conduct would, in this state, constitute grounds for denial of
+482 licensure or disciplinary proceedings under Section 58-1-401;
+483 (v) engages in conduct, including the use of intoxicants, drugs, narcotics, or similar
+484 chemicals, to the extent that the conduct does, or might reasonably be considered
+485 to, impair the ability of the licensee or applicant to perform licensed duties with
+486 reasonable skill and safety;
+487 (vi) practices or attempts to practice a profession regulated under this title despite
+488 being physically or mentally unfit to do so;
+489 (vii) practices or attempts to practice a profession regulated under this title through
+490 gross incompetence, gross negligence, or a pattern of incompetency or negligence;
+491 (viii) practices or attempts to practice a profession requiring licensure under this title
+492 by any form of action or communication which is false, misleading, deceptive, or
+493 fraudulent;
+494 (ix) practices or attempts to practice a profession regulated under this title beyond the
+495 scope of the licensee's competency, abilities, or education;
+496 (x) practices or attempts to practice a profession regulated under this title beyond the
+497 scope of the licensee's license;
+498 (xi) acts or attempts to act to prohibit or inhibit the ability of a licensee's customer,
+499 patient, or other consumer of the licensee's goods or services from making a
+500 complaint to a licensing or regulatory authority, including through the use of a
+501 contract provision;
+502 (xii) verbally, physically, mentally, or sexually abuses or exploits any person through
+503 conduct connected with the licensee's practice under this title or otherwise
+504 facilitated by the licensee's license;
+505 (xiii) acts as a supervisor without meeting the qualification requirements for that
+506 position that are defined by statute or rule;
+- 15 -
+
+S.B. 72 12-14 13:48
+507 (xiv) issues, or engages in aiding and abetting in the issuance of, an order or
+508 prescription for a drug or device:
+509 (A) without first obtaining information in the usual course of professional
+510 practice, that is sufficient to establish a diagnosis, to identify conditions, and to
+511 identify contraindications to the proposed treatment; or
+512 (B) with prescriptive authority conferred by an exception issued under this title, or
+513 a multi-state practice privilege recognized under this title, if the prescription
+514 was issued without first obtaining information, in the usual course of
+515 professional practice, that is sufficient to establish a diagnosis, to identify
+516 underlying conditions, and to identify contraindications to the proposed
+517 treatment;
+518 (xv) violates a provision of Section 58-1-501.5;
+519 (xvi) violates the terms of an order governing a license;
+520 (xvii) violates Section 58-1-511; or
+521 (xviii) [a violation of a provision of Title 63G, Chapter 33, Part 3, Free Exercise of
+522 Religious Beliefs or Conscience, by a health care provider, as defined in Section
+523 63G-33-301] is a health care provider, as defined in Section 63G-33-301, and
+524 violates a provision of Title 63G, Chapter 33, Part 3, Free Exercise of Religious
+525 Beliefs or Conscience.
+526 (b) "Unprofessional conduct" does not include:
+527 (i) a health care provider, as defined in Section 78B-3-403 and who is licensed under
+528 this title, deviating from medical norms or established practices if the conditions
+529 described in Subsection (5) are met; and
+530 (ii) notwithstanding Section 58-1-501.6, a health care provider advertising that the
+531 health care provider deviates from medical norms or established practices,
+532 including the maladies the health care provider treats, if the health care provider:
+533 (A) does not guarantee any results regarding any health care service;
+534 (B) fully discloses on the health care provider's website that the health care
+535 provider deviates from medical norms or established practices with a
+536 conspicuous statement; and
+537 (C) includes the health care provider's contact information on the website.
+538 (3) Unless otherwise specified by statute or administrative rule, in a civil or administrative
+539 proceeding that the division commences under this title, a person subject to any of the
+540 unlawful and unprofessional conduct provisions of this title is strictly liable for each
+- 16 -
+
+12-14 13:48 S.B. 72
+541 violation.
+542 (4) The following are not evidence of engaging in unprofessional conduct under Subsection
+543 (2)(a)(iii):
+544 (a) an arrest not followed by a conviction; or
+545 (b) a conviction for which an individual's incarceration has ended more than five years
+546 before the date of the division's consideration, unless:
+547 (i) after the incarceration the individual has engaged in additional conduct that results
+548 in another conviction, a plea of nolo contendere, or a plea of guilty or nolo
+549 contendere that is held in abeyance pending the successful completion of
+550 probation; or
+551 (ii) the conviction was for:
+552 (A) a violent felony as defined in Section 76-3-203.5;
+553 (B) a felony related to a criminal sexual act under Title 76, Chapter 5, Part 4,
+554 Sexual Offenses, or Title 76, Chapter 5b, Sexual Exploitation Act;
+555 (C) a felony related to criminal fraud or embezzlement, including a felony under [
+556 Title 76, Chapter 6, Part 5, Fraud, or Title 76, Chapter 6, Part 4, Theft] Title
+557 76, Chapter 6, Part 4, Theft, or Title 76, Chapter 6, Part 5, Fraud; or
+558 (D) a crime or a pattern of crimes that demonstrates a substantial potential to harm
+559 Utah patients or consumers, as the director may determine in a process the
+560 division defines by rule the division makes in accordance with Title 63G,
+561 Chapter 3, Utah Administrative Rulemaking Act.
+562 (5) In accordance with Subsection (2)(b)(i), a health care provider may deviate from
+563 medical norms or established practices if:
+564 (a) the health care provider does not deviate outside of the health care provider's scope
+565 of practice and possesses the education, training, and experience to competently and
+566 safely administer the alternative health care service;
+567 (b) the health care provider does not provide an alternative health care service that is
+568 otherwise contrary to any state or federal law;
+569 (c) the alternative health care service has reasonable potential to be of benefit to the
+570 patient to whom the alternative health care service is to be given;
+571 (d) the potential benefit of the alternative health care service outweighs the known
+572 harms or side effects of the alternative health care service;
+573 (e) the alternative health care service is reasonably justified under the totality of the
+574 circumstances;
+- 17 -
+
+S.B. 72 12-14 13:48
+575 (f) after diagnosis but before providing the alternative health care service:
+576 (i) the health care provider educates the patient on the health care services that are
+577 within the medical norms and established practices;
+578 (ii) the health care provider discloses to the patient that the health care provider is
+579 recommending an alternative health care service that deviates from medical norms
+580 and established practices;
+581 (iii) the health care provider discusses the rationale for deviating from medical norms
+582 and established practices with the patient;
+583 (iv) the health care provider discloses any potential risks associated with deviation
+584 from medical norms and established practices; and
+585 (v) the patient signs and acknowledges a notice of deviation; and
+586 (g) before providing an alternative health care service, the health care provider discloses
+587 to the patient that the patient may enter into an agreement describing what would
+588 constitute the health care provider's negligence related to deviation.
+589 (6) As used in this section, "notice of deviation" means a written notice a health care
+590 provider provides to a patient that:
+591 (a) is specific to the patient;
+592 (b) indicates that the health care provider is deviating from medical norms or established
+593 practices in the health care provider's recommendation for the patient's treatment;
+594 (c) describes how the alternative health care service deviates from medical norms or
+595 established practices;
+596 (d) describes the potential risks and benefits associated with the alternative health care
+597 service;
+598 (e) describes the health care provider's reasonably justified rationale regarding the
+599 reason for the deviation; and
+600 (f) provides clear and unequivocal notice to the patient that the patient is agreeing to
+601 receive the alternative health care service which is outside medical norms and
+602 established practices.
+603 Section 7. Section 58-1-502 is amended to read:
+604 58-1-502 (Effective 05/05/27). Unlawful and unprofessional conduct -- Penalties.
+605 (1)(a) Unless otherwise specified in this title, a person who violates the unlawful
+606 conduct provisions defined in this title is guilty of a class A misdemeanor.
+607 (b) Unless a specific fine amount is specified elsewhere in this title, the director or the
+608 director's designee may assess an administrative fine of up to $1,000 for each
+- 18 -
+
+12-14 13:48 S.B. 72
+609 instance of unprofessional or unlawful conduct defined in this title.
+610 (2)(a) In addition to any other statutory penalty for a violation related to a specific
+611 occupation or profession regulated by this title, if upon inspection or investigation,
+612 the division concludes that a person has violated Subsection 58-1-501(1)(a), (1)(c),
+613 (1)(e), (1)(g), or (2)(a)(xvi), or a rule or order issued with respect to those
+614 subsections, and that disciplinary action is appropriate, the director or the director's
+615 designee from within the division shall promptly:
+616 (i) issue a citation to the person according to this section and any pertinent rules;
+617 (ii) attempt to negotiate a stipulated settlement; or
+618 (iii) notify the person to appear before an adjudicative proceeding conducted under
+619 Title 63G, Chapter 4, Administrative Procedures Act.
+620 (b)(i) The division may assess a fine under this Subsection (2) against a person who
+621 violates Subsection 58-1-501(1)(a), (1)(c), (1)(e), (1)(g), or (2)(a)(xvi), or a rule or
+622 order issued with respect to those subsections, as evidenced by:
+623 (A) an uncontested citation;
+624 (B) a stipulated settlement; or
+625 (C) a finding of a violation in an adjudicative proceeding.
+626 (ii) The division may, in addition to or in lieu of a fine under Subsection (2)(b)(i),
+627 order the person to cease and desist from violating Subsection 58-1-501(1)(a),
+628 (1)(c), (1)(e), (1)(g), or (2)(a)(xvi), or a rule or order issued with respect to those
+629 subsections.
+630 (c) Except for a cease and desist order, the division may not assess the licensure
+631 sanctions cited in Section 58-1-401 through a citation.
+632 (d) A citation shall:
+633 (i) be in writing;
+634 (ii) describe with particularity the nature of the violation, including a reference to the
+635 provision of the chapter, rule, or order alleged to have been violated;
+636 (iii) clearly state that the recipient must notify the division in writing within 20
+637 calendar days of service of the citation if the recipient wishes to contest the
+638 citation at a hearing conducted under Title 63G, Chapter 4, Administrative
+639 Procedures Act; and
+640 (iv) clearly explain the consequences of failure to timely contest the citation or to
+641 make payment of a fine assessed by the citation within the time specified in the
+642 citation.
+- 19 -
+
+S.B. 72 12-14 13:48
+643 (e) The division may issue a notice in lieu of a citation.
+644 (f)(i) If within 20 calendar days from the service of the citation, the person to whom
+645 the citation was issued fails to request a hearing to contest the citation, the citation
+646 becomes the final order of the division and is not subject to further agency review.
+647 (ii) The period to contest a citation may be extended by the division for cause.
+648 (g) The division may refuse to issue or renew, suspend, revoke, or place on probation the
+649 license of a licensee who fails to comply with a citation after the citation becomes
+650 final.
+651 (h) The failure of an applicant for licensure to comply with a citation after the citation
+652 becomes final is a ground for denial of license.
+653 (i) Subject to the time limitations described in Subsection 58-1-401(6), the division may
+654 not issue a citation under this section after the expiration of one year following the
+655 date on which the violation that is the subject of the citation is reported to the
+656 division.
+657 (j) The director or the director's designee shall assess fines according to the following:
+658 (i) for the first offense handled in accordance with Subsection (2)(a), a fine of up to
+659 $1,000;
+660 (ii) for a second offense handled in accordance with Subsection (2)(a), a fine of up to
+661 $2,000; and
+662 (iii) for each subsequent offense handled in accordance with Subsection (2)(a), a fine
+663 of up to $2,000 for each day of continued offense.
+664 (3)(a) An action for a first or second offense that has not yet resulted in a final order of
+665 the division may not preclude initiation of a subsequent action for a second or
+666 subsequent offense during the pendency of a preceding action.
+667 (b) The final order on a subsequent action is considered a second or subsequent offense,
+668 respectively, provided the preceding action resulted in a first or second offense,
+669 respectively.
+670 (4)(a) The director may collect a penalty that is not paid by:
+671 (i) referring the matter to a collection agency; or
+672 (ii) bringing an action in the district court of the county where the person against
+673 whom the penalty is imposed resides or in the county where the office of the
+674 director is located.
+675 (b) A county attorney or the attorney general of the state shall provide legal assistance
+676 and advice to the director in an action to collect a penalty.
+- 20 -
+
+12-14 13:48 S.B. 72
+677 (c) A court may award reasonable attorney fees and costs to the prevailing party in an
+678 action brought by the division to collect a penalty.
+679 Section 8. Section 58-1-602 is amended to read:
+680 58-1-602 (Effective 05/05/27). Auricular detoxification certification.
+681 (1) As used in this section:
+682 (a) "Health care provider" means an individual who is licensed under:
+683 (i) Subsection 58-31b-301(2)(a), (2)(b), (2)(c), (2)(d), (2)(f), [or ](2)(g), or (2)(h);
+684 (ii) Chapter 60, Mental Health Professional Practice Act;
+685 (iii) Chapter 61, Part 3, Licensing; or
+686 (iv) Chapter 70a, Utah Physician Assistant Act.
+687 (b)(i) "NADA protocol" means:
+688 (A) a protocol developed by the National Acupuncture Detoxification
+689 Association; and
+690 (B) an adjunctive therapy using one to five invariant ear acupuncture or
+691 acupressure points for the adjunctive treatment and prevention of substance use
+692 disorders or to provide support for individuals who have experienced physical
+693 or emotional trauma.
+694 (ii) "NADA protocol" does not include the stimulation of other auricular or distal
+695 acupuncture points.
+696 (2) A health care provider may perform the NADA protocol if the health care provider:
+697 (a) obtains a certification from the National Acupuncture Detoxification Association to
+698 perform the NADA protocol; and
+699 (b) provides the division proof of obtaining the certification.
+700 (3) A health care provider may perform a protocol substantially similar to the NADA
+701 protocol if:
+702 (a) the division has determined the protocol is substantially similar to the NADA
+703 protocol; and
+704 (b) the individual has met each requirement the division has created to perform the
+705 protocol.
+706 (4) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+707 division may make rules for implementing Subsection (3).
+708 Section 9. Section 58-1-603 is amended to read:
+709 58-1-603 (Effective 05/05/27). Hormonal transgender treatment on minors --
+710 Requirements.
+- 21 -
+
+S.B. 72 12-14 13:48
+711 (1) As used in this section:
+712 (a) "Approved organization" means an organization with expertise regarding transgender
+713 health care for minors that is approved by the division.
+714 (b) "Biological sex at birth" means an individual's sex, as being male or female,
+715 according to distinct reproductive roles as manifested by sex and reproductive organ
+716 anatomy, chromosomal makeup, and endogenous hormone profiles.
+717 (c) "Disorder of sexual development" means a sexual development disorder where an
+718 individual:
+719 (i) is born with external biological sex characteristics that are irresolvably ambiguous;
+720 (ii) is born with 46, XX chromosomes with virilization;
+721 (iii) is born with 46, XY chromosomes with undervirilization;
+722 (iv) has both ovarian and testicular tissue; or
+723 (v) has been diagnosed by a physician, based on genetic or biochemical testing, with
+724 abnormal:
+725 (A) sex chromosome structure;
+726 (B) sex steroid hormone production; or
+727 (C) sex steroid hormone action for a male or female.
+728 (d) "Health care provider" means:
+729 (i) a physician;
+730 (ii) a physician assistant licensed under Chapter 70a, Utah Physician Assistant Act; or
+731 (iii) an advanced practice registered nurse licensed under Subsections
+732 58-31b-301(2)(a) through [(c)] (d).
+733 (e)(i) "Hormonal transgender treatment" means administering, prescribing, or
+734 supplying for effectuating or facilitating an individual's attempted sex change:
+735 (A) to an individual whose biological sex at birth is female, a dose of testosterone
+736 or other androgens at levels above those normally found in an individual whose
+737 biological sex at birth is female;
+738 (B) to an individual whose biological sex at birth is male, a dose of estrogen or a
+739 synthetic compound with estrogenic activity or effect at levels above those
+740 normally found in an individual whose biological sex at birth is male; or
+741 (C) a puberty inhibition drug.
+742 (ii) "Hormonal transgender treatment" does not include administering, prescribing, or
+743 supplying a substance described in Subsection (1)(e)(i) to an individual if the
+744 treatment is medically necessary as a treatment for:
+- 22 -
+
+12-14 13:48 S.B. 72
+745 (A) precocious puberty;
+746 (B) endometriosis;
+747 (C) a menstrual, ovarian, or uterine disorder;
+748 (D) a sex-hormone stimulated cancer; or
+749 (E) a disorder of sexual development.
+750 (f) "Mental health professional" means any of the following:
+751 (i) a physician who is board certified for a psychiatry specialization recognized by the
+752 American Board of Medical Specialists or the American Osteopathic Association's
+753 Bureau of Osteopathic Specialists;
+754 (ii) a psychologist licensed under Chapter 61, Psychologist Licensing Act;
+755 (iii) a clinical social worker licensed under Chapter 60, Part 2, Social Worker
+756 Licensing Act;
+757 (iv) a marriage and family therapist licensed under Chapter 60, Part 3, Marriage and
+758 Family Therapist Licensing Act; or
+759 (v) a clinical mental health counselor licensed under Chapter 60, Part 4, Clinical
+760 Mental Health Counselor Licensing Act.
+761 (g) "Minor" means an individual who is less than 18 years old.
+762 (h) "Physician" means an individual licensed under:
+763 (i) Chapter 67, Utah Medical Practice Act; or
+764 (ii) Chapter 68, Utah Osteopathic Medical Practice Act.
+765 (i) "Puberty inhibition drug" means any of the following alone or in combination with
+766 aromatase inhibitors:
+767 (i) gonadotropin-releasing hormone agonists; or
+768 (ii) androgen receptor inhibitors.
+769 (j) "Transgender treatment certification" means a certification described in Subsection (2).
+770 (2)(a) The division shall create a transgender treatment certification on or before July 1,
+771 2023.
+772 (b) The division may issue the transgender treatment certification to an individual if the
+773 individual:
+774 (i) is a health care provider or a mental health professional; and
+775 (ii) has completed at least 40 hours of education related to transgender health care for
+776 minors from an approved organization.
+777 (c) The division may renew a transgender treatment certification:
+778 (i) at the time an individual renews the individual's license; and
+- 23 -
+
+S.B. 72 12-14 13:48
+779 (ii) if the individual has completed at least 20 hours of continuing education related
+780 to transgender health care for minors from an approved organization during the
+781 individual's continuing education cycle.
+782 (d) Beginning January 1, 2024, providing a hormonal transgender treatment to a minor
+783 without a transgender treatment certification is unprofessional conduct.
+784 (3)(a) A health care provider may provide a hormonal transgender treatment to a minor
+785 only if the health care provider has been treating the minor for gender dysphoria for
+786 at least six months.
+787 (b) Beginning July 1, 2023, before providing a hormonal transgender treatment to a
+788 minor described in Subsection (3)(a), a health care provider shall:
+789 (i) determine if the minor has other physical or mental health conditions, identify and
+790 document any condition, and consider whether treating those conditions before
+791 treating the gender dysphoria would provide the minor the best long-term outcome;
+792 (ii) consider whether an alternative medical treatment or behavioral intervention to
+793 treat the minor's gender dysphoria would provide the minor the best long-term
+794 outcome;
+795 (iii) document in the medical record that:
+796 (A) the health care provider has complied with Subsections (3)(b)(i) and (ii); and
+797 (B) providing the hormonal transgender treatment will likely result in the best
+798 long-term outcome for the minor;
+799 (iv) obtain written consent from:
+800 (A) the minor; and
+801 (B) the minor's parent or guardian unless the minor is emancipated;
+802 (v) discuss with the minor:
+803 (A) the risks of the hormonal transgender treatment;
+804 (B) the minor's short-term and long-term expectations regarding the effect that the
+805 hormonal transgender treatment will have on the minor; and
+806 (C) the likelihood that the hormonal transgender treatment will meet the
+807 short-term and long-term expectations described in Subsection (3)(b)(v)(B);
+808 (vi) unless the minor is emancipated, discuss with the minor's parent or guardian:
+809 (A) the risks of the hormonal transgender treatment;
+810 (B) the minor's short-term and long-term expectations regarding the effect that the
+811 hormonal transgender treatment will have on the minor;
+812 (C) the parent or guardian's short-term and long-term expectations regarding the
+- 24 -
+
+12-14 13:48 S.B. 72
+813 effect that the hormonal transgender treatment will have on the minor; and
+814 (D) the likelihood that the hormonal transgender treatment will meet the
+815 short-term and long-term expectations described in Subsections (3)(b)(vi)(B)
+816 and (C);
+817 (vii) document in the medical record that the health care provider has provided the
+818 information described in Subsections (3)(b)(viii) and (ix);
+819 (viii) provide the minor the following information if providing the minor a puberty
+820 inhibition drug:
+821 (A) puberty inhibition drugs are not approved by the FDA for the treatment of
+822 gender dysphoria;
+823 (B) possible adverse outcomes of puberty blockers are known to include
+824 diminished bone density, pseudotumor cerebri and long term adult sexual
+825 dysfunction;
+826 (C) research on the long-term risks to children of prolonged treatment with
+827 puberty blockers for the treatment of gender dysphoria has not yet occurred;
+828 and
+829 (D) the full effects of puberty blockers on brain development and cognition are
+830 unknown;
+831 (ix) provide the minor the following information if providing a cross-sex hormone as
+832 described in Subsection (1)(e)(i)(A) or (B):
+833 (A) the use of cross-sex hormones in males is associated with risks that include
+834 blood clots, gallstones, coronary artery disease, heart attacks, tumors of the
+835 pituitary gland, strokes, elevated levels of triglycerides in the blood, breast
+836 cancer, and irreversible infertility; and
+837 (B) the use of cross-sex hormones in females is associated with risks of
+838 erythrocytosis, severe liver dysfunction, coronary artery disease, hypertension,
+839 and increased risk of breast and uterine cancers; and
+840 (x) upon the completion of any relevant information privacy release, obtain a mental
+841 health evaluation of the minor as described in Subsection (4).
+842 (4) The mental health evaluation shall:
+843 (a) be performed by a mental health professional who:
+844 (i) beginning January 1, 2024, has a current transgender treatment certification; and
+845 (ii) is not the health care provider that is recommending or providing the hormonal
+846 transgender treatment;
+- 25 -
+
+S.B. 72 12-14 13:48
+847 (b) contain a determination regarding whether the minor suffers from gender dysphoria
+848 in accordance with the fifth edition of the Diagnostic and Statistical Manual of
+849 Mental Disorders;
+850 (c) confirm that the minor and the mental health professional have had at least three
+851 therapy sessions; and
+852 (d) document all of the minor's mental health diagnoses and any significant life events
+853 that may be contributing to the diagnoses.
+854 (5) A violation of Subsection (3) is unprofessional conduct.
+855 Section 10. Section 58-4a-102 is amended to read:
+856 58-4a-102 (Effective 05/05/27). Definitions.
+857 As used in this chapter:
+858 (1) "Diversion agreement" means a written agreement entered into by a licensee and the
+859 division that describes the requirements of the licensee's monitoring regimen and that
+860 was entered into before May 12, 2020.
+861 (2)(a) "Licensee" means an individual licensed to practice:
+862 [(a)] (i) under [Title 58, ]Chapter 5a, Podiatric Physician Licensing Act;
+863 [(b)] (ii) under [Title 58, ]Chapter 17b, Pharmacy Practice Act;
+864 [(c)] (iii) under [Title 58, ]Chapter 28, Veterinary Practice Act;
+865 [(d)] (iv) under [Title 58, ]Chapter 31b, Nurse Practice Act;
+866 [(e)] (v) mental health therapy under [Title 58, ]Chapter 60, Mental Health
+867 Professional Practice Act;
+868 [(f)] (vi) mental health therapy under [Title 58, ]Chapter 61, Psychologist Licensing
+869 Act;
+870 [(g)] (vii) under [Title 58, ]Chapter 67, Utah Medical Practice Act;
+871 [(h)] (viii) under [Title 58, ]Chapter 68, Utah Osteopathic Medical Practice Act;
+872 [(i)] (ix) under [Title 58, ]Chapter 69, Dentist and Dental Hygienist Practice Act; or
+873 [(j)] (x) under [Title 58, ]Chapter 70a, Utah Physician Assistant Act.
+874 (b) Licensee includes an individual who:
+875 (i) resides in Utah; and
+876 (ii) is enrolled in an educational program, training program, or residency that is
+877 expected to directly lead to Utah licensure in a profession listed under Subsection
+878 (2)(a).
+879 (3) "Program" means the Utah Professionals Health Program.
+880 (4) "Program contract" means a written agreement entered into by a licensee and the
+- 26 -
+
+12-14 13:48 S.B. 72
+881 division that allows the licensee to participate in the program.
+882 (5) "Substance use disorder" means the same as that term is defined in Section 26B-5-501.
+883 Section 11. Section 58-4a-104 is amended to read:
+884 58-4a-104 (Effective 05/05/27). Committees.
+885 (1) In accordance with Section 58-1-203, the division shall establish an executive advisory
+886 committee consisting of nine members as follows:
+887 (a) the executive director of the Department of Commerce, or the designee of the
+888 executive director of the Department of Commerce, who shall serve as chair;
+889 (b) the director of the Division of Substance Abuse and Mental Health or the director's
+890 designee; and
+891 (c) the following members appointed by the director of the division:
+892 (i) one member of the public; and
+893 (ii) six licensees.
+894 (2) The executive advisory committee shall:
+895 (a) advise the division and make recommendations to the division on policy;
+896 (b) serve without compensation, travel costs, or per diem [for their services] for service
+897 on the committee; and
+898 (c) perform other duties as directed by the division.
+899 (3) [Members of the executive advisory committee are immune from civil liability for any
+900 actions or judgments made in the execution of duties performed in service of the
+901 executive committee] A member of the executive advisory committee or clinical
+902 advisory committee is immune from civil liability for an action or judgment made in the
+903 execution of duties performed in service of the applicable committee.
+904 (4) In accordance with Section 58-1-203, the director shall establish and appoint members
+905 of a clinical advisory committee consisting of community members who have expert
+906 knowledge in the diagnosis and treatment of substance use disorders.
+907 (5) The clinical advisory committee shall:
+908 (a) advise the division and make recommendations to the division on actions regarding
+909 specific program contracts;
+910 (b) review a proposed emergency action concerning a licensee's participation in the
+911 program;
+912 [(b)] (c) perform duties as assigned by the division; and
+913 [(c)] (d) serve without compensation, travel costs, or per diem [for their services] for
+914 service on the committee.
+- 27 -
+
+S.B. 72 12-14 13:48
+915 (6) The committees described in Subsections (1) and (4) and the division may seek input
+916 from other licensing boards.
+917 Section 12. Section 58-4a-108 is amended to read:
+918 58-4a-108 (Effective 05/05/27). Emergency order.
+919 [Nothing in this chapter precludes the division from issuing an emergency order
+920 pursuant to Section 63G-4-502 regarding a licensee's participation in the program.] Before
+921 issuing an emergency order under Section 63G-4-502 regarding a licensee's participation in the
+922 program, the division shall review the proposed emergency action with the clinical advisory
+923 committee established under Subsection 58-4a-104(4).
+924 Section 13. Section 58-11a-102 is amended to read:
+925 58-11a-102 (Effective 05/05/27). Definitions.
+926 As used in this chapter:
+927 (1) "Approved apprenticeship" means an apprenticeship that meets the requirements of
+928 Section 58-11a-306 for any applicable license or permit type and the requirements
+929 established by administrative rules made by the division in collaboration with the board
+930 and in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act.
+931 (2) "Board" means the Cosmetology and Associated Professions Licensing Board created in
+932 Section 58-11a-201.
+933 (3)(a) "Cosmetic medical device" means a nonablative tissue altering energy based
+934 device, including a laser, that is expected or intended to alter living tissue, but is not
+935 intended or expected to excise, vaporize, disintegrate, or remove living tissue.
+936 (b) "Cosmetic medical device" includes:
+937 (i) American National Standards Institute designated Class IIIb and Class IV lasers;
+938 (ii) devices that utilize intense pulsed light;
+939 (iii) radio frequency devices; and
+940 (iv) lipolytic devices.
+941 (c) "Cosmetic medical device" does not include an American National Standards
+942 Institute designated Class IIIa and lower powered device.
+943 (4) "Dermaplane" means the use of a scalpel or bladed instrument to shave the upper layers
+944 of the stratum corneum.
+945 (5) "Direct supervision" means that the supervisor of an apprentice or the instructor of a
+946 student is physically present in the same building as the apprentice or student and readily
+947 able to establish direct contact with the apprentice or student for consultation, advice,
+948 instruction, and evaluation.
+- 28 -
+
+12-14 13:48 S.B. 72
+949 (6) "Division" means the Division of Professional Licensing[,] created in Section 58-1-103.
+950 (7)(a) "Hair braiding" means the twisting, weaving, or interweaving of an individual's
+951 natural human hair.
+952 (b) "Hair braiding" includes the following methods or styles:
+953 (i) African-style braiding;
+954 (ii) box braids;
+955 (iii) cornrows;
+956 (iv) dreadlocks;
+957 (v) [french ] French braids;
+958 (vi) invisible braids;
+959 (vii) micro braids;
+960 (viii) single braids;
+961 (ix) single plaits;
+962 (x) twists;
+963 (xi) visible braids;
+964 (xii) the use of lock braids;
+965 (xiii) the use of decorative beads, accessories, and extensions; and
+966 (xiv) the use of wefts if applied without the use of glue or tape.
+967 (c) "Hair braiding" does not include:
+968 (i) the use of:
+969 (A) wefts if applied with the use of glue or tape;
+970 (B) synthetic tape;
+971 (C) synthetic glue;
+972 (D) keratin bonds;
+973 (E) fusion bonds; or
+974 (F) heat tools;
+975 (ii) the cutting of human hair; or
+976 (iii) the application of heat, dye, a reactive chemical, or other preparation to:
+977 (A) alter the color of the hair; or
+978 (B) straighten, curl, or alter the structure of the hair.
+979 (8) "Hair safety permit" means the two-hour course that meets the requirements of
+980 Subsection 58-11a-304(13)(g).
+981 [(8)] (9) "Instructor" means an individual that is licensed to instruct a discipline that is
+982 regulated by this chapter.
+- 29 -
+
+S.B. 72 12-14 13:48
+983 [(9)] (10) "Licensed school" means a school in Utah that:
+984 (a) meets the standards for accreditation established by administrative rules made by the
+985 division; or
+986 (b) is using curriculum approved by the division.
+987 [(10)] (11)(a) "Manual hair removal" means superfluous hair removal that is performed
+988 without using a cosmetic medical device or electrolysis.
+989 (b) "Manual hair removal" includes:
+990 (i) the use of depilatories;
+991 (ii) shaving;
+992 (iii) sugaring;
+993 (iv) tweezing; and
+994 (v) waxing.
+995 (c) "Manual hair removal" does not include threading.
+996 [(11)] (12) "Minimum service count" means the minimum number of repetitions of a given
+997 service a license or permit applicant is required to complete to gain a minimum level of
+998 competence as established by administrative rules made by the division for a service.
+999 [(12)] (13) "Permit" means a [safety ]permit that gives the holder authority to perform
+1000 certain services.
+1001 [(13)] (14) "Recognized school" means a school located in a jurisdiction other than Utah
+1002 whose students, upon graduation, are recognized as having completed the educational
+1003 requirements for the licensure in the jurisdiction in which the school is located.
+1004 [(14)] (15) "Representative of a licensed school" means an individual:
+1005 (a) that is acting in the individual's capacity as an employee of a licensed school; or
+1006 (b) with an ownership or financial interest in a licensed school.
+1007 [(15)] (16) "Salon" means a place, shop, or establishment in which an individual licensed or
+1008 permitted under this chapter practices the individual's discipline.
+1009 [(16)] (17) "Threading" means a method of removing hair from the eyebrows, upper lip, or
+1010 other body parts by using cotton thread to pull hair from follicles without the use of
+1011 chemicals, heat, or wax.
+1012 [(17)] (18) "Unlawful conduct" means the same as that term is defined in Sections 58-1-501
+1013 and 58-11a-502.
+1014 [(18)] (19) "Unprofessional conduct" means the same as that term is defined in Sections
+1015 58-1-501 and 58-11a-501 and as may be further defined by administrative rules made by
+1016 the division in collaboration with the board in accordance with Title 63G, Chapter 3,
+- 30 -
+
+12-14 13:48 S.B. 72
+1017 Utah Administrative Rulemaking Act.
+1018 Section 14. Section 58-11a-302.5 is amended to read:
+1019 58-11a-302.5 (Effective 05/05/27). Online curriculum for licensed schools and
+1020 apprentice supervisors.
+1021 [A school licensed under this chapter may offer up to 50% of the school's total per
+1022 program curriculum online in accordance with standards that an applicable nationally
+1023 recognized accrediting organization adopts] A school or apprentice supervisor licensed under
+1024 this chapter may offer up to 50% of theoretical curriculum online.
+1025 Section 15. Section 58-17b-505 is amended to read:
+1026 58-17b-505 (Effective 05/05/27). Pharmacy Education and Enforcement Fund.
+1027 [(1) The director may use the money collected pursuant to Section 58-17b-504 for the
+1028 following purposes:]
+1029 [(a) education and training of licensees under this chapter;]
+1030 [(b) enforcement of this chapter by:]
+1031 [(i) investigating unprofessional or unlawful conduct;]
+1032 [(ii) providing legal representation to the division when legal action is taken against a
+1033 person engaging in unprofessional or unlawful conduct;]
+1034 [(iii) monitoring compliance of renewal requirement; and]
+1035 [(iv) education and training of division staff and board members.]
+1036 [(2) All funding for the purposes listed in Subsection (1) is nonlapsing.]
+1037 [(3) Any penalty which is not paid may be collected by the director by either referring the
+1038 matter to a collection agency or bringing an action in the district court of the county in
+1039 which the person against whom the penalty is imposed resides or in the county where
+1040 the office of the director is located.]
+1041 [(4) Any county attorney or the attorney general of the state is to provide legal assistance
+1042 and advice to the director in any action to collect the penalty. In any action brought to
+1043 enforce the provisions of this section, reasonable attorney's fees and costs shall be
+1044 awarded in which the person against whom the penalty is imposed resides or in the
+1045 county where the office of the director is located.]
+1046 (1) There is created an expendable special revenue fund known as the "Pharmacy Education
+1047 and Enforcement Fund."
+1048 (2) The division shall deposit money collected under Section 58-17b-504 into the fund.
+1049 (3) The fund shall earn interest, and the division shall deposit interest earned on fund
+1050 money into the fund.
+- 31 -
+
+S.B. 72 12-14 13:48
+1051 (4) The director, with the concurrence of the board, may make distributions from the fund
+1052 for:
+1053 (a) education and training of:
+1054 (i) licensees under this chapter;
+1055 (ii) division staff; and
+1056 (iii) board members; and
+1057 (b) enforcement of this chapter by:
+1058 (i) investigating unprofessional or unlawful conduct;
+1059 (ii) obtaining legal representation for the division to bring an action against a person
+1060 engaging in unprofessional or unlawful conduct; and
+1061 (iii) monitoring compliance with renewal requirements.
+1062 (5) The division shall report on the fund annually to the appropriate appropriations
+1063 subcommittee of the Legislature.
+1064 Section 16. Section 58-24b-102 is amended to read:
+1065 58-24b-102 (Effective 05/05/27). Definitions.
+1066 As used in this chapter:
+1067 (1) "Board" means the Physical Therapies Licensing Board[,] created in Section 58-24b-201.
+1068 (2) "Consultation by telecommunication" means a health care provider, as that term is
+1069 defined in Section 58-1-501.8, receiving professional advice through electronic
+1070 communication from a physical therapist who is licensed outside of the state.
+1071 (3) "Dry needling" means a skilled intervention using a filiform needle to penetrate the skin
+1072 and underlying tissue for the evaluation, management, or prevention of a disability, a
+1073 movement impairment, a neuromusculoskeletal condition, or pain.
+1074 (4) "General supervision" means supervision and oversight of an individual by a licensed
+1075 physical therapist when the licensed physical therapist is immediately available in
+1076 person, by telephone, or by electronic communication to assist the individual.
+1077 (5) "Licensed physical therapist" means an individual licensed under this chapter to engage
+1078 in the practice of physical therapy.
+1079 (6) "Licensed physical therapist assistant" means an individual licensed under this chapter
+1080 to engage in the practice of physical therapy, subject to the provisions of Subsection
+1081 58-24b-401(2)(a).
+1082 (7) "Licensing examination" means a nationally recognized physical therapy examination
+1083 that the division approves by rule [the division makes] made in consultation with the
+1084 board and in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking
+- 32 -
+
+12-14 13:48 S.B. 72
+1085 Act.
+1086 (8) "On-site supervision" means supervision and oversight of an individual by a licensed
+1087 physical therapist or a licensed physical therapist assistant when the licensed physical
+1088 therapist or licensed physical therapist assistant is:
+1089 (a) continuously present at the facility where the individual is providing services;
+1090 (b) immediately available to assist the individual; and
+1091 (c) regularly involved in the services being provided by the individual.
+1092 (9) "Physical impairment" means:
+1093 (a) a bodily malfunction;
+1094 (b) a developmental impairment;
+1095 (c) a disability;
+1096 (d) a functional limitation;
+1097 (e) a mechanical impairment;
+1098 (f) a mobility impairment; or
+1099 (g) a physiological impairment.
+1100 (10)(a) "Physical therapy" means examining, evaluating, and testing an individual who
+1101 has a physical impairment or injury.
+1102 (b) "Physical therapy" includes:
+1103 (i) ordering imaging in accordance with Section 58-54-303;
+1104 (ii) identifying or labeling a physical impairment or injury;
+1105 (iii) formulating a therapeutic intervention plan for the treatment of a physical
+1106 impairment, injury, or pain;
+1107 (iv) assessing the ongoing effects of therapeutic intervention for the treatment of a
+1108 physical impairment or injury;
+1109 (v) treating or alleviating a physical impairment by designing, modifying, or
+1110 implementing a therapeutic intervention;
+1111 (vi) reducing the risk of an injury or physical impairment;
+1112 (vii) providing instruction on the use of physical measures, activities, or devices for
+1113 preventative and therapeutic purposes;
+1114 (viii) promoting and maintaining health and fitness;
+1115 (ix) administering a prescription drug in accordance with Section 58-24b-403;
+1116 (x) applying dry needling to enhance a client's physical performance if the physical
+1117 therapy practitioner has the necessary training the division requires by rule the
+1118 division makes in consultation with the board and in accordance with Title 63G,
+- 33 -
+
+S.B. 72 12-14 13:48
+1119 Chapter 3, Utah Administrative Rulemaking Act;
+1120 (xi) subject to Subsection 58-28-307(12)(b), engaging in the functions described in
+1121 Subsections (10)(b)(i) through (ix) in relation to an animal, in accordance with the
+1122 requirements of Section 58-24b-405; or
+1123 (xii) administering, consulting, educating, and researching the practices described in
+1124 this Subsection (10).
+1125 (c) "Physical therapy" does not include:
+1126 (i) diagnosing a disease;
+1127 (ii) dispensing or prescribing a drug as defined in Section 58-37-101;
+1128 (iii) performing acupuncture;
+1129 (iv) performing surgery; or
+1130 (v) taking x-rays.
+1131 (11) "Physical therapy aide" means an individual who:
+1132 (a) receives on-the-job training from a licensed physical therapist; and
+1133 (b) provides routine assistance to a licensed physical therapist or licensed physical
+1134 therapist assistant, while the licensed physical therapist or licensed physical therapist
+1135 assistant practices physical therapy.
+1136 (12) "Recognized accreditation agency" means an accreditation agency that the division
+1137 approves in consultation with the board.
+1138 (13)(a) "Testing" means a standard method or technique used to gather data regarding a
+1139 patient that is generally and nationally accepted by physical therapists for the practice
+1140 of physical therapy.
+1141 (b) "Testing" includes measurement or evaluation of:
+1142 (i) muscle strength, force, endurance, or tone;
+1143 (ii) cardiovascular fitness;
+1144 (iii) physical work capacity;
+1145 (iv) joint motion, mobility, or stability;
+1146 (v) reflexes or autonomic reactions;
+1147 (vi) movement skill or accuracy;
+1148 (vii) sensation;
+1149 (viii) perception;
+1150 (ix) peripheral nerve integrity;
+1151 (x) locomotor skills, stability, and endurance;
+1152 (xi) the fit, function, and comfort of prosthetic, orthotic, or other assistive devices;
+- 34 -
+
+12-14 13:48 S.B. 72
+1153 (xii) posture;
+1154 (xiii) body mechanics;
+1155 (xiv) limb length, circumference, and volume;
+1156 (xv) thoracic excursion and breathing patterns;
+1157 (xvi) activities of daily living related to physical movement and mobility;
+1158 (xvii) physical movement and mobility functions in the physical environment at
+1159 home or work; and
+1160 (xviii) neural muscular responses.
+1161 (14) "Therapeutic intervention" includes:
+1162 (a) therapeutic exercise, with or without the use of a device;
+1163 (b) physical movement and mobility training for functional self-care;
+1164 (c) physical movement and mobility for community or work integration;
+1165 (d) manual therapy, including:
+1166 (i) soft tissue mobilization;
+1167 (ii) therapeutic massage; or
+1168 (iii) joint mobilization, as the division defines by rule the division makes in
+1169 consultation with the board and in accordance with Title 63G, Chapter 3, Utah
+1170 Administrative Rulemaking Act;
+1171 (e) prescription, application, fabrication, or training for an assistive technology, an
+1172 adaptive device, an orthotic device, or a prosthetic device;
+1173 (f) prescription of durable medical equipment to a patient with or without requesting a
+1174 prescription from a licensed physician;
+1175 (g) airway clearance techniques, including postural drainage;
+1176 (h) integumentary protection and repair techniques;
+1177 (i) wound debridement, cleansing, and dressing;
+1178 (j) the application of a physical agent, including:
+1179 (i) light;
+1180 (ii) heat;
+1181 (iii) cold;
+1182 (iv) water;
+1183 (v) air;
+1184 (vi) sound;
+1185 (vii) compression;
+1186 (viii) electricity; and
+- 35 -
+
+S.B. 72 12-14 13:48
+1187 (ix) electromagnetic radiation;
+1188 (k) mechanical or electrotherapeutic modalities;
+1189 (l) positioning;
+1190 (m) instructing or training a patient in locomotion or other functional activities, with or
+1191 without an assistive device;
+1192 (n) manual or mechanical traction;
+1193 (o) correction of posture, body mechanics, or gait; and
+1194 (p) [trigger point ]dry needling, under the conditions described in Section [58-24b-505]
+1195 58-24b-306.
+1196 Section 17. Section 58-24b-306 is amended to read:
+1197 58-24b-306 (Effective 05/05/27). Dry needling -- Experience required --
+1198 Registration.
+1199 (1) A physical therapist may practice [trigger point ]dry needling if the physical therapist:
+1200 (a) has a valid license to practice physical therapy under this chapter;
+1201 (b) has successfully completed a course in [trigger point ]dry needling that is:
+1202 (i) approved by the division; and
+1203 (ii) at least 304 total course hours, including [at ]a minimum of:
+1204 (A) 54 hours of in-person instruction; and
+1205 (B) 250 supervised patient treatment hours;
+1206 (c) files a certificate of completion of the course described in Subsection (1)(b) with the
+1207 division;
+1208 (d) registers with the division as a [trigger point ]dry needling practitioner; and
+1209 (e) meets any other requirement to practice [trigger point ]dry needling established by
+1210 the division.
+1211 (2) The division shall make rules, in accordance with Title 63G, Chapter 3, Utah
+1212 Administrative Rulemaking Act, that establish:
+1213 (a) the criteria for approving a course described in Subsection (1)(b); and
+1214 (b) the requirements described in Subsection (1)(e).
+1215 (3) The division may charge, in accordance with Section 63J-1-504, a fee for the
+1216 registration described in Subsection (1)(d).
+1217 Section 18. Section 58-28-302 is amended to read:
+1218 58-28-302 (Effective 05/05/27). License qualifications.
+1219 (1) Every applicant for a license to practice veterinary medicine, surgery, and dentistry shall:
+1220 (a) pass an examination approved by the board on the theory and practice of the science
+- 36 -
+
+12-14 13:48 S.B. 72
+1221 of veterinary medicine, surgery, dentistry, and other subjects determined by the
+1222 board, knowledge of which is generally required of veterinarians;
+1223 (b)(i) graduate from a veterinary college accredited by the AVMA; or
+1224 (ii) obtain a certificate issued by the Educational Commission for Foreign Veterinary
+1225 Graduates [issued by the AVMA] or another certificate or credential the division
+1226 approves by rule made in collaboration with the board and in accordance with
+1227 Title 63G, Chapter 3, Utah Administrative Rulemaking Act;
+1228 (c)(i) have practiced under the supervision of a veterinarian licensed to practice in
+1229 this state for at least 1,000 hours;
+1230 (ii) have participated in veterinary investigational, educational, or sanitary control
+1231 work of a nature and duration as to be the equivalent of the experience of
+1232 Subsection (1)(c)(i);
+1233 (iii) have practiced as a licensed veterinarian outside Utah for at least 1,000 hours; or
+1234 (iv) have practiced as a veterinarian while employed by the United States
+1235 government, its agencies, or the state or its political subdivisions for at least 1,000
+1236 hours; and
+1237 (d) pay a fee to the Department of Commerce determined in accordance with Section
+1238 63J-1-504 for the examination, for an initial license, and for a renewal license.
+1239 (2)(a) An applicant for licensure as a veterinary intern shall comply with the provisions
+1240 of Subsection (1)(b).
+1241 (b) An applicant's license as a veterinary intern is limited to the period of time necessary
+1242 to complete clinical training as described in Subsection (1)(c) and extends not more
+1243 than one year from the date the minimum requirement for training is completed,
+1244 unless the individual presents satisfactory evidence to the division and the board that
+1245 the individual is making reasonable progress toward passing the qualifying
+1246 examination or is otherwise on a course reasonably expected to lead to licensure as a
+1247 veterinarian, but the period of time under this Subsection (2)(b) may not exceed two
+1248 years past the date the minimum supervised clinical training has been completed.
+1249 Section 19. Section 58-31b-102 is amended to read:
+1250 58-31b-102 (Effective 05/05/27). Definitions.
+1251 As used in this chapter:
+1252 (1) "Administrative penalty" means a monetary fine or citation that the division imposes:
+1253 (a) for an act or an omission that the division determines is unprofessional or unlawful
+1254 conduct;
+- 37 -
+
+S.B. 72 12-14 13:48
+1255 (b) in accordance with a fine schedule the division makes by rule in accordance with
+1256 Title 63G, Chapter 3, Utah Administrative Rulemaking Act; and
+1257 (c) as the result of an adjudicative proceeding the division conducts in accordance with
+1258 Title 63G, Chapter 4, Administrative Procedures Act.
+1259 (2) "Applicant" means an individual who applies for licensure or certification under this
+1260 chapter by submitting a completed application for licensure or certification and the
+1261 required fees to the department.
+1262 (3) "APRN intern" means an advanced practice registered nurse intern.
+1263 [(3)] (4) "Approved education program" means a nursing education program that meets the
+1264 requirements of Section 58-31b-601.
+1265 [(4)] (5) "Board" means the Board of Nursing and Certified Nurse Midwives created in
+1266 Section 58-31b-201.
+1267 [(5)] (6) "Diagnosis" means the identification of and discrimination between physical and
+1268 psychosocial signs and symptoms essential to the effective execution and management
+1269 of health care.
+1270 [(6)] (7) "Examinee" means an individual who applies to take or does take any examination
+1271 required under this chapter for licensure.
+1272 [(7)] (8)[(a)] "License" means a license or certification the division issues in accordance
+1273 with this chapter.
+1274 [(b) "License" includes a certification until the earlier of:]
+1275 [(i) the renewal; or]
+1276 [(ii) May 6, 2028.]
+1277 [(8)] (9)[(a)] "Licensee" means an individual who is licensed or certified under this
+1278 chapter.
+1279 [(b) "Licensee" includes an individual who is certified until the earlier of:]
+1280 [(i) renewal; or]
+1281 [(ii) May 6, 2028.]
+1282 [(9)] (10) "Long-term care facility" means the following facilities the Department of Health
+1283 and Human Services licenses under Title 26B, Chapter 2, Part 2, Health Care Facility
+1284 Licensing and Inspection:
+1285 (a) a nursing care facility;
+1286 (b) a small health care facility;
+1287 (c) an intermediate care facility for people with an intellectual disability;
+1288 (d) an assisted living facility Type I or II; or
+- 38 -
+
+12-14 13:48 S.B. 72
+1289 (e) a designated swing bed unit in a general hospital.
+1290 [(10)] (11) "Practice of nurse anesthesia" means:
+1291 (a) in accordance with Section 58-31b-803, prescribing or administering a prescription
+1292 drug including a Schedule II-V controlled substance;
+1293 (b) pre-anesthesia preparation and evaluation, including:
+1294 (i) performing a pre-anesthetic assessment of the patient; and
+1295 (ii) ordering and evaluating appropriate lab and other studies to determine the health
+1296 of the patient;
+1297 (c) anesthesia induction, maintenance, and emergence, including:
+1298 (i) selecting and initiating the planned anesthetic technique;
+1299 (ii) selecting and administering anesthetics and adjunct drugs and fluids; and
+1300 (iii) administering general, regional, and local anesthesia;
+1301 (d) post anesthesia follow-up care, including evaluating the patient's response to
+1302 anesthesia and implementing corrective actions; and
+1303 (e) other related services related to an activity described in Subsections [(10)(a) through
+1304 (10)(d)] (11)(a) through (11)(d), including:
+1305 (i) providing emergency airway management;
+1306 (ii) providing advanced cardiac life support; and
+1307 (iii) establishing peripheral, central, and arterial invasive lines.
+1308 [(11)] (12) "Practice of nursing" means assisting a patient to maintain or attain optimal
+1309 health, implementing a strategy of care to accomplish defined goals and evaluating
+1310 responses to care and treatment, and requires substantial specialized or general
+1311 knowledge, judgment, and skill based upon principles of the biological, physical,
+1312 behavioral, and social sciences.
+1313 [(12)] (13) "Routine medication" means an established medication that:
+1314 (a) is administered to a medically stable patient as determined by a licensed health care
+1315 provider or in consultation with a licensed health care provider; and
+1316 (b) is administered by the following routes:
+1317 (i) buccal;
+1318 (ii) ear;
+1319 (iii) eye;
+1320 (iv) inhalation:
+1321 (A) of a premeasured medication delivered by aerosol or nebulizer; or
+1322 (B) of a medication delivered by a metered hand-held inhaler;
+- 39 -
+
+S.B. 72 12-14 13:48
+1323 (v) nasal;
+1324 (vi) oral;
+1325 (vii) rectal;
+1326 (viii) sublingual;
+1327 (ix) topical, including a skin ointment or a transdermal patch; or
+1328 (x) vaginal.
+1329 [(13)] (14) "Unlawful conduct" means the same as that term is defined in Sections 58-1-501
+1330 and 58-31b-501.
+1331 [(14)] (15) "Unlicensed assistive personnel" means an unlicensed individual, regardless of
+1332 title, who is delegated a task by a licensed registered nurse as the division permits by
+1333 rule the division makes in accordance with Title 63G, Chapter 3, Utah Administrative
+1334 Rulemaking Act, and the standards of the profession.
+1335 [(15)] (16) "Unprofessional conduct" means the same as that term is defined in Sections
+1336 58-1-501 and 58-31b-502 and as the division may define by rule the division makes in
+1337 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act.
+1338 Section 20. Section 58-31b-301 is amended to read:
+1339 58-31b-301 (Effective 05/05/27). License required -- Classifications.
+1340 (1) Except as provided in Sections 58-1-307 and 58-31b-308, a license is required to engage
+1341 in the practice of nursing.
+1342 (2) The division shall issue to an individual who qualifies under this chapter a license or
+1343 certification in the classification of:
+1344 (a) advanced practice registered nurse;
+1345 (b) advanced practice registered nurse - certified registered nurse anesthetist with
+1346 prescriptive authority;
+1347 (c) advanced practice registered nurse - certified registered nurse anesthetist without
+1348 prescriptive practice;
+1349 [(c)] (d) advanced practice registered nurse - without prescriptive practice[ license];
+1350 [(d)] (e) advanced practice registered nurse intern;
+1351 [(e)] (f) medication aide certified;
+1352 [(f)] (g) practical nurse;
+1353 [(g)] (h) registered nurse; or
+1354 [(h)] (i) registered nurse apprentice.
+1355 (3)(a)(i) The division shall issue an advanced practice registered nurse - without
+1356 prescriptive practice license to an individual holding an advanced practice
+- 40 -
+
+12-14 13:48 S.B. 72
+1357 registered nurse license as of July 1, 1998, and who cannot document the
+1358 successful completion of advanced course work in patient assessment, diagnosis
+1359 and treatment, and pharmacotherapeutics.
+1360 (ii) The division shall issue an advanced practice registered nurse - certified
+1361 registered nurse anesthetist without prescriptive practice license to an individual
+1362 holding an advanced practice registered nurse - certified registered nurse
+1363 anesthetist without prescriptive practice license as of July 1, 1998, and who cannot
+1364 document the successful completion of advanced course work in patient
+1365 assessment, diagnosis and treatment, and pharmacotherapeutics.
+1366 (b)(i) An individual who has an advanced practice registered nurse - without
+1367 prescriptive practice license may not prescribe medication.
+1368 (ii) An individual who has an advanced practice registered nurse - [CRNA ] certified
+1369 registered nurse anesthetist without prescriptive practice license may not prescribe
+1370 medication.
+1371 (4) The division shall grant an advanced practice registered nurse license to a licensed
+1372 advanced practice registered nurse currently holding prescriptive authority under a
+1373 predecessor act.
+1374 Section 21. Section 58-31b-302 is amended to read:
+1375 58-31b-302 (Effective 05/05/27) (Partially Repealed 07/01/28). Qualifications for
+1376 licensure -- Scope of practice -- Criminal background checks.
+1377 (1)(a) Each applicant for licensure under this chapter, except an applicant under
+1378 Subsection [58-31b-301(2)(e)] 58-31b-301(2)(i), shall:
+1379 (i) consent to, and complete, a criminal background check, described in Section
+1380 58-1-301.5;
+1381 (ii) meet the standards that the division makes by rule in accordance with Title 63G,
+1382 Chapter 3, Utah Administrative Rulemaking Act, related to the criminal
+1383 background check described in Section 58-1-301.5; and
+1384 (iii) disclose the criminal history the division requests on a form the division
+1385 approves.
+1386 (b) If an individual has been charged with a violent felony, as defined in Subsection
+1387 76-3-203.5(1)(c), and, as a result, the individual has been convicted, entered a plea of
+1388 guilty or nolo contendere, or entered a plea of guilty or nolo contendere held in
+1389 abeyance pending the successful completion of probation, the division shall act upon
+1390 the license as required under Section 58-1-401.
+- 41 -
+
+S.B. 72 12-14 13:48
+1391 (c) If an individual has been charged with a felony other than a violent felony, as defined
+1392 in Subsection 76-3-203.5(1)(c), and, as a result, the individual has been convicted,
+1393 entered a plea of guilty or nolo contendere, or entered a plea of guilty or nolo
+1394 contendere held in abeyance pending the successful completion of probation, the
+1395 division shall determine whether the felony disqualifies the individual for licensure
+1396 under this chapter and act upon the license, as required, in accordance with Section
+1397 58-1-401.
+1398 (2)(a) An applicant for licensure as an advanced practice registered nurse shall:
+1399 (i) submit to the division an application on a form the division approves;
+1400 (ii) pay to the division a fee determined under Section 63J-1-504;
+1401 (iii) have the physical and mental health to safely perform the activities described in
+1402 Subsection [(2)(c)] (2)(b);
+1403 (iv)(A) receive a graduate degree from an approved education program in
+1404 advanced practice registered nursing or a related area of specialized knowledge
+1405 as the division determines appropriate by rule the division makes in
+1406 collaboration with the board and in accordance with Title 63G, Chapter 3, Utah
+1407 Administrative Rulemaking Act; or
+1408 (B) have completed a nurse anesthesia program in accordance with Subsection
+1409 (2)(a)(v);
+1410 (v) have completed:
+1411 (A) course work in patient assessment, diagnosis and treatment, and
+1412 pharmacotherapeutics from an approved education program; or
+1413 (B) a nurse anesthesia program that is approved by the Council on Accreditation
+1414 of Nurse Anesthesia Educational Programs or another accrediting body the
+1415 division approves by rule made in collaboration with the board and in
+1416 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act;
+1417 (vi) hold a current registered nurse license in good standing issued by the state or be
+1418 qualified as a registered nurse;
+1419 (vii) to practice within the psychiatric mental health nursing specialty, demonstrate,
+1420 as the division requires by rule the division makes in accordance with Title 63G,
+1421 Chapter 3, Utah Administrative Rulemaking Act, that the applicant is in the
+1422 process of completing the applicant's clinical practice requirements in psychiatric
+1423 mental health nursing, including psychotherapy;
+1424 (viii) have passed the examinations the division requires by rule the division makes in
+- 42 -
+
+12-14 13:48 S.B. 72
+1425 collaboration with the board and in accordance with Title 63G, Chapter 3, Utah
+1426 Administrative Rulemaking Act; and
+1427 (ix) meet with the board, if the board requests, to determine the applicant's
+1428 qualifications for licensure.
+1429 (b) A licensed advanced practice registered nurse may:
+1430 (i) maintain and promote health and prevention of disease;
+1431 (ii) diagnose, treat, correct, consult, and provide a referral;
+1432 (iii) prescribe or administer prescription drugs or devices, including:
+1433 (A) local anesthesia; and
+1434 (B) Schedule II-V controlled substances in accordance with Section 58-31b-803;
+1435 (iv) if a licensed advanced practice registered nurse - certified registered nurse
+1436 anesthetist, engage in the practice of nurse anesthesia; and
+1437 (v) engage in other activities that are within the practice of advanced practice
+1438 registered nursing as the division defines by rule the division makes in accordance
+1439 with Title 63G, Chapter 3, Utah Administrative Rulemaking Act:
+1440 (A) within the generally recognized scope and standards of advanced practice
+1441 registered nursing; and
+1442 (B) consistent with professionally recognized preparation and education standards
+1443 of an advanced practice registered nurse.
+1444 (c) Notwithstanding Sections 58-67-805 and 58-68-805, authorization to treat under this
+1445 section includes performing minor surgical procedures.
+1446 (d) The division may only define an activity as within the practice of advanced practice
+1447 registered nursing if:
+1448 (i) the activity is:
+1449 (A) within the generally recognized scope of practice for a licensed advanced
+1450 practice registered nurse; and
+1451 (B) consistent with professionally recognized standards; or
+1452 (ii) the inclusion of the activity is consistent with a recommendation from the Office
+1453 of Professional Licensure Review.
+1454 (3)(a) An applicant for certification as a medication aide certified shall:
+1455 (i) submit an application to the division on a form the division approves;
+1456 (ii) pay a fee to the division as determined under Section 63J-1-504;
+1457 (iii) have a high school diploma or the equivalent;
+1458 (iv) have a current certification as a nurse aide, in good standing, from the
+- 43 -
+
+S.B. 72 12-14 13:48
+1459 Department of Health and Human Services;
+1460 (v) have a minimum of 2,000 hours of experience within the two years before the day
+1461 on which the applicant submits the application, working as a certified nurse aide
+1462 in a long-term care facility or another health care facility that the division
+1463 designates by rule the division makes in collaboration with the board and in
+1464 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act;
+1465 (vi) provide letters of recommendation from a health care facility administrator and a [
+1466 registered] licensed nurse familiar with the applicant's work practices as a certified
+1467 nurse aide;
+1468 (vii) have the physical and mental health to safely perform the activities described in
+1469 Subsection (3)(b);
+1470 (viii) have completed an approved education program for a medication aide certified
+1471 consisting of at least 60 hours of classroom training and 40 hours of practical
+1472 training in administering a routine medication to a patient or a resident of a
+1473 long-term care facility or an equivalent that the division determines by rule made
+1474 in collaboration with the board and in accordance with Title 63G, Chapter 3, Utah
+1475 Administrative Rulemaking Act;
+1476 (ix) have passed the examinations the division requires by rule the division makes in
+1477 collaboration with the board and in accordance with Title 63G, Chapter 3, Utah
+1478 Administrative Rulemaking Act; and
+1479 (x) meet with the board, if requested, to determine the applicant's qualifications for
+1480 licensure.
+1481 (b) While under the supervision of a licensed registered nurse, a medication aide
+1482 certified may:
+1483 (i) provide routine patient care that requires minimal or limited specialized or general
+1484 knowledge, judgment, and skill, to a patient who:
+1485 (A) is ill, injured, infirm, or is physically, mentally, developmentally, or
+1486 intellectually disabled; and
+1487 (B) is in a regulated long-term care facility;
+1488 (ii) administer a routine medication to a patient in accordance with a formulary and
+1489 protocol the division defines by rule the division makes in accordance with Title
+1490 63G, Chapter 3, Utah Administrative Rulemaking Act; and
+1491 (iii) engage in other activities that are within the practice of a medication aide
+1492 certified as the division defines by rule the division makes in accordance with
+- 44 -
+
+12-14 13:48 S.B. 72
+1493 Title 63G, Chapter 3, Utah Administrative Rulemaking Act:
+1494 (A) within the generally recognized scope and standards of a medication aide
+1495 certified; and
+1496 (B) consistent with professionally recognized preparation and education standards
+1497 of a medication aide certified.
+1498 (c) The division may only define an activity as within the practice of a medication aide
+1499 certified if:
+1500 (i) the activity is:
+1501 (A) within the generally recognized scope of practice for a medication aide
+1502 certified; and
+1503 (B) consistent with professionally recognized standards; or
+1504 (ii) the inclusion of the activity is consistent with a recommendation from the Office
+1505 of Professional Licensure Review.
+1506 (d) A medication aide certified may not assist a resident of a long-term care facility to
+1507 self-administer a medication that the Department of Health and Human Services
+1508 regulates by rule made in accordance with Title 63G, Chapter 3, Utah Administrative
+1509 Rulemaking Act.
+1510 (4)(a) An applicant for licensure as a licensed practical nurse shall:
+1511 (i) submit to the division an application in a form the division approves;
+1512 (ii) pay to the division a fee determined under Section 63J-1-504;
+1513 (iii) have a high school diploma or the equivalent;
+1514 (iv) have the physical and mental health to safely perform the activities described in
+1515 Subsection (4)(b);
+1516 (v) have completed an approved education program for practical nursing or an
+1517 equivalent that the board approves;
+1518 (vi) have passed the examinations the division requires by rule the division makes in
+1519 collaboration with the board and in accordance with Title 63G, Chapter 3, Utah
+1520 Administrative Rulemaking Act; and
+1521 (vii) meet with the board, if requested, to determine the applicant's qualifications for
+1522 licensure.
+1523 (b) A licensed practical nurse may, while under the direction of a licensed registered
+1524 nurse, licensed physician, or other health care professional the division specifies by
+1525 rule the division makes in accordance with Title 63G, Chapter 3, Utah Administrative
+1526 Rulemaking Act:
+- 45 -
+
+S.B. 72 12-14 13:48
+1527 (i) contribute to the assessment of the health status of a patient;
+1528 (ii) participate in the development and modification of the strategy of care;
+1529 (iii) implement appropriate aspects of the strategy of care;
+1530 (iv) maintain safe and effective nursing care rendered to a patient directly or
+1531 indirectly;
+1532 (v) participate in the evaluation of responses to interventions;
+1533 (vi) perform other activities that are within the generally recognized scope of practice
+1534 of a licensed practical nurse as the division defines by rule the division makes in
+1535 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act; and
+1536 (vii) engage in other activities that are within the practice of practical nursing, as the
+1537 division defines by rule the division makes in accordance with Title 63G, Chapter
+1538 3, Utah Administrative Rulemaking Act, that [is] are:
+1539 (A) within the generally recognized scope and standards of practical nursing; and
+1540 (B) consistent with professionally recognized preparation and education standards
+1541 of a practical nurse.
+1542 (c) The division may only define an activity as within the practice of practical nursing if:
+1543 (i) the activity is:
+1544 (A) within the generally recognized scope of practice for a licensed practical
+1545 nurse; and
+1546 (B) consistent with professionally recognized standards; or
+1547 (ii) the inclusion of the activity is consistent with a recommendation from the Office
+1548 of Professional Licensure Review.
+1549 (5)(a) An applicant for licensure as a registered nurse shall:
+1550 (i) submit to the division an application form the division approves;
+1551 (ii) pay to the division a fee determined under Section 63J-1-504;
+1552 (iii) have a high school diploma or the equivalent;
+1553 (iv) have the physical and mental health to safely perform the activities described in
+1554 Subsection (5)(b);
+1555 (v) complete an approved education program for registered nursing that the division
+1556 approves;
+1557 (vi) have passed the examinations the division requires by rule the division makes in
+1558 collaboration with the board and in accordance with Title 63G, Chapter 3, Utah
+1559 Administrative Rulemaking Act; and
+1560 (vii) meet with the board, if the board requests, to determine the applicant's
+- 46 -
+
+12-14 13:48 S.B. 72
+1561 qualifications for licensure.
+1562 (b) A licensed registered nurse may:
+1563 (i) assess the health status of a patient;
+1564 (ii) identify health care needs;
+1565 (iii) establish goals to meet identified health care needs;
+1566 (iv) plan a strategy of care;
+1567 (v) prescribe nursing interventions to implement the strategy of care;
+1568 (vi) implement the strategy of care;
+1569 (vii) render safe and effective nursing care to a patient directly or indirectly;
+1570 (viii) evaluate responses to nursing interventions;
+1571 (ix) teach the theory and practice of nursing;
+1572 (x) manage and supervise the practice of nursing; and
+1573 (xi) engage in other activities that are within the practice of a licensed registered
+1574 nurse as the division defines by rule the division makes in accordance with Title
+1575 63G, Chapter 3, Utah Administrative Rulemaking Act, that is:
+1576 (A) within the generally recognized scope and standards of registered nursing; and
+1577 (B) consistent with professionally recognized preparation and education standards
+1578 of a registered nurse.
+1579 (c) The division may only define an activity as within the practice of a licensed
+1580 registered nurse if:
+1581 (i) the activity is:
+1582 (A) within the generally recognized scope of practice for a licensed registered
+1583 nurse; and
+1584 (B) consistent with professionally recognized standards; or
+1585 (ii) the inclusion of the activity is consistent with a recommendation from the Office
+1586 of Professional Licensure Review.
+1587 (6)(a) An applicant for licensure as a registered nurse apprentice shall:
+1588 (i) submit to the division an application form the division approves;
+1589 (ii) pay to the division a fee determined under Section 63J-1-504;
+1590 (iii) have a high school diploma or the equivalent;
+1591 (iv) have sufficient physical and mental health to safely perform the activities
+1592 described in Subsection (6)(b);
+1593 (v) as determined by an approved education program, be:
+1594 (A) in good standing with the approved education program; and
+- 47 -
+
+S.B. 72 12-14 13:48
+1595 (B) in the last two semesters, quarters, or competency experiences of the program;
+1596 (vi) have written permission from the program in which the applicant is enrolled; and
+1597 (vii) meet with the board, if requested, to determine the applicant's qualifications for
+1598 licensure.
+1599 (b) A licensed registered nurse apprentice may engage in the practice of a registered
+1600 nurse that:
+1601 (i) the division defines by rule the division makes that is:
+1602 (A) in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking
+1603 Act;
+1604 (B) within the generally recognized scope and standards of registered nursing; and
+1605 (C) consistent with professionally recognized preparation and education standards
+1606 of a registered nurse; and
+1607 (ii) the registered nurse apprentice performs under the indirect supervision of an
+1608 individual licensed in accordance with:
+1609 (A) Subsection 58-31b-301(2)(a), (2)(b), (2)(c), [or (2)(g)] (2)(d), or (2)(h);
+1610 (B) Chapter 67, Utah Medical Practice Act; or
+1611 (C) Chapter 68, Utah Osteopathic Medical Practice Act.
+1612 Section 22. Section 58-31b-303 is amended to read:
+1613 58-31b-303 (Effective 05/05/27). Qualifications for licensure -- Graduates of
+1614 nonapproved nursing programs.
+1616 (1) An applicant for licensure as a practical nurse or registered nurse who is a graduate
+1617 of a nursing education program not approved by the division in collaboration with the
+1618 board [must] shall comply with the requirements of this section.
+1619 [(1)] (2) An applicant for licensure as a licensed practical nurse shall:
+1620 (a) meet all requirements of Subsection 58-31b-302(4), except Subsection [
+1621 58-31b-302(4)(v)] 58-31b-302(4)(a)(v); and
+1622 (b) produce evidence acceptable to the division and the board that the nursing education
+1623 program completed by the applicant is equivalent to the minimum standards
+1624 established by the division in collaboration with the board for an approved licensed
+1625 practical nursing education program.
+1626 [(2)] (3) An applicant for licensure as a registered nurse shall:
+1627 (a) meet all requirements of Subsection 58-31b-302(5), except Subsection [
+1628 58-31b-302(5)(iii)] 58-31b-302(5)(a)(v); and
+1629 (b)(i) pass an examination the division determines by rule made in collaboration with
+- 48 -
+
+12-14 13:48 S.B. 72
+1630 the board and in accordance with Title 63G, Chapter 3, Utah Administrative
+1631 Rulemaking Act, demonstrating knowledge of the practice, skills, theory, and
+1632 professional ethics related to nursing; or
+1633 (ii) produce evidence acceptable to the division and the board that the applicant is
+1634 currently licensed as a registered nurse in one of the states, territories, or the
+1635 District of Columbia of the United States or in Canada and has passed the
+1636 NCLEX-RN examination in English.
+1637 Section 23. Section 58-31b-401 is amended to read:
+1638 58-31b-401 (Effective 05/05/27). Grounds for denial of licensure or certification
+1639 and disciplinary proceedings.
+1640 (1)(a) As used in this section, "licensed" or "license" includes certified or certification
+1641 under this chapter.
+1642 (b) A term or condition applied to the word "nurse" under this section applies to a
+1643 medication aide certified.
+1644 (2) Grounds for refusal to issue a license to an applicant, for refusal to renew the license of
+1645 a licensee, to revoke, suspend, restrict, or place on probation the license of a licensee, to
+1646 issue a public or private reprimand to a licensee, and to issue cease and desist orders
+1647 shall be in accordance with Section 58-1-401.
+1648 (3)(a)(i) Subject to Subsection (7), if a court of competent jurisdiction determines a
+1649 nurse is incapacitated as defined in Section 75-1-201 or that the nurse has a mental
+1650 illness, as defined in Section 26B-5-301, and is unable to safely engage in the
+1651 practice of nursing, the director shall immediately suspend the license of the nurse
+1652 upon the entry of the judgment of the court, without further proceedings under
+1653 Title 63G, Chapter 4, Administrative Procedures Act, regardless of whether an
+1654 appeal from the court's ruling is pending.
+1655 (ii) The director shall promptly notify the nurse in writing of a suspension under
+1656 Subsection (3)(a)(i).
+1657 (b)(i) Subject to Subsection (7), if the division and the majority of the board find
+1658 reasonable cause to believe a nurse who is not determined judicially to be an
+1659 incapacitated person or to have a mental illness, is incapable of practicing nursing
+1660 with reasonable skill regarding the safety of patients, because of illness, excessive
+1661 use of drugs or alcohol, or as a result of any mental or physical condition, the
+1662 board shall recommend that the director file a petition with the division, and cause
+1663 the petition to be served upon the nurse with a notice of hearing on the sole issue
+- 49 -
+
+S.B. 72 12-14 13:48
+1664 of the capacity of the nurse to competently, safely engage in the practice of
+1665 nursing.
+1666 (ii) Except as provided in Subsection (4), the hearing described in Subsection (3)(b)(i)
+1667 shall be conducted under Section 58-1-109 and Title 63G, Chapter 4,
+1668 Administrative Procedures Act.
+1669 (4)(a) Every nurse who accepts the privilege of being licensed under this chapter gives
+1670 consent to:
+1671 (i) submitting to an immediate mental or physical examination, at the nurse's expense
+1672 and by a division-approved practitioner selected by the nurse when directed in
+1673 writing by the division and a majority of the board to do so; and
+1674 (ii) the admissibility of the reports of the examining practitioner's testimony or
+1675 examination, and waives all objections on the ground the reports constitute a
+1676 privileged communication.
+1677 (b) The examination may be ordered by the division, with the consent of a majority of
+1678 the board, only upon a finding of reasonable cause to believe:
+1679 (i) the nurse has a mental illness, is incapacitated, or otherwise unable to practice
+1680 nursing with reasonable skill and safety; and
+1681 (ii) immediate action by the division and the board is necessary to prevent harm to
+1682 the nurse's patients or the general public.
+1683 (c)(i) Failure of a nurse to submit to the examination ordered under this section is a
+1684 ground for the division's immediate suspension of the nurse's license by written
+1685 order of the director.
+1686 (ii) The division may enter the order of suspension without further compliance with
+1687 Title 63G, Chapter 4, Administrative Procedures Act, unless the division finds the
+1688 failure to submit to the examination ordered under this section was due to
+1689 circumstances beyond the control of the nurse and was not related directly to the
+1690 illness or incapacity of the nurse.
+1691 (5)(a) A nurse whose license is suspended under Subsection (3) or (4)(c) has the right to
+1692 a hearing to appeal the suspension within 10 days after the license is suspended.
+1693 (b) The hearing held under this Subsection (5) shall be conducted in accordance with
+1694 Sections 58-1-108 and 58-1-109 for the sole purpose of determining if sufficient
+1695 basis exists for the continuance of the order of suspension in order to prevent harm to
+1696 the nurse's patients or the general public.
+1697 (6) A nurse whose license is revoked, suspended, or in any way restricted under this section
+- 50 -
+
+12-14 13:48 S.B. 72
+1698 may request the division and the board to consider, at reasonable intervals, evidence
+1699 presented by the nurse, under procedures established by division rule, regarding any
+1700 change in the nurse's condition, to determine whether:
+1701 (a) the nurse is or is not able to safely and competently engage in the practice of nursing;
+1702 and
+1703 (b) the nurse is qualified to have the nurse's license to practice under this chapter
+1704 restored completely or in part.
+1705 (7) The division may not refuse, revoke, suspend, or in any way restrict an applicant or
+1706 licensee's license under this chapter solely because the applicant or licensee seeks or
+1707 participates in mental health or substance abuse treatment.
+1708 (8) Section 63G-2-206 may not be construed as limiting the authority of the division to
+1709 report current significant investigative information to the coordinated licensure
+1710 information system for transmission to party states as required of the division by [Article
+1711 VII] Article VI of the Nurse Licensure Compact - Revised in Section 58-31e-102.
+1712 Section 24. Section 58-37f-301 is amended to read:
+1713 58-37f-301 (Effective 05/05/27). Access to database.
+1714 (1) The division shall make rules, in accordance with Title 63G, Chapter 3, Utah
+1715 Administrative Rulemaking Act, to:
+1716 (a) effectively enforce the limitations on access to the database as described in this part;
+1717 and
+1718 (b) establish standards and procedures to ensure accurate identification of individuals
+1719 requesting information or receiving information without request from the database.
+1720 (2) The division shall make information in the database and information obtained from
+1721 other state or federal prescription monitoring programs by means of the database
+1722 available only to the following individuals, in accordance with the requirements of this
+1723 chapter and division rules:
+1724 (a)(i) personnel of the division specifically assigned to conduct investigations related
+1725 to controlled substance laws under the jurisdiction of the division; and
+1726 (ii) the following law enforcement officers, but the division may only provide
+1727 nonidentifying information, limited to gender, year of birth, and postal ZIP code,
+1728 regarding individuals for whom a controlled substance has been prescribed or to
+1729 whom a controlled substance has been dispensed:
+1730 (A) a law enforcement agency officer who is engaged in a joint investigation with
+1731 the division; and
+- 51 -
+
+S.B. 72 12-14 13:48
+1732 (B) a law enforcement agency officer to whom the division has referred a
+1733 suspected criminal violation of controlled substance laws;
+1734 (b) authorized division personnel engaged in analysis of controlled substance
+1735 prescription information as a part of the assigned duties and responsibilities of their
+1736 employment;
+1737 (c) a board member if:
+1738 (i) the board member is assigned to monitor a licensee on probation; and
+1739 (ii) the board member is limited to obtaining information from the database regarding
+1740 the specific licensee on probation;
+1741 (d) a person the division authorizes to obtain that information on behalf of the Utah
+1742 Professionals Health Program established in Subsection 58-4a-103(1) if:
+1743 (i) the person the division authorizes is limited to obtaining information from the
+1744 database regarding the individual whose conduct is the subject of the division's
+1745 consideration; and
+1746 (ii) the conduct that is the subject of the division's consideration includes a violation
+1747 or a potential violation of Chapter 37, Controlled Substances, or Title 76, Chapter
+1748 18, Part 2, Offenses Concerning Controlled Substances, or a violation described in
+1749 a statute previously in effect in this state that is the same or substantially similar to
+1750 a violation described in Chapter 37, Controlled Substances, or Title 76, Chapter
+1751 18, Part 2, Offenses Concerning Controlled Substances, or another relevant
+1752 violation or potential violation under this title;
+1753 (e) in accordance with a written agreement entered into with the department, employees
+1754 of the Department of Health and Human Services:
+1755 (i) whom the director of the Department of Health and Human Services assigns to
+1756 conduct scientific studies regarding the use or abuse of controlled substances, if
+1757 the identity of the individuals and pharmacies in the database are confidential and
+1758 are not disclosed in any manner to any individual who is not directly involved in
+1759 the scientific studies;
+1760 (ii) when the information is requested by the Department of Health and Human
+1761 Services in relation to a person or provider whom the Department of Health and
+1762 Human Services suspects may be improperly obtaining or providing a controlled
+1763 substance; or
+1764 (iii) in the medical examiner's office;
+1765 (f) in accordance with a written agreement entered into with the department, a designee
+- 52 -
+
+12-14 13:48 S.B. 72
+1766 of the director of the Department of Health and Human Services, who is not an
+1767 employee of the Department of Health and Human Services, whom the director of the
+1768 Department of Health and Human Services assigns to conduct scientific studies
+1769 regarding the use or abuse of controlled substances in accordance with an application
+1770 process established in rule by the Department of Health and Human Services, if:
+1771 (i) the designee provides explicit information to the Department of Health and
+1772 Human Services regarding the purpose of the scientific studies;
+1773 (ii) the scientific studies to be conducted by the designee:
+1774 (A) fit within the responsibilities of the Department of Health and Human
+1775 Services for health and welfare;
+1776 (B) are reviewed and approved by an Institutional Review Board that is approved
+1777 for human subject research by the United States Department of Health and
+1778 Human Services;
+1779 (C) are not conducted for profit or commercial gain; and
+1780 (D) are conducted in a research facility, as defined by division rule, that is
+1781 associated with a university or college accredited by one or more regional or
+1782 national accrediting agencies recognized by the United States Department of
+1783 Education;
+1784 (iii) the designee protects the information as a business associate of the Department
+1785 of Health and Human Services; and
+1786 (iv) the identity of the prescribers, patients, and pharmacies in the database are
+1787 de-identified, confidential, and not disclosed in any manner to the designee or to
+1788 any individual who is not directly involved in the scientific studies;
+1789 (g) in accordance with a written agreement entered into with the department and the
+1790 Department of Health and Human Services, authorized employees of a managed care
+1791 organization, as defined in 42 C.F.R. Sec. 438, if:
+1792 (i) the managed care organization contracts with the Department of Health and
+1793 Human Services under the provisions of Section 26B-3-202 and the contract
+1794 includes provisions that:
+1795 (A) require a managed care organization employee who will have access to
+1796 information from the database to submit to a criminal background check; and
+1797 (B) limit the authorized employee of the managed care organization to requesting
+1798 either the division or the Department of Health and Human Services to conduct
+1799 a search of the database regarding a specific Medicaid enrollee and to report
+- 53 -
+
+S.B. 72 12-14 13:48
+1800 the results of the search to the authorized employee; and
+1801 (ii) the information is requested by an authorized employee of the managed care
+1802 organization in relation to an individual who is enrolled in the Medicaid program
+1803 with the managed care organization, and the managed care organization suspects
+1804 the individual may be improperly obtaining or providing a controlled substance;
+1805 (h) a licensed practitioner having authority to prescribe controlled substances, to the
+1806 extent the information:
+1807 (i)(A) relates specifically to a current or prospective patient of the practitioner; and
+1808 (B) is provided to or sought by the practitioner for the purpose of:
+1809 (I) prescribing or considering prescribing any controlled substance to the
+1810 current or prospective patient;
+1811 (II) diagnosing the current or prospective patient;
+1812 (III) providing medical treatment or medical advice to the current or
+1813 prospective patient; or
+1814 (IV) determining whether the current or prospective patient:
+1815 (Aa) is attempting to fraudulently obtain a controlled substance from the
+1816 practitioner; or
+1817 (Bb) has fraudulently obtained, or attempted to fraudulently obtain, a
+1818 controlled substance from the practitioner;
+1819 (ii)(A) relates specifically to a former patient of the practitioner; and
+1820 (B) is provided to or sought by the practitioner for the purpose of determining
+1821 whether the former patient has fraudulently obtained, or has attempted to
+1822 fraudulently obtain, a controlled substance from the practitioner;
+1823 (iii) relates specifically to an individual who has access to the practitioner's Drug
+1824 Enforcement Administration identification number, and the practitioner suspects
+1825 that the individual may have used the practitioner's Drug Enforcement
+1826 Administration identification number to fraudulently acquire or prescribe a
+1827 controlled substance;
+1828 (iv) relates to the practitioner's own prescribing practices, except when specifically
+1829 prohibited by the division by administrative rule;
+1830 (v) relates to the use of the controlled substance database by an employee of the
+1831 practitioner, described in Subsection (2)(i); or
+1832 (vi) relates to any use of the practitioner's Drug Enforcement Administration
+1833 identification number to obtain, attempt to obtain, prescribe, or attempt to
+- 54 -
+
+12-14 13:48 S.B. 72
+1834 prescribe, a controlled substance;
+1835 (i) in accordance with Subsection (3)(a), an employee of a practitioner described in
+1836 Subsection (2)(h), for a purpose described in Subsection (2)(h)(i) or (ii), if:
+1837 (i) the employee is designated by the practitioner as an individual authorized to
+1838 access the information on behalf of the practitioner;
+1839 (ii) the practitioner provides written notice to the division of the identity of the
+1840 employee; and
+1841 (iii) the division grants the employee access to the database;
+1842 (j) an employee of the same business that employs a licensed practitioner under
+1843 Subsection (2)(h) if:
+1844 (i) the employee is designated by the practitioner as an individual authorized to
+1845 access the information on behalf of the practitioner;
+1846 (ii) the practitioner and the employing business provide written notice to the division
+1847 of the identity of the designated employee; and
+1848 (iii) the division grants the employee access to the database;
+1849 (k) a licensed pharmacist having authority to dispense a controlled substance, or a
+1850 licensed pharmacy intern or pharmacy technician working under the general
+1851 supervision of a licensed pharmacist, to the extent the information is provided or
+1852 sought for the purpose of:
+1853 (i) dispensing or considering dispensing any controlled substance;
+1854 (ii) determining whether a person:
+1855 (A) is attempting to fraudulently obtain a controlled substance from the pharmacy,
+1856 practitioner, or health care facility; or
+1857 (B) has fraudulently obtained, or attempted to fraudulently obtain, a controlled
+1858 substance from the pharmacy, practitioner, or health care facility;
+1859 (iii) reporting to the controlled substance database; or
+1860 (iv) verifying the accuracy of the data submitted to the controlled substance database
+1861 on behalf of a pharmacy where the licensed pharmacist, pharmacy intern, or
+1862 pharmacy technician is employed;
+1863 (l) in accordance with a valid search warrant, federal, state, and local law enforcement
+1864 officers and state and local prosecutors who are engaged in an investigation related to:
+1865 (i) one or more controlled substances; and
+1866 (ii) a specific person that is a subject of the investigation;
+1867 (m) subject to Subsection (7), a probation or parole officer, employed by the Division of
+- 55 -
+
+S.B. 72 12-14 13:48
+1868 Adult Probation and Parole created in Section 64-14-202 or by a political
+1869 subdivision, to gain access to database information necessary for the officer's
+1870 supervision of a specific probationer or parolee who is under the officer's direct
+1871 supervision;
+1872 (n) employees of the Office of Internal Audit within the Department of Health and
+1873 Human Services who are engaged in their specified duty of ensuring Medicaid
+1874 program integrity under Section 26B-3-104;
+1875 (o) a mental health therapist, if:
+1876 (i) the information relates to a patient who is:
+1877 (A) enrolled in a licensed substance abuse treatment program; and
+1878 (B) receiving treatment from, or under the direction of, the mental health therapist
+1879 as part of the patient's participation in the licensed substance abuse treatment
+1880 program described in Subsection (2)(o)(i)(A);
+1881 (ii) the information is sought for the purpose of determining whether the patient is
+1882 using a controlled substance while the patient is enrolled in the licensed substance
+1883 abuse treatment program described in Subsection (2)(o)(i)(A); and
+1884 (iii) the licensed substance abuse treatment program described in Subsection
+1885 (2)(o)(i)(A) is associated with a practitioner who:
+1886 (A) is a physician, a physician assistant, an [advance] advanced practice registered
+1887 nurse, or a pharmacist; and
+1888 (B) is available to consult with the mental health therapist regarding the
+1889 information obtained by the mental health therapist, under this Subsection
+1890 (2)(o), from the database;
+1891 (p) an individual who is the recipient of a controlled substance prescription entered into
+1892 the database, upon providing evidence satisfactory to the division that the individual
+1893 requesting the information is in fact the individual about whom the data entry was
+1894 made;
+1895 (q) an individual under Subsection (2)(p) for the purpose of obtaining a list of the
+1896 persons and entities that have requested or received any information from the
+1897 database regarding the individual, except if the individual's record is subject to a
+1898 pending or current investigation as authorized under this Subsection (2);
+1899 (r) the inspector general, or a designee of the inspector general, of the Office of
+1900 Inspector General of Medicaid Services, for the purpose of fulfilling the duties
+1901 described in Title 63A, Chapter 13, Part 2, Office and Powers;
+- 56 -
+
+12-14 13:48 S.B. 72
+1902 (s) the following licensed physicians for the purpose of reviewing and offering an
+1903 opinion on an individual's request for workers' compensation benefits under Title
+1904 34A, Chapter 2, Workers' Compensation Act, or Title 34A, Chapter 3, Utah
+1905 Occupational Disease Act:
+1906 (i) a member of the medical panel described in Section 34A-2-601;
+1907 (ii) a physician employed as medical director for a licensed workers' compensation
+1908 insurer or an approved self-insured employer; or
+1909 (iii) a physician offering a second opinion regarding treatment;
+1910 (t) members of Utah's Opioid Fatality Review Committee, for the purpose of reviewing a
+1911 specific fatality due to opioid use and recommending policies to reduce the frequency
+1912 of opioid use fatalities;
+1913 (u) a licensed pharmacist who is authorized by a managed care organization as defined
+1914 in Section 31A-1-301 to access the information on behalf of the managed care
+1915 organization, if:
+1916 (i) the managed care organization believes that an enrollee of the managed care
+1917 organization has obtained or provided a controlled substance in violation of a
+1918 medication management program contract between the enrollee and the managed
+1919 care organization; and
+1920 (ii) the managed care organization included a description of the medication
+1921 management program in the enrollee's outline of coverage described in Subsection
+1922 31A-22-605(7); and
+1923 (v) [the Utah Medicaid Fraud Control Unit of the attorney general's office ] the
+1924 Medicaid Fraud and Patient Abuse Division of the attorney general's office, acting as
+1925 the state's Medicaid Fraud Control Unit, for the purpose of investigating active cases,
+1926 in exercising the [unit's] division's authority to investigate and prosecute Medicaid
+1927 fraud, abuse, neglect, or exploitation under 42 U.S.C. Sec. 1396b(q).
+1928 (3)(a) A practitioner described in Subsection (2)(h) may designate one or more
+1929 employees to access information from the database under Subsection (2)(i), (2)(j), or
+1930 (4)(c).
+1931 (b) The division shall make rules, in accordance with Title 63G, Chapter 3, Utah
+1932 Administrative Rulemaking Act, to:
+1933 (i) establish background check procedures to determine whether an employee
+1934 designated under Subsection (2)(i), (2)(j), or (4)(c) should be granted access to the
+1935 database;
+- 57 -
+
+S.B. 72 12-14 13:48
+1936 (ii) establish the information to be provided by an emergency department employee
+1937 under Subsection (4); and
+1938 (iii) facilitate providing controlled substance prescription information to a third party
+1939 under Subsection (5).
+1940 (c) The division shall grant an employee designated under Subsection (2)(i), (2)(j), or
+1941 (4)(c) access to the database, unless the division determines, based on a background
+1942 check, that the employee poses a security risk to the information contained in the
+1943 database.
+1944 (4)(a) An individual who is employed in the emergency department of a hospital may
+1945 exercise access to the database under this Subsection (4) on behalf of a licensed
+1946 practitioner if the individual is designated under Subsection (4)(c) and the licensed
+1947 practitioner:
+1948 (i) is employed or privileged to work in the emergency department;
+1949 (ii) is treating an emergency department patient for an emergency medical condition;
+1950 and
+1951 (iii) requests that an individual employed in the emergency department and
+1952 designated under Subsection (4)(c) obtain information regarding the patient from
+1953 the database as needed in the course of treatment.
+1954 (b) The emergency department employee obtaining information from the database shall,
+1955 when gaining access to the database, provide to the database the name and any
+1956 additional identifiers regarding the requesting practitioner as required by division
+1957 administrative rule established under Subsection (3)(b).
+1958 (c) An individual employed in the emergency department under this Subsection (4) may
+1959 obtain information from the database as provided in Subsection (4)(a) if:
+1960 (i) the employee is designated by the hospital as an individual authorized to access
+1961 the information on behalf of the emergency department practitioner;
+1962 (ii) the hospital operating the emergency department provides written notice to the
+1963 division of the identity of the designated employee; and
+1964 (iii) the division[:] grants the employee access to the database.
+1965 [(A) grants the employee access to the database; and]
+1966 [(B) provides the employee with a password that is unique to that employee to
+1967 access the database.]
+1968 (d) The division may impose a fee, in accordance with Section 63J-1-504, on a
+1969 practitioner who designates an employee under Subsection (2)(i), (2)(j), or (4)(c) to
+- 58 -
+
+12-14 13:48 S.B. 72
+1970 pay for the costs incurred by the division to conduct the background check and make
+1971 the determination described in Subsection (3)(b).
+1972 (5)(a)(i) An individual may request that the division provide the information under
+1973 Subsection (5)(b) to a third party who is designated by the individual each time a
+1974 controlled substance prescription for the individual is dispensed.
+1975 (ii) The division shall upon receipt of the request under this Subsection (5)(a) advise
+1976 the individual in writing that the individual may direct the division to discontinue
+1977 providing the information to a third party and that notice of the individual's
+1978 direction to discontinue will be provided to the third party.
+1979 (b) The information the division shall provide under Subsection (5)(a) is:
+1980 (i) the fact a controlled substance has been dispensed to the individual, but without
+1981 identifying the controlled substance; and
+1982 (ii) the date the controlled substance was dispensed.
+1983 (c)(i) An individual who has made a request under Subsection (5)(a) may direct that
+1984 the division discontinue providing information to the third party.
+1985 (ii) The division shall:
+1986 (A) notify the third party that the individual has directed the division to no longer
+1987 provide information to the third party; and
+1988 (B) discontinue providing information to the third party.
+1989 (6)(a) An individual who is granted access to the database based on the fact that the
+1990 individual is a licensed practitioner or a mental health therapist shall be denied access
+1991 to the database when the individual is no longer licensed.
+1992 (b) An individual who is granted access to the database based on the fact that the
+1993 individual is a designated employee of a licensed practitioner shall be denied access
+1994 to the database when the practitioner is no longer licensed.
+1995 (7) A probation or parole officer is not required to obtain a search warrant to access the
+1996 database in accordance with Subsection (2)(m).
+1997 (8) The division shall review and adjust the database programming which automatically
+1998 logs off an individual who is granted access to the database under Subsections (2)(h),
+1999 (2)(i), (2)(j), and (4)(c) to maximize the following objectives:
+2000 (a) to protect patient privacy;
+2001 (b) to reduce inappropriate access; and
+2002 (c) to make the database more useful and helpful to a person accessing the database
+2003 under Subsections (2)(h), (2)(i), (2)(j), and (4)(c), especially in high usage locations
+- 59 -
+
+S.B. 72 12-14 13:48
+2004 such as an emergency department.
+2005 (9) A person that knowingly and intentionally accesses the database without express
+2006 authorization under this section is guilty of a class A misdemeanor.
+2007 Section 25. Section 58-41-304 is amended to read:
+2008 58-41-304 (Effective 05/05/27) (Repealed 07/01/36). Temporary licenses.
+2009 (1) The division may issue a temporary audiology license to an applicant who:
+2010 (a) obtains a master's or doctorate degree in audiology before July 1, 2010, or obtains a
+2011 clinical doctorate degree in audiology after June 30, 2010; and
+2012 (b) is practicing audiology for a year of clinical fellowship that the division approves.
+2013 (2) The division may issue a temporary speech-language pathology license to an applicant
+2014 who:
+2015 (a) completes all requirements for licensure as a speech-language pathologist, except for
+2016 Subsection 58-41-301(5)(c)(ii)(A); and
+2017 (b) is practicing speech-language pathology for a year of clinical fellowship.
+2018 (3) A temporary license is valid for up to [12] 24 months from the day after the day on
+2019 which the division issues the temporary license.
+2020 Section 26. Section 58-46a-302 is amended to read:
+2021 58-46a-302 (Effective 05/05/27) (Repealed 07/01/36). Qualifications for licensure.
+2022 (1) Each applicant for licensure as a hearing instrument specialist shall:
+2023 (a) submit an application to the division on a form the division approves;
+2024 (b) pay a fee to the division as determined under Section 63J-1-504;
+2025 (c) pass an appropriate entry-level examination the division approves by rule in
+2026 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act;
+2027 (d) complete at least six months of training with a supervising hearing instrument
+2028 specialist or supervising audiologist;
+2029 (e) pass the Utah Hearing Instrument Specialists Law and [Rule] Rules Examination; and
+2030 (f) if the applicant holds a hearing instrument intern license, surrender the hearing
+2031 instrument intern license at the time of licensure as a hearing instrument specialist.
+2032 (2) Each applicant for licensure as a hearing instrument intern shall:
+2033 (a) submit an application to the division on a form the division approves;
+2034 (b) pay a fee to the division as determined under Section 63J-1-504;
+2035 (c) pass the Utah Hearing Instrument Specialists Law and Rules Examination[ for
+2036 Hearing Instrument Specialists]; and
+2037 (d) present evidence acceptable to the division that the applicant, when licensed, will
+- 60 -
+
+12-14 13:48 S.B. 72
+2038 practice as a hearing instrument intern under the supervision of a supervising hearing
+2039 instrument specialist or supervising audiologist in accordance with Section
+2040 58-46a-302.5.
+2041 Section 27. Section 58-55-101 is amended to read:
+2042 58-55-101 (Effective 05/05/27). Definitions.
+2043 As used in this chapter:
+2044 (1) "Applicant" means a person that is applying for an initial license, the renewal of a
+2045 license, or the reinstatement of a license.
+2046 (2) "Board" means the Electricians and Plumbers Licensing Board created in Section
+2047 58-55-104.
+2048 (3) "Combustion system" means an assembly that includes:
+2049 (a) piping and components that continuously or intermittently convey gas from the gas
+2050 provider's meter to the appliance burner;
+2051 (b) an electric control system, a combustion air supply system, a venting system, and air
+2052 ducts; and
+2053 (c) a component that controls quantity, flow, and pressure.
+2054 (4) "Commission" means the Construction Services Commission created in Section
+2055 58-55-103.
+2056 (5) "Construction trade" means work that involves:
+2057 (a) constructing, remodeling, repairing, or wrecking a building, highway, road, railroad,
+2058 dam, bridge, structure, excavation, project, or development that is not personal
+2059 property;
+2060 (b) constructing, remodeling, or repairing a manufactured home defined in Section
+2061 15A-1-302, or mobile home as defined in Section 15A-1-302; or
+2062 (c) installing or repairing a residential or commercial gas appliance or combustion
+2063 system.
+2064 (6)(a) "Construction trades instructor" means a person that teaches one or more
+2065 construction trades in a classroom or project setting.
+2066 (b) "Construction trades instructor" does not include an individual who holds an
+2067 economic interest in a project that the individual directs that is intended for sale to or
+2068 use by the public.
+2069 (7)(a) "Contractor" means a person that engages in a construction trade for
+2070 compensation.
+2071 (b) "Contractor" includes:
+- 61 -
+
+S.B. 72 12-14 13:48
+2072 (i) a person that builds a structure on the person's own property that is intended for
+2073 sale or public use;
+2074 (ii) a person that advertises that the person is a contractor or that the person will
+2075 perform a service that requires a license under this chapter; or
+2076 (iii) a person that, for a fee:
+2077 (A) performs or offers to perform construction consulting;
+2078 (B) performs or offers to perform management of construction subcontractors;
+2079 (C) provides or offers to provide a list of subcontractors or suppliers; or
+2080 (D) provides or offers to provide management or counseling services on a
+2081 construction project.
+2082 (c) "Contractor" does not include:
+2083 (i) an individual; or
+2084 (ii) a material supplier that consults with a customer about design and installation of
+2085 the material supplier's product.
+2086 (8)(a) "Control position" means a person that exercises direct or indirect control over an
+2087 entity.
+2088 (b) "Control position" includes:
+2089 (i) a corporate officer or a director;
+2090 (ii) a shareholder who owns 25% or more of the entity's stock;
+2091 (iii) a partner or a member;
+2092 (iv) an agent; or
+2093 (v) a qualifier.
+2094 (9) "Engage in a construction trade" means to:
+2095 (a) perform a construction trade; or
+2096 (b) [to ]lead, or attempt to lead, a reasonable individual to believe a person will perform
+2097 a construction trade.
+2098 (10) "Gas appliance" means a device that uses gas to produce light, heat, power, steam, hot
+2099 water, refrigeration, or air conditioning.
+2100 (11) "Immediate supervision" means the reasonable direction, oversight, inspection, and
+2101 evaluation of the work of an individual:
+2102 (a) as the division provides in rule the division makes in accordance with Title 63G,
+2103 Chapter 3, Utah Administrative Rulemaking Act;
+2104 (b) as applicable, by a qualified electrician or plumber;
+2105 (c) as part of a planned training program; and
+- 62 -
+
+12-14 13:48 S.B. 72
+2106 (d) as required to ensure the work complies with applicable standards.
+2107 (12) "Licensee" means a person that is licensed under this chapter.
+2108 (13) "Qualifier" means an individual who:
+2109 (a) holds a control position of a licensee under this chapter;
+2110 (b) satisfies the requirements to obtain a license under this chapter;
+2111 (c) meets any additional license requirements established in rule the division makes in
+2112 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act; and
+2113 (d) holds collective and individual liability with the licensee for compliance with this
+2114 chapter and may be held fully responsible for a violation.
+2115 (14) "Unincorporated entity" means an entity that operates as:
+2116 (a) a general partnership;
+2117 (b) a limited liability company;
+2118 [(b)] (c) a limited liability partnership;
+2119 [(c)] (d) a limited liability limited partnership;
+2120 [(d)] (e) a limited partnership; or
+2121 [(e)] (f) a limited cooperative association.
+2122 (15) "Wages" means compensation an employer owes to an employee for labor or services,
+2123 regardless of how the employer calculates the amount owed to the employee.
+2124 Section 28. Section 58-55-203 is amended to read:
+2125 58-55-203 (Effective 05/05/27). Qualifications for licensure.
+2126 (1) Each applicant for a license under this part shall:
+2127 (a) submit a completed application on a form the division approves;
+2128 (b) pay the fee the division determines in accordance with Section 63J-1-504;
+2129 (c) complete a 25-hour pre-licensure course that:
+2130 (i) is taught by an approved pre-licensure course provider;
+2131 (ii) meets the requirements the commission makes with the concurrence of the
+2132 director and by rule in accordance with Title 63G, Chapter 3, Utah Administrative
+2133 Rulemaking Act; and
+2134 (iii) provides any offered test free of charge;
+2135 (d) complete a five-hour business and law course that:
+2136 (i) is taught by an approved pre-licensure course provider; and
+2137 (ii) meets the requirements the commission makes with the concurrence of the
+2138 director and by rule in accordance with Title 63G, Chapter 3, Utah Administrative
+2139 Rulemaking Act;
+- 63 -
+
+S.B. 72 12-14 13:48
+2140 (e) satisfy examination requirements the commission makes with the concurrence of the
+2141 director and by rule in accordance with Title 63G, Chapter 3, Utah Administrative
+2142 Rulemaking Act; and
+2143 (f) except for an applicant for a construction trades instructor license, provide evidence
+2144 of:
+2145 (i) [two-years'] two years of full-time, paid employment experience in the
+2146 construction industry[;] , except that no employment experience is required for
+2147 licensure as a specialty contractor; and
+2148 (ii) knowledge of business practices and principles necessary to protect the public
+2149 health, safety, and welfare.
+2150 (2) An applicant for licensure as a construction trades instructor shall satisfy additional
+2151 requirements the division makes by rule[ the division makes] in accordance with Title
+2152 63G, Chapter 3, Utah Administrative Rulemaking Act.
+2153 (3) An applicant who is a licensed journeyman lineman in another jurisdiction may satisfy
+2154 Subsection (1)(f)(i) by meeting the requirements the division makes by rule in
+2155 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act.
+2156 (4) A general engineering contractor may not perform or superintend:
+2157 (a) construction of a structure built primarily for the support, shelter, and enclosure of
+2158 individuals, animals, or personal property;
+2159 (b) plumbing work;
+2160 (c) electrical work beyond underground electric utility conduit or electrical utilities;
+2161 (d) high voltage utility work as the division defines by rule the division makes in
+2162 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, without
+2163 a journeyman lineman;
+2164 (e) mechanical work; or
+2165 (f) work for which the general engineering contractor does not have the required
+2166 specialized engineering knowledge and skill.
+2167 (5) An applicant for licensure as an HVAC contractor shall submit to the division
+2168 satisfactory evidence that the applicant:
+2169 (a) completed [two-years'] two years of full-time, paid employment requiring HVAC
+2170 specific experience; and
+2171 (b) passed an examination the commission makes by rule with the director's concurrence
+2172 and in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act.
+2173 (6) A specialty contractor may perform [construction trade other than those in which the
+- 64 -
+
+12-14 13:48 S.B. 72
+2174 specialty contractor is licensed if they are incidental to the performance of the specialty
+2175 contractor's licensed construction trade] construction trades other than those for which
+2176 the specialty contractor is licensed if the additional construction trades are incidental to
+2177 the performance of the specialty contractor's licensed construction trade.
+2178 (7) An applicant for a contractor license who is a building inspector may satisfy the
+2179 two-year experience requirement in Subsection (1)(f)(i) by providing evidence of [
+2180 two-years'] two years of full-time, paid employment as a building inspector, including at
+2181 least one year as a licensed combination inspector.
+2182 (8) Each qualifier shall meet the following additional requirements:
+2183 (a) for residential electrical contractor licensure, the qualifier shall hold a master
+2184 electrician or master residential electrician license;
+2185 (b) for electrical contractor licensure, the qualifier shall hold a master electrician license;
+2186 (c) for residential plumbing contractor licensure, the qualifier shall hold a master
+2187 plumber license or master residential plumber license;
+2188 (d) for plumbing contractor licensure, the qualifier shall hold a master plumber license;
+2189 or
+2190 (e) for elevator contractor licensure, the qualifier shall hold an elevator mechanic license
+2191 and provide satisfactory evidence of [three-years'] three years of experience as an
+2192 elevator mechanic.
+2193 (9)[(a)] The qualifier and each individual holding at least a 10% voting or ownership
+2194 interest in a business entity shall:
+2195 [(i)] (a) consent to and complete a criminal background check as described in Section
+2196 58-1-301.5;
+2197 [(ii)] (b) meet the background check standard the division makes by rule the division
+2198 makes in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking
+2199 Act; and
+2200 [(iii)] (c) disclose criminal history on a form the division approves.
+2201 [(b) When the applicant is an unincorporated entity, the applicant shall provide, in
+2202 accordance with Subsection 58-55-112(2), a list of each individual holding an
+2203 ownership interest on the date the applicant applies for licensure.]
+2204 (10)(a) Before the division issues a license, the applicant shall file with the division:
+2205 (i)(A) proof of workers' compensation insurance covering the applicant's
+2206 employees; or
+2207 (B) a workers' compensation waiver if the applicant claims to not have any
+- 65 -
+
+S.B. 72 12-14 13:48
+2208 employees;
+2209 (ii) proof of public liability insurance in the coverage amounts and form the division
+2210 makes by rule in accordance with Title 63G, Chapter 3, Utah Administrative
+2211 Rulemaking Act; and
+2212 (iii) proof of registration as required by law with:
+2213 (A) the Division of Corporations and Commercial Code;
+2214 (B) the Unemployment Insurance Division in the Department of Workforce
+2215 Services, for purposes of Title 35A, Chapter 4, Employment Security Act;
+2216 (C) the State Tax Commission; and
+2217 (D) the Internal Revenue Service.
+2218 (b) An applicant for licensure as a construction trades instructor is exempt from the
+2219 requirements under this Subsection (10).
+2220 Section 29. Section 58-57-103 is amended to read:
+2221 58-57-103 (Effective 05/05/27). Qualifications for a license -- Scope of practice.
+2222 (1) The division shall issue to an individual who meets the requirements specified in this
+2223 section a license in the classification of:
+2224 (a) respiratory care practitioner; or
+2225 (b) respiratory care apprentice.
+2226 (2)(a) An applicant seeking licensure as a respiratory care practitioner shall:
+2227 (i) submit to the division an application on a form the division approves;
+2228 (ii) pay to the division a fee determined in accordance with Section 63J-1-504;
+2229 (iii) have a high school education or the equivalent, as the division determines by rule
+2230 the division makes in collaboration with the board and in accordance with Title
+2231 63G, Chapter 3, Utah Administrative Rulemaking Act;
+2232 (iv) complete a respiratory care practitioner educational program that is accredited by
+2233 a nationally accredited organization acceptable to the division as defined by rule
+2234 the division makes in accordance with Title 63G, Chapter 3, Utah Administrative
+2235 Rulemaking Act; and
+2236 (v) [subject to Section 58-57-104, ]pass an examination the division approves in
+2237 collaboration with the board.
+2238 (b) A respiratory care practitioner may engage in the practice of respiratory care.
+2239 (3)(a) An applicant seeking licensure as a respiratory care apprentice shall:
+2240 (i) submit to the division an application on a form the division approves;
+2241 (ii) pay to the division a fee determined under Section 63J-1-504;
+- 66 -
+
+12-14 13:48 S.B. 72
+2242 (iii) have a high school education or the equivalent, as the division determines by rule
+2243 the division makes in collaboration with the board and in accordance with Title
+2244 63G, Chapter 3, Utah Administrative Rulemaking Act; and
+2245 (iv) submit to the division evidence that the applicant[ is]:
+2246 (A) is in good standing with an approved education program that the division
+2247 approves by rule the division makes in accordance with Title 63G, Chapter 3,
+2248 Utah Administrative Rulemaking Act;
+2249 (B) is in the final year with the approved education program; and
+2250 (C) has written permission from the education program in which the applicant is
+2251 enrolled to apply for licensure.
+2252 (b) A respiratory care apprentice may perform a service in the limited practice of
+2253 respiratory care if the respiratory care apprentice has documented evidence of
+2254 training for the service.
+2255 (c) A respiratory care apprentice shall be under the indirect supervision of a licensed
+2256 respiratory care practitioner when engaging in the limited practice of respiratory care.
+2257 Section 30. Section 58-60-502 is amended to read:
+2258 58-60-502 (Effective 05/05/27). Definitions.
+2259 As used in this part:
+2260 (1)(a) "Counseling" means a collaborative process that facilitates the client's progress
+2261 toward mutually determined treatment goals and objectives.
+2262 (b) "Counseling" includes:
+2263 (i) methods that are sensitive to an individual client's characteristics, to the influence
+2264 of significant others, and to the client's cultural and social context; and
+2265 (ii) an understanding, appreciation, and ability to appropriately use the contributions
+2266 of various addiction counseling models as the counseling models apply to
+2267 modalities of care for individuals, groups, families, couples, and significant others.
+2268 (2) "Direct supervision" means:
+2269 (a) a minimum of one hour of supervision by a supervisor of the substance use disorder
+2270 counselor for every 40 hours of client care provided by the substance use disorder
+2271 counselor, which supervision may include group supervision;
+2272 (b) the supervision is conducted in a face-to-face manner, unless the division otherwise
+2273 approves in collaboration with the board; and
+2274 (c) a supervisor is available for consultation with the counselor at all times.
+2275 (3) "General supervision" shall be defined by division rule the division makes in
+- 67 -
+
+S.B. 72 12-14 13:48
+2276 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act.
+2277 (4) "Group supervision" means more than one counselor licensed under this part meets with
+2278 the supervisor at the same time.
+2279 (5) "Individual supervision" means only one counselor licensed under this part meets with
+2280 the supervisor at a given time.
+2281 (6) "Practice as an advanced substance use disorder counselor" means:
+2282 (a) providing the services described in Subsections (9)(a) and (b);
+2283 (b) screening and assessing of individuals, including identifying substance use disorder
+2284 symptoms and behaviors and co-occurring mental health issues;
+2285 (c) treatment planning for substance use disorders, including initial planning, reviewing
+2286 and updating treatment plans for substance use disorders, ongoing intervention,
+2287 continuity of care, discharge planning, planning for relapse prevention, and long term
+2288 recovery support;
+2289 (d) supervising a substance use disorder counselor in accordance with Subsection
+2290 58-60-508(2); and
+2291 (e) conducting supportive counseling and psychosocial education for substance use
+2292 disorders and co-occurring mental health disorders, including:
+2293 (i) providing individual and group support;
+2294 (ii) providing individual and group psychosocial education; and
+2295 (iii) providing manualized therapeutic interventions if:
+2296 (A) conducted under the supervision of a mental health therapist;
+2297 (B) for the treatment of mild to moderate behavioral health symptoms or
+2298 disorders, as a mental health therapist diagnoses; and
+2299 (C) consistent with the client's treatment plan that a mental health therapist
+2300 approves.
+2301 (7) "Practice as a master addiction counselor" means the practice of mental health therapy
+2302 by means of observation, description, evaluation, interpretation, intervention, and
+2303 treatment to effect modification of human behavior[:] by the application of generally
+2304 recognized substance use disorder counseling and addiction counseling principles,
+2305 methods, and procedures for the purpose of preventing, treating, or eliminating mental
+2306 or emotional illness or dysfunction, symptoms of any of these, or maladaptive behavior.
+2307 [(a) by the application of generally recognized substance use disorder counseling and
+2308 addiction counseling principles, methods, and procedures for the purpose of
+2309 preventing, treating, or eliminating mental or emotional illness or dysfunction,
+- 68 -
+
+12-14 13:48 S.B. 72
+2310 symptoms of any of these, or maladaptive behavior; and]
+2311 [(b) under the supervision of an advanced substance use disorder counselor or a
+2312 substance use disorder counselor.]
+2313 (8) "Practice as an associate master addiction counselor" means the same as the practice as
+2314 a master addiction counselor, except while under the supervision of a clinical supervisor.
+2315 (9)(a) "Practice as a substance use disorder counselor" means providing services as an
+2316 employee of a substance use disorder agency under the general supervision of a
+2317 licensed mental health therapist to individuals or groups of persons, whether in
+2318 person or remotely, for conditions of substance use disorders consistent with the
+2319 education and training of a substance use disorder counselor required under this part,
+2320 and the standards and ethics of the profession as the division approves in
+2321 collaboration with the board.
+2322 (b) "Practice as a substance use disorder counselor" includes:
+2323 (i) administering the screening process by which a client is determined to need
+2324 substance use disorder services, which may include screening, brief intervention,
+2325 and treatment referral;
+2326 (ii) conducting the administrative intake procedures for admission to a program;
+2327 (iii) conducting orientation of a client, including:
+2328 (A) describing the general nature and goals of the program;
+2329 (B) explaining rules governing client conduct and infractions that can lead to
+2330 disciplinary action or discharge from the program;
+2331 (C) explaining hours during which services are available in a nonresidential
+2332 program;
+2333 (D) treatment costs to be borne by the client, if any; and
+2334 (E) describing the client's rights as a program participant;
+2335 (iv) conducting assessment procedures by which a substance use disorder counselor
+2336 gathers information related to an individual's strengths, weaknesses, needs, and
+2337 substance use disorder symptoms for the development of the treatment plan;
+2338 (v) participating in the process of treatment planning, including recommending
+2339 specific interventions to support existing treatment goals and objectives developed
+2340 by the substance use disorder counselor, the mental health therapist, and the client
+2341 to:
+2342 (A) identify and rank problems needing resolution;
+2343 (B) establish agreed upon immediate and long term goals; and
+- 69 -
+
+S.B. 72 12-14 13:48
+2344 (C) decide on a treatment process and the resources to be utilized;
+2345 (vi) monitoring compliance with treatment plan progress;
+2346 (vii) providing substance use disorder counseling services to alcohol and drug use
+2347 disorder clients and significant people in the client's life as part of a
+2348 comprehensive treatment plan, including:
+2349 (A) leading specific task-oriented groups, didactic groups, and group discussions;
+2350 (B) cofacilitating group therapy with a licensed mental health therapist; and
+2351 (C) engaging in one-on-one interventions and interactions coordinated by a mental
+2352 health therapist;
+2353 (viii) performing case management activities that bring services, agencies, resources,
+2354 or people together within a planned framework of action toward the achievement
+2355 of established goals, including, when appropriate, liaison activities and collateral
+2356 contacts;
+2357 (ix) providing substance use disorder crisis intervention services;
+2358 (x) providing client education to individuals and groups concerning alcohol and other
+2359 substance use disorders, including identification and description of available
+2360 treatment services and resources;
+2361 (xi) identifying the needs of the client that cannot be met by the substance use
+2362 disorder counselor or substance use disorder agency and referring the client to
+2363 appropriate services and community resources;
+2364 (xii) developing and providing effective reporting and recordkeeping procedures and
+2365 services, which include charting the results of the assessment and treatment plan,
+2366 writing reports, progress notes, discharge summaries, and other client-related data;
+2367 and
+2368 (xiii) consulting with other professionals in regard to client treatment and services to
+2369 assure comprehensive quality care for the client.
+2370 (c) "Practice as a substance use disorder counselor" does not include:
+2371 (i) the diagnosing of mental illness, including substance use disorders, as defined in
+2372 Section 58-60-102;
+2373 (ii) engaging in the practice of mental health therapy as defined in Section 58-60-102;
+2374 or
+2375 (iii) the performance of a substance use disorder diagnosis, other mental illness
+2376 diagnosis, or psychological testing.
+2377 (10) "Program" means a substance use disorder agency that provides substance use disorder
+- 70 -
+
+12-14 13:48 S.B. 72
+2378 services, including recovery support services.
+2379 (11) "Recovery support services" means services provided to an individual who is identified
+2380 as having need of substance use disorder preventive or treatment services, either before,
+2381 during, or after an episode of care that meets the level of care standards the division
+2382 makes by rule in accordance with Title 63G, Chapter 3, Utah Administrative
+2383 Rulemaking Act.
+2384 (12) "Substance use disorder agency" means a public or private agency, health care facility,
+2385 or health care practice that:
+2386 (a) provides substance use disorder services, recovery support services, primary health
+2387 care services, or substance use disorder preventive services; and
+2388 (b) employs qualified mental health therapists in sufficient number to:
+2389 (i) evaluate the condition of clients being treated by each counselor licensed under
+2390 this part and employed by the substance use disorder agency; and
+2391 (ii) ensure that appropriate substance use disorder services are being given.
+2392 (13) "Substance use disorder education program" means a formal program of substance use
+2393 disorder education offered by an accredited institution of higher education that meets
+2394 standards the division makes by rule in accordance with Title 63G, Chapter 3, Utah
+2395 Administrative Rulemaking Act.
+2396 Section 31. Section 58-60-603 is amended to read:
+2397 58-60-603 (Effective 05/05/27). Qualification for licensure -- Ongoing
+2398 development requirements.
+2399 (1) The division shall grant licensure to a person who qualifies under this chapter to
+2400 practice as a behavioral health coach.
+2401 (2) The division shall grant state certification to a person who qualifies under this chapter to
+2402 practice as a behavioral health technician.
+2403 (3) An applicant for state certification as a behavioral health technician shall:
+2404 (a) submit an application in a form prescribed by the division;
+2405 (b) pay a fee determined by the department under Section 63J-1-504; and
+2406 (c) provide certified transcripts verifying satisfactory completion of:
+2407 (i) a one-year academic certificate relevant to practice as a behavioral health
+2408 technician from a regionally accredited institution of higher learning, or an
+2409 equivalence of that certification as determined by the division in rule; or
+2410 (ii) an associate's degree or higher in a field determined by the division to be relevant
+2411 to practice as a behavioral health technician, from a regionally accredited
+- 71 -
+
+S.B. 72 12-14 13:48
+2412 institution of higher learning, including:
+2413 (A) human and social services;
+2414 (B) counseling;
+2415 (C) psychology;
+2416 (D) social, behavioral, and health sciences; and
+2417 (E) education and human development.
+2418 (4) An applicant for licensure as a behavioral health coach by:
+2419 (a) the higher education pathway shall:
+2420 (i) submit an application in a form prescribed by the division;
+2421 (ii) pay a fee determined by the department under Section 63J-1-504; and
+2422 (iii) provide certified transcripts verifying satisfactory completion of a bachelor's
+2423 degree or higher in a field determined by the division to be relevant to practice as
+2424 a behavioral health coach, from a regionally accredited institution of higher
+2425 learning, or an equivalence of that degree or higher, as determined by the division
+2426 in rule, including:
+2427 (A) human and social services;
+2428 (B) counseling;
+2429 (C) psychology;
+2430 (D) social, behavioral, and health sciences; [and] or
+2431 (E) education and human development;
+2432 (iv) provide certified transcripts verifying satisfactory completion of no less than nine
+2433 credit hours in applied skills relevant to practice as a behavioral health coach,
+2434 including:
+2435 (A) ethical, legal, and professional issues in behavioral health;
+2436 (B) therapeutic, counseling, or direct practice skills and methods;
+2437 (C) clinical documentation;
+2438 (D) case management; and
+2439 (E) supervised internship or practicum experience; and
+2440 (v) provide a letter of recommendation from an individual with direct knowledge of
+2441 the applicant's competency to [the ]practice as a behavioral health coach, who is
+2442 qualified to evaluate the applicant's competency, including:
+2443 (A) a supervisor from a current or past work experience, internship, or practicum
+2444 relevant to the practice as a behavioral health coach; or
+2445 (B) an instructor of an applied skills course relevant to the practice as a behavioral
+- 72 -
+
+12-14 13:48 S.B. 72
+2446 health coach; and
+2447 (b) the stacked credentials and experience pathway shall:
+2448 (i) submit an application in a form prescribed by the division;
+2449 (ii) pay a fee determined by the department under Section 63J-1-504;
+2450 (iii) provide certified transcripts verifying satisfactory completion of an associate's
+2451 degree or higher in a field determined by the division to be relevant to the practice
+2452 as a behavioral health coach from a regionally accredited institution of higher
+2453 learning, including:
+2454 (A) human and social services;
+2455 (B) counseling;
+2456 (C) psychology;
+2457 (D) social, behavioral, and health sciences; [and] or
+2458 (E) education and human development;
+2459 (iv) provide certified transcripts verifying satisfactory completion of no less than nine
+2460 credit hours in applied skills relevant to the practice as a behavioral health coach,
+2461 including:
+2462 (A) ethical, legal, and professional issues in behavioral health;
+2463 (B) therapeutic, counseling, or direct practice skills and methods;
+2464 (C) clinical documentation;
+2465 (D) case management; and
+2466 (E) supervised internship or practicum experience;
+2467 (v) provide documentation of two years full-time work experience, or equivalent, in a
+2468 context or role determined by the division to be relevant to the practice as a
+2469 behavioral health coach, including as a:
+2470 (A) certified behavioral health technician;
+2471 (B) certified peer support specialist;
+2472 (C) certified case manager;
+2473 (D) certified crisis worker; or
+2474 (E) substance use disorder counselor; and
+2475 (vi) provide a letter of recommendation from an individual with direct knowledge of
+2476 the applicant's competency to [the ]practice as a behavioral health coach, who is
+2477 qualified to evaluate the applicant's competency, including:
+2478 (A) a supervisor from a current or past work experience, internship, or practicum
+2479 relevant to the practice as a behavioral health coach; or
+- 73 -
+
+S.B. 72 12-14 13:48
+2480 (B) an instructor of an applied skills course relevant to the practice as a behavioral
+2481 health coach.
+2482 (5)(a) Subject to Subsection (5)(b), Section 58-60-104 governs the term, expiration, and
+2483 renewal of licenses and certifications the division grants under this part.
+2484 (b) At the time of renewal, an applicant for renewal shall provide satisfactory
+2485 documentation that the applicant has completed any ongoing professional
+2486 development requirements, as established by the division in rule made in consultation
+2487 with the board.
+2488 Section 32. Section 58-67a-1 is amended to read:
+2489 58-67a-1 (Effective 05/05/27). Physicians and Physician Assistants Education
+2490 and Enforcement Fund.
+2491 (1) There is created an expendable special revenue fund known as the "Physicians and
+2492 Physician Assistants Education and Enforcement Fund."
+2493 (2) The division shall deposit into the Physicians and Physician Assistants Education and
+2494 Enforcement Fund:
+2495 (a) [ ]penalties ordered and collected under this section [into the Physicians Education
+2496 and Enforcement Fund.] ; and
+2497 (b) penalties ordered and collected under Chapter 70a, Utah Physician Assistant Act,
+2498 that are designated by statute for deposit into the fund.
+2499 (3) The Physicians and Physician Assistants Education and Enforcement Fund shall earn
+2500 interest, and the division shall deposit all interest earned on [account] fund money into
+2501 the [account] fund.
+2502 (4) The director, with the concurrence of the applicable board, may make distributions from
+2503 the fund for the following purposes:
+2504 (a) education and training:
+2505 (i) that covers:
+2506 (A) the requirements of this title;
+2507 (B) division rules related to this title;
+2508 (C) the requirements of Chapter 37, Controlled Substances, and Title 76, Chapter
+2509 18, Part 2, Offenses Concerning Controlled Substances; and
+2510 (D) [any ]division rules related to Chapter 37, Controlled Substances, and Title
+2511 76, Chapter 18, Part 2, Offenses Concerning Controlled Substances; and
+2512 (ii) that the division makes available for:
+2513 (A) physicians and surgeons;
+- 74 -
+
+12-14 13:48 S.B. 72
+2514 (B) osteopathic physicians and surgeons;
+2515 (C) naturopathic physicians;
+2516 (D) physician assistants;
+2517 [(D)] (E) division staff; and
+2518 [(E)] (F) members of the applicable board; and
+2519 (b) enforcement of Chapter 67, Utah Medical Practice Act, Chapter 68, Utah
+2520 Osteopathic Medical Practice Act, Chapter 70a, Utah Physician Assistant Act, and
+2521 Chapter 71, Naturopathic Physician Practice Act, by:
+2522 (i) investigating unprofessional or unlawful conduct;
+2523 (ii) obtaining legal representation for the division to bring an action against a person
+2524 engaging in unprofessional or unlawful conduct; and
+2525 (iii) monitoring compliance [of] with renewal requirements.
+2526 (5) If the balance in the fund exceeds [$100,000 ] $200,000 at the close of any fiscal year,
+2527 the division shall transfer any amount that exceeds [$100,000 ] $200,000 to the General
+2528 Fund.
+2529 (6) The division shall report on the fund annually to the appropriate appropriations
+2530 subcommittee of the Legislature.
+2531 Section 33. Section 58-70a-504 is amended to read:
+2532 58-70a-504 (Effective 05/05/27). Penalty for unlawful conduct.
+2533 (1) Any person who violates the unlawful conduct provision defined in Subsection
+2534 58-1-501(1)(a) is guilty of a third degree felony.
+2535 (2) Any person who violates any of the unlawful conduct provisions defined in Subsections
+2536 58-1-501(1)(b) through (1)(e) or Section 58-70a-502 is guilty of a class A misdemeanor.
+2537 (3)(a) Subject to Subsection (5), the division may punish unprofessional or unlawful
+2538 conduct by:
+2539 (i) assessing administrative penalties; or
+2540 (ii) taking other appropriate administrative action.
+2541 (b) The division shall deposit a monetary administrative penalty imposed under this
+2542 section into the Physicians and Physician Assistants Education and Enforcement
+2543 Fund created in Section 58-67a-1.
+2544 (4) If a licensee is convicted of unlawful conduct described in Subsection 58-1-501(1)(a),
+2545 before an administrative proceeding regarding the same conduct, the division may not
+2546 assess an additional administrative fine under this chapter for the same conduct.
+2547 (5)(a) If the division concludes that an individual has violated a provision of Section
+- 75 -
+
+S.B. 72 12-14 13:48
+2548 58-70a-501, Section 58-70a-502, Chapter 1, Division of Professional Licensing Act,
+2549 Chapter 37, Controlled Substances, or Title 76, Chapter 18, Part 2, Offenses
+2550 Concerning Controlled Substances, or a provision described in a statute previously in
+2551 effect in this state that is the same as or substantially similar to a provision described
+2552 in Section 58-70a-501, Section 58-70a-502, Chapter 1, Division of Professional
+2553 Licensing Act, Chapter 37, Controlled Substances, or Title 76, Chapter 18, Part 2,
+2554 Offenses Concerning Controlled Substances, or any rule or order issued with respect
+2555 to these provisions, and disciplinary action is appropriate, the director or the
+2556 director's designee shall:
+2557 (i) issue a citation to the individual;
+2558 (ii) attempt to negotiate a stipulated settlement; or
+2559 (iii) notify the individual that the division will commence an adjudicative proceeding
+2560 conducted under Title 63G, Chapter 4, Administrative Procedures Act, and invite
+2561 the individual to appear.
+2562 (b) The division may take one or more of the following actions against an individual
+2563 who is in violation of a provision described in Subsection (5)(a), as evidenced by an
+2564 uncontested citation, a stipulated settlement, or a finding of violation in an
+2565 adjudicative proceeding:
+2566 (i) assess a fine of up to $10,000 for each violation or up to $2,000 for each day of an
+2567 ongoing violation, whichever is greater, in accordance with a fine schedule
+2568 established by rule; or
+2569 (ii) order the individual to cease and desist from the behavior that constitutes a
+2570 violation of a provision described in Subsection (5)(a).
+2571 (c) The division may not suspend or revoke an individual's license through a citation.
+2572 (d) Each citation issued under this section shall:
+2573 (i) be in writing;
+2574 (ii) clearly state:
+2575 (A) the nature of the violation, including a reference to the statute, rule, or order
+2576 alleged to have been violated;
+2577 (B) that the recipient must notify the division in writing within 20 calendar days
+2578 after the day on which the citation is served if the recipient wishes to contest
+2579 the citation at a hearing conducted under Title 63G, Chapter 4, Administrative
+2580 Procedures Act; and
+2581 (C) the consequences of failing to timely contest the citation or pay the fine
+- 76 -
+
+12-14 13:48 S.B. 72
+2582 assessed by the citation within the time specified in the citation; and
+2583 (iii) be served in accordance with the Utah Rules of Civil Procedure.
+2584 (e)(i) If the individual to whom the division issues the citation fails to request a
+2585 hearing to contest the citation within 20 calendar days after the day on which the
+2586 division serves the citation, the citation:
+2587 (A) becomes the final order of the division; and
+2588 (B) is not subject to further agency review.
+2589 (ii) The division may extend the period to contest the citation for cause.
+2590 (f) The division may refuse to issue or renew or suspend, revoke, or place on probation
+2591 the license of an individual who fails to comply with a citation after the citation
+2592 becomes final.
+2593 (g) The failure of an applicant for licensure to comply with a citation after the citation
+2594 becomes final is grounds for denial of licensure.
+2595 (h) The division may not issue a citation under this section after the expiration of one
+2596 year following the date on which the division receives the report of the violation that
+2597 is the subject of the citation.
+2598 (6)(a) The director may collect a penalty imposed under this section that is not paid by:
+2599 (i) referring the matter to a collection agency; or
+2600 (ii) bringing an action in the district court of the county where the person against
+2601 whom the penalty is imposed resides or in the county where the office of the
+2602 director is located.
+2603 (b) A county attorney or the attorney general of the state shall provide legal assistance
+2604 and advice to the director in an action to collect a penalty.
+2605 (c) A court shall award reasonable attorney fees and costs to the prevailing party in an
+2606 action brought by the division to collect a penalty.
+2607 Section 34. Effective Date.
+2608 This bill takes effect on May 5, 2027.
+- 77 -

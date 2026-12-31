@@ -1,0 +1,117 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-14 15:47 H.B. 127
+1 Multi-agency Strike Force Reporting Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Lisa Shepherd
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill reenacts and extends a reporting requirement for a multi-agency strike force.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ reenacts the annual reporting requirement for the multi-agency strike force that combats
+9 violent and other major felony crimes associated with illegal immigration and human
+10 trafficking; and
+1 1 ▸ establishes January 1, 2036, as the repeal date for the reporting requirement.
+12 Money Appropriated in this Bill:
+13 None
+14 Other Special Clauses:
+15 None
+16 Utah Code Sections Affected:
+17 AMENDS:
+18 63I-1-267 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 243
+19 67-5-22.7 (Effective 05/05/27) (Repealed 01/01/27), as last amended by Laws of Utah
+20 2026, Chapters 243, 466
+21
+22 Be it enacted by the Legislature of the state of Utah:
+23 Section 1. Section 63I-1-267 is amended to read:
+24 63I-1-267 (Effective 05/05/27). Repeal dates: Title 67.
+25 (1) Section 67-1-8.1, Executive Residence Commission -- Recommendations as to use,
+26 maintenance, and operation of executive residence, is repealed July 1, 2027.
+27 (2) Section 67-1-15, Approval of international trade agreement -- Consultation with Utah
+28 International Relations and Trade Commission, is repealed December 31, 2027.
+29 (3) Subsection 67-5-22.7(6), regarding an annual report by the multi-agency strike force to
+30 combat violent and other major felony crimes associated with illegal immigration and
+H.B.
+127
+
+H.B. 127 12-14 15:47
+31 human trafficking, is repealed January 1, [2027] 2036.
+32 (4) Title 67, Chapter 5a, Utah Prosecution Council, is repealed July 1, 2027.
+33 Section 2. Section 67-5-22.7 is amended to read:
+34 67-5-22.7 (Effective 05/05/27) (Repealed 01/01/27). Multi-agency strike force to
+35 combat violent and other major felony crimes associated with illegal immigration and
+36 human trafficking -- Fraudulent Documents Identification Unit.
+37 (1) The Office of the Attorney General is authorized to administer and coordinate the
+38 operation of a multi-agency strike force to combat violent and other major felony crimes
+39 committed within the state that are associated with illegal immigration and human
+40 trafficking.
+41 (2) The office shall invite officers of the United States Immigration and Customs
+42 Enforcement and state and local law enforcement personnel to participate in this
+43 mutually supportive, multi-agency strike force to more effectively utilize their combined
+44 skills, expertise, and resources.
+45 (3) The strike force shall focus its efforts on detecting, investigating, deterring, and
+46 eradicating violent and other major felony criminal activity related to illegal
+47 immigration and human trafficking.
+48 (4) In conjunction with the strike force and subject to available funding, the Office of the
+49 Attorney General shall establish a Fraudulent Documents Identification Unit:
+50 (a) for the primary purpose of investigating, apprehending, and prosecuting individuals
+51 or entities that participate in the sale or distribution of fraudulent documents used for
+52 identification purposes;
+53 (b) to specialize in fraudulent identification documents created and prepared for
+54 individuals who are unlawfully residing within the state; and
+55 (c) to administer the Identity Theft Victims Restricted Account created under Subsection
+56 (5).
+57 (5)(a) There is created a restricted account in the General Fund known as the "Identity
+58 Theft Victims Restricted Account."
+59 (b) The Identity Theft Victims Restricted Account shall consist of money appropriated
+60 to the Identity Theft Victims Restricted Account by the Legislature.
+61 (c) Subject to appropriations from the Legislature, beginning on the program start date,
+62 as defined in Section 63G-12-102, the Fraudulent Documents Identification Unit may
+63 expend the money in the Identity Theft Victims Restricted Account to pay a claim as
+64 provided in this Subsection (5) to a person who is a victim of identity theft
+- 2 -
+
+12-14 15:47 H.B. 127
+65 prosecuted under Section 76-11-215 or 76-6-1102.
+66 (d) To obtain payment from the Identity Theft Victims Restricted Account, a person
+67 shall file a claim with the Fraudulent Documents Identification Unit by no later than
+68 one year after the day on which an individual is convicted, pleads guilty to, pleads no
+69 contest to, pleads guilty in a similar manner to, or resolved by diversion or its
+70 equivalent an offense under Section 76-11-215 or 76-6-1102 for the theft of the
+71 identity of the person filing the claim.
+72 (e) A claim filed under this Subsection (5) shall include evidence satisfactory to the
+73 Fraudulent Documents Identification Unit:
+74 (i) that the person is the victim of identity theft described in Subsection (5)(d); and
+75 (ii) of the actual damages experienced by the person as a result of the identity theft
+76 that are not recovered from a public or private source.
+77 (f) The Fraudulent Documents Identification Unit shall pay a claim from the Identity
+78 Theft Victims Restricted Account:
+79 (i) if the Fraudulent Documents Identification Unit determines that the person has
+80 provided sufficient evidence to meet the requirements of Subsection (5)(e);
+81 (ii) in the order that claims are filed with the Fraudulent Documents Identification
+82 Unit; and
+83 (iii) to the extent that it there is money in the Identity Theft Victims Restricted
+84 Account.
+85 (g) If there is insufficient money in the Identity Theft Victims [Restrict] Restricted
+86 Account when a claim is filed under this Subsection (5) to pay the claim in full, the
+87 Fraudulent Documents Identification Unit may pay a claim when there is sufficient
+88 money in the account to pay the claim in the order that the claims are filed.
+89 (6) The strike force shall make an annual report on the strike force's activities to the
+90 governor, the Department of Criminal Justice, and the Law Enforcement and Criminal
+91 Justice Interim Committee by December 1, together with any proposed
+92 recommendations for modifications to this section.
+93 Section 3. Effective Date.
+94 This bill takes effect on May 5, 2027.
+- 3 -

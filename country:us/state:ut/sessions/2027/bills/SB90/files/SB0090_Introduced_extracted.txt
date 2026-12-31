@@ -1,0 +1,157 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-21 15:05 S.B. 90
+1 School Visitor Management Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Keith Grover
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill modifies visitor management protocol requirements.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ modifies visitor management protocol requirements; and
+9 ▸ makes technical and conforming changes.
+10 Money Appropriated in this Bill:
+11 None
+12 Other Special Clauses:
+13 None
+14 Utah Code Sections Affected:
+15 AMENDS:
+16 53G-8-806, as enacted by Laws of Utah 2026, Chapter 170
+17
+18 Be it enacted by the Legislature of the state of Utah:
+19 Section 1. Section 53G-8-806 is amended to read:
+20 53G-8-806 . School visitor management protocols -- Requirements -- LEA
+21 responsibilities.
+22 (1) As used in this section:
+23 (a) "Controlled access point" means a designated entry point to a school building that:
+24 (i) school personnel or electronic surveillance monitors during school hours; and
+25 (ii) requires visitors to follow check-in procedures before accessing the school
+26 building interior.
+27 (b) "School hours" means the period during which students are present in the school
+28 building for instructional purposes.
+29 (c) "Visitor" means any individual who is not a current student or employee of the
+30 school, including:
+S.B.
+90
+
+S.B. 90 12-21 15:05
+31 (i) parents;
+32 (ii) contractors and service providers;
+33 (iii) volunteers; and
+34 (iv) guests.
+35 (d) "Visitor management system" means a process or technology an LEA uses to track,
+36 monitor, and manage visitors entering school facilities.
+37 (2) An LEA that establishes visitor management protocols shall ensure the protocols
+38 include:
+39 (a) designated controlled access points that require all visitors to:
+40 (i) enter the school building through a main entrance or other designated entry point
+41 during school hours; and
+42 (ii) report immediately to a central office or reception area before accessing other
+43 areas of the school building;[ and]
+44 [(iii) present valid government-issued identification or other acceptable identification
+45 the LEA determines in LEA policy;]
+46 (b) a visitor sign-in and sign-out process that records at minimum:
+47 (i) the visitor's name;
+48 (ii) the date and time of entry and exit;
+49 (iii) the purpose of the visit; and
+50 (iv) the specific location or individual the visitor intends to visit;
+51 (c) procedures for:
+52 (i) issuing visible identification, including a visitor badge or pass, that visitors must
+53 display prominently while on school grounds; and
+54 (ii) distinguishing between different types of visitors, such as parents, volunteers,
+55 contractors, and other guests;
+56 (d) protocols for monitoring and supervising visitors while on school grounds, including:
+57 (i) requiring school personnel to accompany visitors when visitors access areas where
+58 students are present, except as LEA policy otherwise provides for parents or
+59 authorized volunteers;
+60 (ii) prohibiting visitor access to restricted areas; and
+61 (iii) procedures school personnel shall follow to challenge or question any individual
+62 without visible identification;
+63 (e) procedures for responding to visitors who:
+64 (i) refuse to comply with visitor management protocols;
+- 2 -
+
+12-21 15:05 S.B. 90
+65 (ii) pose a potential threat to school safety; or
+66 (iii) the LEA denies entry to the school;
+67 (f) clear signage at all school building entrances that:
+68 (i) directs visitors to the designated controlled access point;
+69 (ii) notifies visitors of the requirement to check in and obtain authorization before
+70 entering; and
+71 (iii) states that the LEA prohibits unauthorized entry and that unauthorized entry may
+72 result in criminal prosecution under Section 76-6-206; and
+73 (g) annual training for school personnel on:
+74 (i) implementing and enforcing visitor management protocols;
+75 (ii) identifying and responding to unauthorized individuals on school grounds; and
+76 (iii) communication procedures with the school safety and security specialist
+77 described in Section 53G-8-701.6 or school safety and security director described
+78 in Section 53G-8-701.8.
+79 (3)(a) An LEA may implement an electronic visitor management system that includes
+80 capabilities such as:
+81 (i) automated identification verification;
+82 (ii) integration with sex offender registry databases;
+83 (iii) digital badge printing;
+84 (iv) automated visitor tracking and reporting; and
+85 (v) emergency notification capabilities.
+86 (b) If an LEA implements an electronic visitor management system, the LEA shall
+87 ensure that:
+88 (i) the LEA maintains visitor data in accordance with Title 63G, Chapter 2,
+89 Government Records Access and Management Act;
+90 (ii) the LEA protects personally identifiable information and uses such information
+91 solely for school safety purposes; and
+92 (iii) the LEA notifies visitors of data collection practices in accordance with
+93 applicable privacy laws.
+94 (4)(a) An LEA may establish reasonable exceptions to the visitor management
+95 requirements described in Subsection (2) for:
+96 (i) emergency situations requiring immediate access to the school building;
+97 (ii) law enforcement officers, firefighters, or emergency medical personnel
+98 responding to an emergency;
+- 3 -
+
+S.B. 90 12-21 15:05
+99 (iii) volunteers or employees of an educational foundation who have successfully
+100 completed a background check and ongoing monitoring as required in Section
+101 53G-11-402;
+102 (iv) brief visits to exterior areas of the school campus that do not require entry into
+103 school buildings;
+104 (v) school-sponsored events held during regular school hours with larger than normal
+105 numbers of visitors on the school campus; and
+106 (vi) school-sponsored public events held outside of regular school hours.
+107 (b) An LEA shall provide reasonable accommodations in visitor management
+108 procedures for individuals with disabilities in compliance with the Americans with
+109 Disabilities Act, 42 U.S.C. Sec. 12101 et seq.
+110 (c) In addition to the requirements described in Subsection (2), an LEA may require a
+111 visitor to present valid government-issued identification or other acceptable
+112 identification the LEA determines in LEA policy.
+113 (5) If applicable, the school safety needs assessment an LEA conducts under Subsection
+114 53G-8-701.5(1) shall include an evaluation of:
+115 (a) the adequacy of current visitor management protocols;
+116 (b) physical infrastructure supporting controlled access, including entry vestibules,
+117 secure reception areas, and electronic access control systems; and
+118 (c) recommendations for improvements to visitor management protocols and
+119 infrastructure.
+120 (6)(a) An LEA that implements visitor management protocols shall include information
+121 about the protocols in the school safety needs assessment conducted under Section
+122 53G-8-701.5.
+123 (b) The state security chief may:
+124 (i) evaluate visitor management protocols as part of the school safety needs
+125 assessment described in Section 53G-8-701.5;
+126 (ii) collect and maintain data on visitor management protocol implementation and
+127 effectiveness; and
+128 (iii) develop recommended best practices for LEAs that choose to implement visitor
+129 management protocols.
+130 Section 2. Effective Date.
+131 This bill takes effect on May 5, 2027.
+- 4 -

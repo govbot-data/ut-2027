@@ -1,0 +1,1550 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-10 16:37 H.B. 90
+1 Theft Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Stephanie Gricius
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses theft.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ addresses certain sections in Title 76, Chapter 6, Part 4, Theft, by:
+9 ● repealing and consolidating provisions to establish proper format and structure;
+10 ● repealing a freestanding definition section and placing the repealed section's
+11 definitions into the appropriate sections; and
+12 ● making technical edits to standardize the part with other offenses in Title 76, Criminal
+13 Offenses;
+1 4 ▸ clarifies that theft of a firearm and a motor vehicle are separate felony offenses;
+1 5 ▸ clarifies the applicability of penalty levels in certain sections related to theft;
+1 6 ▸ establishes that theft of a clearly marked police vehicle is prima facie evidence of the theft
+17 of any firearm inside the vehicle; and
+1 8 ▸ makes other technical and conforming changes.
+19 Money Appropriated in this Bill:
+20 None
+21 Other Special Clauses:
+22 None
+23 Utah Code Sections Affected:
+24 AMENDS:
+25 53-10-104.5, as last amended by Laws of Utah 2025, Chapter 254
+26 76-6-401, as last amended by Laws of Utah 2021, Chapter 57
+27 76-6-402, as last amended by Laws of Utah 2023, Chapter 121
+28 76-6-404, as last amended by Laws of Utah 2025, Chapter 434
+29 76-6-404.5, as last amended by Laws of Utah 2025, Chapter 178
+30 76-6-404.7, as last amended by Laws of Utah 2025, Chapter 178
+H.B.
+90
+
+H.B. 90 12-10 16:37
+31 76-6-405, as last amended by Laws of Utah 2025, Chapter 434
+32 76-6-406, as last amended by Laws of Utah 2025, Chapter 434
+33 76-6-407, as last amended by Laws of Utah 2025, Chapter 178
+34 76-6-408, as last amended by Laws of Utah 2025, Chapter 178
+35 76-6-409, as last amended by Laws of Utah 2026, Chapter 261
+36 76-6-409.1, as last amended by Laws of Utah 2023, Chapter 111
+37 76-6-409.3, as last amended by Laws of Utah 2025, Chapter 178
+38 76-6-409.6, as last amended by Laws of Utah 2023, Chapter 111
+39 76-6-409.7, as last amended by Laws of Utah 2023, Chapter 111
+40 76-6-409.8, as last amended by Laws of Utah 2023, Chapter 111
+41 76-6-409.9, as last amended by Laws of Utah 2023, Chapter 111
+42 76-6-410, as last amended by Laws of Utah 2025, Chapter 178
+43 76-6-410.5, as last amended by Laws of Utah 2023, Chapter 111
+44 76-6-413, as last amended by Laws of Utah 2023, Chapter 111
+45 76-6-414, as last amended by Laws of Utah 2025, Chapter 173
+46 76-6-415, as enacted by Laws of Utah 2025, Chapter 434
+47 76-6-602, as last amended by Laws of Utah 2026, Chapter 261
+48 REPEALS:
+49 76-6-402.5, as last amended by Laws of Utah 2013, Chapter 187
+50 76-6-403, as last amended by Laws of Utah 2023, Chapter 111
+51 76-6-409.5, as last amended by Laws of Utah 2023, Chapter 111
+52 76-6-409.10, as last amended by Laws of Utah 2023, Chapter 111
+53 76-6-412.1, as enacted by Laws of Utah 2023, Chapter 111
+54
+55 Be it enacted by the Legislature of the state of Utah:
+56 Section 1. Section 53-10-104.5 is amended to read:
+57 53-10-104.5 . Wireless service -- Communication device location information in
+58 emergencies and certain urgent situations.
+59 (1) As used in this section:
+60 (a) "Communication device" means the same as that term is defined in Section
+61 76-8-311.3.
+62 (b)(i) "Communication device data" means information obtained from the available
+63 records or other network data concerning a specific communication device that
+64 may help to reveal the location of the communication device.
+- 2 -
+
+12-10 16:37 H.B. 90
+65 (ii) "Communication device data" includes, if the data will help to reveal the location
+66 of a specific communication device:
+67 (A) call logs;
+68 (B) GPS tracking data;
+69 (C) application data;
+70 (D) browser history;
+71 (E) email records;
+72 (F) photos and videos;
+73 (G) SMS and MMS messages; and
+74 (H) contact details.
+75 (c)(i) "Communication device location information" means the best available location
+76 information, including information obtained by use of historical cellular site
+77 information or a mobile locator tool for a communication device or a
+78 telecommunication device.
+79 (ii) "Communication device location information" includes communication device
+80 data.
+81 (d) "Law enforcement agency" or "agency" [has the same definition as] means the same
+82 as that term is defined in Section 53-1-102.
+83 (e) "Mobile telecommunications service" [has the same definition as] means the same as
+84 that term is defined in Section 54-8b-2.
+85 (f) "Serious bodily injury" means the same as that term is defined in Section 76-1-101.5.
+86 (g) "Telecommunication device" [has the same definition as in Section 76-6-409.5]
+87 means the same as that term is defined in Section 76-6-401.
+88 (2) A mobile telecommunications service shall provide communication device location
+89 information as quickly as possible regarding a telecommunication device user or a
+90 communication device user whom a law enforcement agency:
+91 (a) has reason to believe is in need of services under Subsection (2)(a)(i) or (ii), upon
+92 the request of a law enforcement agency or a public safety communications center if
+93 the agency or center determines the communication device location information is
+94 necessary in order to respond to:
+95 (i) a call for emergency response services; or
+96 (ii) an emergency situation that involves the imminent risk of death or serious bodily
+97 injury; or
+98 (b) has a warrant for the communication device location information for the
+- 3 -
+
+H.B. 90 12-10 16:37
+99 telecommunication device user or communication device user who is missing, if the
+100 law enforcement agency has prioritized the warrant as urgent based on the law
+101 enforcement agency's determination that the user may be in danger of physical harm.
+102 (3)(a) The mobile telecommunications service may establish procedures in accordance
+103 with 18 U.S.C. Sec. 2702(b)(8) for the mobile telecommunications service's response
+104 to a request for location under Subsection (2).
+105 (b) If a mobile telecommunications service establishes procedures under Subsection
+106 (3)(a), the procedures shall include a method for a law enforcement agency to
+107 identify a situation under Subsection (2)(a) and a prioritized warrant described in
+108 Subsection (2)(b).
+109 (4) A mobile telecommunications service that, acting in good faith, provides information as
+110 requested under Subsection (2) may not be held civilly liable for providing the
+111 information.
+112 (5)(a) The division shall obtain contact information from all mobile telecommunication
+113 service providers that provide services in this state to facilitate communicating
+114 location requests under Subsection (2).
+115 (b) The division shall provide the contact information to all public safety
+116 communications centers in the state and shall provide updates to the contact
+117 information.
+118 Section 2. Section 76-6-401 is amended to read:
+119 76-6-401 . Definitions.
+120 As used in this part:
+121 (1)(a) "Access device" means a telecommunication device.
+122 (b) "Access device" includes the telephone calling card number, electronic serial
+123 number, account number, mobile identification number, or personal identification
+124 number that can be used to obtain telephone service.
+125 (2) "Clone cellular telephone" means a cellular telephone that has had the cellular
+126 telephone's original electronic serial number programmed in the cellular telephone by
+127 the manufacturer altered by a person who is not the manufacturer.
+128 [(1)] (3) "Deception" occurs when [a person] an actor intentionally:
+129 (a) creates or confirms by words or conduct an impression of law or fact that is false, [
+130 and ]that the actor does not believe to be true, and that is likely to affect the judgment
+131 of another person in the transaction;
+132 (b) fails to correct a false impression of law or fact that the actor previously created or
+- 4 -
+
+12-10 16:37 H.B. 90
+133 confirmed by words or conduct that is likely to affect the judgment of another person
+134 and that the actor does not now believe to be true;
+135 (c) prevents another person from acquiring information likely to affect [the] that person's
+136 judgment in [the] a transaction;
+137 (d) sells or otherwise transfers or encumbers property without disclosing a lien, security
+138 interest, adverse claim, or other legal impediment to the enjoyment of the property,
+139 regardless of whether the lien, security interest, claim, or impediment is valid or is a
+140 matter of official record; or
+141 (e) promises performance that is likely to affect the judgment of another person in [the] a
+142 transaction, which performance the actor does not intend to perform or knows will
+143 not be performed, except that failure to perform the promise in issue without other
+144 evidence of intent or knowledge is not sufficient proof that the actor did not intend to
+145 perform or knew the promise would not be performed.
+146 (4) "Electronic serial number" means a unique number that is:
+147 (a) programmed into a cellular telephone by the cellular telephone's manufacturer;
+148 (b) transmitted by the cellular telephone; and
+149 (c) used by cellular telephone providers to validate radio transmissions to the system as
+150 having been made by an authorized device.
+151 [(2)] (5) "Livestock guardian dog" means the same as that term is defined in Section
+152 76-6-111.
+153 (6) "Mobile identification number" means a cellular telephone number assigned to a cellular
+154 telephone by a cellular telephone carrier.
+155 [(3)] (7) "Obtain" means[,] :
+156 (a) [ ]in relation to property, to bring about a transfer of possession or of some other
+157 legally recognized interest in property, whether to the obtainer or another;
+158 (b) [ ]in relation to labor or services, to secure performance thereof; and
+159 (c) [ ]in relation to a trade secret, to make any facsimile, replica, photograph, or other
+160 reproduction.
+161 [(4)] (8) "Obtain or exercise unauthorized control" means conduct originally defined or
+162 known as common-law larceny by trespassory taking, larceny by conversion, larceny by
+163 bailee, or embezzlement.
+164 [(5)] (9)(a) "Property" means anything of value[,] .
+165 (b) [ including] "Property" includes:
+166 (i) [ ]real estate[, ] ;
+- 5 -
+
+H.B. 90 12-10 16:37
+167 (ii) tangible and intangible personal property[, ] ;
+168 (iii) captured or domestic animals and birds[, ] ;
+169 (iv) written instruments or other writings representing or embodying rights
+170 concerning real or personal property[, ] ;
+171 (v) labor[, ] ;
+172 (vi) services[, or otherwise containing anything of value to the owner, ] ; and
+173 (vii) commodities of a public utility nature such as:
+174 (A) [ ]telecommunications[, ] ;
+175 (B) gas[, ] ;
+176 (C) electricity[, ] ;
+177 (D) steam[, or ] ;
+178 (E) water[, ] ; and[ ]
+179 (F) trade secrets[, meaning the whole or any portion of any scientific or technical
+180 information, design, process, procedure, formula, or invention which the owner
+181 intends to be available only to persons selected by the owner.] .
+182 [(6)] (10) "Purpose to deprive" means to have the conscious [object] objective:
+183 (a) to withhold property permanently or for so extended a period or to use under such
+184 circumstances that a substantial portion of [its] the property's economic value, or of
+185 the use and benefit thereof, would be lost;
+186 (b) to restore the property only upon payment of a reward or other compensation; or
+187 (c) to dispose of the property under circumstances that make it unlikely that the owner
+188 will recover [it] the property.
+189 (11) "Suspect metal item" means the same as that term is defined in Section 76-6-1402.
+190 (12) "Telecommunication device" means:
+191 (a) any type of instrument, device, machine, or equipment that is capable of transmitting
+192 or receiving telephonic, electronic, or radio communications; or
+193 (b) any part of an instrument, device, machine, or equipment, or other computer circuit,
+194 computer chip, electronic mechanism, or other component, that is capable of
+195 facilitating the transmission or reception of telephonic or electronic communications
+196 within the radio spectrum allocated to cellular radio telephony.
+197 (13) "Telecommunication service provider" means a person or entity providing
+198 telecommunication service that, for a fee, supplies the facility, cell site, mobile
+199 telephone switching office, or other equipment or telecommunication service.
+200 (14) "Trade secrets" means the whole or any portion of any scientific or technical
+- 6 -
+
+12-10 16:37 H.B. 90
+201 information, design, process, procedure, formula, or invention that the owner intends to
+202 be available only to persons selected by the owner.
+203 (15)(a) "Unlawful telecommunication device" means a telecommunication device that is
+204 capable of, or has been altered, modified, programmed, or reprogrammed, alone or in
+205 conjunction with another access device to be capable of, acquiring or facilitating the
+206 acquisition of a telecommunication service without the consent of the
+207 telecommunication service provider.
+208 (b) "Unlawful telecommunication device" includes:
+209 (i) a tumbler phone;
+210 (ii) a counterfeit phone;
+211 (iii) a tumbler microchip;
+212 (iv) a counterfeit microchip; and
+213 (v) any other instrument capable of disguising the instrument's identity or location or
+214 of gaining access to a communications system operated by a telecommunication
+215 service provider.
+216 Section 3. Section 76-6-402 is amended to read:
+217 76-6-402 . General provisions -- Presumptions and defenses -- Evidence -- Civil
+218 remedies .
+219 [The following presumption shall be applicable to this part:]
+220 (1) Conduct described as theft in this part constitutes a single offense embracing the
+221 separate offenses previously described as larceny, larceny by trick, larceny by bailees,
+222 embezzlement, false pretense, extortion, blackmail, and receiving stolen property.
+223 [(1)] (2)(a) Possession of recently stolen property[ recently stolen, when no satisfactory
+224 explanation of such possession is made] by an individual under this part, [shall be
+225 deemed] is prima facie evidence that the [person in possession] individual stole the
+226 property if the individual cannot provide a satisfactory explanation regarding the
+227 individual's possession of the property.
+228 (b) A livestock guardian dog is presumed to belong to an owner of the livestock with
+229 which the livestock guardian dog is living at the time of an alleged violation of this
+230 part.
+231 (c) It is prima facie evidence that an actor commits a violation of this part with respect to
+232 a firearm if:
+233 (i) the actor commits a violation of this part involving the taking of an operable motor
+234 vehicle;
+- 7 -
+
+H.B. 90 12-10 16:37
+235 (ii) the operable motor vehicle described in Subsection (2)(c)(i) is a clearly marked
+236 police vehicle; and
+237 (iii) the motor vehicle described in Subsection (2)(c)(i) contained a firearm at the
+238 time the actor took the motor vehicle.
+239 [(2)] (3) It is not a defense under this part that the actor:
+240 (a) has an interest in the property or service stolen if another person also has an interest
+241 that the actor is not entitled to infringe, unless the interest is a security interest for the
+242 repayment of a debt or obligation; or
+243 (b) takes livestock, as defined in Section 76-3-203.16, from the owner because the
+244 livestock is sick, injured, or a liability to the owner.
+245 [(3)] (4)(a) It is a defense under this part that the actor:
+246 [(a)] (i) acted under an honest claim of right to the property or service involved;
+247 [(b)] (ii) acted in the honest belief that the actor had the right to obtain or exercise
+248 control over the property or service in the manner the actor obtained or exercised
+249 control; or
+250 [(c)] (iii) obtained or exercised control over the property or service honestly believing
+251 that the owner, if present, would have consented.
+252 (b) It is a defense against a charge of theft under this part and against a civil claim for
+253 conversion if any dealer, as defined in Section 76-6-1402, has acted in compliance
+254 with Title 76, Chapter 6, Part 14, Regulation of Metal Dealers.
+255 [(4) A livestock guardian dog is presumed to belong to an owner of the livestock with
+256 which the livestock guardian dog is living at the time of an alleged violation of this part.]
+257 (5) An accusation of theft may be supported by evidence that the theft was committed in
+258 any manner specified in this part, subject to the power of the court to ensure a fair trial
+259 by granting a continuance or other appropriate relief where the conduct of the defense
+260 would be prejudiced by lack of fair notice or by surprise.
+261 (6) In addition to a criminal penalty under this chapter, an actor who commits theft of a
+262 stallion, mare, colt, gelding, cow, heifer, steer, ox, bull, calf, sheep, goat, mule, jack,
+263 jenny, swine, poultry, a fur-bearing animal raised for commercial purposes, or a
+264 livestock guardian dog, is civilly liable for three times the amount of actual damages, if
+265 any sustained by the plaintiff, and for costs of suit and reasonable attorney fees.
+266 Section 4. Section 76-6-404 is amended to read:
+267 76-6-404 . Theft.
+268 (1) Terms defined in [Section] Sections 76-1-101.5 and 76-6-401 apply to this section.
+- 8 -
+
+12-10 16:37 H.B. 90
+269 (2) An actor commits theft if the actor obtains or exercises unauthorized control over
+270 another person's property with a purpose to deprive the person of the person's property.
+271 (3) A violation of Subsection (2) is:
+272 (a) a second degree felony if[ the]:
+273 (i) the value of the property is or exceeds $5,000;
+274 (ii) the property [stolen ]is a firearm;
+275 (iii) [or an] the property is an operable motor vehicle; or
+276 [(iii)] (iv) the property is [stolen] taken from the person of another;
+277 (b) except as provided in Subsection (3)(a), a third degree felony if:
+278 (i) the value of the property is or exceeds $1,500 but is less than $5,000;
+279 (ii) the value of the property is or exceeds $500 and the actor has been twice before
+280 convicted of any of the following offenses, if each prior offense was committed
+281 within 10 years before the date of the current conviction or the date of the offense
+282 upon which the current conviction is based and at least one of those convictions is
+283 for a class A misdemeanor:
+284 (A) any theft, any robbery, or any burglary with intent to commit theft;
+285 (B) any offense under Part 5, Fraud;
+286 (C) any attempt to commit any offense under Subsection (3)(b)(ii)(A) or (B); or
+287 (D) any offense in another jurisdiction, including a state, federal, or military court,
+288 that is substantially equivalent to an offense under Subsection (3)(b)(ii)(A), (B),
+289 or (C);
+290 (iii)(A) the value of property is or exceeds $500 but is less than $1,500;
+291 (B) the theft occurs on a property where the offender has committed any theft
+292 within the past five years; and
+293 (C) the offender has received written notice from the merchant prohibiting the
+294 offender from entering the property [pursuant to] in accordance with Subsection
+295 78B-3-108(4); or
+296 (iv) the actor has been previously convicted of a felony violation of any of the
+297 offenses listed in Subsections (3)(b)(ii)(A) through [(3)(b)(ii)(D)] (D), if the prior
+298 offense was committed within 10 years before the date of the current conviction or
+299 the date of the offense upon which the current conviction is based;
+300 (c) except as provided in Subsection (3)(a) or (b), a class A misdemeanor if:
+301 (i) the value of the property [stolen ]is or exceeds $500 but is less than $1,500;
+302 (ii)(A) the value of property is less than $500;
+- 9 -
+
+H.B. 90 12-10 16:37
+303 (B) the theft occurs on a property where the offender has committed any theft
+304 within the past five years; and
+305 (C) the offender has received written notice from the merchant prohibiting the
+306 offender from entering the property [pursuant to] in accordance with Subsection
+307 78B-3-108(4); or
+308 (iii) the actor has been twice before convicted of any of the offenses listed in
+309 Subsections (3)(b)(ii)(A) through [(3)(b)(ii)(D)] (D), if each prior offense was
+310 committed within 10 years before the date of the current conviction or the date of
+311 the offense upon which the current conviction is based; or
+312 (d) except as provided in Subsection (3)(a), (b), or (c), a class B misdemeanor if the
+313 value of the property [stolen ]is less than $500[ and the theft is not an offense under
+314 Subsection (3)(c)].
+315 (4)(a) A court shall impose the mandatory jail sentence described in Subsection (4)(b),
+316 and may not suspend any portion of the jail sentence or grant early release, if:
+317 (i) the court suspends the imposition of a prison sentence for a felony conviction
+318 under this section or sentences an actor for a misdemeanor violation of this section;
+319 (ii)(A) the violation is the actor's second or subsequent conviction for any level of
+320 offense under this section; or
+321 (B) the actor previously has been convicted of a criminal violation in another
+322 jurisdiction, including a state or federal court, that is substantially equivalent to
+323 the violation of this section; and
+324 (iii) the actor previously has been convicted of reentry of a removed alien under 8
+325 U.S.C. Sec. 1326.
+326 (b) The mandatory jail sentences referred to in Subsection (4)(a) are:
+327 (i) for a felony or a class A misdemeanor, 360 days in jail;
+328 (ii) for a class B misdemeanor, 180 days in jail; and
+329 (iii) for a class C misdemeanor, 90 days in jail.
+330 (c)(i) Except as provided in Subsection (4)(c)(ii), an actor who is subject to a
+331 mandatory jail sentence under Subsection (4)(a) may not be released to the federal
+332 Immigration and Customs Enforcement Agency of the United States Department
+333 of Homeland Security for deportation until the actor has served the entire jail
+334 sentence described in Subsection (4)(b).
+335 (ii) An actor may be released to the federal Immigration and Customs Enforcement
+336 Agency of the United States Department of Homeland Security for deportation at
+- 10 -
+
+12-10 16:37 H.B. 90
+337 any time during the 14-day period before the final day of the actor's jail sentence
+338 described in Subsection (4)(b).
+339 Section 5. Section 76-6-404.5 is amended to read:
+340 76-6-404.5 . Unauthorized possession of property.
+341 (1) Terms defined in [Section] Sections 76-1-101.5 and 76-6-401 apply to this section.
+342 (2) An actor commits unauthorized possession of property if the actor:
+343 (a) [ ]obtains or exercises unauthorized control over another person's property, without
+344 the consent of the property's owner or legal custodian[,] ; and
+345 (b) [ ] acts with the intent to temporarily appropriate, possess, or use the property or to
+346 temporarily deprive the property's owner or legal custodian of possession of the
+347 property.
+348 (3) A violation of Subsection (2) is:
+349 (a) a third degree felony if:
+350 (i) the value of the property is or exceeds $5,000;
+351 (ii) the property is a firearm[ or] ;
+352 (iii) the property is an operable motor vehicle; or
+353 [(iii)] (iv) the property is taken from the person of another;
+354 (b) except as provided in Subsection (3)(a), a class A misdemeanor if:
+355 (i) the value of the property is or exceeds $1,500 but is less than $5,000;
+356 (ii) the property is:
+357 (A) a catalytic converter as defined under Section 76-6-1402; or
+358 (B) 25 pounds or more of a suspect metal item[ is defined under Section 76-6-1402]
+359 if the value is less than $5,000 and the suspect metal item is made of or
+360 contains aluminum or copper and is not a lead battery;
+361 (iii) the value of the property is or exceeds $500 and the actor has been twice before
+362 convicted of any of the following offenses, if each prior offense was committed
+363 within 10 years before the date of the current conviction or the date of the offense
+364 upon which the current conviction is based and at least one of those convictions is
+365 for a class A misdemeanor:
+366 (A) any theft, any robbery, or any burglary with intent to commit theft;
+367 (B) any offense under Part 5, Fraud;
+368 (C) any attempt to commit any offense under Subsection (3)(b)(iii)(A) or (B); or
+369 (D) any offense in another jurisdiction, including a state, federal, or military court,
+370 that is substantially equivalent to an offense under Subsection (3)(b)(iii)(A),
+- 11 -
+
+H.B. 90 12-10 16:37
+371 (B), or (C);
+372 (iv)(A) the value of property is or exceeds $500 but is less than $1,500;
+373 (B) the unauthorized possession of property occurs on a property where the
+374 offender has committed any theft within the past five years; and
+375 (C) the offender has received written notice from the merchant prohibiting the
+376 offender from entering the property [pursuant to] in accordance with Subsection
+377 78B-3-108(4); or
+378 (v) the actor has been previously convicted of a felony violation of any of the
+379 offenses listed in Subsections (3)(b)(iii)(A) through (D), if the prior offense was
+380 committed within 10 years before the date of the current conviction or the date of
+381 the offense upon which the current conviction is based;
+382 (c) except as provided in Subsection (3)(a) or (b), a class B misdemeanor if:
+383 (i) the value of the property is or exceeds $500 but is less than $1,500;
+384 (ii)(A) the value of property is less than $500;
+385 (B) the unauthorized possession of property occurs on a property where the
+386 offender has committed any theft within the past five years; and
+387 (C) the offender has received written notice from the merchant prohibiting the
+388 offender from entering the property [pursuant to] in accordance with Subsection
+389 78B-3-108(4); or
+390 (iii) the actor has been twice before convicted of any of the offenses listed in
+391 Subsections (3)(b)(iii)(A) through (D), if each prior offense was committed within
+392 10 years before the date of the current conviction or the date of the offense upon
+393 which the current conviction is based; or
+394 (d) except as provided in Subsection (3)(a), (b), or (c), a class C misdemeanor if the
+395 value of the property is less than $500[ and the unauthorized possession of property
+396 is not an offense under Subsection (3)(c)].
+397 (4) Unauthorized possession of property is a lesser included offense of the offense of theft
+398 under Section 76-6-404.
+399 (5) The consent of the owner or legal custodian of the property to the property's control by
+400 the actor is not presumed or implied because of the owner's or legal custodian's consent
+401 on a previous occasion to the control of the property by any person.
+402 Section 6. Section 76-6-404.7 is amended to read:
+403 76-6-404.7 . Theft of motor vehicle fuel.
+404 (1)(a) As used in this section, "motor vehicle fuel" means any combustible gas, liquid,
+- 12 -
+
+12-10 16:37 H.B. 90
+405 matter, or substance that is used in an internal combustion engine for the generation
+406 of power.
+407 (b) Terms defined in [Section] Sections 76-1-101.5 and 76-6-401 apply to this section.
+408 (2) An actor commits theft of motor vehicle fuel if the actor:
+409 (a) causes a motor vehicle to leave any premises where motor vehicle fuel is offered for
+410 retail sale when motor fuel has been dispensed into:
+411 (i) the fuel tank of the motor vehicle; or
+412 (ii) any other container that is then removed from the premises by means of the motor
+413 vehicle; and
+414 (b) commits the act under Subsection (2)(a) with the intent to deprive the owner or
+415 operator of the premises of the motor vehicle fuel without making full payment for
+416 the fuel.
+417 (3) A violation of Subsection (2) is:
+418 (a) a second degree felony if the value of the motor vehicle fuel is or exceeds $5,000;
+419 (b) except as provided in Subsection (3)(a), a third degree felony if:
+420 (i) the value of the motor vehicle fuel is or exceeds $1,500 but is less than $5,000;
+421 (ii) the value of the motor vehicle fuel is or exceeds $500 and the actor has been
+422 twice before convicted of any of the following offenses, if each prior offense was
+423 committed within 10 years before the date of the current conviction or the date of
+424 the offense upon which the current conviction is based and at least one of those
+425 convictions is for a class A misdemeanor:
+426 (A) any theft, any robbery, or any burglary with intent to commit theft;
+427 (B) any offense under Part 5, Fraud;
+428 (C) any attempt to commit any offense under Subsection (3)(b)(ii)(A) or (B); or
+429 (D) any offense in another jurisdiction, including a state, federal, or military court,
+430 that is substantially equivalent to an offense under Subsection [(3)(b)(iii)(A)]
+431 (3)(b)(ii)(A), (B), or (C);
+432 (iii)(A) the value of the motor vehicle fuel is or exceeds $500 but is less than
+433 $1,500;
+434 (B) the theft occurs on a property where the offender has committed any theft
+435 within the past five years; and
+436 (C) the offender has received written notice from the merchant prohibiting the
+437 offender from entering the property [pursuant to] in accordance with Subsection
+438 78B-3-108(4); or
+- 13 -
+
+H.B. 90 12-10 16:37
+439 (iv) the actor has been previously convicted of a felony violation of any of the
+440 offenses listed in Subsections (3)(b)(ii)(A) through (D), if the prior offense was
+441 committed within 10 years before the date of the current conviction or the date of
+442 the offense upon which the current conviction is based;
+443 (c) except as provided in Subsection (3)(a) or (b), a class A misdemeanor if:
+444 (i) the value of the motor vehicle fuel is or exceeds $500 but is less than $1,500;
+445 (ii)(A) the value of the motor vehicle fuel is less than $500;
+446 (B) the theft occurs on a property where the offender has committed any theft
+447 within the past five years; and
+448 (C) the offender has received written notice from the merchant prohibiting the
+449 offender from entering the property [pursuant to] in accordance with Subsection
+450 78B-3-108(4); or
+451 (iii) the actor has been twice before convicted of any of the offenses listed in
+452 Subsections (3)(b)(ii)(A) through (D), if each prior offense was committed within
+453 10 years before the date of the current conviction or the date of the offense upon
+454 which the current conviction is based; or
+455 (d) except as provided in Subsection (3)(b) or (c), a class B misdemeanor if the value of
+456 the motor vehicle fuel is less than $500[ and the theft is not an offense under
+457 Subsection (3)(c)].
+458 (4)(a) In addition to the penalties described in Subsection (3), the sentencing court may
+459 order the suspension of the driver license of an actor convicted of [theft of motor
+460 vehicle fuel] a violation of Subsection (2).
+461 (b) The suspension described in Subsection (4)(a) may not be for more than 90 days as
+462 provided in Section 53-3-220.
+463 Section 7. Section 76-6-405 is amended to read:
+464 76-6-405 . Theft by deception.
+465 (1)(a) As used in this section, "puffing" means an exaggerated commendation of wares
+466 or worth in a communication addressed to an individual, group, or the public.
+467 (b) Terms defined in [Section] Sections 76-1-101.5 and 76-6-401 apply to this section.
+468 (2)(a) An actor commits theft by deception if the actor obtains or exercises control over
+469 property of another person:
+470 (i) by deception; and
+471 (ii) with a purpose to deprive the other person of property.
+472 (b) The deception described in Subsection (2)(a)(i) and the deprivation described in
+- 14 -
+
+12-10 16:37 H.B. 90
+473 Subsection (2)(a)(ii) may occur at separate times.
+474 (3) A violation of Subsection (2) is:
+475 (a) a second degree felony if[ the]:
+476 (i) the value of the property is or exceeds $5,000;[ or]
+477 (ii) the property[ stolen] is a firearm; or
+478 (iii) [or an] the property is an operable motor vehicle;
+479 (b) except as provided in Subsection (3)(a), a third degree felony if:
+480 (i) the value of the property is or exceeds $1,500 but is less than $5,000;
+481 (ii) the value of the property is or exceeds $500 and the actor has been twice before
+482 convicted of any of the following offenses, if each prior offense was committed
+483 within 10 years before the date of the current conviction or the date of the offense
+484 upon which the current conviction is based and at least one of those convictions is
+485 for a class A misdemeanor:
+486 (A) any theft, any robbery, or any burglary with intent to commit theft;
+487 (B) any offense under Part 5, Fraud;
+488 (C) any attempt to commit any offense under Subsection (3)(b)(ii)(A) or (B); or
+489 (D) any offense in another jurisdiction, including a state, federal, or military court,
+490 that is substantially equivalent to an offense under Subsection (3)(b)(ii)(A), (B),
+491 or (C);
+492 (iii)(A) the value of property is or exceeds $500 but is less than $1,500;
+493 (B) the theft occurs on a property where the offender has committed any theft
+494 within the past five years; and
+495 (C) the offender has received written notice from the merchant prohibiting the
+496 offender from entering the property [pursuant to] in accordance with Subsection
+497 78B-3-108(4); or
+498 (iv) the actor has been previously convicted of a felony violation of any of the
+499 offenses listed in Subsections (3)(b)(ii)(A) through [(3)(b)(ii)(D)] (D), if the prior
+500 offense was committed within 10 years before the date of the current conviction or
+501 the date of the offense upon which the current conviction is based;
+502 (c) except as provided in Subsection (3)(a) or (b), a class A misdemeanor if:
+503 (i) the value of the property[ stolen] is or exceeds $500 but is less than $1,500;
+504 (ii)(A) the value of property is less than $500;
+505 (B) the theft occurs on a property where the offender has committed any theft
+506 within the past five years; and
+- 15 -
+
+H.B. 90 12-10 16:37
+507 (C) the offender has received written notice from the merchant prohibiting the
+508 offender from entering the property [pursuant to] in accordance with Subsection
+509 78B-3-108(4); or
+510 (iii) the actor has been twice before convicted of any of the offenses listed in
+511 Subsections (3)(b)(ii)(A) through [(3)(b)(ii)(D)] (D), if each prior offense was
+512 committed within 10 years before the date of the current conviction or the date of
+513 the offense upon which the current conviction is based; or
+514 (d) except as provided in Subsection (3)(a), (b), or (c), a class B misdemeanor if the
+515 value of the property[ stolen] is less than $500[ and the theft is not an offense under
+516 Subsection (3)(c)].
+517 (4) [Theft by deception] A violation of Subsection (2) does not occur when there is only:
+518 (a) falsity as to matters having no pecuniary significance; or
+519 (b) puffing by statements unlikely to deceive an ordinary person in the group addressed.
+520 Section 8. Section 76-6-406 is amended to read:
+521 76-6-406 . Theft by extortion.
+522 (1)(a) As used in this section, "extortion" [occurs] means when an actor threatens to:
+523 (i) cause physical harm in the future to the person threatened, to any other person, or
+524 to property at any time;
+525 (ii) subject the person threatened or any other person to physical confinement or
+526 restraint;
+527 (iii) engage in other conduct constituting a crime;
+528 (iv) accuse any person of a crime or expose any person to hatred, contempt, or
+529 ridicule;
+530 (v) reveal any information sought to be concealed by the person threatened;
+531 (vi) testify, provide information, or withhold testimony or information with respect to
+532 a person's legal claim or defense;
+533 (vii) take action as an official against anyone or anything, or withhold official action,
+534 or cause such action or withholding;
+535 (viii) bring about or continue a strike, boycott, or other similar collective action to
+536 obtain property that is not demanded or received for the benefit of the group that
+537 the actor purports to represent; or
+538 (ix) do any other act which would not in itself substantially benefit the actor but
+539 which would harm substantially any other person with respect to that person's
+540 health, safety, business, calling, career, financial condition, reputation, or personal
+- 16 -
+
+12-10 16:37 H.B. 90
+541 relationships.
+542 (b) Terms defined in [Section] Sections 76-1-101.5 and 76-6-401 apply to this section.
+543 (2) An actor commits theft by extortion if the actor:
+544 (a) [ ]obtains or exercises control over the property of another person by extortion; and[ ]
+545 (b) acts with a purpose to deprive the person of the person's property.
+546 (3) A violation of Subsection (2) is:
+547 (a) a second degree felony if[ the]:
+548 (i) the value of the property is or exceeds $5,000;
+549 (ii) the property[ stolen] is a firearm[ or an] ;
+550 (iii) [ ] the property is an operable motor vehicle; or
+551 [(iii)] (iv) the property is [stolen] taken from the person of another;
+552 (b) except as provided in Subsection (3)(a), a third degree felony if:
+553 (i) the value of the property is or exceeds $1,500 but is less than $5,000;
+554 (ii) the value of the property is or exceeds $500 and the actor has been twice before
+555 convicted of any of the following offenses, if each prior offense was committed
+556 within 10 years before the date of the current conviction or the date of the offense
+557 upon which the current conviction is based and at least one of those convictions is
+558 for a class A misdemeanor:
+559 (A) any theft, any robbery, or any burglary with intent to commit theft;
+560 (B) any offense under Part 5, Fraud;
+561 (C) any attempt to commit any offense under Subsection (3)(b)(ii)(A) or (B); or
+562 (D) any offense in another jurisdiction, including a state, federal, or military court,
+563 that is substantially equivalent to an offense under Subsection (3)(b)(ii)(A), (B),
+564 or (C);
+565 (iii)(A) the value of property is or exceeds $500 but is less than $1,500;
+566 (B) the theft occurs on a property where the offender has committed any theft
+567 within the past five years; and
+568 (C) the offender has received written notice from the merchant prohibiting the
+569 offender from entering the property [pursuant to] in accordance with Subsection
+570 78B-3-108(4); or
+571 (iv) the actor has been previously convicted of a felony violation of any of the
+572 offenses listed in Subsections (3)(b)(ii)(A) through[ (3)(b)(ii)(D)] (D), if the prior
+573 offense was committed within 10 years before the date of the current conviction or
+574 the date of the offense upon which the current conviction is based;
+- 17 -
+
+H.B. 90 12-10 16:37
+575 (c) except as provided in Subsection (3)(a) or (b), a class A misdemeanor if:
+576 (i) the value of the property[ stolen] is or exceeds $500 but is less than $1,500;
+577 (ii)(A) the value of property is less than $500;
+578 (B) the theft occurs on a property where the offender has committed any theft
+579 within the past five years; and
+580 (C) the offender has received written notice from the merchant prohibiting the
+581 offender from entering the property [pursuant to] in accordance with Subsection
+582 78B-3-108(4); or
+583 (iii) the actor has been twice before convicted of any of the offenses listed in
+584 Subsections (3)(b)(ii)(A) through [(3)(b)(ii)(D)] (D), if each prior offense was
+585 committed within 10 years before the date of the current conviction or the date of
+586 the offense upon which the current conviction is based; or
+587 (d) except as provided in Subsection (3)(a), (b), or (c), a class B misdemeanor if the
+588 value of the property[ stolen] is less than $500[ and the theft is not an offense under
+589 Subsection (3)(c)].
+590 (4)(a) A person who is adversely impacted by the conduct prohibited in Subsection (2)
+591 may bring a civil action for equitable relief and damages.
+592 (b) In accordance with Section 78B-2-305, a person who brings an action under
+593 Subsection (4)(a) shall commence the action within three years after the day on
+594 which the cause of action arises.
+595 Section 9. Section 76-6-407 is amended to read:
+596 76-6-407 . Theft of lost, mislaid, or mistakenly delivered property.
+597 (1) Terms defined in [Section] Sections 76-1-101.5 and 76-6-401 apply to this section.
+598 (2) An actor commits theft of lost, mislaid, or mistakenly delivered property if the actor:
+599 (a) obtains another person's property and knows the property [to have] has been lost or
+600 mislaid, or [to have] has been delivered under a mistake as to the identity of the
+601 recipient or as to the nature or amount of the property, without taking reasonable
+602 measures to return the property to the owner; and
+603 (b) has the purpose to deprive the owner of the property when the actor obtains the
+604 property or at any time before taking the measures described in Subsection (2)(a).
+605 (3) A violation of Subsection (2) is:
+606 (a) a second degree felony if[ the]:
+607 (i) the value of the property is or exceeds $5,000;
+608 (ii) the property[ stolen] is a firearm;
+- 18 -
+
+12-10 16:37 H.B. 90
+609 (iii) [ or] the property is an operable motor vehicle; or
+610 [(iii)] (iv) the property is [stolen] taken from the person of another;
+611 (b) except as provided in Subsection (3)(a), a third degree felony if:
+612 (i) the value of the property is or exceeds $1,500 but is less than $5,000;
+613 (ii) the property is:
+614 (A) a catalytic converter as defined under Section 76-6-1402; or
+615 (B) 25 pounds or more of a suspect metal item[ as defined under Section
+616 76-6-1402] if the value is less than $5,000 and the suspect metal item is made
+617 of or contains aluminum or copper and is not a lead battery;
+618 (iii) the value of the property is or exceeds $500 and the actor has been twice before
+619 convicted of any of the following offenses, if each prior offense was committed
+620 within 10 years before the date of the current conviction or the date of the offense
+621 upon which the current conviction is based and at least one of those convictions is
+622 for a class A misdemeanor:
+623 (A) any theft, any robbery, or any burglary with intent to commit theft;
+624 (B) any offense under Part 5, Fraud;
+625 (C) any attempt to commit any offense under Subsection (3)(b)(iii)(A) or (B); or
+626 (D) any offense in another jurisdiction, including a state, federal, or military court,
+627 that is substantially equivalent to an offense under Subsection (3)(b)(iii)(A),
+628 (B), or (C);
+629 (iv)(A) the value of property is or exceeds $500 but is less than $1,500;
+630 (B) the theft occurs on a property where the offender has committed any theft
+631 within the past five years; and
+632 (C) the offender has received written notice from the merchant prohibiting the
+633 offender from entering the property [pursuant to] in accordance with Subsection
+634 78B-3-108(4); or
+635 (v) the actor has been previously convicted of a felony violation of any of the
+636 offenses listed in Subsections (3)(b)(iii)(A) through (D), if the prior offense was
+637 committed within 10 years before the date of the current conviction or the date of
+638 the offense upon which the current conviction is based;
+639 (c) except as provided in Subsection (3)(a) or (b), a class A misdemeanor if:
+640 (i) the value of the property[ stolen] is or exceeds $500 but is less than $1,500;
+641 (ii)(A) the value of property is less than $500;
+642 (B) the theft occurs on a property where the offender has committed any theft
+- 19 -
+
+H.B. 90 12-10 16:37
+643 within the past five years; and
+644 (C) the offender has received written notice from the merchant prohibiting the
+645 offender from entering the property [pursuant to] in accordance with Subsection
+646 78B-3-108(4); or
+647 (iii) the actor has been twice before convicted of any of the offenses listed in
+648 Subsections (3)(b)(iii)(A) through (D), if each prior offense was committed within
+649 10 years before the date of the current conviction or the date of the offense upon
+650 which the current conviction is based; or
+651 (d) except as provided in Subsection (3)(a), (b), or (c), a class B misdemeanor if the
+652 value of the property[ stolen] is less than $500[ and the theft is not an offense under
+653 Subsection (3)(c)].
+654 Section 10. Section 76-6-408 is amended to read:
+655 76-6-408 . Theft by receiving stolen property -- Duties of pawnbrokers,
+656 secondhand businesses, coin dealers, and catalytic converter purchasers.
+657 (1)(a) As used in this section:
+658 (i) "Catalytic converter purchaser" means the same as that term is defined in Section
+659 13-32a-102.
+660 (ii) "Coin dealer" means the same as that term is defined in Section 13-32a-102.
+661 (iii) "Pawnbroker" means the same as that term is defined in Section 13-32a-102.
+662 (iv) "Receives" means acquiring possession, control, title, or lending on the security
+663 of the property.
+664 (v) "Scrap metal processor" means the same as that term is defined in Section
+665 76-6-1402.
+666 (vi) "Secondhand actor" means:
+667 (A) a pawnbroker;
+668 (B) a person who has or operates a business dealing in or collecting used or
+669 secondhand merchandise or personal property; or
+670 (C) an agent, employee, or representative of a pawnbroker or person who buys,
+671 receives, or obtains property.
+672 (b) Terms defined in [Section] Sections 76-1-101.5 and 76-6-401 apply to this section.
+673 (2) An actor commits theft by receiving stolen property if the actor:
+674 (a)(i) [ ]receives, retains, or disposes of the property of another person;
+675 (ii)(A) [knowing] knows that the property is stolen[, or believing] ; or
+676 (B) believes that the property is [probably ]stolen[,] ; and
+- 20 -
+
+12-10 16:37 H.B. 90
+677 (iii) intends to deprive the person of the property; or
+678 (b)(i) [ who ]conceals, sells, withholds, or aids in concealing, selling, or withholding, [
+679 the] another person's property[ from the owner,] ;
+680 (ii)(A) [ knowing] knows that the property is stolen; or
+681 (B) [ believing] believes that the property [to be] is stolen[,] ; and
+682 (iii) [ intending] intends to deprive the [owner] person of the property.
+683 (3) A violation of Subsection (2) is:
+684 (a) a second degree felony if:
+685 (i) the value of the property is or exceeds $5,000;[ or]
+686 (ii) the property is a firearm; or
+687 (iii) [ ] the property is an operable motor vehicle;
+688 (b) except as provided in Subsection (3)(a), a third degree felony if:
+689 (i) the value of the property is or exceeds $1,500 but is less than $5,000;
+690 (ii) the property is:
+691 (A) a catalytic converter as defined under Section 76-6-1402; or
+692 (B) 25 pounds or more of a suspect metal item[ as defined under Section
+693 76-6-1402] if the value is less the $5,000 and the suspect metal item is made of
+694 or contains aluminum or copper and is not a lead battery;
+695 (iii) the value of the property is or exceeds $500 and the actor has been twice before
+696 convicted of any of the following offenses, if each prior offense was committed
+697 within 10 years before the date of the current conviction or the date of the offense
+698 upon which the current conviction is based and at least one of those convictions is
+699 for a class A misdemeanor:
+700 (A) any theft, any robbery, or any burglary with intent to commit theft;
+701 (B) any offense under Part 5, Fraud;
+702 (C) any attempt to commit any offense under Subsection (3)(b)(iii)(A) or (B); or
+703 (D) any offense in another jurisdiction, including a state, federal, or military court,
+704 that is substantially equivalent to an offense under Subsection (3)(b)(iii)(A),
+705 (B), or (C); or
+706 (iv) the actor has been previously convicted of a felony violation of any of the
+707 offenses listed in Subsections (3)(b)(iii)(A) through (D), if the prior offense was
+708 committed within 10 years before the date of the current conviction or the date of
+709 the offense upon which the current conviction is based;
+710 (c) except as provided in Subsection (3)(a) or (b), a class A misdemeanor if:
+- 21 -
+
+H.B. 90 12-10 16:37
+711 (i) the value of the property is or exceeds $500 but is less than $1,500; or
+712 (ii) the actor has been twice before convicted of any of the offenses listed in
+713 Subsections (3)(b)(iii)(A) through (D), if each prior offense was committed within
+714 10 years before the date of the current conviction or the date of the offense upon
+715 which the current conviction is based; or
+716 (d) except as provided in Subsection (3)(a), (b), or (c), a class B misdemeanor if the
+717 value of the property is less than $500[ and the theft is not an offense under
+718 Subsection (3)(c)].
+719 (4) Except as provided in Subsection (5), the knowledge or belief required under
+720 Subsection (2) is presumed in the case of an actor who:
+721 (a) is found in possession or control of other property stolen on a separate occasion; or
+722 (b) has received other stolen property within the year preceding the receiving offense
+723 charged.
+724 (5)(a) The knowledge or belief required under Subsection (2) may only be presumed of a
+725 secondhand actor if the secondhand actor does not substantially comply with the
+726 material requirements of Section 13-32a-104.
+727 (b) The knowledge or belief required under Subsection (2) may only be presumed of a
+728 coin dealer or an employee of a coin dealer if the coin dealer or the employee of the
+729 coin dealer does not substantially comply with the requirements of Section
+730 13-32a-104.5.
+731 (c) The knowledge or belief required under Subsection (2) may only be presumed of a
+732 catalytic converter purchaser if the catalytic converter purchaser does not
+733 substantially comply with the material requirements of Section 13-32a-104.7.
+734 (6) Unless a scrap metal processor is acting as a catalytic converter purchaser, Subsection
+735 (5)(c) does not apply to [a] the scrap metal processor.
+736 (7) This section does not preclude the admission of evidence in accordance with the Utah
+737 Rules of Evidence.
+738 (8) An actor who violates Subsection (2) is civilly liable for three times the amount of
+739 actual damages, if any sustained by the plaintiff, and for costs of suit and reasonable
+740 attorney fees.
+741 Section 11. Section 76-6-409 is amended to read:
+742 76-6-409 . Theft of service.
+743 (1)(a) As used in this section, "service" includes:
+744 (i) labor, professional service, a public utility or transportation service, restaurant,
+- 22 -
+
+12-10 16:37 H.B. 90
+745 hotel, motel, tourist cabin, rooming house, and like accommodations, the
+746 supplying of equipment, a tool, a vehicle, or a trailer for temporary use, telegraph
+747 service, steam, admission to entertainment, an exhibition, a sporting event, or
+748 other event for which a charge is made;
+749 (ii) gas, electricity, water, sewer, or cable television service, only if the service is
+750 obtained by threat, force, or a form of deception not described in Section
+751 76-6-409.3; and
+752 (iii) telephone service, only if the service is obtained by threat, force, or a form of
+753 deception not described in Section 76-6-409.6, 76-6-409.7, 76-6-409.8, or
+754 76-6-409.9.
+755 (b) Terms defined in [Section] Sections 76-1-101.5 and 76-1-401 apply to this section.
+756 (2) An actor commits theft of service if:
+757 (a) the actor, by deception, threat, force, or another means designed to avoid due
+758 payment, obtains a service that the actor knows is available only for compensation; or
+759 (b) the actor:
+760 (i) has control over the disposition of another person's service; and
+761 (ii)(A) diverts the other person's service to the benefit of the actor, knowing that
+762 the actor is not entitled to the service; or
+763 (B) diverts the other person's service to the benefit of a third person, knowing that
+764 the third person is not entitled to the service.
+765 (3) A violation of Subsection (2) is:
+766 (a) a second degree felony if the value of the service is or exceeds $5,000;
+767 (b) except as provided in Subsection (3)(a), a third degree felony if:
+768 (i) the value of the service is or exceeds $1,500 but is less than $5,000;
+769 (ii) the value of the service is or exceeds $500 and the actor has been twice before
+770 convicted of any of the following offenses, if each prior offense was committed
+771 within 10 years before the date of the current conviction or the date of the offense
+772 upon which the current conviction is based and at least one of those convictions is
+773 for a class A misdemeanor:
+774 (A) any theft, any robbery, or any burglary with intent to commit theft;
+775 (B) any offense under Part 5, Fraud;
+776 (C) any attempt to commit any offense under Subsection (3)(b)(ii)(A) or (B); or
+777 (D) any offense in another jurisdiction, including a state, federal, or military court,
+778 that is substantially equivalent to an offense under Subsection (3)(b)(ii)(A),
+- 23 -
+
+H.B. 90 12-10 16:37
+779 (B), or (C);
+780 (iii)(A) the value of the service is or exceeds $500 but is less than $1,500;
+781 (B) the theft occurs on a property where the offender has committed any theft
+782 within the past five years; and
+783 (C) the offender has received written notice from the merchant prohibiting the
+784 offender from entering the property [pursuant to] in accordance with Subsection
+785 78B-3-108(4); or
+786 (iv)(A) the service is a service other than a public transportation service; and
+787 (B) the actor has been previously convicted of a felony violation of any of the
+788 offenses listed in Subsections (3)(b)(ii)(A) through (D), if the prior offense was
+789 committed within 10 years before the date of the current conviction or the date
+790 of the offense upon which the current conviction is based;
+791 (c) except as provided in Subsection (3)(a) or (b), a class A misdemeanor if:
+792 (i) the value of the service[ stolen] is or exceeds $500 but is less than $1,500;
+793 (ii)(A) the value of the service is less than $500;
+794 (B) the theft occurs on a property where the offender has committed any theft
+795 within the past five years; and
+796 (C) the offender has received written notice from the merchant prohibiting the
+797 offender from entering the property [pursuant to] in accordance with Subsection
+798 78B-3-108(4); or
+799 (iii) the actor has been twice before convicted of any of the offenses listed in
+800 Subsections (3)(b)(ii)(A) through (D), if each prior offense was committed within
+801 10 years before the date of the current conviction or the date of the offense upon
+802 which the current conviction is based; or
+803 (d) except as provided in Subsection [(3)(a), (b),] (3)(b) or (c), a class B misdemeanor if
+804 the value of the service is less than $500.
+805 Section 12. Section 76-6-409.1 is amended to read:
+806 76-6-409.1 . Unlawful device for theft of service -- Seizure and destruction -- Civil
+807 actions for damages.
+808 (1) Terms defined in [Section] Sections 76-1-101.5 and 76-6-401 apply to this section.
+809 (2) An actor commits unlawful device for theft of service if the actor:
+810 (a) makes or possesses an instrument, apparatus, equipment, or device for the use of, or
+811 for the purpose of, committing or attempting to commit theft under Section 76-6-409
+812 or 76-6-409.3; or
+- 24 -
+
+12-10 16:37 H.B. 90
+813 (b) sells, offers to sell, advertises, gives, transports, or otherwise transfers to another
+814 person:
+815 (i) an instrument, apparatus, equipment, or device; or
+816 (ii) any information, plan, or instruction for obtaining, making, or assembling an
+817 instrument, apparatus, equipment, or device, with intent that the instrument,
+818 apparatus, equipment, or device be used, or caused to be used, to commit or
+819 attempt to commit theft under Section 76-6-409 or 76-6-409.3.
+820 (3)[(a)] A violation of Subsection (2) is a class A misdemeanor.
+821 [(b)] (4)(a) Any instrument, apparatus, equipment, device, information, plan, or
+822 instruction referred to in Subsection (2) may be seized [pursuant to] in accordance
+823 with a court order, lawful search and seizure, lawful arrest, or other lawful process.
+824 [(c)] (b) Upon the conviction of an actor for a violation of this section, the sheriff of the
+825 county in which the actor was convicted shall destroy as contraband any instrument,
+826 apparatus, equipment, device, information, plan, or instruction.
+827 [(4)] (5) A criminal prosecution under this section does not affect any person's right of civil
+828 action for redress for damages suffered as a result of a violation of this section.
+829 Section 13. Section 76-6-409.3 is amended to read:
+830 76-6-409.3 . Theft of utility or cable television services -- Restitution -- Civil
+831 action for damages.
+832 (1)(a) As used in this section:
+833 (i) "Cable television service" means an audio, video, or data service provided for
+834 payment by a cable television company over the cable company's cable system
+835 facilities, but does not include the use of a satellite dish or antenna.
+836 (ii) "Occupant" includes a person, including the owner, who occupies the whole or
+837 part of a building, whether alone or with others.
+838 (iii) "Owner" includes a partial owner, joint owner, tenant in common, joint tenant, or
+839 tenant by the entirety of the whole or a part of a building and the property on
+840 which the building is located.
+841 (iv) "Person" means an individual, firm, partnership, corporation, company,
+842 association, or other legal entity.
+843 (v) "Tenant" includes a person, including the owner, who occupies the whole or part
+844 of any building, whether alone or with others.
+845 (vi) "Utility" means any public utility, municipally owned utility, or cooperative
+846 utility that provides electricity, gas, water, or sewer, or any combination of
+- 25 -
+
+H.B. 90 12-10 16:37
+847 electricity, gas, water, or sewer, for sale to consumers.
+848 (b) Terms defined in [Section] Sections 76-1-101.5 and 76-6-401 apply to this section.
+849 (2) An actor commits theft of a utility or cable television service if, with intent to avoid due
+850 payment to the utility or cable television company, the actor makes gas, electricity,
+851 water, sewer, or cable television available to a tenant or occupant, including to the actor,
+852 by committing any of the following acts:
+853 (a) connecting a tube, pipe, wire, cable, or other instrument with any meter, device, or
+854 other instrument used for conducting gas, electricity, water, sewer, or cable television
+855 in a manner as permits the use of the gas, electricity, water, sewer, or cable television
+856 without the gas, electricity, water, sewer, or cable television passing through a meter
+857 or other instrument recording the usage for billing;
+858 (b) altering, injuring, or preventing the normal action of a meter, valve, stopcock, or
+859 other instrument used for measuring quantities of gas, electricity, water, or sewer
+860 service, or making or maintaining any modification or alteration to any device
+861 installed with the authorization of a cable television company for the purpose of
+862 intercepting or receiving any program or other service carried by the company that
+863 the actor is not authorized by the company to receive;
+864 (c) reconnecting a gas, electricity, water, sewer, or cable television connection or
+865 otherwise restoring service when one or more of those utilities or cable service has
+866 been lawfully disconnected or turned off by the provider of the utility or cable service;
+867 (d) intentionally breaking, defacing, or causing to be broken or defaced a seal, locking
+868 device, or other part of a metering device for recording usage of gas, electricity,
+869 water, or sewer service, or a security system for the recording device, or a cable
+870 television control device;
+871 (e) removing a metering device designed to measure quantities of gas, electricity, water,
+872 or sewer service;
+873 (f) transferring from one location to another location a metering device for measuring
+874 quantities of public utility services of gas, electricity, water, or sewer service;
+875 (g) changing the indicated consumption, jamming the measuring device, bypassing the
+876 meter or measuring device with a jumper so that it does not indicate use or registers
+877 use incorrectly, or otherwise obtaining quantities of gas, electricity, water, or sewer
+878 service from the utility without the gas, electricity, water, or sewer service passing
+879 through a metering device for measuring quantities of consumption for billing
+880 purposes;
+- 26 -
+
+12-10 16:37 H.B. 90
+881 (h) using a metering device belonging to the utility that has not been assigned to the
+882 location and installed by the utility;
+883 (i) fabricating or using a device to pick or otherwise tamper with the locks used to deter
+884 utility service diversion, meter tampering, meter thefts, and unauthorized cable
+885 television service;
+886 (j) assisting or instructing a person in obtaining or attempting to obtain any cable
+887 television service without payment of all lawful compensation to the company
+888 providing the service;
+889 (k) making or maintaining a connection or connections, whether physical, electrical,
+890 mechanical, acoustical, or by other means, with a cable, wire, component, or other
+891 device used for the distribution of cable television services without authority from the
+892 cable television company; or
+893 (l) possessing without authority any device or printed circuit board designed in whole or
+894 in part to receive any cable television programming or service offered for sale over a
+895 cable television system, unless the device or printed circuit board includes the use of
+896 a satellite dish or antenna, with the intent that the device or printed circuit be used for
+897 the reception of the cable television company's services without payment.
+898 (3)(a) A violation of Subsection (2), if the violation is a theft of a utility service, is:
+899 (i) a second degree felony if:
+900 (A) the value of the gas, electricity, water, or sewer service is or exceeds $5,000;
+901 or
+902 (B) [if ]the actor previously has been convicted of a violation of this section;
+903 (ii) except as provided in Subsection (3)(a)(i)(B), a third degree felony if the value of
+904 the gas, electricity, water, or sewer service is or exceeds $1,500 but is not more
+905 than $5,000;
+906 (iii) except as provided in Subsection (3)(a)(i)(B), a class A misdemeanor if the value
+907 of the gas, electricity, water, or sewer service is or exceeds $500 but is not more
+908 than $1,500; or
+909 (iv) except as provided in Subsection (3)(a)(i)(B), a class B misdemeanor if the value
+910 of the gas, electricity, water, or sewer service is less than $500.
+911 (b) A violation of Subsection (2), if the violation is a theft of a cable television service,
+912 is:
+913 (i) a second degree felony if the value of the service is or exceeds $5,000;
+914 (ii) except as provided in Subsection (3)(b)(i), a third degree felony if:
+- 27 -
+
+H.B. 90 12-10 16:37
+915 (A) the value of the service is or exceeds $1,500 but is less than $5,000;
+916 (B) the value of the service is or exceeds $500 and the actor has been twice before
+917 convicted of any of the following offenses, if each prior offense was committed
+918 within 10 years before the date of the current conviction or the date of the
+919 offense upon which the current conviction is based and at least one of those
+920 convictions is for a class A misdemeanor:
+921 (I) any theft, any robbery, or any burglary with intent to commit theft;
+922 (II) any offense under Part 5, Fraud;
+923 (III) any attempt to commit any offense under Subsection (3)(b)(ii)(B)(I) or (II);
+924 or
+925 (IV) any offense in another jurisdiction, including a state, federal, or military
+926 court, that is substantially equivalent to an offense under Subsection
+927 (3)(b)(ii)(B)(I), (II), or (III); or
+928 (C) the actor has been previously convicted of a felony violation of any of the
+929 offenses listed in Subsections (3)(b)(ii)(B)(I) through (IV), if the prior offense
+930 was committed within 10 years before the date of the current conviction or the
+931 date of the offense upon which the current conviction is based;
+932 (iii) except as provided in Subsection (3)(b)(i) or (ii), a class A misdemeanor if:
+933 (A) the value of the service[ stolen] is or exceeds $500 but is less than $1,500; or
+934 (B) the actor has been twice before convicted of any of the offenses listed in
+935 Subsections (3)(b)(ii)(B)(I) through (IV), if each prior offense was committed
+936 within 10 years before the date of the current conviction or the date of the
+937 offense upon which the current conviction is based; or
+938 (iv) except as provided in Subsection (3)(b)(ii) or (iii), a class B misdemeanor if the
+939 value of the service is less than $500[ and the theft is not an offense under
+940 Subsection (3)(b)(iii)].
+941 [(c)]
+942 [(i)] (4)(a) An actor who violates this section shall make restitution to the utility or cable
+943 television company for the value of the gas, electricity, water, sewer, or cable
+944 television service consumed in violation of this section plus all reasonable expenses
+945 and costs incurred [on account] as a result of the violation of this section.
+946 [(ii)] (b) Reasonable expenses and costs include expenses and costs for investigation,
+947 disconnection, reconnection, service calls, employee time, and equipment use.
+948 [(4)] (5)(a) The presence on property in the possession of an actor of a device or
+- 28 -
+
+12-10 16:37 H.B. 90
+949 alteration that permits the diversion or use of utility or cable service to avoid the
+950 registration of the use by or on a meter installed by the utility or to otherwise avoid
+951 the recording of use of the service for payment or otherwise avoid payment gives rise
+952 to an inference that the actor in possession of the property installed the device or
+953 caused the alteration if:
+954 (i) the presence of the device or alteration can be attributed only to a deliberate act in
+955 furtherance of an intent to avoid payment for utility or cable television service; and
+956 (ii) the actor charged has received the direct benefit of the reduction of the cost of the
+957 utility or cable television service.
+958 (b) An actor who aids or abets in a prohibited act is a party to the offense under Section
+959 76-2-202.
+960 [(5)] (6)(a) Criminal prosecution under this section does not affect the right of a utility or
+961 cable television company to bring a civil action for redress for damages suffered as a
+962 result of the commission of any of the acts prohibited by this section.
+963 (b) This section does not abridge or alter any other right, action, or remedy otherwise
+964 available to a utility or cable television company.
+965 Section 14. Section 76-6-409.6 is amended to read:
+966 76-6-409.6 . Use of telecommunication device to avoid lawful charge for service.
+967 (1) Terms defined in Sections 76-1-101.5 and [76-6-409.5] 76-6-401 apply to this section.
+968 (2) An actor commits use of a telecommunication device to avoid lawful charge for service
+969 if the actor uses a telecommunication device:
+970 (a) with the intent to avoid the payment of a lawful charge for telecommunication
+971 service; or
+972 (b) with the knowledge that the use of the telecommunication device was to avoid the
+973 payment of a lawful charge for telecommunication service.
+974 (3)[(a)] A violation of Subsection (2) is:
+975 [(i)] (a) except as provided in Subsection (3)(d), a class B misdemeanor, if the value of
+976 the telecommunication service is less than $300 or cannot be ascertained;
+977 [(ii)] (b) except as provided in Subsection (3)(d), a class A misdemeanor, if the value of
+978 the telecommunication service charge is or exceeds $300 but is not more than $1,000;
+979 [(iii)] (c) except as provided in Subsection (3)(d), a third degree felony, if the value of
+980 the telecommunication service is or exceeds $1,000 but is not more than $5,000; or
+981 [(iv)] (d) a second degree felony, if:
+982 [(A)] (i) the value of the telecommunication service is or exceeds $5,000;
+- 29 -
+
+H.B. 90 12-10 16:37
+983 [(B)] (ii) the cloned cellular telephone was used to facilitate the commission of a
+984 felony; or
+985 [(C)] (iii) the actor previously has been convicted of a violation of this section.
+986 [(b) An actor who violates this section is subject to the restitution and civil action
+987 provisions described in Section 76-6-409.10.]
+988 (4)(a)(i) An actor who violates this section shall make restitution to the
+989 telecommunication service provider for the value of the telecommunication
+990 service consumed in the violation plus all reasonable expenses and costs incurred
+991 as a result of the violation.
+992 (ii) Reasonable expenses and costs described in Subsection (4)(a)(i) include expenses
+993 and costs for investigation, service calls, employee time, and equipment use.
+994 (b) A criminal prosecution under this section does not affect the right of a
+995 telecommunication service provider to bring a civil action for redress for damages
+996 suffered as a result of the conduct described in Subsection (2).
+997 (c) This section does not abridge or alter any other right, action, or remedy otherwise
+998 available to a telecommunication service provider.
+999 Section 15. Section 76-6-409.7 is amended to read:
+1000 76-6-409.7 . Possession of unlawful telecommunication device.
+1001 (1)(a) As used in this section:
+1002 (i)(A) "Cloning paraphernalia" means materials that, when possessed in
+1003 combination, are capable of the creation of a cloned cellular telephone.
+1004 (B) "Cloning paraphernalia" includes:
+1005 (I) a scanner to intercept an electronic serial number and mobile identification
+1006 number;
+1007 (II) a cellular telephone;
+1008 (III) a cable;
+1009 (IV) an erasable programmable read-only memory chip;
+1010 (V) an erasable programmable read-only memory burner;
+1011 (VI) a software for programming the cloned telephone with a false electronic
+1012 serial number and mobile identification number combination;
+1013 (VII) a computer containing, for programming, the cloned telephone with a
+1014 false electronic serial number and mobile identification number
+1015 combination; and
+1016 (VIII) a list of electronic serial number and mobile identification number
+- 30 -
+
+12-10 16:37 H.B. 90
+1017 combinations.
+1018 (ii) "Erasable programmable read-only memory" means an integrated circuit memory
+1019 that can be programmed from an external source and erased, for reprogramming,
+1020 by exposure to ultraviolet light.
+1021 (iii) "Intercept" means to electronically capture, record, reveal, or otherwise access
+1022 the signals emitted or received during the operation of a cellular telephone without
+1023 the consent of the sender or receiver, by means of any instrument, device, or
+1024 equipment.
+1025 (iv) "Possess" means to have physical possession or otherwise to exercise control
+1026 over tangible property.
+1027 (b) Terms defined in Sections 76-1-101.5 and [76-6-409.5] 76-6-401 apply to this section.
+1028 (2) An actor commits possession of unlawful telecommunication device if the actor
+1029 knowingly possesses an unlawful telecommunication device.
+1030 (3)(a) Except as provided in Subsection (3)(b) or (3)(c), a violation of Subsection (2) is a
+1031 class B misdemeanor.
+1032 (b) Except as provided in Subsection (3)(c), a violation of Subsection (2) is a third
+1033 degree felony if the actor knowingly possesses five or more unlawful
+1034 telecommunication devices in the same criminal episode.
+1035 (c) A violation of Subsection (2) is a second degree felony if the actor:
+1036 (i) knowingly and unlawfully possesses an instrument capable of intercepting
+1037 electronic serial number and mobile identification number combinations under
+1038 circumstances evidencing an intent to clone; or
+1039 (ii) knowingly and unlawfully possesses cloning paraphernalia under circumstances
+1040 evidencing an intent to clone.
+1041 [(d) An actor who violates this section is subject to the restitution and civil action
+1042 provisions described in Section 76-6-409.10.]
+1043 (4)(a)(i) An actor who violates Subsection (2) shall make restitution to the
+1044 telecommunication service provider for the value of the telecommunication
+1045 service consumed in the violation plus all reasonable expenses and costs incurred
+1046 as a result of the violation.
+1047 (ii) Reasonable expenses and costs described in Subsection (4)(a)(i) include expenses
+1048 and costs for investigation, service calls, employee time, and equipment use.
+1049 (b) A criminal prosecution under this section does not affect the right of a
+1050 telecommunication service provider to bring a civil action for redress for damages
+- 31 -
+
+H.B. 90 12-10 16:37
+1051 suffered as a result of the conduct described in Subsection (2).
+1052 (c) This section does not abridge or alter any other right, action, or remedy otherwise
+1053 available to a telecommunication service provider.
+1054 Section 16. Section 76-6-409.8 is amended to read:
+1055 76-6-409.8 . Sale of an unlawful telecommunication device or material.
+1056 (1)(a) As used in this section, "sell" means to offer to, agree to offer to, or to sell,
+1057 exchange, give, or dispose of an unlawful telecommunication device to another.
+1058 (b) Terms defined in Sections 76-1-101.5 and [76-6-409.5] 76-6-401 apply to this section.
+1059 (2) An actor commits sale of unlawful telecommunication device or material if the actor:
+1060 (a) [ ]intentionally sells an unlawful telecommunication device or material, including
+1061 hardware, data, computer software, or other information or equipment[,] ; and
+1062 (b) [ knowing] knows that the purchaser of the sold telecommunication device or
+1063 material described in Subsection (2)(a), or [a third] another person, intends to use [
+1064 such material] the telecommunication device or material in the manufacture of an
+1065 unlawful telecommunication device as described in Section 76-6-409.9.
+1066 (3)(a) Except as provided in Subsection (3)(b), a violation of Subsection (2) is a third
+1067 degree felony.
+1068 (b) A violation of Subsection (2) is a second degree felony if the offense involves the
+1069 intentional sale of five or more unlawful telecommunication devices within a
+1070 six-month period.
+1071 [(c) An actor who violates this section is subject to the restitution and civil action
+1072 provisions described in Section 76-6-409.10.]
+1073 (4)(a)(i) An actor who violates Subsection (2) shall make restitution to the
+1074 telecommunication service provider for the value of the telecommunication
+1075 service consumed in the violation plus all reasonable expenses and costs incurred
+1076 as a result of the violation.
+1077 (ii) Reasonable expenses and costs described in Subsection (4)(a)(i) include expenses
+1078 and costs for investigation, service calls, employee time, and equipment use.
+1079 (b) A criminal prosecution under this section does not affect the right of a
+1080 telecommunication service provider to bring a civil action for redress for damages
+1081 suffered as a result of the conduct described in Subsection (2).
+1082 (c) This section does not abridge or alter any other right, action, or remedy otherwise
+1083 available to a telecommunication service provider.
+1084 Section 17. Section 76-6-409.9 is amended to read:
+- 32 -
+
+12-10 16:37 H.B. 90
+1085 76-6-409.9 . Manufacture of an unlawful telecommunication device.
+1086 (1) Terms defined in Sections 76-1-101.5 and [76-6-409.5] 76-6-401 apply to this section.
+1087 (2) An actor commits manufacture of unlawful telecommunication device if the actor
+1088 intentionally[ manufactures an unlawful telecommunication device.] :
+1089 (a) produces or assembles an unlawful telecommunication device; or
+1090 (b) modifies, alters, programs, or reprograms a telecommunication device to be capable
+1091 of acquiring or facilitating the acquisition of telecommunication service without the
+1092 consent of the telecommunication service provider.
+1093 (3)(a) Except as provided in Subsection (3)(b), a violation of Subsection (2) is third
+1094 degree felony.
+1095 (b) A violation of Subsection (2) is a second degree felony if the offense involves the
+1096 intentional manufacture of five or more unlawful telecommunication devices within a
+1097 six-month period.
+1098 [(c) An actor who violates this section is subject to the restitution and civil action
+1099 provisions described in Section 76-6-409.10.]
+1100 (4)(a)(i) An actor who violates Subsection (2) shall make restitution to the
+1101 telecommunication service provider for the value of the telecommunication
+1102 service consumed in the violation plus all reasonable expenses and costs incurred
+1103 as a result of the violation.
+1104 (ii) Reasonable expenses and costs described in Subsection (4)(a)(i) include expenses
+1105 and costs for investigation, service calls, employee time, and equipment use.
+1106 (b) A criminal prosecution under this section does not affect the right of a
+1107 telecommunication service provider to bring a civil action for redress for damages
+1108 suffered as a result of the conduct described in Subsection (2).
+1109 (c) This section does not abridge or alter any other right, action, or remedy otherwise
+1110 available to a telecommunication service provider.
+1111 Section 18. Section 76-6-410 is amended to read:
+1112 76-6-410 . Theft by custodian of property pursuant to repair or rental agreement.
+1113 (1) Terms defined in [Section] Sections 76-1-101.5 and 76-6-401 apply to this section.
+1114 (2) An actor commits theft by custodian of property pursuant to repair or rental agreement
+1115 if:
+1116 (a)(i) the actor has custody of property pursuant to an agreement between the actor or
+1117 another person and the property's owner;
+1118 (ii) the actor or another person is to perform for compensation a specific service for
+- 33 -
+
+H.B. 90 12-10 16:37
+1119 the property's owner involving the maintenance, repair, or use of the owner's
+1120 property; and
+1121 (iii) the actor intentionally uses or operates the owner's property, without the consent
+1122 of the owner, for the actor's own purposes in a manner constituting a gross
+1123 deviation from the agreed purpose; or
+1124 (b)(i) the actor has custody of any property pursuant to a rental or lease agreement in
+1125 which the property is to be returned in a specified manner or at a specified time;
+1126 and
+1127 (ii) the actor intentionally fails to comply with the terms of the agreement concerning
+1128 return so as to render such failure a gross deviation from the agreement.
+1129 (3) A violation of Subsection (2) is:
+1130 (a) a second degree felony if[ the]:
+1131 (i) the value of the property is or exceeds $5,000;[ or]
+1132 (ii) the property [stolen ]is a firearm; or
+1133 (iii) the property is an operable motor vehicle;
+1134 (b) except as provided in Subsection (3)(a), a third degree felony if:
+1135 (i) the value of the property is or exceeds $1,500 but is less than $5,000;
+1136 (ii) the property is:
+1137 (A) a catalytic converter as defined under Section 76-6-1402; or
+1138 (B) 25 pounds or more of a suspect metal item[ as defined under Section
+1139 76-6-1402] if the value is less than $5,000 and the suspect metal item is made
+1140 of or contains aluminum or copper and is not a lead battery;
+1141 (iii) the value of the property is or exceeds $500 and the actor has been twice before
+1142 convicted of any of the following offenses, if each prior offense was committed
+1143 within 10 years before the date of the current conviction or the date of the offense
+1144 upon which the current conviction is based and at least one of those convictions is
+1145 for a class A misdemeanor:
+1146 (A) any theft, any robbery, or any burglary with intent to commit theft;
+1147 (B) any offense under Part 5, Fraud;
+1148 (C) any attempt to commit any offense under Subsection (3)(b)(iii)(A) or (B); or
+1149 (D) any offense in another jurisdiction, including a state, federal, or military court,
+1150 that is substantially equivalent to an offense under Subsection (3)(b)(iii)(A),
+1151 (B), or (C); or
+1152 (iv) the actor has been previously convicted of a felony violation of any of the
+- 34 -
+
+12-10 16:37 H.B. 90
+1153 offenses listed in Subsections (3)(b)(iii)(A) through (D), if the prior offense was
+1154 committed within 10 years before the date of the current conviction or the date of
+1155 the offense upon which the current conviction is based;
+1156 (c) except as provided in Subsection (3)(a) or (b), a class A misdemeanor if:
+1157 (i) the value of the property [stolen ]is or exceeds $500 but is less than $1,500; or
+1158 (ii) the actor has been twice before convicted of any of the offenses listed in
+1159 Subsections (3)(b)(iii)(A) through (D), if each prior offense was committed within
+1160 10 years before the date of the current conviction or the date of the offense upon
+1161 which the current conviction is based; or
+1162 (d) except as provided in Subsection (3)(a), (b), or (c), a class B misdemeanor if the
+1163 value of the property stolen is less than $500[ and the theft is not an offense under
+1164 Subsection (3)(c)].
+1165 Section 19. Section 76-6-410.5 is amended to read:
+1166 76-6-410.5 . Theft of a rental vehicle.
+1167 (1)(a) As used in this section:
+1168 (i) "Motor vehicle" means a self-propelled vehicle that is intended primarily for use
+1169 and operation on the highways.
+1170 (ii) "Rental agreement" means a written agreement stating the terms and conditions
+1171 governing the use of a motor vehicle provided by a rental company.
+1172 (iii) "Rental company" means a person or organization in the business of providing
+1173 motor vehicles to the public.
+1174 (iv) "Renter" means a person or organization obtaining the use of a motor vehicle
+1175 from a rental company under the terms of a rental agreement.
+1176 (b) Terms defined in Section 76-1-101.5 and 76-6-401 apply to this section.
+1177 (2) An actor commits theft of a rental vehicle if the actor:
+1178 (a) is a renter; and
+1179 (b) without notice to and permission of the rental company, knowingly fails without
+1180 good cause to return the vehicle within 72 hours after the time established for the
+1181 return in the rental agreement.
+1182 (3) A violation of Subsection (2) is a second degree felony.
+1183 (4) If a motor vehicle is not rented on a periodic tenancy basis, the rental company shall
+1184 include the following information, legibly written, as part of the terms of the rental
+1185 agreement:
+1186 (a) the date and time the motor vehicle is required to be returned; and
+- 35 -
+
+H.B. 90 12-10 16:37
+1187 (b) the maximum penalties under state law if the motor vehicle is not returned within 72
+1188 hours from the date and time stated in compliance with Subsection (4)(a).
+1189 Section 20. Section 76-6-413 is amended to read:
+1190 76-6-413 . Release of a fur-bearing animal.
+1191 (1) Terms defined in [Section] Sections 76-1-101.5 and 76-6-401 apply to this section.
+1192 (2) An actor commits release of a fur-bearing animal if the actor intentionally and without
+1193 permission of the owner releases a fur-bearing animal raised for commercial purposes.
+1194 (3)(a) Except as provided in Subsection (3)(b), a violation of Subsection (2) is a third
+1195 degree felony.
+1196 (b) A violation of Subsection (2) is a second degree felony if the value of the property is
+1197 or exceeds $5,000.
+1198 (4) The Legislature finds that the release of a fur-bearing animal raised for commercial
+1199 purposes subjects the animal to unnecessary suffering through deprivation of food and
+1200 shelter and compromises the animal's genetic integrity, thereby permanently depriving
+1201 the owner of substantial value.
+1202 (5) An actor who violates Subsection (2) is civilly liable for three times the amount of
+1203 actual damages, if any sustained by the plaintiff, and for costs of suit and reasonable
+1204 attorney fees.
+1205 Section 21. Section 76-6-414 is amended to read:
+1206 76-6-414 . Theft resulting in economic interruption.
+1207 (1)(a) As used in this section:
+1208 (i) "Business" means the same as that term is defined in Section 76-6-113.
+1209 (ii) "Economic interruption" means the same as that term is defined in Section
+1210 76-6-113.
+1211 [(ii)] (iii) "Governmental entity" means the same as that term is defined in Section
+1212 76-6-113.
+1213 [(iii) "Economic interruption" means the same as that term is defined in Section
+1214 76-6-113.]
+1215 (b) Terms defined in Sections 76-1-101.5 and 76-6-401 apply to this section.
+1216 (2) An actor commits theft resulting in economic interruption if:
+1217 (a)(i) the actor intentionally, knowingly, recklessly, or negligently obtains or
+1218 exercises unauthorized control over a business's or governmental entity's property;
+1219 and
+1220 (ii) the actor's conduct described in Subsection (2)(a)(i) is committed with the intent
+- 36 -
+
+12-10 16:37 H.B. 90
+1221 to deprive the business or governmental entity of the property; and
+1222 (b) the actor's actions [under] described in Subsection (2)(a) cause an economic
+1223 interruption for the business or governmental entity.
+1224 (3)(a) Except as provided in Subsection (3)(b) or (c), a violation of Subsection (2) is a
+1225 class A misdemeanor.
+1226 (b) Except as provided in Subsection (3)(c), a violation of Subsection (2) is a third
+1227 degree felony if the actor has two prior convictions for a violation of Subsection (2)
+1228 within five years before the day on which the actor committed the most recent
+1229 violation of Subsection (2).
+1230 (c) A violation of Subsection (2) is a second degree felony if the actor has at least three
+1231 prior convictions for a violation of Subsection (2) within five years before the day on
+1232 which the actor committed the most recent violation of Subsection (2).
+1233 (4) It is not a defense under this section that the actor did not know that the victim is a
+1234 business or governmental entity.
+1235 (5) A prior conviction used for a penalty enhancement under Subsection (3)(b) or (c) is a
+1236 conviction that is from a separate criminal episode than:
+1237 (a) the most recent violation of Subsection (2); and
+1238 (b) any other prior conviction that is used to enhance the penalty for the most recent
+1239 violation of Subsection (2).
+1240 (6) The prosecuting attorney, or the grand jury if an indictment is returned, shall include
+1241 notice in the information or indictment that the offense is subject to an enhancement
+1242 under Subsection (3)(b) or (c).
+1243 Section 22. Section 76-6-415 is amended to read:
+1244 76-6-415 . Metal or catalytic converter theft.
+1245 (1)(a) As used in this section:
+1246 (i) "Catalytic converter" means the same as that term is defined in Section 76-6-1402.
+1247 (ii) "Ferrous metal" means the same as that term is defined in Section 76-6-1402.
+1248 (iii)(A) "Metal" means nonferrous metal, ferrous metal, or regulated metal.
+1249 (B) "Metal" includes suspect metal items.
+1250 (C) "Metal" does not include jewelry.
+1251 (iv) "Nonferrous metal" means the same as that term is defined in Section 76-6-1402.
+1252 (v) "Regulated metal" means the same as that term is defined in Section 76-6-1402.
+1253 [(vi) "Suspect metal items" means the same as that term is defined in Section
+1254 76-6-1402.]
+- 37 -
+
+H.B. 90 12-10 16:37
+1255 (b) Terms defined in Sections 76-1-101.5 and 76-6-401 apply to this section.
+1256 (2) An actor commits metal or catalytic converter theft if the actor:
+1257 (a) [ ]obtains or exercises unauthorized control over another person's metal or catalytic
+1258 converter; and
+1259 (b) the actor's conduct described in (2)(a) is committed with a purpose to deprive the
+1260 person of the person's metal or catalytic converter.
+1261 (3) A violation of Subsection (2) is:
+1262 (a) a second degree felony if:
+1263 (i) the value[ of the metal] of the property is or exceeds $5,000; or
+1264 (ii) the [metal] property is [stolen] taken from the person of another;
+1265 (b) except as provided in Subsection (3)(a), a third degree felony if:
+1266 (i) the value of the property is or exceeds $1,500 but is less than $5,000;
+1267 (ii) the property is:
+1268 (A) a catalytic converter; or
+1269 (B) 25 pounds or more of a suspect metal item if the value is less than $5,000 and
+1270 the suspect metal item is made of or contains aluminum or copper and is not a
+1271 lead battery;
+1272 (iii) the value of the [metal] property is or exceeds $500 and the actor has been twice
+1273 before convicted of any of the following offenses, if each prior offense was
+1274 committed within 10 years before the date of the current conviction or the date of
+1275 the offense upon which the current conviction is based and at least one of those
+1276 convictions is for a class A misdemeanor:
+1277 (A) any theft, any robbery, or any burglary with intent to commit theft;
+1278 (B) any offense under Part 5, Fraud; or
+1279 (C) any attempt to commit any offense under Subsection (3)(b)(iii)(A) or (B);
+1280 (iv)(A) the value of the [metal] property is or exceeds $500 but is less than $1,500;
+1281 (B) the theft occurs on a property where the actor has committed any theft within
+1282 the past five years; and
+1283 (C) the actor has received written notice from the merchant prohibiting the actor
+1284 from entering the property [pursuant to] in accordance with Subsection
+1285 78B-3-108(4); or
+1286 (v) the actor has been previously convicted of a felony violation of any of the
+1287 offenses listed in Subsections (3)(b)(iii)(A) through [(3)(b)(iii)(C)] (C), if the prior
+1288 offense was committed within 10 years before the date of the current conviction or
+- 38 -
+
+12-10 16:37 H.B. 90
+1289 the date of the offense upon which the current conviction is based;
+1290 (c) except as provided in Subsection (3)(a) or (b), a class A misdemeanor if:
+1291 (i) the value of the [metal stolen] property is or exceeds $500 but is less than $1,500;
+1292 (ii)(A) the value of the [metal] property is less than $500;
+1293 (B) the theft occurs on a property where the actor has committed any theft within
+1294 the past five years; and
+1295 (C) the actor has received written notice from the merchant prohibiting the actor
+1296 from entering the property [pursuant to] in accordance with Subsection
+1297 78B-3-108(4); or
+1298 (iii) the actor has been twice before convicted of any of the offenses listed in
+1299 Subsections (3)(b)(iii)(A) through [(3)(b)(iii)(C)] (C), if each prior offense was
+1300 committed within 10 years before the date of the current conviction or the date of
+1301 the offense upon which the current conviction is based; or
+1302 (d) except as provided in Subsection (3)(a), (b), or (c), a class B misdemeanor if the
+1303 value of the [metal stolen ] property is less than $500[ and the theft is not an offense
+1304 under Subsection (3)(c)].
+1305 Section 23. Section 76-6-602 is amended to read:
+1306 76-6-602 . Retail theft.
+1307 (1) Terms defined in Sections 76-1-101.5 and 76-6-601 apply to this section.
+1308 (2) An actor commits retail theft if the actor knowingly:
+1309 (a) takes possession of, conceals, carries away, transfers or causes to be carried away or
+1310 transferred, any merchandise displayed, held, stored, or offered for sale in a retail
+1311 mercantile establishment with the intention of:
+1312 (i) retaining the merchandise without paying the retail value of the merchandise; or
+1313 (ii) depriving the merchant permanently of the possession, use or benefit of such
+1314 merchandise without paying the retail value of the merchandise;
+1315 (b)(i) alters, transfers, or removes any label, price tag, marking, indicia of value, or
+1316 any other markings which aid in determining value of any merchandise displayed,
+1317 held, stored, or offered for sale, in a retail mercantile establishment; and
+1318 (ii) attempts to purchase the merchandise described in Subsection (2)(b)(i) personally
+1319 or in [consort] concert with another individual at less than the retail value with the
+1320 intention of depriving the merchant of the retail value of the merchandise;
+1321 (c) transfers any merchandise displayed, held, stored, or offered for sale in a retail
+1322 mercantile establishment from the container in or on which the merchandise is
+- 39 -
+
+H.B. 90 12-10 16:37
+1323 displayed to any other container with the intention of depriving the merchant of the
+1324 retail value of the merchandise;
+1325 (d) under-rings with the intention of depriving the merchant of the retail value of the
+1326 merchandise; or
+1327 (e) removes a shopping cart from the premises of a retail mercantile establishment with
+1328 the intent of depriving the merchant of the possession, use, or benefit of the shopping
+1329 cart.
+1330 (3) A violation of Subsection (2) is:
+1331 (a) a second degree felony if[ the]:
+1332 (i) the retail value of the merchandise or shopping cart is or exceeds $5,000; or
+1333 (ii) the merchandise[ stolen] is a firearm[ or an operable motor vehicle];
+1334 (b) except as provided in Subsection (3)(a), a third degree felony if:
+1335 (i) the retail value of the merchandise is or exceeds $1,500 but is less than $5,000;
+1336 (ii) the retail value of the merchandise or shopping cart is or exceeds $500 and the
+1337 actor has been twice before convicted of any of the following offenses, if each
+1338 prior offense was committed within 10 years before the date of the current
+1339 conviction or the date of the offense upon which the current conviction is based
+1340 and at least one of those convictions is for a class A misdemeanor:
+1341 (A) any theft, any robbery, or any burglary with intent to commit theft;
+1342 (B) any offense under Part 5, Fraud;
+1343 (C) any attempt to commit any offense under Subsection (3)(b)(ii)(A) or (B); or
+1344 (D) any offense in another jurisdiction, including a state, federal, or military court,
+1345 that is substantially equivalent to an offense under Subsection (3)(b)(ii)(A), (B),
+1346 or (C);
+1347 (iii)(A) the retail value of merchandise or shopping cart is or exceeds $500 but is
+1348 less than $1,500;
+1349 (B) the theft occurs in a retail mercantile establishment or on the premises of a
+1350 retail mercantile establishment where the offender has committed any theft
+1351 within the past five years; and
+1352 (C) the offender has received written notice from the merchant prohibiting the
+1353 offender from entering the retail mercantile establishment or premises of a
+1354 retail mercantile establishment [pursuant to] in accordance with Subsection
+1355 78B-3-108(4); or
+1356 (iv) the actor has been previously convicted of a felony violation of any of the
+- 40 -
+
+12-10 16:37 H.B. 90
+1357 offenses listed in Subsections (3)(b)(ii)(A) through (D), if the prior offense was
+1358 committed within 10 years before the date of the current conviction or the date of
+1359 the offense upon which the current conviction is based;
+1360 (c) except as provided in Subsection (3)(a) or (b), a class A misdemeanor if:
+1361 (i) the retail value of the merchandise or shopping cart[ stolen] is or exceeds $500 but
+1362 is less than $1,500;
+1363 (ii)(A) the retail value of merchandise or shopping cart is less than $500;
+1364 (B) the theft occurs in a retail mercantile establishment or premises of a retail
+1365 mercantile establishment where the offender has committed any theft within
+1366 the past five years; and
+1367 (C) the offender has received written notice from the merchant prohibiting the
+1368 offender from entering the retail mercantile establishment or premises of a
+1369 retail mercantile establishment [pursuant to] in accordance with Subsection
+1370 78B-3-108(4); or
+1371 (iii) the actor has been twice before convicted of any of the offenses listed in
+1372 Subsections (3)(b)(ii)(A) through (D), if each prior offense was committed within
+1373 10 years before the date of the current conviction or the date of the offense upon
+1374 which the current conviction is based; or
+1375 (d) except as provided in Subsection (3)(a), (b), or (c), a class B misdemeanor if the
+1376 retail value of the merchandise or shopping cart [stolen ]is less than $500[ and the
+1377 theft is not an offense under Subsection (3)(c)].
+1378 (4)(a) A court shall impose the mandatory jail sentence described in Subsection (4)(b),
+1379 and may not suspend any portion of the jail sentence or grant early release, if:
+1380 (i) the court suspends the imposition of a prison sentence for a felony conviction
+1381 under this section or sentences an actor for a misdemeanor violation of this section;
+1382 (ii)(A) the violation is the actor's second or subsequent conviction for any level of
+1383 offense under this section; or
+1384 (B) the actor previously has been convicted of a criminal violation in another
+1385 jurisdiction, including a state or federal court, that is substantially equivalent to
+1386 the violation of this section; and
+1387 (iii) the actor previously has been convicted of reentry of a removed alien under 8
+1388 U.S.C. Sec. 1326.
+1389 (b) The mandatory jail sentences referred to in Subsection (4)(a) are:
+1390 (i) for a felony or a class A misdemeanor, 360 days in jail;
+- 41 -
+
+H.B. 90 12-10 16:37
+1391 (ii) for a class B misdemeanor, 180 days in jail; and
+1392 (iii) for a class C misdemeanor, 90 days in jail.
+1393 (c)(i) Except as provided in Subsection (4)(c)(ii), an actor who is subject to a
+1394 mandatory jail sentence under Subsection (4)(a) may not be released to the federal
+1395 Immigration and Customs Enforcement Agency of the United States Department
+1396 of Homeland Security for deportation until the actor has served the entire jail
+1397 sentence described in Subsection (4)(b).
+1398 (ii) An actor may be released to the federal Immigration and Customs Enforcement
+1399 Agency of the United States Department of Homeland Security for deportation at
+1400 any time during the 14-day period before the final day of the actor's jail sentence
+1401 described in Subsection (4)(b).
+1402 Section 24. Repealer.
+1403 This bill repeals:
+1404 Section 76-6-402.5, Defense regarding metal dealers.
+1405 Section 76-6-403, Theft -- Evidence to support accusation.
+1406 Section 76-6-409.5, Definitions.
+1407 Section 76-6-409.10, Payment of restitution -- Civil action -- Other remedies retained.
+1408 Section 76-6-412.1, Civil remedy for animal theft.
+1409 Section 25. Effective Date.
+1410 This bill takes effect on May 5, 2027.
+- 42 -
