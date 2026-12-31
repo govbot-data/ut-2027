@@ -119,6 +119,9 @@
     "division_id": "ocd-division/country:us/state:ut"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-31T14:27:23Z"
+    "logs_latest_update": "2026-12-31T14:27:23Z",
+    "text_extraction_latest_update": "2026-12-31T14:28:01.787361Z",
+    "text_extraction_from_logs_update": "2026-12-31T14:27:23Z",
+    "text_extraction_from_content_update": ""
   }
 }
