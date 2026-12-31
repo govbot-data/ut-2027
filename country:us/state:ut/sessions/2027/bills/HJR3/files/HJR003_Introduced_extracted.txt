@@ -1,0 +1,70 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-10 13:20 H.J.R. 3
+1 Joint Rules Resolution - Constitutional Review Notes
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Grant Amjad Miller
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This joint rules resolution enacts provisions related to constitutional review notes.
+6 Highlighted Provisions:
+7 This resolution:
+8 ▸ requires the legislative general counsel to prepare a constitutional review note for certain
+9 legislation; and
+1 0 ▸ requires the Office of Legislative Research and General Counsel to make a constitutional
+11 review note available on the legislation's webpage.
+12 Money Appropriated in this Bill:
+13 None
+14 Other Special Clauses:
+15 This resolution provides a special effective date.
+16 Legislative Rules Affected:
+17 ENACTS:
+18 JR4-2-402
+19
+20 Be it resolved by the Legislature of the state of Utah:
+21 Section 1. JR4-2-402 is enacted to read:
+22 JR4-2-402 . Constitutional review notes.
+23 (1) The legislative general counsel shall prepare a constitutional review note for legislation,
+24 including each amended version and substitute legislation, if the legislative general
+25 counsel determines that there is a high probability that a court would find the legislation
+26 unconstitutional under the Utah Constitution or the United States Constitution.
+27 (2) For purposes of this rule, there is a high probability that a court would find legislation
+28 unconstitutional if:
+29 (a)(i) a controlling decision directly addresses the relevant constitutional issue and is
+30 materially on point;
+H.J.R.
+3
+
+H.J.R. 3 12-10 13:20
+31 (ii) under the controlling decision described in Subsection (2)(a)(i), a court would
+32 likely be required to hold the legislation unconstitutional; and
+33 (iii) the principal argument supporting the constitutionality of the legislation would
+34 require a court to:
+35 (A) overrule the controlling decision; or
+36 (B) materially narrow, limit, or distinguish the controlling decision in a manner
+37 not supported by binding precedent; or
+38 (b)(i) the legislation is contrary to the plain language of the Utah Constitution or the
+39 United States Constitution; and
+40 (ii) there is no reasonable interpretation of the constitutional text under which the
+41 legislation would be constitutional.
+42 (3) In a constitutional review note, the legislative general counsel shall include only the
+43 following:
+44 (a) a brief description of the constitutional provision at issue; and
+45 (b) a statement that the legislation meets the criteria described in this rule.
+46 (4) The Office of Legislative Research and General Counsel shall make any constitutional
+47 review note available on the legislation's webpage.
+48 (5) A constitutional review is not an official part of the legislation.
+49 Section 2. Effective Date.
+50 This resolution takes effect on May 5, 2027.
+- 2 -

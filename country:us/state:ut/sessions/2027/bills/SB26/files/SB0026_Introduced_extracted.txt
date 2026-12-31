@@ -1,0 +1,351 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-04 15:38 S.B. 26
+1 Telecommunications Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Todd Weiler
+House Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Revenue and Taxation Interim Committee recommended this bill.
+6 Legislative Vote: 12 voting for 1 voting against 5 absent
+7 General Description:
+8 This bill modifies provisions related to telecommunications.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ imposes a 988 suicide prevention lifeline service charge on each access line within the
+12 state, beginning on July 1, 2027;
+1 3 ▸ provides for the administration of the 988 suicide prevention lifeline service charge;
+1 4 ▸ directs the State Tax Commission to deposit revenue collected from the 988 suicide
+15 prevention lifeline service charge into the Statewide Behavioral Health Crisis Response
+16 Account;
+1 7 ▸ directs the Public Service Commission to reduce the access line charge required for the
+18 Universal Public Telecommunications Service Support Fund by a specified amount; and
+1 9 ▸ makes technical and conforming changes.
+20 Money Appropriated in this Bill:
+2 1 This bill appropriates $400,000 in operating and capital budgets for fiscal year 2028, all of
+2 2 which is from the General Fund.
+2 3 This bill appropriates ($4,296,000) in restricted fund and account transfers for fiscal year 2028,
+2 4 all of which is from the General Fund.
+25 Other Special Clauses:
+26 None
+27 Utah Code Sections Affected:
+28 AMENDS:
+29 26B-1-324, as last amended by Laws of Utah 2025, First Special Session, Chapter 16
+30 54-8b-15, as last amended by Laws of Utah 2025, Chapter 60
+S.B.
+26
+
+S.B. 26 12-04 15:38
+31 ENACTS:
+32 69-2-406, Utah Code Annotated 1953
+33
+34 Be it enacted by the Legislature of the state of Utah:
+35 Section 1. Section 26B-1-324 is amended to read:
+36 26B-1-324 . Statewide Behavioral Health Crisis Response Account -- Creation --
+37 Administration -- Permitted uses -- Reporting.
+38 (1) There is created a restricted account within the General Fund known as the "Statewide
+39 Behavioral Health Crisis Response Account," consisting of:
+40 (a) proceeds from the 988 suicide prevention lifeline service charge imposed under
+41 Section 69-2-406;
+42 [(a)] (b) money appropriated or otherwise made available by the Legislature; and
+43 [(b)] (c) contributions of money, property, or equipment from federal agencies, political
+44 subdivisions of the state, or other persons.
+45 (2)(a) Subject to [appropriations by the Legislature and any contributions to the account
+46 described in Subsection (1)(b)] money deposited into the account under Subsection (1),
+47 the division shall disburse funds in the account only for the purpose of support or
+48 implementation of services or enhancements of those services in order to rapidly,
+49 efficiently, and effectively deliver 988 services in the state.
+50 (b) Funds distributed from the account to county local mental health and substance
+51 abuse authorities for the provision of crisis services are not subject to the 20% county
+52 match described in Sections 17-77-201 and 17-77-301.
+53 (c) After consultation with the Behavioral Health Crisis Response Committee created in
+54 Section 63C-18-202, and local substance use authorities and local mental health
+55 authorities described in Sections 17-77-201 and 17-77-301, the division shall expend
+56 funds from the account on any of the following programs:
+57 (i) the Statewide Mental Health Crisis Line, as defined in Section 26B-5-610,
+58 including coordination with 911 emergency service, as defined in Section 69-2-102,
+59 and coordination with local substance abuse authorities as described in Section
+60 17-77-201, and local mental health authorities, described in Section 17-77-301;
+61 (ii) mobile crisis outreach teams as defined in Section 26B-5-609, distributed in
+62 accordance with rules made by the division in accordance with Title 63G, Chapter
+63 3, Utah Administrative Rulemaking Act;
+64 (iii) behavioral health receiving centers as defined in Section 26B-5-114;
+- 2 -
+
+12-04 15:38 S.B. 26
+65 (iv) stabilization services as described in Section 26B-5-101;
+66 (v) mental health crisis services, as defined in Section 26B-5-101, provided by local
+67 substance abuse authorities as described in Section 17-77-201 and local mental
+68 health authorities described in Section 17-77-301 to provide prolonged mental
+69 health services for up to 90 days after the day on which an individual experiences
+70 a mental health crisis as defined in Section 26B-5-101;
+71 (vi) crisis intervention training for first responders, as that term is defined in Section
+72 78B-4-501;
+73 (vii) crisis worker certification training for first responders, as that term is defined in
+74 Section 78B-4-501;
+75 (viii) frontline support for the SafeUT Crisis Line; or
+76 (ix) suicide prevention gatekeeper training for first responders, as that term is defined
+77 in Section 78B-4-501.
+78 (d) If the Legislature appropriates money to the account for a purpose described in
+79 Subsection (2)(c), the division shall use the appropriation for that purpose.
+80 (3) Subject to [appropriations by the Legislature and any contributions to the account
+81 described in Subsection (1)(b)] money deposited into the account under Subsection (1),
+82 the division may expend funds in the account for administrative costs that the division
+83 incurs related to administering the account.
+84 (4) Notwithstanding Subsection (2)(c), allocations made to local substance use authorities
+85 and local mental health authorities for behavioral health receiving centers or mobile
+86 crisis outreach teams before the end of fiscal year 2023 shall be maintained through
+87 fiscal year 2027, subject to appropriation.
+88 (5)(a) As used in this Subsection (5):
+89 (i) "Health benefit plan" means the same as that term is defined in Section 31A-1-301.
+90 (ii) "Mental health service provider" means a behavioral health receiving center or
+91 mobile crisis outreach team.
+92 (b) The department shall coordinate with each mental health service provider that
+93 receives state funds to determine which health benefit plans, if any, have not
+94 contracted or have refused to contract with the mental health service provider at usual
+95 and customary rates for the services provided by the mental health service provider.
+96 (c) In each year that the department identifies a health benefit plan that meets the
+97 description in Subsection (5)(b), the department shall provide a report on the
+98 information gathered under Subsection (5)(b) to the Health and Human Services
+- 3 -
+
+S.B. 26 12-04 15:38
+99 Interim Committee at or before the committee's October meeting.
+100 Section 2. Section 54-8b-15 is amended to read:
+101 54-8b-15 . Universal Public Telecommunications Service Support Fund --
+102 Commission duties -- Charges -- Lifeline program.
+103 (1) For purposes of this section:
+104 (a) "Broadband Internet access service" means the same as that term is defined in 47
+105 C.F.R. Sec. 8.2.
+106 (b) "Carrier of last resort" means a rate-of-return regulated:
+107 (i) incumbent telephone corporation; or
+108 (ii) telecommunications corporation that, under Section 54-8b-2.1:
+109 (A) has a certificate of public convenience and necessity to provide local
+110 exchange service; and
+111 (B) has an obligation to provide public telecommunications service to any
+112 customer or class of customers that requests service within the local exchange.
+113 (c) "Connection" means an authorized session that uses Internet protocol or a
+114 functionally equivalent technology standard to enable an end-user to initiate or
+115 receive a call from the public switched network.
+116 (d) "Fund" means the Universal Public Telecommunications Service Support Fund
+117 established in this section.
+118 (e) "Rate-of-return regulated" means subject to regulation under Section 54-4-4.
+119 (f) "Wholesale broadband Internet access service" means the end-user loop component
+120 of Internet access provided by a carrier of last resort that is used to provide, at retail:
+121 (i) combined consumer voice and broadband Internet access; or
+122 (ii) stand-alone, consumer, broadband-only Internet access.
+123 (2)(a) There is established an expendable special revenue fund known as the "Universal
+124 Public Telecommunications Service Support Fund."
+125 (b) The fund shall provide a mechanism for a qualifying carrier of last resort to obtain
+126 specific, predictable, and sufficient funds to deploy and manage, for the purpose of
+127 providing service to end-users, networks capable of providing:
+128 (i) access lines;
+129 (ii) connections; or
+130 (iii) wholesale broadband Internet access service.
+131 (c) The commission shall develop, by rule made in accordance with Title 63G, Chapter
+132 3, Utah Administrative Rulemaking Act, and consistent with this section, policies and
+- 4 -
+
+12-04 15:38 S.B. 26
+133 procedures to govern the administration of the fund.
+134 (3) Subject to this section, the commission shall use funds in the Universal Public
+135 Telecommunications Service Support Fund to:
+136 (a) fund the hearing and speech impaired program described in Section 54-8b-10;
+137 (b) fund a lifeline program that covers the reasonable cost to an eligible
+138 telecommunications carrier, as determined by the commission, to offer lifeline
+139 service consistent with the Federal Communications Commission's lifeline program
+140 for low-income consumers; and
+141 (c) fund, for the purpose of providing service to end-users, a carrier of last resort's
+142 deployment and management of networks capable of providing:
+143 (i) access lines;
+144 (ii) connections; or
+145 (iii) wholesale broadband Internet access service that is consistent with Federal
+146 Communications Commission rules.
+147 (4) A carrier of last resort is eligible for payment from the Universal Public
+148 Telecommunications Service Support Fund if:
+149 (a) the carrier of last resort provides the services described in Subsections (3)(c)(i)
+150 through (iii); and
+151 (b) the carrier of last resort's reasonable costs, as determined by the commission, to
+152 provide public telecommunications service and wholesale broadband Internet access
+153 service are greater than the sum of:
+154 (i) the carrier of last resort's revenue from basic residential service considered
+155 affordable by the commission;
+156 (ii) the carrier of last resort's regulated revenue derived from providing other public
+157 telecommunications service;
+158 (iii) the carrier of last resort's revenue from rates approved by the Federal
+159 Communications Commission for wholesale broadband Internet access service;
+160 and
+161 (iv) the amount the carrier of last resort receives from federal universal service funds.
+162 (5) A carrier of last resort that qualifies for funds under this section:
+163 (a) is entitled to a rate of return equal to the weighted average cost of capital rate of
+164 return prescribed by the Federal Communications Commission for rate-of-return
+165 regulated carriers; and
+166 (b) may use any depreciation method allowed by the Federal Communications
+- 5 -
+
+S.B. 26 12-04 15:38
+167 Commission.
+168 (6)(a) The commission shall determine if a carrier of last resort is correctly applying a
+169 depreciation method described in Subsection (5)(b).
+170 (b) If the commission determines under Subsection (6)(a) that a carrier of last resort is
+171 incorrectly applying a depreciation method or that the carrier of last resort is not
+172 using a depreciation method allowed by the Federal Communications Commission,
+173 the commission shall issue an order that provides corrections to the carrier of last
+174 resort's method of depreciation.
+175 (7) A carrier of last resort that receives funds from the Universal Public
+176 Telecommunications Service Support Fund may only use the funds in accordance with
+177 this section within the area for which the carrier of last resort has a carrier of last resort
+178 obligation.
+179 (8)(a) Except as provided in Subsection (8)(b), each access line provider and each
+180 connection provider shall contribute to the Universal Public Telecommunications
+181 Service Support Fund through an explicit charge assessed by the commission on the
+182 access line provider or connection provider.
+183 (b) The charge described in Subsection (8)(a) does not apply to a prepaid wireless
+184 telecommunications service, as defined in Section 69-2-405, that is subject to the
+185 service charge described in Subsection 69-2-405(2)(b).
+186 (9) [The] Subject to Subsection (10), the commission shall calculate the amount of each
+187 explicit charge described in Subsection (8) using a method developed by the commission
+188 by rule made in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking
+189 Act, that:
+190 (a) does not discriminate against:
+191 (i) any access line or connection provider; or
+192 (ii) the technology used by any access line or connection provider;
+193 (b) is competitively neutral; and
+194 (c) is a function of an access line or connection provider's:
+195 (i) annual intrastate revenue;
+196 (ii) number of access lines or connections in the state; or
+197 (iii) a combination of an access line or connection provider's annual intrastate
+198 revenue and number of access lines or connections in the state.
+199 [(10) The commission shall develop the method described in Subsection (9) before January
+200 1, 2018.]
+- 6 -
+
+12-04 15:38 S.B. 26
+201 (10) For a fiscal year beginning on or after July 1, 2027, the commission shall reduce the
+202 amount of each explicit charge described in Subsection (8) by 16 cents.
+203 (11) An access line or connection provider that provides mobile telecommunications
+204 service shall contribute to the Universal Public Telecommunications Service Support
+205 Fund only to the extent permitted by the Mobile Telecommunications Sourcing Act, 4
+206 U.S.C. Sec. 116 et seq.
+207 (12) Nothing in this section shall be construed to enlarge or reduce the commission's
+208 jurisdiction or authority, as provided in other provisions of this title.
+209 (13) A person that fails to make a required contribution to the fund created by this section,
+210 or that fails to comply with a commission directive concerning the person's books,
+211 records, or other information required by the commission to administer this section, is
+212 subject to applicable penalties.
+213 (14) Nothing in this section gives the commission the authority:
+214 (a) to regulate broadband Internet access service;
+215 (b) to require a carrier of last resort to provide broadband Internet access service; or
+216 (c) assess a contribution in violation of the Internet Tax Freedom Act, 47 U.S.C. Sec.
+217 151 note.
+218 (15)(a) A facilities-based or nonfacilities-based wireless telecommunication provider is
+219 eligible for distributions from the Universal Telecommunications Service Support
+220 Fund under the lifeline program described in Subsection (3)(b) for providing lifeline
+221 service that is consistent with the Federal Communications Commission's lifeline
+222 program for low-income consumers.
+223 (b) Except as provided in Subsection (15)(c), the commission may impose reasonable
+224 conditions for providing a distribution to a wireless telecommunication provider
+225 under the lifeline program described in Subsection (3)(b).
+226 (c) The commission may not require a wireless telecommunication provider to offer
+227 unlimited local calling to a lifeline customer as a condition of receiving a distribution
+228 under the lifeline program described in Subsection (3)(b).
+229 (16) The commission shall report to the Public Utilities, Energy, and Technology Interim
+230 Committee each year before November 1 regarding:
+231 (a) the contribution method described in Subsection (9);
+232 (b) the amount of distributions from and contributions to the Universal Public
+233 Telecommunications Service Support Fund during the last fiscal year;
+234 (c) the availability of services for which Subsection (3) permits Universal Public
+- 7 -
+
+S.B. 26 12-04 15:38
+235 Telecommunications Service Support Fund funds to be used; and
+236 (d) the effectiveness and efficiency of the Universal Public Telecommunications Service
+237 Support Fund.
+238 Section 3. Section 69-2-406 is enacted to read:
+239 69-2-406 . 988 suicide prevention lifeline service charge.
+240 (1) As used in this section, "988 suicide prevention lifeline service charge" means the
+241 charge imposed under Subsection (2).
+242 (2)(a) On and after July 1, 2027, and subject to Subsection (6), there is imposed on each
+243 access line within the state a 988 suicide prevention lifeline service charge of 16
+244 cents per month.
+245 (b) For purposes of Subsection (2)(a), an access line is within the state if the
+246 telecommunications services provided over the access line are located within the
+247 state:
+248 (i) for the purposes of sales and use taxes under Title 59, Chapter 12, Sales and Use
+249 Tax Act; and
+250 (ii) as determined in accordance with Section 59-12-215.
+251 (c) The 988 suicide prevention lifeline service charge does not apply to a prepaid
+252 wireless telecommunications service, as defined in Section 69-2-405, that is subject
+253 to the service charge described in Subsection 69-2-405(2)(b).
+254 (3)(a) The person that provides service to an access line shall bill and collect the 988
+255 suicide prevention lifeline service charge.
+256 (b) A person that bills and collects the 988 suicide prevention lifeline service charge
+257 shall pay the 988 suicide prevention lifeline service charge to the commission:
+258 (i) monthly on or before the last day of the month immediately following the last day
+259 of the previous month if:
+260 (A) the person is required to file a sales and use tax return with the commission
+261 monthly under Section 59-12-108; or
+262 (B) the person is not required to file a sales and use tax return under Title 59,
+263 Chapter 12, Sales and Use Tax Act; or
+264 (ii) quarterly on or before the last day of the month immediately following the last
+265 day of the previous quarter if the person is required to file a sales and use tax
+266 return with the commission quarterly under Section 59-12-107.
+267 (c) If an access line user is not required to pay for the access line, the access line
+268 provider shall collect the 988 suicide prevention lifeline service charge from the
+- 8 -
+
+12-04 15:38 S.B. 26
+269 person that is required to pay for the access line.
+270 (d) The person that bills and collects a 988 suicide prevention lifeline service charge
+271 shall:
+272 (i) remit the 988 suicide prevention lifeline service charge along with a form
+273 prescribed by the commission; and
+274 (ii) separately state the 988 suicide prevention lifeline service charge on an invoice,
+275 receipt, or other similar document provided to the access line user.
+276 (4) The commission shall deposit any 988 suicide prevention lifeline service charge
+277 remitted to the commission into the Statewide Behavioral Health Crisis Response
+278 Account created in Section 26B-1-324.
+279 (5) An access line provider that fails to comply with this section is subject to penalties and
+280 interest as provided in Sections 59-1-401 and 59-1-402.
+281 (6) The state may impose, bill, and collect the 988 suicide prevention lifeline service charge
+282 under this section on a mobile telecommunications service only to the extent permitted
+283 by the Mobile Telecommunications Sourcing Act, 4 U.S.C. Sec. 116 et seq.
+284 Section 4. FY 2028 Appropriations.
+285 The following sums of money are appropriated for the fiscal year beginning July 1,
+286 2027, and ending June 30, 2028. These are additions to amounts previously appropriated for
+287 fiscal year 2028.
+288 Subsection 4(a). Operating and Capital Budgets
+289 Under the terms and conditions of Title 63J, Chapter 1, Budgetary Procedures Act, the
+290 Legislature appropriates the following sums of money from the funds or accounts indicated for
+291 the use and support of the government of the state of Utah.
+292 ITEM 1 To Department of Health and Human Services - Operations
+293 F rom General Fund 400,000
+294 Schedule of Programs:
+295 E xecutive Director Office 400,000
+296 Subsection 4(b). Restricted Fund and Account Transfers
+297 The Legislature authorizes the State Division of Finance to transfer the following
+298 amounts between the following funds or accounts as indicated. Expenditures and outlays from
+299 the funds to which the money is transferred must be authorized by an appropriation.
+300 ITEM 2 To General Fund Restricted - Statewide Behavioral Health Crisis Response
+301 Account
+302 F rom General Fund (4,296,000)
+- 9 -
+
+S.B. 26 12-04 15:38
+303 Schedule of Programs:
+304 Statewide Behavioral Health Crisis Response
+305 A ccount (4,296,000)
+306 Section 5. Effective Date.
+307 This bill takes effect on May 5, 2027.
+- 10 -

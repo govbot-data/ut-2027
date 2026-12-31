@@ -1,0 +1,437 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-14 12:03 H.B. 111
+1 Bus Service Funding Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: John Arthur
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions related to funding in the Cottonwood Canyons Transportation
+6 Investment Fund.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ requires all concession revenue related to public transit hubs near the Cottonwood
+10 Canyons be deposited into the Cottonwood Canyons Transportation Investment Fund;
+11 and
+1 2 ▸ allows money in the Cottonwood Canyons Transportation Investment Fund to be used to
+13 operate and maintain public transit services in the Cottonwood Canyons of Salt Lake
+14 County.
+15 Money Appropriated in this Bill:
+16 None
+17 Other Special Clauses:
+18 None
+19 Utah Code Sections Affected:
+20 AMENDS:
+21 72-2-124, as last amended by Laws of Utah 2026, Chapter 393
+22
+23 Be it enacted by the Legislature of the state of Utah:
+24 Section 1. Section 72-2-124 is amended to read:
+25 72-2-124 . Transportation Investment Fund of 2005.
+26 (1) There is created a capital projects fund entitled the Transportation Investment Fund of
+27 2005.
+28 (2) The fund consists of money generated from the following sources:
+29 (a) any voluntary contributions received for the maintenance, construction,
+30 reconstruction, or renovation of state and federal highways;
+H.B.
+111
+
+H.B. 111 12-14 12:03
+31 (b) appropriations made to the fund by the Legislature;
+32 (c) registration fees designated under Section 41-1a-1201;
+33 (d) the sales and use tax revenues deposited into the fund in accordance with Section
+34 59-12-103;
+35 (e) revenues transferred to the fund in accordance with Section 72-2-106;
+36 (f) revenues transferred into the fund in accordance with Subsection 72-2-121(4)(l); and
+37 (g) revenue from bond proceeds described in Section 63B-34-101.
+38 (3)(a) The fund shall earn interest.
+39 (b) All interest earned on fund money shall be deposited into the fund.
+40 (4)(a) Except as provided in Subsection (4)(b), the executive director may only use fund
+41 money to pay:
+42 (i) the costs of maintenance, construction, reconstruction, or renovation to state and
+43 federal highways prioritized by the Transportation Commission through the
+44 prioritization process for new transportation capacity projects adopted under
+45 Section 72-1-304;
+46 (ii) the costs of maintenance, construction, reconstruction, or renovation to the
+47 highway projects described in Subsections 63B-18-401(2), (3), and (4);
+48 (iii) subject to Subsection (9), costs of corridor preservation, as that term is defined in
+49 Section 72-5-401;
+50 (iv) principal, interest, and issuance costs of bonds authorized by Section 63B-18-401
+51 minus the costs paid from the County of the First Class Highway Projects Fund in
+52 accordance with Subsection 72-2-121(4)(e);
+53 (v) for a fiscal year beginning on or after July 1, 2013, to transfer to the 2010 Salt
+54 Lake County Revenue Bond Sinking Fund created by Section 72-2-121.3 the
+55 amount certified by Salt Lake County in accordance with Subsection
+56 72-2-121.3(4)(c) as necessary to pay the debt service on $30,000,000 of the
+57 revenue bonds issued by Salt Lake County;
+58 (vi) principal, interest, and issuance costs of bonds authorized by Section 63B-16-101
+59 for projects prioritized in accordance with Section 72-2-125;
+60 (vii) for fiscal year 2015-16 only, to transfer $25,000,000 to the County of the First
+61 Class Highway Projects Fund created in Section 72-2-121 to be used for the
+62 purposes described in Section 72-2-121;
+63 (viii) if a political subdivision provides a contribution equal to or greater than 40% of
+64 the costs needed for construction, reconstruction, or renovation of paved
+- 2 -
+
+12-14 12:03 H.B. 111
+65 pedestrian or paved nonmotorized transportation for projects that:
+66 (A) mitigate traffic congestion on the state highway system;
+67 (B) are part of an active transportation plan approved by the department; and
+68 (C) are prioritized by the commission through the prioritization process for new
+69 transportation capacity projects adopted under Section 72-1-304;
+70 (ix) $705,000,000 for the costs of right-of-way acquisition, construction,
+71 reconstruction, or renovation of or improvement to the following projects:
+72 (A) the connector road between Main Street and 1600 North in the city of
+73 Vineyard;
+74 (B) Geneva Road from University Parkway to 1800 South;
+75 (C) the SR-97 interchange at 5600 South on I-15;
+76 (D) subject to Subsection (4)(d), two lanes on U-111 from Herriman Parkway to
+77 South Jordan Parkway;
+78 (E) widening I-15 between mileposts 10 and 13 and the interchange at milepost 11;
+79 (F) improvements to 1600 North in Orem from 1200 West to State Street;
+80 (G) widening I-15 between mileposts 6 and 8;
+81 (H) widening 1600 South from Main Street in the city of Spanish Fork to SR-51;
+82 (I) widening US 6 from Sheep Creek to Mill Fork between mileposts 195 and 197
+83 in Spanish Fork Canyon;
+84 (J) I-15 northbound between mileposts 43 and 56;
+85 (K) a passing lane on SR-132 between mileposts 41.1 and 43.7 between mileposts
+86 43 and 45.1;
+87 (L) east Zion SR-9 improvements;
+88 (M) Toquerville Parkway;
+89 (N) an environmental study on Foothill Boulevard in the city of Saratoga Springs;
+90 (O) using funds allocated in this Subsection (4)(a)(ix), and other sources of funds,
+91 for construction of an interchange on Bangerter Highway at 13400 South; and
+92 (P) an environmental impact study for Kimball Junction in Summit County;
+93 (x) $28,000,000 as pass-through funds, to be distributed as necessary to pay project
+94 costs based upon a statement of cash flow that the local jurisdiction where the
+95 project is located provides to the department demonstrating the need for money
+96 for the project, for the following projects in the following amounts:
+97 (A) $5,000,000 for Payson Main Street repair and replacement;
+98 (B) $8,000,000 for a Bluffdale 14600 South railroad bypass;
+- 3 -
+
+H.B. 111 12-14 12:03
+99 (C) $5,000,000 for improvements to 4700 South in Taylorsville; and
+100 (D) $10,000,000 for improvements to the west side frontage roads adjacent to U.S.
+101 40 between mile markers 7 and 10;
+102 (xi) $13,000,000 as pass-through funds to Spanish Fork for the costs of right-of-way
+103 acquisition, construction, reconstruction, or renovation to connect Fingerhut Road
+104 over the railroad and to U.S. Highway 6;
+105 (xii) for a fiscal year beginning on July 1, 2025, only, as pass-through funds from
+106 revenue deposited into the fund in accordance with Section 59-12-103, for the
+107 following projects:
+108 (A) $3,000,000 for the department to perform an environmental study for the I-15
+109 Salem and Benjamin project; and
+110 (B) $2,000,000, as pass-through funds, to Kane County for the Coral Pink Sand
+111 Dunes Road project;
+112 (xiii) for a fiscal year beginning on July 1, 2025, up to $250,000,000 for the costs of
+113 right-of-way acquisition and construction for improvements on and connections to
+114 SR-89 and surrounding transportation facilities in a county of the first class; and
+115 (xiv) for grants awarded under Part 5, Affordable Housing Infrastructure Grants,
+116 subject to repayment to the fund from bond proceeds described in Section
+117 63B-34-101, if the executive director finds that providing the grant money will not
+118 delay a project prioritized by the commission.
+119 (b) The executive director may use fund money to exchange for an equal or greater
+120 amount of federal transportation funds to be used as provided in Subsection (4)(a).
+121 (c) Subject to legislative appropriation, money in the fund may be used for the operation
+122 of a state highway, including enforcement of state motor vehicle and traffic laws, if
+123 the state highway was constructed, reconstructed, or renovated using money from the
+124 fund.
+125 (d)(i) Construction related to the project described in Subsection (4)(a)(ix)(D) may
+126 not commence until a right-of-way not owned by a federal agency that is required
+127 for the realignment and extension of U-111, as described in the department's 2023
+128 environmental study related to the project, is dedicated to the department.
+129 (ii) Notwithstanding Subsection (4)(d)(i), if a right-of-way is not dedicated for the
+130 project as described in Subsection (4)(d)(i) on or before October 1, 2024, the
+131 department may proceed with the project, except that the project will be limited to
+132 two lanes on U-111 from Herriman Parkway to 11800 South.
+- 4 -
+
+12-14 12:03 H.B. 111
+133 (e) For a fiscal year beginning on July 1, 2026, the Division of Finance shall transfer
+134 $50,000,000 of the revenue deposited into the fund to the Convention Center
+135 Reserves Restricted Account created in Section 72-2-136.
+136 (5)(a) Except as provided in Subsection (5)(b), if the department receives a notice of
+137 ineligibility for a municipality as described in Subsection 10-21-202(10), the
+138 executive director may not program fund money to a project prioritized by the
+139 commission under Section 72-1-304, including fund money from the Transit
+140 Transportation Investment Fund, within the boundaries of the municipality until the
+141 department receives notification from the Division of Housing and Community
+142 Development within the Governor's Office of Economic Development that
+143 ineligibility under this Subsection (5) no longer applies to the municipality.
+144 (b) Within the boundaries of a municipality described in Subsection (5)(a), the executive
+145 director:
+146 (i) may program fund money in accordance with Subsection (4)(a) for a
+147 limited-access facility or interchange connecting limited-access facilities;
+148 (ii) may not program fund money for the construction, reconstruction, or renovation
+149 of an interchange on a limited-access facility;
+150 (iii) may program Transit Transportation Investment Fund money for a
+151 multi-community fixed guideway public transportation project; and
+152 (iv) may not program Transit Transportation Investment Fund money for the
+153 construction, reconstruction, or renovation of a station that is part of a fixed
+154 guideway public transportation project.
+155 (c) Subsections (5)(a) and (b) do not apply to a project programmed by the executive
+156 director before July 1, 2022, for projects prioritized by the commission under Section
+157 72-1-304.
+158 (6)(a) Except as provided in Subsection (6)(b), if the department receives a notice of
+159 ineligibility for a county as described in Subsection 17-80-202(8), the executive
+160 director may not program fund money to a project prioritized by the commission
+161 under Section 72-1-304, including fund money from the Transit Transportation
+162 Investment Fund, within the boundaries of the unincorporated area of the county until
+163 the department receives notification from the Division of Housing and Community
+164 Development within the Governor's Office of Economic Development that
+165 ineligibility under this Subsection (6) no longer applies to the county.
+166 (b) Within the boundaries of the unincorporated area of a county described in Subsection
+- 5 -
+
+H.B. 111 12-14 12:03
+167 (6)(a), the executive director:
+168 (i) may program fund money in accordance with Subsection (4)(a) for a
+169 limited-access facility to a project prioritized by the commission under Section
+170 72-1-304;
+171 (ii) may not program fund money for the construction, reconstruction, or renovation
+172 of an interchange on a limited-access facility;
+173 (iii) may program Transit Transportation Investment Fund money for a
+174 multi-community fixed guideway public transportation project; and
+175 (iv) may not program Transit Transportation Investment Fund money for the
+176 construction, reconstruction, or renovation of a station that is part of a fixed
+177 guideway public transportation project.
+178 (c) Subsections (6)(a) and (b) do not apply to a project programmed by the executive
+179 director before July 1, 2022, for projects prioritized by the commission under Section
+180 72-1-304.
+181 (7)(a) Before bonds authorized by Section 63B-18-401 or 63B-27-101 may be issued in
+182 any fiscal year, the department and the commission shall appear before the Executive
+183 Appropriations Committee of the Legislature and present the amount of bond
+184 proceeds that the department needs to provide funding for the projects identified in
+185 Subsections 63B-18-401(2), (3), and (4) or Subsection 63B-27-101(2) for the current
+186 or next fiscal year.
+187 (b) The Executive Appropriations Committee of the Legislature shall review and
+188 comment on the amount of bond proceeds needed to fund the projects.
+189 (8) The Division of Finance shall, from money deposited into the fund, transfer the amount
+190 of funds necessary to pay principal, interest, and issuance costs of bonds authorized by
+191 Section 63B-18-401 or 63B-27-101 in the current fiscal year to the appropriate debt
+192 service or sinking fund.
+193 (9) The executive director may only use money in the fund for corridor preservation as
+194 described in Subsection (4)(a)(iii):
+195 (a) if the project has been prioritized by the commission, including the use of fund
+196 money for corridor preservation; or
+197 (b) for a project that has not been prioritized by the commission, if the commission:
+198 (i) approves the use of fund money for the corridor preservation; and
+199 (ii) finds that the use of fund money for corridor preservation will not result in any
+200 delay to a project that has been prioritized by the commission.
+- 6 -
+
+12-14 12:03 H.B. 111
+201 (10)(a) There is created in the Transportation Investment Fund of 2005 the Transit
+202 Transportation Investment Fund.
+203 (b) The fund shall be funded by:
+204 (i) contributions deposited into the fund in accordance with Section 59-12-103;
+205 (ii) appropriations into the account by the Legislature;
+206 (iii) deposits of sales and use tax increment related to a housing and transit
+207 reinvestment zone as described in Section 63N-23-206;
+208 (iv) transfers of local option sales and use tax revenue as described in Subsection
+209 59-12-2220(11)(b) or (c);
+210 (v) private contributions; and
+211 (vi) donations or grants from public or private entities.
+212 (c)(i) The fund shall earn interest.
+213 (ii) All interest earned on fund money shall be deposited into the fund.
+214 (d) The commission may prioritize money from the fund:
+215 (i) subject to Subsection (10)(e), for public transit capital development of new
+216 capacity projects and fixed guideway capital development projects to be used as
+217 prioritized by the commission through the prioritization process adopted under
+218 Section 72-1-304;
+219 (ii) to the department for oversight of a fixed guideway capital development project
+220 for which the department has responsibility;
+221 (iii) up to $500,000 per year, to be used for a public transit study; or
+222 (iv) subject to Subsection (10)(k), to the department for corridor preservation, as that
+223 term is defined in Section 72-5-401.
+224 (e)(i) Subject to Subsections (10)(g), (h), and (i), the commission may only prioritize
+225 money from the fund for a public transit capital development project or pedestrian
+226 or nonmotorized transportation project that provides connection to the public
+227 transit system if the public transit district or political subdivision provides funds of
+228 equal to or greater than 30% of the costs needed for the project.
+229 (ii) A public transit district or political subdivision may use money derived from a
+230 loan granted in accordance with Part 2, State Infrastructure Bank Fund, to provide
+231 all or part of the 30% requirement described in Subsection (10)(e)(i) if:
+232 (A) the loan is approved by the commission as required in Part 2, State
+233 Infrastructure Bank Fund; and
+234 (B) the proposed capital project has been prioritized by the commission in
+- 7 -
+
+H.B. 111 12-14 12:03
+235 accordance with Section 72-1-303.
+236 (f) Before July 1, 2022, the department and a large public transit district shall enter into
+237 an agreement for a large public transit district to pay the department $5,000,000 per
+238 year for 15 years to be used to facilitate the purchase of zero emissions or low
+239 emissions rail engines and trainsets for regional public transit rail systems.
+240 (g) For any revenue transferred into the fund in accordance with Subsection
+241 59-12-2220(11)(b):
+242 (i) the commission may prioritize money from the fund for public transit projects,
+243 operations, or maintenance within the county of the first class; and
+244 (ii) Subsection (10)(e) does not apply.
+245 (h) For any revenue transferred into the fund in accordance with Subsection
+246 59-12-2220(11)(c):
+247 (i) the commission may prioritize public transit projects, operations, or maintenance
+248 in the county from which the revenue was generated; and
+249 (ii) Subsection (10)(e) does not apply.
+250 (i) The requirement to provide funds equal to or greater than 30% of the costs needed for
+251 the project described in Subsection (10)(e) does not apply to a public transit capital
+252 development project or pedestrian or nonmotorized transportation project that the
+253 department proposes.
+254 (j) In accordance with Part 4, Public Transit Innovation Grants, the commission may
+255 prioritize money from the fund for public transit innovation grants, as defined in
+256 Section 72-2-401, for public transit capital development projects requested by a
+257 political subdivision within a public transit district.
+258 (k) The executive director may only use money in the fund for corridor preservation as
+259 described in Subsection (10)(d)(iv):
+260 (i) if the project has been prioritized by the commission, including the use of fund
+261 money for corridor preservation; or
+262 (ii) for a project that has not been prioritized by the commission, if the commission:
+263 (A) approves the use of fund money for the corridor preservation; and
+264 (B) determines that the use of fund money for corridor preservation will not result
+265 in any delay to a project that has been prioritized by the commission.
+266 (l)(i) The commission may, beginning July 1, 2026, prioritize up to $3,000,000 from
+267 the fund to provide bus-replacement funding to one or more public transit
+268 providers that:
+- 8 -
+
+12-14 12:03 H.B. 111
+269 (A) have not received funding from the Transit Transportation Investment Fund
+270 for a new project described in Subsection (10)(e)(i) within the previous 36
+271 months; and
+272 (B) are located in a county of the third, fourth, fifth, or sixth class.
+273 (ii) To be eligible for bus-replacement funding under this Subsection (10)(l), the
+274 public transit provider shall provide a local match as follows:
+275 (A) a 50% local match if the county and municipality in which the public transit
+276 provider is located has imposed a total of five of the optional sales and use
+277 taxes described in Section 59-12-2203;
+278 (B) a 60% local match if the county and municipality in which the public transit
+279 provider is located has imposed a total of four of the optional sales and use
+280 taxes described in Section 59-12-2203; or
+281 (C) a 70% local match if the county and municipality in which the public transit
+282 provider is located has imposed a total of three or fewer of the optional sales
+283 and use taxes described in Section 59-12-2203.
+284 (iii) The department shall determine a process and deadlines for receiving
+285 applications for the bus-replacement funding.
+286 (iv) Under this Subsection (10)(l), if total applications for bus-replacement funding
+287 exceed $3,000,000, the commission shall establish a process to prioritize the
+288 award of funding.
+289 (11)(a) There is created in the Transportation Investment Fund of 2005 the Cottonwood
+290 Canyons Transportation Investment Fund.
+291 (b) The fund shall be funded by:
+292 (i) money deposited into the fund in accordance with Section 59-12-103;
+293 (ii) all money received by the department from concessions at public transit hubs in
+294 the Cottonwood Canyons area;
+295 [(ii)] (iii) appropriations into the account by the Legislature;
+296 [(iii)] (iv) private contributions; and
+297 [(iv)] (v) donations or grants from public or private entities.
+298 (c)(i) The fund shall earn interest.
+299 (ii) All interest earned on fund money shall be deposited into the fund.
+300 (d) The Legislature may appropriate money from the fund for public transit or
+301 transportation projects in the Cottonwood Canyons of Salt Lake County.
+302 (e) The department may use up to 2% of the revenue deposited into the account under
+- 9 -
+
+H.B. 111 12-14 12:03
+303 Subsection 59-12-103(4)(f) to contract with local governments as necessary for
+304 public safety enforcement related to the Cottonwood Canyons of Salt Lake County.
+305 (f) The department may use money in the fund to operate and maintain public transit
+306 services in the Cottonwood Canyons of Salt Lake County.
+307 [(f)] (g) Beginning with fiscal year beginning on July 1, 2025, the department shall use
+308 any sales and use tax growth over sales and use tax collections during the 2025 fiscal
+309 year to fund projects to provide ingress and egress for a public transit hub, including
+310 construction of the public transit hub, in the Big Cottonwood Canyon area.
+311 (12)(a) There is created in the Transportation Investment Fund of 2005 the Active
+312 Transportation Investment Fund.
+313 (b) The fund shall be funded by:
+314 (i) money deposited into the fund in accordance with Section 59-12-103;
+315 (ii) appropriations into the account by the Legislature; and
+316 (iii) donations or grants from public or private entities.
+317 (c)(i) The fund shall earn interest.
+318 (ii) All interest earned on fund money shall be deposited into the fund.
+319 (d) The executive director may only use fund money to pay the costs needed for:
+320 (i) the planning, design, construction, maintenance, reconstruction, or renovation of
+321 Utah trail network projects as prioritized by the commission using the
+322 prioritization process described in Section 72-1-304;
+323 (ii) the development of a plan for the Utah trail network;
+324 (iii) the preservation of future Utah trail network corridor; and
+325 (iv) the administration of the fund, including staff and overhead costs.
+326 (13)(a) As used in this Subsection (13), "commuter rail" means the same as that term is
+327 defined in Section 63N-23-101.
+328 (b) There is created in the Transit Transportation Investment Fund the Commuter Rail
+329 Subaccount.
+330 (c) The subaccount shall be funded by:
+331 (i) contributions deposited into the subaccount in accordance with Section 59-12-103;
+332 (ii) appropriations into the subaccount by the Legislature;
+333 (iii) private contributions; and
+334 (iv) donations or grants from public or private entities.
+335 (d)(i) The subaccount shall earn interest.
+336 (ii) All interest earned on money in the subaccount shall be deposited into the
+- 10 -
+
+12-14 12:03 H.B. 111
+337 subaccount.
+338 (e) As prioritized by the commission through the prioritization process adopted under
+339 Section 72-1-304 or as directed by the Legislature, the department may only use
+340 money from the subaccount for projects that improve the state's commuter rail
+341 infrastructure, including the building or improvement of grade-separated crossings
+342 between commuter rail lines and public highways.
+343 (f) Appropriations made in accordance with this section are nonlapsing in accordance
+344 with Section 63J-1-602.1.
+345 (14)(a) There is created in the Transportation Investment Fund of 2005 the Wildlife
+346 Crossing Account.
+347 (b) The account shall be funded by:
+348 (i) contributions deposited into the account in accordance with Section 59-12-103;
+349 (ii) appropriations by the Legislature;
+350 (iii) donations described in Sections 41-1a-230.1 and 23A-3-217; and
+351 (iv) private contributions.
+352 [(v)] (c)(i) The account shall earn interest.
+353 [(vi)] (ii) All interest earned on money in the account shall be deposited into the
+354 account.
+355 [(c)] (d)(i) The department may use money in the account for wildlife crossing and
+356 connectivity projects including:
+357 (A) wildlife overpasses;
+358 (B) wildlife underpasses;
+359 (C) directional fencing and escape ramps;
+360 (D) associated habitat-connectivity mitigation structures and technology,
+361 including wildlife-friendly fencing, cattle guards, and fence modifications that
+362 improve wildlife movement and habitat connectivity and reduce
+363 wildlife-vehicle collisions;
+364 (E) fencing, cattle guards, and other infrastructure to promote traffic and livestock
+365 safety;
+366 (F) culvert replacement, retrofit, or modification projects designed to improve
+367 aquatic organism passage, fish passage, and stream connectivity, including
+368 projects that restore natural hydrology and reduce barriers created by
+369 transportation infrastructure;
+370 (G) wildlife-movement and habitat-connectivity planning, including mapping,
+- 11 -
+
+H.B. 111 12-14 12:03
+371 research, monitoring, and statewide connectivity analyses; and
+372 (H) protection projects related to livestock and traffic interactions.
+373 (ii) The department shall use 10% of the money in the account for livestock-related
+374 safety projects.
+375 [(d)] (e) In consultation with the Division of Wildlife Resources and relevant
+376 stakeholders, the department shall recommend wildlife connectivity projects to the
+377 commission for prioritization.
+378 [(e)] (f) The department shall recommend livestock protection projects to the commission
+379 for prioritization based on needs and evaluation of problematic livestock incident
+380 areas.
+381 [(f)] (g) The commission shall determine which projects to prioritize based on the
+382 recommendations described in Subsections [(14)(d) and (e)] (14)(e) and (f).
+383 [(g)] (h) The executive director may recommend and the commission may choose to
+384 retain money in the account from one year to combine with funds from another year
+385 for allocation to a larger, more impactful project, as determined by the commission.
+386 Section 2. Effective Date.
+387 This bill takes effect on May 5, 2027.
+- 12 -

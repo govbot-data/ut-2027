@@ -1,0 +1,415 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-10 16:49 H.B. 93
+1 Public Display of an Anatomically Explicit Item Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Colin W. Jack
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill concerns the public display of an anatomically explicit item in the presence of a
+6 minor.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ defines terms;
+1 0 ▸ reorders the definition of "nude or partially denuded figure" in the offense of indecent
+11 public display in the presence of a minor to reflect proper alphabetical order;
+1 2 ▸ adds the display of an anatomically explicit item to the offense of indecent public display
+13 in the presence of a minor; and
+1 4 ▸ makes technical and conforming changes.
+15 Money Appropriated in this Bill:
+16 None
+17 Other Special Clauses:
+18 None
+19 Utah Code Sections Affected:
+20 AMENDS:
+21 76-5c-207, as renumbered and amended by Laws of Utah 2025, Chapter 173
+22 76-5c-208, as last amended by Laws of Utah 2026, Chapter 255
+23 76-17-401, as last amended by Laws of Utah 2026, Chapter 330
+24
+25 Be it enacted by the Legislature of the state of Utah:
+26 Section 1. Section 76-5c-207 is amended to read:
+27 76-5c-207 . Indecent public display in the presence of a minor.
+28 (1)(a) As used in this section:
+29 (i)(A) "Anatomically explicit item" means an item that:
+30 (I) substantially resembles a human penis, vagina, vulva, anus, or female
+H.B.
+93
+
+H.B. 93 12-10 16:49
+31 breast; and
+32 (II) is designed or marketed for the stimulation of human sexual organs.
+33 (B) "Anatomically explicit item" does not include a child sex doll.
+34 (ii) "Child sex doll" means the same as that term is defined in Section 76-5c-209.
+35 (iii) "Description or depiction of illicit sex or sexual immorality" means:
+36 (A) human genitals in a state of sexual stimulation or arousal;
+37 (B) acts of human masturbation, sexual intercourse, or sodomy;
+38 (C) fondling or other erotic touching of human genitals or pubic region; or
+39 (D) fondling or other erotic touching of the human buttock or female breast.
+40 (iv) "Nude or partially denuded figure" means:
+41 (A) less than completely and opaquely covering human:
+42 (I) genitals;
+43 (II) pubic regions;
+44 (III) buttocks; or
+45 (IV) female breasts below a point immediately above the top of the areola; or
+46 (B) human male genitals in a discernibly turgid state, even if completely and
+47 opaquely covered.
+48 [(ii)] (v) "Serious value" means having serious literary, artistic, political, or scientific
+49 value for minors, taking into consideration the ages of all minors who could be
+50 exposed to the material.
+51 [(iii) "Nude or partially denuded figure" means:]
+52 [(A) less than completely and opaquely covering human:]
+53 [(I) genitals;]
+54 [(II) pubic regions;]
+55 [(III) buttocks; or]
+56 [(IV) female breasts below a point immediately above the top of the areola; or]
+57 [(B) human male genitals in a discernibly turgid state, even if completely and
+58 opaquely covered.]
+59 (b) Terms defined in Sections 76-1-101.5, 76-5c-101, and 76-5c-201 apply to this
+60 section.
+61 (2) An actor commits indecent public display in the presence of a minor if the actor
+62 willfully or knowingly:
+63 (a) engages in the business of selling, lending, giving away, showing, advertising for
+64 sale, or distributing to a minor or has in the actor's possession with intent to engage in
+- 2 -
+
+12-10 16:49 H.B. 93
+65 that business or to otherwise offer for sale or commercial distribution to a minor any
+66 material with:
+67 (i) a description or depiction of illicit sex or sexual immorality; or
+68 (ii) a nude or partially denuded figure; [or]
+69 (b) publicly displays at a newsstand or another establishment frequented by minors, or
+70 where the minors are or may be invited as a part of the general public:
+71 (i)(A) a motion picture;
+72 (B) a live, taped, or recorded performance;
+73 (C) a still picture or photograph; or
+74 (D) a book, pocket book, pamphlet, or magazine; and
+75 (ii) the cover or content of the items described in Subsection (2)(b)(i):
+76 (A) exploits, is devoted to, or is principally made up of a description or depiction
+77 of illicit sex or sexual immorality; or
+78 (B) consists of a picture of nude or partially denuded figures[.] ; or
+79 (c) displays, or permits the display of, an anatomically explicit item:
+80 (i) in an establishment that allows minors to enter; and
+81 (ii) in a manner such that a minor would be able to view the anatomically explicit
+82 item from an area accessible to the minor.
+83 (3)(a) A violation of [this section] Subsection (2)(a) or (b) is a class A misdemeanor
+84 subject to:
+85 [(a)] (i) a minimum mandatory fine of not less than $500; and
+86 [(b)] (ii) incarceration, without suspension of sentence in any way, for a term of not
+87 less than 30 days.
+88 (b) A violation of Subsection (2)(c) is a class C misdemeanor.
+89 (4) It is an affirmative defense to prosecution for a violation of this section if the violation
+90 arises from displaying or exhibiting an outer portion of material described in Subsection
+91 (2)(a) or (b) or an anatomically explicit item described in Subsection (2)(c) that the
+92 material or anatomically explicit item is:
+93 (a) for material, in a sealed opaque wrapper that covers at least the lower 2/3 of the
+94 material so that the lower 2/3 of the material is concealed from view;
+95 (b) for an anatomically explicit item, displayed in a manner that conceals the
+96 anatomically explicit item and any material associated with the anatomically explicit
+97 item, including packaging;
+98 [(b)] (c) for material, placed behind a blinder rack; or
+- 3 -
+
+H.B. 93 12-10 16:49
+99 [(c)] (d) for material or an anatomically explicit item:
+100 (i) displayed in an area from which a minor is physically excluded; and
+101 (ii) [the material ]cannot be viewed by the minor from an area where the minor is
+102 allowed.
+103 (5) This section does not apply to any material which, when taken as a whole, has serious
+104 value for minors, however, a description or depiction of illicit sex or sexual immorality
+105 has no serious value for minors.
+106 (6) This section supersedes Section 77-18-105.
+107 Section 2. Section 76-5c-208 is amended to read:
+108 76-5c-208 . Pornographic or indecent material on school property.
+109 (1)(a) As used in this section:
+110 (i) "Description or depiction of illicit sex or sexual immorality" means the same as
+111 that term is defined in Section 76-5c-207.
+112 (ii) "Nude or partially denuded figure" means the same as that term is defined in
+113 Section 76-5c-207.
+114 (iii) "Pornographic or indecent material" means any material that:
+115 (A) is harmful to minors;
+116 (B) is pornographic;
+117 (C) is a description of or depiction of illicit sex or sexual immorality;
+118 (D) contains a nude or partially denuded figure; or
+119 (E) is obscene animal abuse material.
+120 (iv) "School property" means property, including land and improvements, that a
+121 school district or charter school owns, leases, or occupies.
+122 (b) Terms defined in Sections 76-1-101.5, 76-5c-101, and 76-5c-201 apply to this
+123 section.
+124 (2) Under circumstances not amounting to an offense listed in Subsection (4), an actor
+125 commits pornographic or indecent material on school property if:
+126 (a) the actor intentionally or knowingly creates, views, or otherwise gains access to
+127 pornographic or indecent material; and
+128 (b) the actor is present on school property when creating, viewing, or otherwise gaining
+129 access to the material described in Subsection (2)(a).
+130 (3)(a) Except as provided in Subsection (3)(b), a violation of Subsection (2) is a class A
+131 misdemeanor if the actor is 18 years old or older.
+132 (b) A violation of Subsection (2) is a class B misdemeanor if the actor is younger than
+- 4 -
+
+12-10 16:49 H.B. 93
+133 18 years old.
+134 (4) The offenses referred to in Subsection (2) are:
+135 (a) distributing pornographic material as described in Section 76-5c-202;
+136 (b) aiding or abetting a minor in distributing pornographic material or obscene animal
+137 abuse material as described in Section 76-5c-203;
+138 (c) inducing acceptance of pornographic material or obscene animal abuse material as
+139 described in Section 76-5c-204;
+140 (d) distributing material harmful to minors as described in Section 76-5c-205;
+141 (e) aiding or abetting a minor in distributing material harmful to minors as described in
+142 Section 76-5c-206;
+143 (f) indecent public display in the presence of a minor as described in [Section 76-5c-207]
+144 Subsection 76-5c-207(2)(a) or (b); or
+145 (g) distributing obscene animal abuse material as described in Section 76-5c-215.
+146 (5) This section does not:
+147 (a) prohibit disciplinary action for actions that violate this section; or
+148 (b) apply to school or law enforcement personnel when the school or law enforcement
+149 personnel views or otherwise gains access to pornographic or indecent material while
+150 on school property for the limited purpose of:
+151 (i) investigating a violation of this section; or
+152 (ii) enforcing this section.
+153 Section 3. Section 76-17-401 is amended to read:
+154 76-17-401 . Definitions.
+155 As used in this part:
+156 (1)(a) "Enterprise" means an individual, sole proprietorship, partnership, corporation,
+157 business trust, association, or other legal entity, and a union or group of individuals
+158 associated in fact although not a legal entity.
+159 (b) "Enterprise" includes illicit as well as licit entities.
+160 (2) "Pattern of unlawful activity" means engaging in conduct that constitutes the
+161 commission of at least three episodes of unlawful activity, which episodes are not
+162 isolated, but have the same or similar purposes, results, participants, victims, or methods
+163 of commission, or otherwise are interrelated by distinguishing characteristics. Taken
+164 together, the episodes shall demonstrate continuing unlawful conduct and be related
+165 either to each other or to the enterprise. At least one of the episodes comprising a
+166 pattern of unlawful activity shall have occurred after July 31, 1981. The most recent act
+- 5 -
+
+H.B. 93 12-10 16:49
+167 constituting part of a pattern of unlawful activity as defined by this part shall have
+168 occurred within five years of the commission of the next preceding act alleged as part of
+169 the pattern.
+170 (3) "Person" includes an individual or entity capable of holding a legal or beneficial interest
+171 in property, including state, county, and local governmental entities.
+172 (4) "Unlawful activity" means to directly engage in conduct or to solicit, request, command,
+173 encourage, or intentionally aid another person to engage in conduct that would constitute
+174 an offense described by the following crimes or categories of crimes, or to attempt or
+175 conspire to engage in an act that would constitute any of those offenses, regardless of
+176 whether the act is in fact charged or indicted by an authority or is classified as a
+177 misdemeanor or a felony:
+178 (a) an act prohibited by the criminal provisions under Title 13, Chapter 10, Unauthorized
+179 Recording Practices Act;
+180 (b) an act prohibited by the criminal provisions under Title 19, Environmental Quality
+181 Code, Sections 19-1-102 through 19-7-109;
+182 (c) taking, destroying, or possessing wildlife or parts of wildlife for the primary purpose
+183 of sale, trade, or other pecuniary gain under Title 23A, Wildlife Resources Act, or
+184 Section 23A-5-311;
+185 (d) false claims for medical benefits, kickbacks, or other acts prohibited under Title 26B,
+186 Chapter 3, Part 11, Utah False Claims Act, Sections 26B-3-1101 through 26B-3-1112;
+187 (e) an act prohibited by the criminal provisions under Title 32B, Chapter 4, Criminal
+188 Offenses and Procedure Act;
+189 (f) unlawful marking of a handgun under Section 53-5a-105;
+190 (g) alteration of number or mark on a handgun under Section 53-5a-106;
+191 (h) an act prohibited by the criminal provisions under Title 57, Chapter 11, Utah
+192 Uniform Land Sales Practices Act;
+193 (i) an act prohibited by the criminal provisions under Chapter 18, Part 2, Offenses
+194 Concerning Controlled Substances, Part 4, Offenses Concerning Imitation Controlled
+195 Substances, Part 5, Clandestine Drug Labs, Title 58, Chapter 37, Controlled
+196 Substances, or Title 58, Chapter 37c, Controlled Substance Precursors;
+197 (j) an act prohibited by the criminal provisions under Title 61, Chapter 1, Utah Uniform
+198 Securities Act;
+199 (k) an act prohibited by the criminal provisions under Title 63G, Chapter 6a, Utah
+200 Procurement Code;
+- 6 -
+
+12-10 16:49 H.B. 93
+201 (l) assault under Section 76-5-102;
+202 (m) aggravated assault under Section 76-5-103;
+203 (n) terrorism under Section 76-5-107.3;
+204 (o) a criminal homicide offense under Section 76-5-201;
+205 (p) kidnapping under Section 76-5-301;
+206 (q) aggravated kidnapping under Section 76-5-302;
+207 (r) human trafficking for labor under Section 76-5-308;
+208 (s) human trafficking for commercial sexual exploitation under Section 76-5-308.1;
+209 (t) human trafficking of a child for labor under Section 76-5-308.5;
+210 (u) human trafficking of a child for commercial sexual exploitation under Section
+211 76-5-308.6;
+212 (v) aggravated human trafficking for labor under Section 76-5-310;
+213 (w) aggravated human trafficking for commercial sexual exploitation under Section
+214 76-5-310.2;
+215 (x) human trafficking of a vulnerable adult for labor under Section 76-5-311;
+216 (y) human trafficking of a vulnerable adult for commercial sexual exploitation under
+217 Section 76-5-312;
+218 (z) human smuggling under Section 76-5-316;
+219 (aa) aggravated human smuggling under Section 76-5-317;
+220 (bb) sexual exploitation of a minor under Section 76-5b-201;
+221 (cc) aggravated sexual exploitation of a minor under Section 76-5b-201.1;
+222 (dd) sexual extortion under Section 76-5b-204;
+223 (ee) aggravated sexual extortion under Section 76-5b-204.1;
+224 (ff) possession of apparent child sexual abuse material under Section 76-5b-207;
+225 (gg) distribution of apparent child sexual abuse material under Section 76-5b-208;
+226 (hh) unlawful activity regarding obscene material depicting the sexual abuse of a minor
+227 under Section 76-5b-209;
+228 (ii) arson under Section 76-6-102;
+229 (jj) aggravated arson under Section 76-6-103;
+230 (kk) causing a catastrophe under Section 76-6-105;
+231 (ll) burglary under Section 76-6-202;
+232 (mm) aggravated burglary under Section 76-6-203;
+233 (nn) burglary of a vehicle under Section 76-6-204;
+234 (oo) manufacture or possession of an instrument for burglary or theft under Section
+- 7 -
+
+H.B. 93 12-10 16:49
+235 76-6-205;
+236 (pp) robbery under Section 76-6-301;
+237 (qq) aggravated robbery under Section 76-6-302;
+238 (rr) theft under Section 76-6-404;
+239 (ss) theft by deception under Section 76-6-405;
+240 (tt) theft by extortion under Section 76-6-406;
+241 (uu) theft by receiving stolen property under Section 76-6-408;
+242 (vv) theft of service under Section 76-6-409;
+243 (ww) forgery under Section 76-6-501;
+244 (xx) unlawful use of financial transaction card under Section 76-6-506.2;
+245 (yy) unlawful acquisition, possession, or transfer of financial transaction card under
+246 Section 76-6-506.3;
+247 (zz) financial transaction card offenses under Section 76-6-506.6;
+248 (aaa) deceptive business practices under Section 76-6-507;
+249 (bbb) bribery or receiving bribe by person in the business of selection, appraisal, or
+250 criticism of goods or services under Section 76-6-508;
+251 (ccc) bribery of a labor official under Section 76-6-509;
+252 (ddd) defrauding of creditors under Section 76-6-511;
+253 (eee) acceptance of deposit by insolvent financial institution under Section 76-6-512;
+254 (fff) unlawful dealing of property by fiduciary under Section 76-6-513;
+255 (ggg) unlawful influence of a contest under Section 76-6-514;
+256 (hhh) making a false credit report under Section 76-6-517;
+257 (iii) criminal simulation under Section 76-6-518;
+258 (jjj) criminal usury under Section 76-6-520;
+259 (kkk) insurance fraud under Section 76-6-521;
+260 (lll) retail theft under Section 76-6-602;
+261 (mmm) unlawful computer technology access or action or denial of service attack under
+262 Section 76-6-703;
+263 (nnn) identity fraud under Section 76-6-1102;
+264 (ooo) mortgage fraud under Section 76-6-1203;
+265 (ppp) sale of child under Section 76-7-203;
+266 (qqq) bribery or offering a bribe under Section 76-8-103;
+267 (rrr) threat to influence official or political action under Section 76-8-104;
+268 (sss) receiving or soliciting bribe or bribery by public servant under Section 76-8-105;
+- 8 -
+
+12-10 16:49 H.B. 93
+269 (ttt) receiving bribe for endorsement of person as a public servant under Section
+270 76-8-106;
+271 (uuu) bribery for endorsement of person as public servant under Section 76-8-106.1;
+272 (vvv) official misconduct based on unauthorized acts or failure of duty under Section
+273 76-8-201;
+274 (www) official misconduct concerning inside information under Section 76-8-202;
+275 (xxx) obstruction of justice in a criminal investigation or proceeding under Section
+276 76-8-306;
+277 (yyy) acceptance of bribe or bribery to prevent criminal prosecution under Section
+278 76-8-308;
+279 (zzz) harboring or concealing an offender who has escaped from official custody under
+280 Section 76-8-309.2;
+281 (aaaa) unlawfully advancing foreign organizations and governments under Section
+282 76-8-321;
+283 (bbbb) making a false or inconsistent material statement under Section 76-8-502;
+284 (cccc) making a false or inconsistent statement under Section 76-8-503;
+285 (dddd) making a written false statement under Section 76-8-504;
+286 (eeee) tampering with a witness under Section 76-8-508;
+287 (ffff) retaliation against a witness, victim, or informant under Section 76-8-508.3;
+288 (gggg) receiving or soliciting a bribe as a witness under Section 76-8-508.7;
+289 (hhhh) extortion or bribery to dismiss a criminal proceeding under Section 76-8-509;
+290 (iiii) tampering with evidence under Section 76-8-510.5;
+291 (jjjj) falsification or alteration of a government record under Section 76-8-511, if the
+292 record is a record described in Title 20A, Election Code, or Title 36, Chapter 11,
+293 Lobbyist Disclosure and Regulation Act;
+294 (kkkk) public assistance fraud by an applicant for public assistance under Section
+295 76-8-1203.1;
+296 (llll) public assistance fraud relating to obtaining or using public assistance under
+297 Section 76-8-1203.3;
+298 (mmmm) public assistance fraud by a provider under Section 76-8-1203.5;
+299 (nnnn) fraudulently misappropriating public assistance funds under Section 76-8-1203.7;
+300 (oooo) public assistance fraud by a person facilitating an inaccurate public assistance
+301 application under Section 76-8-1203.9;
+302 (pppp) false statement to obtain or increase unemployment compensation under Section
+- 9 -
+
+H.B. 93 12-10 16:49
+303 76-8-1301;
+304 (qqqq) false statement to prevent or reduce unemployment compensation or liability
+305 under Section 76-8-1302;
+306 (rrrr) unlawful failure to comply with the Employment Security Act requirement under
+307 Section 76-8-1303;
+308 (ssss) unlawful use or disclosure of employment information under Section 76-8-1304;
+309 (tttt) intentionally or knowingly causing one animal to fight with another under
+310 Subsection 76-13-202(2)(d) or (e), or Section 76-13-205 or 76-13-206 concerning
+311 dog fighting;
+312 (uuuu) aggravated disorderly conduct on a street or highway under Section 76-9-102.1;
+313 (vvvv) soliciting, recruiting, enticing, or intimidating a minor to join a criminal street
+314 gang under Section 76-9-803;
+315 (wwww) aggravated soliciting, recruiting, enticing, or intimidating a minor to join a
+316 criminal street gang under Section 76-9-803.1;
+317 (xxxx) intimidating a minor to remain in a criminal street gang under Section 76-9-803.2;
+318 (yyyy) aggravated intimidating a minor to remain in a criminal street gang under Section
+319 76-9-803.3;
+320 (zzzz) unlawful conduct involving an explosive, chemical, or incendiary device under
+321 Section 76-15-210;
+322 (aaaaa) unlawful conduct involving an explosive, chemical, or incendiary part under
+323 Section 76-15-211;
+324 (bbbbb) unlawful delivery or mailing of an explosive, chemical, or incendiary device
+325 under Section 76-15-209;
+326 (ccccc) forging or counterfeiting a trademark, trade name, or trade device under Section
+327 76-16-302;
+328 (ddddd) selling goods under a counterfeited trademark, trade name, or trade device
+329 under Section 76-16-303;
+330 (eeeee) sale in a container bearing a registered trademark of a substituted article under
+331 Section 76-16-304;
+332 (fffff) selling, trafficking, or withholding an article bearing a registered trademark or
+333 service mark with intent to defraud under Section 76-16-306;
+334 (ggggg) participating in gambling under Section 76-9-1402;
+335 (hhhhh) permitting gambling under Section 76-9-1403;
+336 (iiiii) online gambling promotion under Section 76-9-1404;
+- 10 -
+
+12-10 16:49 H.B. 93
+337 (jjjjj) general gambling promotion under Section 76-9-1405;
+338 (kkkkk) gambling fraud under Section 76-9-1406;
+339 (lllll) possessing a gambling device or record under Section 76-9-1407;
+340 (mmmmm) obtaining a benefit from a confidence game under Section 76-9-1410;
+341 (nnnnn) distributing pornographic material under Section 76-5c-202;
+342 (ooooo) aiding or abetting a minor in distributing pornographic material under Section
+343 76-5c-203;
+344 (ppppp) inducing acceptance of pornographic material under Section 76-5c-204;
+345 (qqqqq) distributing material harmful to minors under Section 76-5c-205;
+346 (rrrrr) aiding or abetting a minor in distributing material harmful to minors under
+347 Section 76-5c-206;
+348 (sssss) distributing obscene animal abuse material under Section 76-5c-215;
+349 (ttttt) distribution of a pornographic film for exhibition under Section 76-5c-305;
+350 (uuuuu) indecent public display in the presence of a minor under [Section 76-5c-207]
+351 Subsection 76-5c-207(2)(a) or (b);
+352 (vvvvv) engaging in prostitution under Section 76-5d-202;
+353 (wwwww) aiding prostitution under Section 76-5d-206;
+354 (xxxxx) exploitation of prostitution under Section 76-5d-207;
+355 (yyyyy) aggravated exploitation of prostitution under Section 76-5d-208;
+356 (zzzzz) communications fraud under Section 76-6-525;
+357 (aaaaaa) possession of a dangerous weapon with criminal intent under Section 76-11-208;
+358 (bbbbbb) an act prohibited by the criminal provisions of Chapter 9, Part 16, Money
+359 Laundering and Currency Transaction Reporting;
+360 (cccccc) vehicle compartment for contraband under Section 76-9-1902;
+361 (dddddd) unlawful creation, installation, or attachment of a contraband compartment
+362 under Section 76-9-1903;
+363 (eeeeee) an act prohibited by the criminal provisions of the laws governing taxation in
+364 this state; or
+365 (ffffff) an act illegal under the laws of the United States and enumerated in 18 U.S.C.
+366 Secs. 1961(1)(B), (C), and (D).
+367 Section 4. Effective Date.
+368 This bill takes effect on May 5, 2027.
+- 11 -

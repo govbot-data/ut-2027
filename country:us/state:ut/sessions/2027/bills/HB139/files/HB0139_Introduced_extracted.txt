@@ -1,0 +1,209 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-17 15:00 H.B. 139
+1 Electricity Rate Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Carl R. Albrecht
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill modifies provisions related to energy balancing account cost recovery for
+6 electrical corporations.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ defines terms;
+1 0 ▸ requires an electrical corporation to propose, and the Public Service Commission to
+11 establish, an energy cost baseline in each general rate case;
+1 2 ▸ establishes a sharing mechanism under which an electrical corporation's customers bear
+13 or receive 80% of the difference between the electrical corporation's actual energy
+14 balancing account costs and the energy cost baseline;
+1 5 ▸ maintains full recovery of prudently incurred energy balancing account costs incurred
+16 before the sharing mechanism applies;
+1 7 ▸ amends reporting requirements for an electrical corporation with an energy balancing
+18 account; and
+1 9 ▸ makes technical and conforming changes.
+20 Money Appropriated in this Bill:
+21 None
+22 Other Special Clauses:
+23 None
+24 Utah Code Sections Affected:
+25 AMENDS:
+26 54-7-13.5, as last amended by Laws of Utah 2021, Chapter 249
+27
+28 Be it enacted by the Legislature of the state of Utah:
+29 Section 1. Section 54-7-13.5 is amended to read:
+30 54-7-13.5 . Energy balancing accounts.
+H.B.
+139
+
+H.B. 139 12-17 15:00
+31 (1) As used in this section:
+32 (a) "Base rates" means the same as that term is defined in Subsection 54-7-12(1).
+33 (b) "Energy balancing account" means an electrical corporation account for some or all
+34 components of the electrical corporation's incurred actual power costs, including:
+35 (i)(A) fuel;
+36 (B) purchased power; and
+37 (C) wheeling expenses; and
+38 (ii) the sum of the power costs described in Subsection (1)(b)(i) less wholesale
+39 revenue.
+40 (c) "Energy balancing account costs" means the power costs, less any wholesale
+41 revenue, that the commission authorizes an electrical corporation to include in the
+42 electrical corporation's energy balancing account.
+43 (d) "Energy cost baseline" means the forecast of energy balancing account costs
+44 described in Subsection (2)(d).
+45 [(c)] (e) "Gas balancing account" means a gas corporation account to recover on a
+46 dollar-for-dollar basis, purchased gas costs, and gas cost-related expenses.
+47 (f) "Variance" means the difference between an electrical corporation's prudently
+48 incurred actual energy balancing account costs for a calendar year and the energy
+49 cost baseline.
+50 (2)(a) The commission may authorize an electrical corporation to establish an energy
+51 balancing account.
+52 (b) An energy balancing account shall become effective upon a commission finding that
+53 the energy balancing account is:
+54 (i) in the public interest;
+55 (ii) for prudently-incurred costs; and
+56 (iii) implemented at the conclusion of a general rate case.
+57 (c) An electrical corporation:
+58 (i) may, with approval from the commission, recover costs under this section through:
+59 (A) base rates;
+60 (B) contract rates;
+61 (C) surcredits; or
+62 (D) surcharges;[ and]
+63 (ii) shall file a reconciliation of the energy balancing account with the commission at
+64 least annually with actual costs and revenue incurred by the electrical corporation[.]
+- 2 -
+
+12-17 15:00 H.B. 139
+65 ; and
+66 (iii) shall submit a proposed energy cost baseline to the commission in each general
+67 rate case.
+68 [(d) For an electrical corporation with an energy balancing account established before
+69 January 1, 2016, the commission shall allow an electrical corporation to recover
+70 100% of the electrical corporation's prudently incurred costs as determined and
+71 approved by the commission under this section.]
+72 [(e)] (d)(i) In each general rate case for an electrical corporation, the commission shall
+73 set an energy cost baseline for the electrical corporation based on the electrical
+74 corporation's proposal described in Subsection (2)(c)(iii).
+75 (ii) An energy cost baseline remains in effect until the commission sets a new energy
+76 cost baseline.
+77 (iii) Until the commission first sets an energy cost baseline under Subsection (2)(d)(i),
+78 the energy cost baseline is the forecast of energy balancing account costs included
+79 in the electrical corporation's base rates in the electrical corporation's most recent
+80 general rate case.
+81 (e)(i) For energy balancing account costs incurred before January 1, 2028, the
+82 commission shall allow an electrical corporation to recover 100% of the electrical
+83 corporation's prudently incurred costs as determined and approved by the
+84 commission under this section.
+85 (ii) For energy balancing account costs incurred on or after January 1, 2028, if an
+86 electrical corporation's prudently incurred actual energy balancing account costs
+87 for a calendar year are:
+88 (A) higher than the energy cost baseline, the electrical corporation may recover
+89 80% of the variance from customers and may not recover the remaining 20%;
+90 or
+91 (B) lower than the energy cost baseline, the electrical corporation shall refund
+92 80% of the variance to customers and may keep the remaining 20%.
+93 (iii) If the energy cost baseline changes during a calendar year, the commission shall
+94 apply each energy cost baseline to the part of the calendar year during which that
+95 energy cost baseline was in effect.
+96 (f) Except in the case of an interim rate request made in accordance with Subsection [
+97 (2)(k)] (2)(l), an energy balancing account may not alter:
+98 (i) the standard for cost recovery; or
+- 3 -
+
+H.B. 139 12-17 15:00
+99 (ii) the electrical corporation's burden of proof.
+100 [(f)] (g) The collection method described in Subsection (2)(c)(i) shall:
+101 (i) apply to the appropriate billing components in base rates; and
+102 (ii) be incorporated into base rates in an appropriate commission proceeding.
+103 [(g)] (h) The collection of costs related to an energy balancing account from customers
+104 paying contract rates shall be governed by the terms of the contract.
+105 [(h)] (i) [Revenue] Subject to Subsection (2)(e), revenue collected in excess of prudently
+106 incurred actual costs shall:
+107 (i) be refunded as a bill surcredit to an electrical corporation's customers over a
+108 period specified by the commission; and
+109 (ii) include a carrying charge.
+110 [(i)] (j) [Prudently] Subject to Subsection (2)(e), prudently incurred actual costs in excess
+111 of revenue collected shall:
+112 (i) be recovered as a bill surcharge over a period to be specified by the commission;
+113 and
+114 (ii) include a carrying charge.
+115 [(j)] (k) The carrying charge applied to the balance in an energy balancing account shall
+116 be:
+117 (i) determined by the commission; and
+118 (ii) symmetrical for over or under collections.
+119 [(k)] (l)(i) The commission may consider an interim rate request made as a part of an
+120 electrical corporation's filing an energy balancing account.
+121 (ii) The commission, on the commission's own initiative or in response to an interim
+122 rate request by an electrical corporation or another party:
+123 (A) shall hold a hearing on an interim rate; and
+124 (B) if the electrical corporation or the other party makes the showing required by
+125 Subsection [(2)(k)(iii)] (2)(l)(iii), may allow any rate increase or decrease, or a
+126 reasonable part of the rate increase or decrease, to take effect on an interim
+127 basis, subject to the commission's right to order a refund or surcharge.
+128 (iii) The electrical corporation or the other party shall make an adequate prima facie
+129 showing that:
+130 (A) the proposed interim rate appears consistent with prior years' filings; and
+131 (B) the interim rate requested is more likely to reflect actual power costs than the
+132 current base rates.
+- 4 -
+
+12-17 15:00 H.B. 139
+133 [(l)] (m) The commission may issue a final order establishing and fixing the electrical
+134 corporation's energy balancing account:
+135 (i) after a hearing; and
+136 (ii) before the expiration of 300 days after the day on which the electrical corporation
+137 files a complete filing.
+138 [(m)] (n)(i) If the commission in the commission's final decision on an electrical
+139 corporation's energy balancing account finds that the interim rate ordered under
+140 Subsection [(2)(k)(ii) ] (2)(l)(ii) exceeds the rate finally determined in the energy
+141 balancing account, the commission shall order the electrical corporation to refund
+142 the excess revenue generated by the interim rate to customers.
+143 (ii) If the commission in the commission's final decision on an electrical corporation's
+144 energy balancing account finds that the interim rate ordered under Subsection [
+145 (2)(k)(ii)] (2)(l)(ii) is lower than the rate finally determined in the energy balancing
+146 account, the commission shall order the electrical corporation to charge a
+147 surcharge to customers to recover the revenue not recovered during that period.
+148 (3)(a) The commission may:
+149 (i) establish a gas balancing account for a gas corporation; and
+150 (ii) set forth procedures for a gas corporation's gas balancing account in the gas
+151 corporation's commission-approved tariff.
+152 (b) A gas balancing account may not alter:
+153 (i) the standard of cost recovery; or
+154 (ii) the gas corporation's burden of proof.
+155 (4)(a) [All] Except as provided in Subsection (2)(e), all allowed costs and revenue
+156 associated with an energy balancing account or gas balancing account shall remain in
+157 the respective balancing account until charged or refunded to customers.
+158 (b) The balance of an energy balancing account or gas balancing account may not be:
+159 (i) transferred by the electrical corporation or gas corporation; or
+160 (ii) used by the commission to impute earnings or losses to the electrical corporation
+161 or gas corporation.
+162 (c) An energy balancing account or gas balancing account that is formed and maintained
+163 in accordance with this section does not constitute impermissible retroactive
+164 ratemaking or single-issue ratemaking.
+165 (5) This section does not create a presumption for or against approval of an energy
+166 balancing account.
+- 5 -
+
+H.B. 139 12-17 15:00
+167 (6)(a) An electrical corporation that has established an energy balancing account under
+168 this section shall report to the Public Utilities, Energy, and Technology Interim
+169 Committee before December 1 of each even numbered year.
+170 (b) The report required in Subsection (6)(a) shall provide information regarding:
+171 (i) [the continued 100% recovery of the electrical corporation's prudently incurred
+172 costs related to the energy balancing account; and] the application of the sharing
+173 percentages described in Subsection (2)(e) to the electrical corporation's energy
+174 balancing account costs; and
+175 (ii) any determination by the commission of costs not prudently incurred.
+176 Section 2. Effective Date.
+177 This bill takes effect on May 5, 2027.
+- 6 -

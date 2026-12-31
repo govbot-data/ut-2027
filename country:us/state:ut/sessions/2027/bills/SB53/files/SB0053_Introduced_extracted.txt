@@ -1,0 +1,231 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-10 13:53 S.B. 53
+1 Private Probation Provider Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Jen Plumb
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses private probation.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ defines terms related to a private probation;
+9 ▸ amends the licensing requirements for a human services program with relation to private
+10 probation;
+1 1 ▸ amends the standards of conduct for a private probation provider; and
+1 2 ▸ makes technical and conforming changes.
+13 Money Appropriated in this Bill:
+14 None
+15 Other Special Clauses:
+16 None
+17 Utah Code Sections Affected:
+18 AMENDS:
+19 26B-2-134, as enacted by Laws of Utah 2023, Chapter 257
+20 58-50-2, as last amended by Laws of Utah 2021, Chapter 260
+21 58-50-9, as last amended by Laws of Utah 2026, Chapter 53
+22 REPEALS:
+23 58-50-1, as enacted by Laws of Utah 1990, Chapter 124
+24
+25 Be it enacted by the Legislature of the state of Utah:
+26 Section 1. Section 26B-2-134 is amended to read:
+27 26B-2-134 . Obligations of persons providing assessment and treatment services
+28 -- Private probation services.
+29 (1) As used in this section:
+30 (a) "Assessor" means a licensee that provides an assessment as ordered by a court in a
+S.B.
+53
+
+S.B. 53 12-10 13:53
+31 criminal case.
+32 (b) "Criminal case" means a case in which a court of justice described in Section
+33 78A-1-101 has ordered an individual to comply with certain terms and conditions of
+34 probation related to a criminal offense.
+35 (c) "Licensee" means the same as that term is defined in Section 26B-2-101.
+36 (d) "Private probation" means the same as that term is defined in Section 58-50-2.
+37 (2)(a) Except as provided in Subsection [(4)] (2)(d), an assessor that determines that the
+38 individual requires specific treatment shall:
+39 (i) provide the individual a list of all available licensees that provide the treatment;
+40 and
+41 (ii) permit the individual to select a licensee described in Subsection (2)(a)(i) with
+42 which to complete the treatment.
+43 (b) The list described in Subsection (2)(a)(i) may include the assessor[,] if the assessor is
+44 a licensee that provides the required treatment described in Subsection (2)(a).
+45 [(3)] (c) Except as provided in Subsection [(4)] (2)(d), an assessor or other licensee may
+46 not solicit defendants as clients on any property that operates as a court [of justice as ]
+47 described in Section 78A-1-101.
+48 [(4)] (d) An assessor that performs services for a problem-solving court approved by the
+49 Judicial Council is not required to comply with this [section] Subsection (2).
+50 (3)(a) Unless permitted by Subsection (3)(b), a licensee may not simultaneously provide
+51 private probation and another service to a defendant regardless of whether the
+52 licensee receives compensation for the private probation or service.
+53 (b) A licensee may simultaneously provide private probation and another service to a
+54 defendant as described in Subsection (3)(a) if:
+55 (i) no other licensee that provides the services is located within 50 miles of the
+56 defendant's residence; and
+57 (ii) the licensee obtains the defendant's written informed consent.
+58 (c) The written informed consent described in Subsection (3)(b) shall include:
+59 (i) a separate paragraph describing what services beyond private probation the
+60 licensee may provide;
+61 (ii) a separate paragraph describing how the defendant can withdraw consent;
+62 (iii) a separate paragraph describing grievance procedures, including how to contact
+63 and file a complaint with the department and the Division of Professional
+64 Licensing; and
+- 2 -
+
+12-10 13:53 S.B. 53
+65 (iv) a separate paragraph informing the defendant of the potential conflict of interest.
+66 (d) A service described in this Subsection (3) includes a mental health therapy service,
+67 an education service, or a rehabilitation service.
+68 (e) The department shall revoke the license of a licensee that violates this Subsection (3).
+69 Section 2. Section 58-50-2 is amended to read:
+70 CHAPTER 50. Private Probation Provider Licensing
+71 58-50-2 . Definitions for chapter.
+72 [In addition to the definitions in Section 58-1-102, as] As used in this chapter:
+73 (1) "Board" means the Private Probation Provider Licensing Board created in Section
+74 58-50-3.
+75 (2) "Court" means the particular court that orders probation in a case.
+76 (3) "Human services licensed program" means a human services program, as defined in
+77 Section 26B-2-101, that is licensed by the Office of Licensing within the Department of
+78 Health and Human Services.
+79 [(3)] (4) "Private probation" means the preparation of presentence investigation reports and
+80 the performance of supervision services by a private probation provider and funded by a
+81 court-ordered fee, to be paid by the defendant, in accordance with Subsection
+82 77-18-105(6)(a)(vii).
+83 [(4)] (5)(a) "Private probation provider" means [any] a private individual:
+84 (i) [preparing] who prepares presentence investigation reports or [providing] provides
+85 probation supervision in accordance with a court order under Section 77-18-105[
+86 and ] ;
+87 (ii) who is licensed under this chapter[, and ] ; and
+88 (iii) whose services are limited to [minor offenses and misdemeanor violations]
+89 misdemeanor and infraction violations.
+90 (b) A private probation provider does not have the authority of a peace officer.
+91 [(5)] (6) "Unprofessional conduct" as defined in Section 58-1-501 and as may be further
+92 defined by rule includes:
+93 (a) failure to disclose any financial or personal interest or prior relationship with parties
+94 that affects the private probation provider's impartiality or otherwise constitutes a
+95 conflict of interest;
+96 (b) providing contract probation services when any financial or personal interest or prior
+97 relationship with parties affects the private probation provider's impartiality or
+98 otherwise constitutes an actual conflict of interest;
+- 3 -
+
+S.B. 53 12-10 13:53
+99 (c) failure to clearly define to the offender the services provided by the private probation
+100 provider, the rules of conduct, the criteria used, and the fees charged;
+101 (d) failure to provide adequate supervision, or supervision as ordered by the court, as
+102 determined by the division in collaboration with the board; and
+103 (e) failure to comply with the standards specified in Section 58-50-9.
+104 Section 3. Section 58-50-9 is amended to read:
+105 58-50-9 . Standards of conduct for private probation providers -- Contracts --
+106 Reports.
+107 [(1) As used in this section, "human services program" means the same as that term is
+108 defined in Section 26B-2-101.]
+109 [(2)] (1) [The] A private probation provider shall:
+110 (a) [shall ]maintain impartiality toward all parties;
+111 (b) [shall ]ensure that all parties understand the nature of the process, the procedure, the
+112 particular role of the private probation provider, and the parties' relationship to the
+113 private probation provider;
+114 (c)(i) [shall ]maintain confidentiality; or
+115 (ii) if the law does not protect confidentiality, [shall ]advise the parties that
+116 confidentiality is not protected;
+117 (d)(i) [shall ]disclose any circumstance that may create or give the appearance of a
+118 conflict of interest and any circumstance that may reasonably raise a question as
+119 to the private probation provider's impartiality; and
+120 (ii) if the contract probation provider believes a conflict of interest may exist, [shall]
+121 refrain from providing into those probation services;
+122 (e) [shall ]adhere to the standards regarding private probation services the licensing
+123 board adopts;
+124 (f)[(i) shall ]comply with the orders of a court with jurisdiction; [and]
+125 [(ii)] (g) [shall ]notify the court that the private probation provider is providing
+126 supervision services to a defendant;
+127 [(g)] (h) [shall ]perform duties ordered by a court in accordance with Section 77-18-105[,
+128 as a court with jurisdiction orders];
+129 [(h)] (i) [shall ]provide private probation in a county where an agency of local
+130 government provides probation services only if the private probation provider has
+131 entered into a contract with the agency of local government; and
+132 [(i)] (j) [shall ]provide a report each month to each county sheriff where the private
+- 4 -
+
+12-10 13:53 S.B. 53
+133 probation provider provides private probation identifying:
+134 (i) each individual in the county that the private probation provider currently
+135 supervises;
+136 (ii) the crimes each supervised individual committed;
+137 (iii) the level of supervision that the private probation provider provides for each
+138 supervised individual; and
+139 (iv) any other information related to the provision of private probation that:
+140 (A) the county sheriff determines is relevant; and
+141 (B) complies with the Health Insurance Portability and Accountability Act, 42
+142 U.S.C. Sec. 1320d et seq.[;]
+143 [(j) may not solicit defendants as supervision clients on any property that operates as a
+144 court of justice as described in Section 78A-1-101; and]
+145 [(k) may not simultaneously provide to a defendant private probation services and other
+146 services for which the private probation provider receives compensation from a
+147 human services program.]
+148 [(3)] (2) If, after conducting a screening of a defendant's risk and needs, a private probation
+149 provider determines that a defendant requires a specific assessment, treatment, or other [
+150 services] service, the private probation provider shall:
+151 (a) provide the defendant a list of each available human services program that provides
+152 the assessment, treatment, or other [services] service; and
+153 (b) permit the defendant to select a human services program [in accordance with
+154 Subsection (3)(a) with which to] described in Subsection (2)(a) with which the
+155 defendant can complete the required assessment, treatment, or other [services] service.
+156 [(4)(a) Except as provided in Subsection (4)(b), a human services program may not
+157 simultaneously provide to a defendant private probation services and other services
+158 for which the human services program receives compensation, including:]
+159 [(i) mental health therapy services;]
+160 [(ii) education services; or]
+161 [(iii) rehabilitation services.]
+162 [(b) A human services program may simultaneously provide to a defendant private
+163 probation services and other services as described in Subsection (4)(a) if:]
+164 [(i) no other human services program that provides the services is located within 50
+165 miles of the defendant's residence; and]
+166 [(ii) the private probation provider obtains the defendant's written informed consent.]
+- 5 -
+
+S.B. 53 12-10 13:53
+167 (3)(a) A private probation provider may not:
+168 (i) solicit a defendant as a client on any property that operates as a court described in
+169 Section 78A-1-101; or
+170 (ii) unless permitted by Subsection (3)(b), provide private probation to a defendant if
+171 the private probation provider is employed by, or is an independent contractor for,
+172 a human services program that is simultaneously providing the defendant with
+173 another service regardless of whether the private probation provider or human
+174 services program receives compensation for the private probation or service.
+175 (b) A private probation provider may provide private probation as described in
+176 Subsection (3)(a)(ii) to a defendant if:
+177 (i) there is no other human services licensed program that can provide the private
+178 probation to the defendant within 50 miles of the defendant's residence; and
+179 (ii) the private probation provider obtains the defendant's written consent in
+180 accordance with Subsection 26B-2-134(3)(c).
+181 [(c) The written informed consent described in Subsection (4)(b) shall include:]
+182 [(i) a separate paragraph describing what services beyond private probation services
+183 that the private probation provider may provide;]
+184 [(ii) a separate paragraph describing how the defendant can withdraw consent;]
+185 [(iii) a separate paragraph describing grievance procedures, including how to contact
+186 and file a complaint with the division's investigation office; and]
+187 [(iv) a separate paragraph informing the defendant of the potential conflict of interest.]
+188 (c) A service described in this Subsection (3) includes a mental health therapy service,
+189 an education service, or a rehabilitation service.
+190 (d) The division shall revoke the license of a private probation provider who violates
+191 Subsection [(4)(a)] (3)(a)(ii).
+192 [(5)] (4) A contract described in Subsection [(2)(h)] (1)(i) shall include a description of the
+193 fees the private probation provider will charge a defendant who the private probation
+194 provider supervises.
+195 Section 4. Repealer.
+196 This bill repeals:
+197 Section 58-50-1, Short title.
+198 Section 5. Effective Date.
+199 This bill takes effect on May 5, 2027.
+- 6 -

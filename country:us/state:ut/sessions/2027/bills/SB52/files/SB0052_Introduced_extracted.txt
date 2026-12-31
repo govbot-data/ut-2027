@@ -1,0 +1,54 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-10 13:50 S.B. 52
+1 Eviction Record Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Stephanie Pitcher
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill modifies provisions related to the expungement of an eviction.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ modifies the time period required before an automatic expungement of an eviction takes
+9 place; and
+1 0 ▸ makes technical and conforming changes.
+11 Money Appropriated in this Bill:
+12 None
+13 Other Special Clauses:
+14 None
+15 Utah Code Sections Affected:
+16 AMENDS:
+17 78B-6-852, as enacted by Laws of Utah 2022, Chapter 372
+18
+19 Be it enacted by the Legislature of the state of Utah:
+20 Section 1. Section 78B-6-852 is amended to read:
+21 78B-6-852 . Automatic expungement of eviction.
+22 (1)[(a)] Without the filing of a petition, a court shall order expungement of all records of
+23 an eviction if:
+24 [(i)] (a)(i) the entire case was dismissed;
+25 (ii) there is no appeal pending for the case; and
+26 (iii) at least [three years have] one year has passed from the day on which the eviction
+27 was [filed] dismissed; or
+28 (b) the parties to the eviction stipulated to expungement and have filed a stipulation with
+29 the court.
+30 (2) The court shall issue an order of expungement when the court determines that an
+S.B.
+52
+
+S.B. 52 12-10 13:50
+31 eviction qualifies for automatic expungement under Subsection (1).
+32 (3) This section applies to evictions filed on or after July 1, 2022.
+33 Section 2. Effective Date.
+34 This bill takes effect on May 5, 2027.
+- 2 -

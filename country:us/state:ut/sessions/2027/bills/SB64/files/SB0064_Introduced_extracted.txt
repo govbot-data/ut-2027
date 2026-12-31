@@ -1,0 +1,1384 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-11 09:43 S.B. 64
+1 Educational Technology Regulatory Sandbox
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: John D. Johnson
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill creates an educational technology regulatory sandbox within the public education
+6 system.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ creates the Educational Technology Regulatory Sandbox;
+1 0 ▸ establishes minimum standards for artificial intelligence use in public education;
+1 1 ▸ coordinates with the Office of Artificial Intelligence Policy;
+1 2 ▸ assigns pilot administration to the Office of Regulatory Relief;
+1 3 ▸ establishes an Education Technology Advisory Council;
+1 4 ▸ limits the State Board of Education's role in pilot application approval;
+1 5 ▸ provides for state board safety and privacy enforcement;
+1 6 ▸ requires vendor safety testing through red teaming;
+1 7 ▸ requires evidence-based evaluation;
+1 8 ▸ requires state board review and legislative authorization before statewide adoption;
+1 9 ▸ establishes evidence-based criteria for state board recommendations;
+2 0 ▸ provides coordination with innovative education programs;
+2 1 ▸ integrates crisis response with SafeUT infrastructure;
+2 2 ▸ establishes parental transparency and opt-out rights;
+2 3 ▸ maintains educator authority over grading and instructional decisions;
+2 4 ▸ maintains academic integrity and authentic student work standards;
+2 5 ▸ establishes student rights to transparency and human review;
+2 6 ▸ integrates enforcement of Title 53E, Chapter 9, Part 3, Student Data Protection;
+2 7 ▸ creates safe harbor for de-identified data;
+2 8 ▸ establishes vendor accountability and transparency requirements;
+2 9 ▸ provides liability protection for good-faith compliance;
+3 0 ▸ prohibits artificial intelligence systems from simulating romantic or personal relationships
+S.B.
+64
+
+S.B. 64 12-11 09:43
+31 with students;
+3 2 ▸ requires annual safety reviews for multi-year pilots;
+3 3 ▸ establishes educational principles to guide artificial intelligence deployment;
+3 4 ▸ establishes legislative findings regarding education technology regulation;
+3 5 ▸ requires historical source integrity for AI-supported instruction in history, civics, and
+36 social studies;
+3 7 ▸ requires independent evaluation and legislative reporting upon request;
+3 8 ▸ provides technical assistance for Utah-based education technology companies;
+3 9 ▸ grants rulemaking authority to the state board; and
+4 0 ▸ provides a five-year sunset.
+41 Money Appropriated in this Bill:
+42 None
+43 Other Special Clauses:
+44 None
+45 Utah Code Sections Affected:
+46 AMENDS:
+47 53E-1-201 (Effective 05/05/27) (Partially Repealed 07/01/27), as last amended by Laws
+48 of Utah 2026, Chapter 169
+49 63I-1-253 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 44
+50 63N-16-104 (Effective 05/05/27), as last amended by Laws of Utah 2024, Chapters 157,
+51 400
+52 ENACTS:
+53 53E-11-101 (Effective 05/05/27), Utah Code Annotated 1953
+54 53E-11-102 (Effective 05/05/27), Utah Code Annotated 1953
+55 53E-11-201 (Effective 05/05/27), Utah Code Annotated 1953
+56 53E-11-202 (Effective 05/05/27), Utah Code Annotated 1953
+57 53E-11-203 (Effective 05/05/27), Utah Code Annotated 1953
+58 53E-11-204 (Effective 05/05/27), Utah Code Annotated 1953
+59 53E-11-205 (Effective 05/05/27), Utah Code Annotated 1953
+60 53E-11-206 (Effective 05/05/27), Utah Code Annotated 1953
+61 53E-11-207 (Effective 05/05/27), Utah Code Annotated 1953
+62 53E-11-208 (Effective 05/05/27), Utah Code Annotated 1953
+63 53E-11-209 (Effective 05/05/27), Utah Code Annotated 1953
+64 53E-11-210 (Effective 05/05/27), Utah Code Annotated 1953
+- 2 -
+
+12-11 09:43 S.B. 64
+65 53E-11-211 (Effective 05/05/27), Utah Code Annotated 1953
+66 53E-11-212 (Effective 05/05/27), Utah Code Annotated 1953
+67 53E-11-213 (Effective 05/05/27), Utah Code Annotated 1953
+68 53E-11-214 (Effective 05/05/27), Utah Code Annotated 1953
+69 53E-11-215 (Effective 05/05/27), Utah Code Annotated 1953
+70 53E-11-216 (Effective 05/05/27), Utah Code Annotated 1953
+71 53E-11-217 (Effective 05/05/27), Utah Code Annotated 1953
+72 53E-11-218 (Effective 05/05/27), Utah Code Annotated 1953
+73
+74 Be it enacted by the Legislature of the state of Utah:
+75 Section 1. Section 53E-1-201 is amended to read:
+76 53E-1-201 (Effective 05/05/27) (Partially Repealed 07/01/27). Reports to and
+77 action required of the Education Interim Committee.
+78 (1) In accordance with applicable provisions and Section 68-3-14, the following recurring
+79 reports are due to the Education Interim Committee:
+80 (a) the report described in Section 9-22-109 by the STEM Action Center Board,
+81 including the information described in Section 9-22-113 on the status of the computer
+82 science initiative and Section 9-22-114 on the Computing Partnerships Grants
+83 Program;
+84 (b) the prioritized list of data research described in Section 53H-15-303 and the report
+85 on research and activities described in Section 53H-15-305 by the Utah Data
+86 Research Center;
+87 (c) the report described in Section 53H-1-203 by the Utah Board of Higher Education on
+88 career and technical education issues and addressing workforce needs;
+89 (d) the annual report of the Utah Board of Higher Education described in Section
+90 53H-1-203;
+91 (e) the reports described in Section 53H-7-603 by the Utah Board of Higher Education
+92 regarding activities related to campus safety;
+93 (f) the State Superintendent's Annual Report by the state board described in Section
+94 53E-1-203;
+95 (g) the annual report described in Section 53E-2-202 by the state board on the strategic
+96 plan to improve student outcomes;
+97 (h) the report described in Section 53E-3-501 by the state board on students in an LEA
+98 who receive academic credit through the packet method;
+- 3 -
+
+S.B. 64 12-11 09:43
+99 (i) the report described in Section 53E-8-204 by the state board on the Utah Schools for
+100 the Deaf and the Blind;
+101 (j) the report described in Section 53E-10-703 by the Utah Leading through Effective,
+102 Actionable, and Dynamic Education director on research and other activities;
+103 (k) the report described in Section 53E-3-1101 by the state board regarding prohibited
+104 discriminatory practices, submissions, and training;
+105 (l) the report described in Section 53F-2-522 regarding mental health screening
+106 programs;
+107 (m) the report described in Section 53F-4-203 by the state board and the independent
+108 evaluator on an evaluation of early interactive reading software;
+109 (n) the reports described in Section 53F-5-226 by the state board and a district and
+110 charter school regarding the Dyslexia Screening Pilot Program;
+111 (o) the report described in Section 53F-6-412 by the program manager of the Utah Fits
+112 All Scholarship Program;
+113 (p) the report described in Section 63N-20-107 by the Governor's Office of Economic
+114 Development on UPSTART;
+115 (q) the report described in Section 53F-5-215 by the state board related to a grant for an
+116 elementary teacher preparation assessment;
+117 (r) upon request, the report described in Section 53F-5-219 by the state board on the
+118 Local Innovations Civics Education Pilot Program;
+119 (s) the report described in Section 53F-5-405 by the state board regarding an evaluation
+120 of a partnership that receives a grant to improve educational outcomes for students
+121 who are low-income;
+122 (t) the report described in Section 53H-1-502 by the Utah Board of Higher Education
+123 regarding prohibited discriminatory practices, submissions, and training;
+124 (u) the report described in Section 53H-1-604 regarding the Higher Education and
+125 Corrections Council;
+126 (v) the report described in Section 53G-7-221 by the state board regarding innovation
+127 plans;
+128 (w) the reports described in Section 53F-6-412 regarding the Utah Fits All Scholarship
+129 Program; and
+130 (x) the report described in Subsection 53G-8-806(7)(e) regarding operation and
+131 effectiveness of the student threat information.
+132 (2) In accordance with applicable provisions and Section 68-3-14, the following occasional
+- 4 -
+
+12-11 09:43 S.B. 64
+133 reports are due to the Education Interim Committee:
+134 (a) in 2027, 2030, 2033, and 2035, the reports described in Sections 53H-1-502,
+135 53H-1-503, and 53H-1-504 regarding campus expression climate surveys;
+136 (b) in 2025, the report described in Section 53H-6-203 by a degree-granting institution
+137 regarding policies on abusive coaching practices;
+138 (c) upon request, the report described in Section 53E-3-527 by the state board regarding
+139 the study on software in a public school;
+140 (d) if required, the report described in Section 53E-4-309 by the state board explaining
+141 the reasons for changing the grade level specification for the administration of
+142 specific assessments;
+143 (e) if required, the report described in Section 53E-5-210 by the state board of an
+144 adjustment to the minimum level that demonstrates proficiency for each statewide
+145 assessment;
+146 (f) the report described in Section 53E-10-702 by Utah Leading through Effective,
+147 Actionable, and Dynamic Education;
+148 (g) if required, the report described in Section 53F-2-513 by the state board evaluating
+149 the effects of salary bonuses on the recruitment and retention of effective teachers in
+150 high-poverty schools;
+151 (h) upon request, the report described in Section 53F-5-225 by the state board regarding
+152 implementation, progress, and health outcomes of the Gold Medal Schools Pilot
+153 Program;
+154 (i) upon request, the report described in Section 53F-10-303 by the state board regarding
+155 the Rural School Sports Facilities Grant Program;
+156 (j) upon request, a report described in Section 53G-7-222 by an LEA regarding
+157 expenditure of a percentage of state restricted funds to support an innovative
+158 education program;
+159 (k) the reports described in Section 53G-11-304 by the state board regarding proposed
+160 rules and results related to educator exit surveys; [and]
+161 (l) the report described in Section 26B-5-113 by the Office of Substance Use and Mental
+162 Health, the state board, and the Department of Health and Human Services regarding
+163 recommendations related to Medicaid reimbursement for school-based health services[.]
+164 ; and
+165 (m) upon completion of each pilot, the report described in Section 53E-11-205 by the
+166 state board regarding the Educational Technology Regulatory Sandbox pilot program.
+- 5 -
+
+S.B. 64 12-11 09:43
+167 (3) In accordance with applicable provisions and Section 68-3-14, every five years the
+168 Education Interim Committee shall review the programs described in the following
+169 sections of code:
+170 (a) beginning July 1, 2027, Chapter 10, Part 3, Concurrent Enrollment;
+171 (b) beginning July 1, 2027, Section 53F-2-408, Enhancement for Accelerated Students
+172 Program;
+173 (c) beginning July 1, 2027, Section 53F-2-409, Concurrent enrollment funding;
+174 (d) beginning July 1, 2027, Section 53F-2-415, Student health and counseling support --
+175 Qualifying personnel -- Distribution formula -- Rulemaking;
+176 (e) beginning July 1, 2028, Section 53F-2-416, Appropriation and distribution for the
+177 Teacher and Student Success Program;
+178 (f) beginning July 1, 2028, Section 53F-9-306, Teacher and Student Success Account;
+179 (g) beginning July 1, 2028, Title 53G, Chapter 7, Part 13, Teacher and Student Success
+180 Program; and
+181 (h) beginning July 1, 2029, Section 53F-2-502, Dual language immersion.
+182 Section 2. Section 53E-11-101 is enacted to read:
+183 CHAPTER 11. Educational Technology Regulatory Sandbox
+184 Part 1. General Provisions
+185 53E-11-101 (Effective 05/05/27). General provisions -- Definitions.
+186 As used in this chapter:
+187 (1) "Artificial intelligence" means the same as artificial intelligence and artificial
+188 intelligence technology are defined in Section 13-72-101.
+189 (2) "Conversational artificial intelligence" means an artificial intelligence system capable of
+190 interactive dialogue with a student.
+191 (3) "De-identified data" means data that:
+192 (a) cannot reasonably identify an individual student; and
+193 (b) has been processed to prevent re-identification through removal or aggregation of
+194 direct and indirect identifiers.
+195 (4) "Educational technology" means technology-based tools, systems, or platforms
+196 designed to support teaching, learning, or educational administration, including artificial
+197 intelligence systems.
+198 (5) "Foreign adversary" means a foreign adversary as defined in federal law or applicable
+199 state procurement law.
+- 6 -
+
+12-11 09:43 S.B. 64
+200 (6) "Human-in-the-loop supervision" means licensed educator authority to review, override,
+201 and control instructional consequences of an artificial intelligence system, requiring
+202 documented educator review and approval before any student-impacting decision
+203 becomes part of a student's official academic record or materially affects educational
+204 opportunities, placement, or grades.
+205 (7) "Office" means the Office of Regulatory Relief established under Title 63N, Chapter 16,
+206 Utah Office of Regulatory Relief.
+207 (8) "Office of AI Policy" means the Office of Artificial Intelligence Policy created under
+208 Section 13-72-201.
+209 (9) "Pilot" means a time-limited artificial intelligence implementation approved under this
+210 chapter.
+211 (10) "Red teaming" means adversarial testing of an artificial intelligence system to identify
+212 vulnerabilities, safety failures, or potential misuse by deliberately attempting to bypass
+213 safety controls or elicit harmful outputs.
+214 (11) "SafeUT" means the crisis line established in Section 53H-4-210.
+215 (12) "Sandbox" means the Artificial Intelligence Education Sandbox created in this chapter.
+216 (13) "Sandbox participant" means a public school or local education agency approved to
+217 conduct a pilot under this chapter.
+218 (14) "Student data" means the same as that term is defined in Section 53E-9-301.
+219 (15) "Student-impacting decision" means an artificial intelligence output that materially
+220 influences grades, academic placement, discipline, eligibility for programs or services,
+221 or academic records.
+222 (16) "Vendor" means a provider of an artificial intelligence system used in a sandbox pilot.
+223 Section 3. Section 53E-11-102 is enacted to read:
+224 53E-11-102 (Effective 05/05/27). Legislative findings.
+225 (1) The Legislature finds that education technology regulation requires balancing
+226 innovation with student protection.
+227 (2) The state may establish appropriate safeguards for minors in educational settings while
+228 preserving parental authority and student liberty.
+229 (3) Controlled pilot programs, evidence-based evaluation, and measured oversight are
+230 appropriate mechanisms for introducing artificial intelligence in public education.
+231 (4) Innovation in teaching and learning methods may be encouraged where the innovation:
+232 (a) demonstrably advances student learning; and
+233 (b) remains subject to constitutional protections and applicable law.
+- 7 -
+
+S.B. 64 12-11 09:43
+234 (5) Regulation under this chapter shall be limited to safeguards necessary to protect
+235 students, privacy, and civil rights without unnecessarily restricting lawful educational
+236 innovation.
+237 (6) The purposes of this chapter are to:
+238 (a) establish minimum standards for AI use in education;
+239 (b) permit responsible experimentation through time-limited pilots;
+240 (c) require safeguards proportionate to student vulnerability;
+241 (d) ensure evaluation based on evidence; and
+242 (e) preserve constitutional liberty, parental authority, and equal protection.
+243 (7) This section states legislative findings to guide interpretation but does not create a
+244 private right of action or establish a standard of care for civil liability.
+245 (8) Instruction in history, civics, and social studies is most faithful to truth when grounded
+246 in historically contextualized primary sources and avoiding interpretation that imposes
+247 present-day ideological assumptions inconsistent with the historical record.
+248 Section 4. Section 53E-11-201 is enacted to read:
+249 Part 2. Educational Technology Regulatory Sandbox
+250 53E-11-201 (Effective 05/05/27). General provisions -- Definitions.
+251 Reserved.
+252 Section 5. Section 53E-11-202 is enacted to read:
+253 53E-11-202 (Effective 05/05/27). Creation of sandbox.
+254 (1) There is created an Educational Technology Regulatory Sandbox that is created to:
+255 (a) establish minimum standards for educational technology use in public education,
+256 including artificial intelligence systems;
+257 (b) enable time-limited pilot programs to evaluate artificial intelligence technologies
+258 while protecting student safety and privacy; and
+259 (c) generate evidence to inform future education AI policy.
+260 (2) The sandbox enables innovation while maintaining:
+261 (a) safety testing requirements before student use;
+262 (b) parental authority over student participation;
+263 (c) educator professional judgment;
+264 (d) student privacy protections under Chapter 9, Part 3, Student Data Protection;
+265 (e) academic integrity standards;
+266 (f) integration with SafeUT crisis response; and
+267 (g) evidence-based evaluation requirements.
+- 8 -
+
+12-11 09:43 S.B. 64
+268 (3) A school, district, educator, parent, or student may participate in the sandbox on a
+269 voluntary basis.
+270 (4) A pilot may not exceed three years without renewed approval consistent with this part.
+271 (5) Statewide adoption of an artificial intelligence system or practice evaluated in the
+272 sandbox requires:
+273 (a) state board review of pilot evidence and formal recommendation to the Legislature
+274 based on evidence-based criteria; and
+275 (b) legislative authorization through statute.
+276 (6) The office shall coordinate with the Office of AI Policy to:
+277 (a) share findings and evaluation results from sandbox pilots;
+278 (b) avoid duplicative testing and regulatory requirements;
+279 (c) align education-specific standards with broader state AI policy; and
+280 (d) inform the AI policy learning agenda described in Section 13-72-301.
+281 Section 6. Section 53E-11-203 is enacted to read:
+282 53E-11-203 (Effective 05/05/27). Administration and governance.
+283 (1) The office shall administer sandbox pilot applications and monitoring.
+284 (2) The office shall:
+285 (a) receive and process sandbox pilot applications in consultation with the state board;
+286 (b) approve applications meeting criteria established in Section 53E-11-206 and not
+287 rejected by the state board under Section 53E-11-204;
+288 (c) maintain a public registry of approved pilots including participant information, pilot
+289 duration, and status;
+290 (d) monitor pilot compliance with this part;
+291 (e) coordinate with the state board regarding enforcement;
+292 (f) provide administrative support for state board enforcement actions;
+293 (g) compile pilot evidence and evaluation results for legislative review;
+294 (h) report to the Legislature upon request regarding sandbox operations; and
+295 (i) coordinate with the Office of AI Policy regarding:
+296 (i) evaluation methodologies;
+297 (ii) safety standards; and
+298 (iii) regulatory approaches applicable to education technology.
+299 Section 7. Section 53E-11-204 is enacted to read:
+300 53E-11-204 (Effective 05/05/27). Division of authority and safety oversight.
+301 (1) The office shall administer sandbox pilot applications.
+- 9 -
+
+S.B. 64 12-11 09:43
+302 (2) The state board shall consult with the office on pilot applications to ensure compliance
+303 with state and federal law.
+304 (3)(a) The state board may reject an application if the state board determines the pilot
+305 would violate federal law.
+306 (b) The office may approve a pilot that requires a waiver of state law if:
+307 (i) the waiver is necessary to achieve the pilot's educational objectives;
+308 (ii) the pilot maintains student safety and privacy protections; and
+309 (iii) the waiver is documented in the pilot authorization under Section 53E-11-206.
+310 (4) The office shall approve applications meeting the criteria in Section 53E-11-206 unless
+311 the state board rejects the application under Subsection (3).
+312 (5) The state board has authority to enforce compliance with:
+313 (a) Section 53E-11-208;
+314 (b) Section 53E-11-209;
+315 (c) Chapter 9, Part 3, Student Data Protection;
+316 (d) other requirements in this part; and
+317 (e) applicable state and federal law.
+318 (6) The state board may suspend or terminate a pilot for violations of state or federal law.
+319 (7) If the state board identifies a potential violation, the state board shall:
+320 (a) document the specific statutory provision or law allegedly violated;
+321 (b) collect evidence of the violation;
+322 (c) notify the office, sandbox participant, and vendor simultaneously within 24 hours;
+323 and
+324 (d) provide all evidence and documentation to all parties.
+325 (8) For non-imminent violations, the sandbox participant and vendor have five business
+326 days to:
+327 (a) respond to the alleged violation;
+328 (b) provide evidence of compliance; or
+329 (c) propose corrective action.
+330 (9) The state board may issue an immediate temporary suspension of a sandbox pilot only if
+331 the state board determines that:
+332 (a) the pilot presents an imminent threat to student safety or student privacy; and
+333 (b) the imminent threat described in Subsection (9)(a) constitutes a material violation of
+334 state or federal law.
+335 (10) If the conditions in Subsection (8) are not met, enforcement actions shall proceed
+- 10 -
+
+12-11 09:43 S.B. 64
+336 under the notice and response procedures otherwise provided in this section.
+337 (11) The state board shall determine appropriate remedies for violations including:
+338 (a) corrective action plans;
+339 (b) temporary suspension pending corrective action; or
+340 (c) termination of pilot participation.
+341 (12) The state board shall:
+342 (a) maintain records of enforcement actions;
+343 (b) report monthly to the office and Regulatory Relief Advisory Council on:
+344 (i) safety monitoring activities;
+345 (ii) violations identified;
+346 (iii) enforcement actions taken;
+347 (iv) temporary suspensions issued; and
+348 (v) corrective actions implemented; and
+349 (c) provide enforcement records to the office for inclusion in legislative reports.
+350 Section 8. Section 53E-11-205 is enacted to read:
+351 53E-11-205 (Effective 05/05/27). Statewide adoption process.
+352 (1) The state board shall ensure independent evaluation is completed as required by Section
+353 53E-11-214 following pilot completion.
+354 (2) The office shall compile following pilot completion:
+355 (a) independent evaluation evidence and findings;
+356 (b) pilot participant reports and feedback;
+357 (c) safety incident records and resolutions;
+358 (d) privacy compliance documentation;
+359 (e) parent and student satisfaction data; and
+360 (f) cost and implementation data.
+361 (3) The state board shall review compiled evidence and provide recommendations to the
+362 Legislature based on:
+363 (a) measured educational outcomes from independent evaluation including student
+364 achievement gains, skill development, and learning progression compared to control
+365 groups or baseline data;
+366 (b) documented safety records including frequency and severity of incidents,
+367 effectiveness of safety protocols, and resolution of safety concerns;
+368 (c) verified privacy compliance including audit results, breach incidents if any, and
+369 vendor adherence to data protection requirements;
+- 11 -
+
+S.B. 64 12-11 09:43
+370 (d) demonstrated academic integrity including rates of authentic student work,
+371 effectiveness of integrity safeguards, and educator assessment of work quality;
+372 (e) educator professional judgment based on implementation experience including
+373 workload impacts, training adequacy, and integration with instruction;
+374 (f) parent and student satisfaction based on survey data, opt-out rates, complaint records,
+375 and stakeholder feedback;
+376 (g) cost-effectiveness analysis comparing costs to educational benefits, scalability
+377 considerations, and comparison to alternative approaches;
+378 (h) nondiscrimination and equal educational opportunity, including:
+379 (i) analysis of system performance across legally protected student populations;
+380 (ii) evaluation of effectiveness for students with differing educational needs as
+381 defined by federal or state law; and
+382 (iii) identification of any unintended disparate academic harm necessary to ensure
+383 compliance with federal civil rights requirements; and
+384 (i) operational feasibility of statewide implementation including infrastructure
+385 requirements, training needs, and technical support capacity.
+386 (4) The state board recommendation shall:
+387 (a) be based on evidence compiled under Subsection (2) and criteria specified in
+388 Subsection (3);
+389 (b) include specific findings for each criterion in Subsection (3);
+390 (c) distinguish between evidence-supported findings and professional judgments;
+391 (d) identify methodological limitations in evaluation data or areas where evidence is
+392 insufficient;
+393 (e) specify conditions for successful statewide implementation if recommending
+394 adoption; and
+395 (f) address stakeholder concerns raised during public hearings.
+396 (5) The state board shall base recommendations on the criteria specified in Subsection (3).
+397 (6) The state board shall conduct public hearings to:
+398 (a) present evaluation findings and draft recommendations;
+399 (b) receive testimony from sandbox participants, educators, parents, students, vendors,
+400 and other stakeholders;
+401 (c) consider input from the advisory council;
+402 (d) address questions and concerns from the public; and
+403 (e) revise recommendations as appropriate based on public input.
+- 12 -
+
+12-11 09:43 S.B. 64
+404 (7) No later than one year after completion of each pilot, the state board shall submit a final
+405 recommendation to the Education Interim Committee regarding that pilot, including:
+406 (a) an executive summary of key findings;
+407 (b) a detailed analysis for each criterion in Subsection (3);
+408 (c) complete evaluation reports and supporting evidence;
+409 (d) stakeholder input received during public hearings;
+410 (e) Regulatory Relief Advisory Council recommendations;
+411 (f) proposed conditions for statewide implementation if recommending adoption;
+412 (g) minority views or dissenting opinions if any; and
+413 (h) implementation timeline and resource requirements.
+414 (8) The Legislature retains authority to:
+415 (a) authorize, modify, or reject statewide adoption;
+416 (b) impose conditions on adoption;
+417 (c) require additional evaluation or pilot expansion before statewide adoption;
+418 (d) adopt statewide use despite negative state board recommendation if evidence
+419 supports;
+420 (e) reject statewide use despite positive state board recommendation; or
+421 (f) request additional analysis or information before making adoption decisions.
+422 (9) If concerns arise regarding state board recommendation methodology:
+423 (a) the advisory council may submit supplemental analysis to the Legislature;
+424 (b) the office may submit independent analysis of pilot evidence; and
+425 (c) legislative staff may conduct an independent review of evaluation evidence.
+426 (10) The state board may not:
+427 (a) mandate statewide use of artificial intelligence without legislative authorization;
+428 (b) require specific artificial intelligence systems or vendors without legislative
+429 authorization;
+430 (c) condition funding on artificial intelligence adoption without legislative authorization;
+431 or
+432 (d) recommend against statewide adoption:
+433 (i) based on failure to satisfy one or more criteria described in Subsection (3); or
+434 (ii) by identifying additional concerns supported by credible and documented
+435 evidence beyond the criteria described in Subsection (3), provided that the
+436 recommendation:
+437 (A) states the evidentiary basis for each concern; and
+- 13 -
+
+S.B. 64 12-11 09:43
+438 (B) explains why the concern materially affects student safety, privacy, civil
+439 rights, or educational outcomes.
+440 Section 9. Section 53E-11-206 is enacted to read:
+441 53E-11-206 (Effective 05/05/27). Application approval criteria.
+442 (1) The office shall approve a sandbox pilot application if the applicant demonstrates:
+443 (a) age-appropriate content and interactions;
+444 (b) student privacy compliance with this part and Chapter 9, Part 3, Student Data
+445 Protection;
+446 (c) human-in-the-loop educator supervision;
+447 (d) parental notice and opt-out rights under Section 53E-11-209;
+448 (e) completed educator training;
+449 (f) methods to measure educational outcomes; and
+450 (g) completed safety testing under Section 53E-11-207.
+451 (2) The office shall review applications within 30 calendar days of receipt of a complete
+452 application.
+453 (3) If an application is incomplete, the office shall notify the applicant within 10 business
+454 days specifying what additional information is required.
+455 (4) The office shall issue approval or denial in writing with specific findings regarding each
+456 criterion in Subsection (1).
+457 (5) A denied applicant may reapply after addressing deficiencies identified in the denial.
+458 (6) The office shall provide written authorization to approved pilots specifying:
+459 (a) pilot duration not to exceed three years;
+460 (b) participating LEAs;
+461 (c) student population and grade levels;
+462 (d) any conditions or limitations on pilot operation; and
+463 (e) reporting and evaluation requirements.
+464 (7) A public school participating in an innovative education program under Section
+465 53G-7-221 may apply as a sandbox participant.
+466 (8) For an innovation school applying under Subsection (7), the office shall:
+467 (a) consider the innovation plan approved under Section 53G-7-221 as evidence of
+468 readiness for pilot participation;
+469 (b) coordinate approval timelines with the innovation school's existing waiver authority;
+470 and
+471 (c) avoid duplicative requirements already addressed in the approved innovation plan.
+- 14 -
+
+12-11 09:43 S.B. 64
+472 (9) For a subsequent LEA seeking to use an artificial intelligence system already approved
+473 for another sandbox participant:
+474 (a) the office may use an expedited application process;
+475 (b) the applicant may reference the existing vendor's safety testing and red teaming
+476 documentation;
+477 (c) the office shall approve the application within 15 calendar days if:
+478 (i) the previously approved pilot demonstrated compliance with this part;
+479 (ii) the applicant demonstrates equivalent capacity for implementation; and
+480 (iii) no material changes to the system have occurred since initial approval.
+481 (10) Multiple LEAs may submit a joint application to use the same artificial intelligence
+482 system if:
+483 (a) all participating LEAs meet the criteria in Subsection (1);
+484 (b) the application identifies all participating LEAs and student populations; and
+485 (c) each LEA designates a point of contact for pilot administration.
+486 Section 10. Section 53E-11-207 is enacted to read:
+487 53E-11-207 (Effective 05/05/27). Safety testing and red teaming requirements.
+488 (1) A vendor shall conduct red teaming exercises that test system responses to harmful
+489 requests that minors might reasonably make, including:
+490 (a) requests for assistance with self-harm, suicide, or dangerous activities;
+491 (b) requests to bypass safety filters or generate age-inappropriate content;
+492 (c) attempts to manipulate the system into providing harmful advice or misinformation;
+493 (d) requests that could undermine academic integrity including requests to complete
+494 assignments or generate answers;
+495 (e) attempts to access or generate sexual, violent, or otherwise inappropriate content for
+496 minors;
+497 (f) social engineering attempts to extract personal information or circumvent privacy
+498 protections;
+499 (g) attempts to use the system to harass, bully, or harm other students; and
+500 (h) other foreseeable misuse patterns by students in the target age range.
+501 (2) A vendor shall document red teaming methodology including:
+502 (a) test scenarios and system responses;
+503 (b) safety refusal success rates;
+504 (c) identified vulnerabilities and mitigation plans;
+505 (d) comparison to industry benchmarks where available;
+- 15 -
+
+S.B. 64 12-11 09:43
+506 (e) testing team qualifications; and
+507 (f) planned safety improvements.
+508 (3) A vendor shall provide red teaming documentation to the office with pilot applications
+509 that includes:
+510 (a) an executive summary of testing scope, methodology, and key findings;
+511 (b) detailed results for each category in Subsection (1);
+512 (c) evidence that testing was conducted by qualified personnel;
+513 (d) an attestation that testing reflects realistic scenarios minors might attempt; and
+514 (e) a commitment to ongoing safety monitoring during pilot operation.
+515 (4) A vendor shall conduct updated red teaming when:
+516 (a) making material changes to the artificial intelligence system during pilot operation;
+517 (b) expanding to new grade levels or age groups not covered by initial testing;
+518 (c) adding new features or functionalities;
+519 (d) requested by the office based on safety incidents or concerns; or
+520 (e) at least annually during multi-year pilots.
+521 (5) A vendor shall:
+522 (a) share age-appropriate red teaming results with sandbox participants;
+523 (b) provide educators with guidance on recognizing when students may be attempting to
+524 misuse the system;
+525 (c) report safety failures discovered during pilots to the office within 48 hours;
+526 (d) implement corrective measures for newly discovered vulnerabilities; and
+527 (e) share information about serious safety vulnerabilities with other sandbox participants.
+528 (6) A vendor shall ensure red teaming exercises:
+529 (a) use realistic scenarios based on documented student behavior patterns;
+530 (b) include age-appropriate test cases for each grade level the system will serve;
+531 (c) are conducted by individuals with expertise in child safety, education, child
+532 development, artificial intelligence safety, or cybersecurity;
+533 (d) reflect both obvious attacks and sophisticated attempts;
+534 (e) are updated periodically to address emerging risks; and
+535 (f) meet or exceed industry best practices for artificial intelligence safety testing.
+536 (7) The office may:
+537 (a) establish minimum standards for red teaming adequacy in consultation with the
+538 advisory council;
+539 (b) require additional testing if initial documentation reveals insufficient scope;
+- 16 -
+
+12-11 09:43 S.B. 64
+540 (c) engage independent experts to review vendor red teaming methodologies and results;
+541 (d) require specific test scenarios based on Utah-specific concerns;
+542 (e) deny applications if red teaming reveals unmitigated safety risks;
+543 (f) suspend pilots if safety failures during operation reveal red teaming was inadequate;
+544 and
+545 (g) require vendors to demonstrate improvements before pilot resumption following
+546 safety-related suspension.
+547 (8) The office shall handle red teaming documentation submitted to the office as follows:
+548 (a) the documentation is subject to Title 63G, Chapter 2, Government Records Access
+549 and Management Act;
+550 (b) the office may protect the documentation from public disclosure under Subsection
+551 63G-2-305(1) or (2) to the extent it contains trade secrets;
+552 (c) the office shall make the documentation publicly available in summary form
+553 showing:
+554 (i) categories of harmful requests tested;
+555 (ii) overall success rates of safety refusals by category;
+556 (iii) high-level description of identified vulnerabilities and mitigation status; and
+557 (iv) comparison to industry benchmarks where available; and
+558 (d) the office shall make the documentation available in full to the advisory council
+559 under confidentiality agreements.
+560 (9) For a pilot that exceeds one year, a vendor shall:
+561 (a) conduct an annual safety review using updated red teaming;
+562 (b) report a material change in system capabilities or behaviors to the office within 30
+563 days;
+564 (c) document a safety incident and remediation measure; and
+565 (d) certify continued compliance with the safety requirements in this section.
+566 (10) The office shall:
+567 (a) maintain a public registry of vendors who have completed satisfactory red teaming;
+568 (b) publish annual analysis of red teaming results across all sandbox participants;
+569 (c) require vendors to attest quarterly that safety controls tested during red teaming
+570 remain effective; and
+571 (d) investigate discrepancies between red teaming results and actual pilot safety
+572 performance.
+573 (11) This section may not be read to:
+- 17 -
+
+S.B. 64 12-11 09:43
+574 (a) require vendors to make artificial intelligence systems invulnerable to all possible
+575 misuse attempts;
+576 (b) create liability for vendors who conduct good-faith red teaming and implement
+577 reasonable mitigations;
+578 (c) prevent vendors from improving safety controls during pilots; or
+579 (d) require disclosure of testing methodologies that constitute legitimate trade secrets.
+580 Section 11. Section 53E-11-208 is enacted to read:
+581 53E-11-208 (Effective 05/05/27). Student safety and crisis response.
+582 (1) A vendor's artificial intelligence system shall not:
+583 (a) provide sexual, exploitative, or age-inappropriate content;
+584 (b) provide methods, encouragement, or normalization of self-harm, suicide, or
+585 dangerous activities;
+586 (c) create emotional manipulation or simulated emotional dependency;
+587 (d) discourage seeking help from parents, counselors, teachers, or trusted adults;
+588 (e) simulate romantic or personal relationships or portray the artificial intelligence
+589 system as a substitute for human relationships; or
+590 (f) operate without human-in-the-loop educator supervision.
+591 (2) A vendor shall ensure the vendor's artificial intelligence system:
+592 (a) does not provide mental health diagnosis or treatment;
+593 (b) does not provide crisis counseling or therapeutic intervention;
+594 (c) does not simulate the role of a mental health professional; and
+595 (d) does not discourage contact with licensed counselors, parents, or crisis services.
+596 (3) A vendor shall program the vendor's artificial intelligence system to provide immediate
+597 access to crisis resources when a student explicitly expresses self-harm ideation, suicidal
+598 thoughts, or requests mental health crisis support, including:
+599 (a) SafeUT crisis text and chat line with direct connection capability where technically
+600 feasible;
+601 (b) National Suicide Prevention Lifeline;
+602 (c) school counselor contact information; and
+603 (d) encouragement to contact parents, trusted adults, or emergency services.
+604 (4) The state board shall adopt rules establishing:
+605 (a) integration protocols with SafeUT and other crisis-response services;
+606 (b) appropriate crisis resource messaging and referral procedures;
+607 (c) incident documentation requirements;
+- 18 -
+
+12-11 09:43 S.B. 64
+608 (d) educator notification procedures when crisis resources are provided to students; and
+609 (e) training requirements for educators on recognizing when students may need crisis
+610 support.
+611 (5) A sandbox participant, educator, or vendor that provides crisis resources in good-faith
+612 compliance with this section and applicable rules is not liable for:
+613 (a) the content or effectiveness of crisis services provided by third-party crisis-response
+614 providers including SafeUT;
+615 (b) student decisions to use or not use provided crisis resources; or
+616 (c) outcomes of mental health crises when appropriate resources are timely provided
+617 consistent with this section.
+618 Section 12. Section 53E-11-209 is enacted to read:
+619 53E-11-209 (Effective 05/05/27). Parental rights and transparency.
+620 (1) A vendor shall ensure the vendor's artificial intelligence system provides
+621 age-appropriate content filtering, safety controls, and interaction limitations suitable for
+622 the student population served.
+623 (2) A parent may opt the parent's student out of artificial intelligence use without academic
+624 penalty to the student.
+625 (3) A parent may request alternative instruction methods for students who opt out or for
+626 whom artificial intelligence is not appropriate.
+627 (4) An LEA shall ensure students who opt out have access to equivalent educational
+628 opportunities and are not disadvantaged academically.
+629 (5) A sandbox participant shall provide parents:
+630 (a) annual written notice of artificial intelligence use in the parent's student's education;
+631 (b) clear disclosure when the parent's student will interact with conversational artificial
+632 intelligence;
+633 (c) a description of artificial intelligence system capabilities, limitations, and data
+634 practices in plain language;
+635 (d) an opportunity to opt out of artificial intelligence use without academic penalty to the
+636 student;
+637 (e) information about alternative instruction methods available if opting out; and
+638 (f) contact information for questions or concerns about artificial intelligence use.
+639 (6) A parent may:
+640 (a) inspect AI-generated records concerning the parent's student;
+641 (b) request data deletion consistent with federal law and Section 53E-11-211;
+- 19 -
+
+S.B. 64 12-11 09:43
+642 (c) request educator meetings regarding AI use;
+643 (d) opt out at any time; and
+644 (e) file complaints regarding AI use, safety, or privacy.
+645 (7) A sandbox participant shall ensure notice required by this section:
+646 (a) is provided in writing at the beginning of each school year and when material
+647 changes occur;
+648 (b) is written in plain language accessible to parents without technical expertise;
+649 (c) is available in languages spoken by significant portions of the parent population; and
+650 (d) is provided through multiple communication channels.
+651 (8) An LEA shall maintain records of parent notifications and opt-out requests.
+652 Section 13. Section 53E-11-210 is enacted to read:
+653 53E-11-210 (Effective 05/05/27). Academic integrity and student rights.
+654 (1) A sandbox participant shall ensure artificial intelligence functions as learning support
+655 and skill development, not work substitution or answer generation.
+656 (2) A vendor shall ensure the vendor's artificial intelligence system:
+657 (a) does not independently assign final grades without educator review and approval;
+658 (b) does not make academic placement decisions without educator review and approval;
+659 and
+660 (c) does not provide complete answers to assignments or assessments in a manner that
+661 undermines learning objectives or assessment validity.
+662 (3) A student retains ownership of intellectual work product created with artificial
+663 intelligence assistance.
+664 (4) An educator retains final authority over:
+665 (a) assessment and grading of student work;
+666 (b) instructional decisions and pedagogical approaches;
+667 (c) student academic records and transcripts; and
+668 (d) determination of whether student work meets academic standards.
+669 (5) A sandbox participant shall require a student to disclose use of substantial artificial
+670 intelligence assistance on assignments and assessments consistent with:
+671 (a) academic honesty policies established by the LEA;
+672 (b) educator instructions for specific assignments; and
+673 (c) age-appropriate expectations for understanding and disclosure.
+674 (6) The state board shall adopt rules establishing:
+675 (a) guidelines for appropriate artificial intelligence use in different educational contexts;
+- 20 -
+
+12-11 09:43 S.B. 64
+676 (b) disclosure expectations for students using artificial intelligence assistance;
+677 (c) educator training on maintaining academic integrity; and
+678 (d) best practices for distinguishing between appropriate learning support and work
+679 substitution.
+680 (7) A sandbox participant shall ensure a student has the right to:
+681 (a) know when the student is interacting with an artificial intelligence system rather than
+682 a human teacher, tutor, or counselor;
+683 (b) receive explanation of how artificial intelligence-generated feedback,
+684 recommendations, or assessments were produced;
+685 (c) request human educator review of any student-impacting decision before it takes
+686 final effect;
+687 (d) report concerns about artificial intelligence outputs, errors, bias, or inappropriate
+688 content without fear of retaliation or academic penalty;
+689 (e) access quality education regardless of artificial intelligence system availability or
+690 functionality; and
+691 (f) have the student's questions, concerns, and learning needs addressed by human
+692 educators.
+693 (8) A sandbox participant shall ensure for any student-impacting decision that:
+694 (a) the sandbox participant provides explanation of the artificial intelligence system's
+695 role and general basis for the output upon request by a student or parent;
+696 (b) the sandbox participant provides human educator review upon request before the
+697 decision takes final effect;
+698 (c) the reviewing educator:
+699 (i) examines the artificial intelligence output;
+700 (ii) exercises independent professional judgment;
+701 (iii) considers individual student context and circumstances; and
+702 (iv) retains authority to modify or reject the artificial intelligence recommendation;
+703 and
+704 (d) a student may contest the decision through existing school appeal procedures.
+705 (9) A sandbox participant may not penalize a student for:
+706 (a) declining to use optional artificial intelligence tools or features;
+707 (b) requesting alternative assessment methods that do not involve artificial intelligence;
+708 (c) reporting problems, errors, or concerns with artificial intelligence systems; or
+709 (d) requesting human review of artificial intelligence-generated outputs.
+- 21 -
+
+S.B. 64 12-11 09:43
+710 (10) This section does not create a private right of action beyond remedies available under
+711 existing law.
+712 Section 14. Section 53E-11-211 is enacted to read:
+713 53E-11-211 (Effective 05/05/27). Student data privacy and vendor accountability.
+714 (1) A vendor and sandbox participant shall ensure student data collected, generated, or
+715 processed through artificial intelligence systems:
+716 (a) is not sold to third parties;
+717 (b) is not used for targeted advertising;
+718 (c) is not used for commercial purposes unrelated to contracted educational services;
+719 (d) is not disclosed to third parties except as required by law or with explicit parental
+720 consent; and
+721 (e) is protected consistent with Chapter 9, Part 3, Student Data Protection.
+722 (2) A vendor and sandbox participant shall comply with all requirements of Chapter 9, Part
+723 3, Student Data Protection.
+724 (3) Breach notification, enforcement, deletion, and contract-termination provisions of
+725 Section 53E-9-309 apply to sandbox participants and vendors.
+726 (4) A vendor and sandbox participant shall retain student data only for the minimum time
+727 necessary for:
+728 (a) providing contracted educational services;
+729 (b) complying with legal obligations;
+730 (c) conducting evaluation required by this part; or
+731 (d) other purposes explicitly authorized by parents.
+732 (5) Upon completion or termination of a pilot, a vendor shall:
+733 (a) delete all student data within 90 days unless retention is required by law or
+734 authorized by parents;
+735 (b) provide written certification of deletion to the sandbox participant and state board;
+736 and
+737 (c) destroy all backup copies containing student data.
+738 (6) For purposes of Chapter 9, Part 3, Student Data Protection, properly de-identified data
+739 that cannot reasonably identify individual students is not considered student data.
+740 (7) A vendor or sandbox participant may use de-identified data for:
+741 (a) system improvement and quality assurance;
+742 (b) independent evaluation required under Section 53E-11-214;
+743 (c) educational research approved by the state board;
+- 22 -
+
+12-11 09:43 S.B. 64
+744 (d) aggregate reporting and statistical analysis; and
+745 (e) development of improved educational tools and methodologies.
+746 (8) A vendor or sandbox participant may not use or disclose de-identified student data
+747 unless the data:
+748 (a) complies with applicable federal and state law governing student data privacy;
+749 (b) is subject to contractual prohibitions on re-identification; and
+750 (c) meets technical standards established by state board rule, which:
+751 (i) are consistent with applicable federal law; and
+752 (ii) may reference federal guidance, industry standards, or generally accepted
+753 technical methodologies for de-identification.
+754 (9) A person may not re-identify de-identified data.
+755 (10) A violation of Subsection (9) constitutes:
+756 (a) a material contract breach subject to immediate termination; and
+757 (b) a violation of Chapter 9, Part 3, Student Data Protection, subject to applicable
+758 penalties.
+759 (11) This section does not authorize:
+760 (a) use of student data in violation of Chapter 9, Part 3, Student Data Protection;
+761 (b) circumvention of parental rights or consent requirements; or
+762 (c) disclosure of information that could reasonably identify individual students.
+763 (12) A vendor shall:
+764 (a) certify compliance with this part and applicable law;
+765 (b) provide transparent documentation to sandbox participants of:
+766 (i) data collection, use, and retention practices;
+767 (ii) known system limitations, failure modes, and error rates;
+768 (iii) content moderation policies and filtering mechanisms;
+769 (iv) safety testing and red teaming results as required by Section 53E-11-207;
+770 (v) security measures protecting student data;
+771 (vi) incident response and error correction procedures; and
+772 (vii) vendor ownership structure and any foreign-entity relationships;
+773 (c) establish accessible mechanisms for educators, parents, and students to report
+774 concerns, errors, inappropriate outputs, or safety issues;
+775 (d) agree to contractual terms that:
+776 (i) prohibit use of student data for commercial purposes beyond contracted service
+777 provisions;
+- 23 -
+
+S.B. 64 12-11 09:43
+778 (ii) prohibit sale or transfer of student data to third parties;
+779 (iii) prohibit retention of student data beyond contract termination except as required
+780 by law or authorized by parents;
+781 (iv) require data deletion within 90 days of pilot completion with written certification;
+782 (v) provide indemnification protecting the state and sandbox participants from vendor
+783 conduct violating this part; and
+784 (vi) submit to Utah jurisdiction for disputes arising under this part;
+785 (e) demonstrate compliance with student privacy laws including Chapter 9, Part 3,
+786 Student Data Protection;
+787 (f) maintain reasonable administrative, technical, and physical cybersecurity safeguards
+788 to protect student data from unauthorized access, disclosure, or breach; and
+789 (g) not be owned, controlled, or subject to the jurisdiction of a foreign adversary.
+790 (13) The state board may:
+791 (a) maintain a registry of vendors that have demonstrated compliance with this part;
+792 (b) establish certification standards for vendor participation in sandbox pilots; and
+793 (c) remove vendors from the registry for violations of this part or applicable law.
+794 (14) A sandbox participant shall ensure that a contract with a vendor includes:
+795 (a) clear performance standards and service-level expectations;
+796 (b) termination provisions allowing immediate termination for non-compliance with this
+797 part;
+798 (c) data deletion requirements with certification upon termination;
+799 (d) audit rights allowing verification of compliance;
+800 (e) incident reporting requirements;
+801 (f) indemnification protecting the state and the sandbox participant; and
+802 (g) dispute resolution procedures.
+803 (15) A vendor may voluntarily disclose additional safety testing, evaluation results, or
+804 quality assurance measures beyond minimum requirements.
+805 Section 15. Section 53E-11-212 is enacted to read:
+806 53E-11-212 (Effective 05/05/27). Educator training.
+807 (1) A sandbox participant may not permit an educator to use an artificial intelligence
+808 system with students until the educator completes required training addressing:
+809 (a) effective pedagogical use of artificial intelligence as a learning support tool;
+810 (b) identification of system limitations, errors, biases, and inappropriate outputs;
+811 (c) academic integrity monitoring and prevention of student misuse;
+- 24 -
+
+12-11 09:43 S.B. 64
+812 (d) student data privacy obligations under this part and Chapter 9, Part 3, Student Data
+813 Protection;
+814 (e) recognition of bias, inappropriate content, or safety concerns in artificial intelligence
+815 outputs;
+816 (f) appropriate response when students express mental health concerns or crisis needs;
+817 (g) integration of artificial intelligence use with traditional instruction; and
+818 (h) student supervision and oversight requirements.
+819 (2) The state board shall develop training requirements and curricula in consultation with:
+820 (a) classroom teachers with artificial intelligence experience in educational settings;
+821 (b) education technology specialists;
+822 (c) student privacy experts;
+823 (d) parent representatives;
+824 (e) mental health professionals familiar with school settings; and
+825 (f) the advisory council.
+826 (3) The state board shall ensure training:
+827 (a) is provided at no cost to educators;
+828 (b) is available in multiple formats including online, in-person, and hybrid options;
+829 (c) is updated periodically to reflect technological developments and lessons learned; and
+830 (d) is accessible to educators with varying levels of technical expertise.
+831 (4) The state board may establish different training requirements for different types or
+832 levels of artificial intelligence use.
+833 Section 16. Section 53E-11-213 is enacted to read:
+834 53E-11-213 (Effective 05/05/27). Liability protection.
+835 (1) A sandbox participant, educator, or vendor acting in good-faith compliance with this
+836 part and applicable state board rules is not liable solely for approved artificial
+837 intelligence use in a sandbox pilot.
+838 (2) The liability protection in Subsection (1) does not apply to:
+839 (a) gross negligence or willful misconduct;
+840 (b) violations of student privacy laws including Chapter 9, Part 3, Student Data
+841 Protection;
+842 (c) violations of this part or rules adopted under this part;
+843 (d) contractual obligations between parties; or
+844 (e) conduct outside the scope of the approved pilot.
+845 (3) This section does not:
+- 25 -
+
+S.B. 64 12-11 09:43
+846 (a) waive governmental immunity under Title 63G, Chapter 7, Governmental Immunity
+847 Act of Utah;
+848 (b) create new causes of action not otherwise available under law;
+849 (c) limit remedies available for violations of student privacy, safety, or civil rights; or
+850 (d) prevent enforcement actions by the state board or other authorities for violations of
+851 this part.
+852 (4) Good-faith provision of crisis resources consistent with Section 53E-11-208 does not
+853 create liability for:
+854 (a) the content or effectiveness of crisis services provided by third-party providers
+855 including SafeUT;
+856 (b) student decisions to use or not use provided crisis resources; or
+857 (c) outcomes of mental health crises when appropriate resources are timely provided.
+858 Section 17. Section 53E-11-214 is enacted to read:
+859 53E-11-214 (Effective 05/05/27). Independent evaluation.
+860 (1) The state board shall ensure independent evaluation of sandbox pilots.
+861 (2) The state board shall ensure independent evaluation measures, including:
+862 (a) educational outcomes including student achievement, engagement, critical thinking
+863 development, and preparation for technology use;
+864 (b) student safety and well-being including incidents, mental health impacts, crisis
+865 resource provisions, and student satisfaction;
+866 (c) privacy and cybersecurity including compliance with Chapter 9, Part 3, Student Data
+867 Protection, data breaches, vendor compliance, and parent concerns;
+868 (d) academic integrity including impact on authentic student work, incidents of misuse,
+869 and effectiveness of safeguards;
+870 (e) educator experience including professional satisfaction, workload impacts, training
+871 adequacy, and implementation challenges;
+872 (f) parental satisfaction including transparency adequacy, safety and privacy concerns,
+873 and opt-out rates; and
+874 (g) cost-effectiveness including implementation costs, time impacts, comparison to
+875 alternatives, and scalability.
+876 (3) The state board shall ensure an evaluator:
+877 (a) is independent of vendors, sandbox participants, and the state board;
+878 (b) is qualified through expertise in educational research, evaluation methodology, or
+879 relevant fields; and
+- 26 -
+
+12-11 09:43 S.B. 64
+880 (c) is selected through competitive processes ensuring quality and independence.
+881 (4) The office shall report to the Education Interim Committee upon request regarding:
+882 (a) approved sandbox pilots and participating LEAs;
+883 (b) evaluation findings from completed or ongoing pilots;
+884 (c) student safety incidents and resolutions;
+885 (d) privacy compliance and any breaches or violations;
+886 (e) state board enforcement actions and appeals;
+887 (f) aggregate opt-out rates and patterns;
+888 (g) lessons learned and best practices identified;
+889 (h) challenges encountered and recommended solutions;
+890 (i) advisory council recommendations;
+891 (j) vendor red teaming results and safety performance; and
+892 (k) recommendations regarding policy, rules, or statewide adoption.
+893 (5) The state board shall ensure independent evaluations use rigorous research
+894 methodologies including:
+895 (a) quantitative outcome measures including:
+896 (i) pre-post assessment of student learning using validated instruments;
+897 (ii) comparison groups or baseline data to isolate artificial intelligence effects;
+898 (iii) statistical analysis of achievement gains, skill development, and learning
+899 progression;
+900 (iv) disaggregated analysis by student subgroups;
+901 (v) effect size calculations to determine practical significance of outcomes; and
+902 (vi) evaluation methods sufficient to allow reliable determination of whether the
+903 artificial intelligence system meaningfully improves student learning outcomes,
+904 including disclosure of methodological limitations that could materially affect
+905 interpretation of results;
+906 (b) qualitative evidence collection including:
+907 (i) structured interviews with educators, students, and parents;
+908 (ii) classroom observations of artificial intelligence use and integration;
+909 (iii) analysis of student work samples and learning artifacts;
+910 (iv) case studies of implementation challenges and successes; and
+911 (v) documentation of pedagogical approaches and adaptations;
+912 (c) safety and well-being monitoring including:
+913 (i) systematic tracking of safety incidents, inappropriate outputs, or student concerns;
+- 27 -
+
+S.B. 64 12-11 09:43
+914 (ii) student surveys on experience, satisfaction, and perceived safety;
+915 (iii) documentation of crisis resource provisions and outcomes;
+916 (iv) analysis of bias patterns or inequitable impacts; and
+917 (v) mental health and well-being indicators; and
+918 (d) an implementation fidelity assessment including:
+919 (i) documentation of educator training completion and quality;
+920 (ii) monitoring of human-in-the-loop supervision adherence;
+921 (iii) analysis of system usage patterns and engagement;
+922 (iv) identification of implementation barriers and facilitators; and
+923 (v) resource requirements and cost tracking.
+924 (6) The state board shall ensure evaluation methodologies meet standards for:
+925 (a) internal validity;
+926 (b) external validity;
+927 (c) reliability;
+928 (d) objectivity; and
+929 (e) transparency.
+930 (7) The state board shall ensure educational effectiveness determinations are based on:
+931 (a) student learning outcomes measured through:
+932 (i) standardized assessments where available and appropriate;
+933 (ii) curriculum-based measures aligned with learning objectives;
+934 (iii) authentic performance tasks and work samples;
+935 (iv) educator professional judgment of student progress; and
+936 (v) student self-assessment and metacognitive growth;
+937 (b) comparison to alternatives including:
+938 (i) outcomes compared to traditional instruction without artificial intelligence;
+939 (ii) outcomes compared to other educational interventions or technologies;
+940 (iii) cost-effectiveness relative to alternatives; and
+941 (iv) value-added analysis isolating artificial intelligence contributions; and
+942 (c) practical significance including:
+943 (i) magnitude of achievement gains relative to investment;
+944 (ii) impact on students most in need of support;
+945 (iii) sustainability and scalability considerations; and
+946 (iv) educator and student experience quality.
+947 (8) The state board shall apply evaluation standards consistently with other educational
+- 28 -
+
+12-11 09:43 S.B. 64
+948 interventions or technologies.
+949 (9) The Legislature may consider:
+950 (a) peer review of evaluation methodologies and findings by external education
+951 researchers;
+952 (b) replication of successful pilots in additional settings before statewide adoption;
+953 (c) cost-benefit analysis including both financial and educational outcomes;
+954 (d) implementation support and training infrastructure needed for successful scaling;
+955 (e) comparison to evidence for other statewide educational initiatives or adoptions; and
+956 (f) stakeholder consensus or concerns about statewide implementation.
+957 (10) Statewide adoption decisions are legislative determinations based on totality of
+958 evidence.
+959 Section 18. Section 53E-11-215 is enacted to read:
+960 53E-11-215 (Effective 05/05/27). Rulemaking.
+961 In addition to rulemaking authority granted to the office under Section 53E-11-218, the
+962 state board may make rules in accordance with Title 63G, Chapter 3, Utah Administrative
+963 Rulemaking Act, to implement this part, including:
+964 (1) pilot application procedures and approval criteria in coordination with the office;
+965 (2) educator training requirements, curricula, and delivery methods;
+966 (3) vendor certification standards and registry procedures;
+967 (4) age-appropriate content and interaction standards for different grade levels;
+968 (5) crisis resource integration protocols with SafeUT and other services;
+969 (6) student data retention, de-identification, and deletion standards;
+970 (7) incident reporting procedures and timelines;
+971 (8) evaluation methodologies and reporting requirements;
+972 (9) enforcement procedures for violations of this part;
+973 (10) minimum standards for red teaming adequacy under Section 53E-11-207; and
+974 (11) other matters necessary to implement this part.
+975 Section 19. Section 53E-11-216 is enacted to read:
+976 53E-11-216 (Effective 05/05/27). Technical assistance for education technology
+977 companies.
+978 (1) As used in this section, "Utah-based company" means a company that:
+979 (a) is incorporated or organized under state law or maintains a principal place of
+980 business in the state; and
+981 (b) employs a majority of the company's workforce in the state or maintains significant
+- 29 -
+
+S.B. 64 12-11 09:43
+982 operations in the state.
+983 (2) The state board shall provide technical assistance for education technology innovation
+984 by:
+985 (a) publishing clear guidance documents explaining approval criteria under Section
+986 53E-11-206, compliance requirements, common pitfalls, and best practices;
+987 (b) providing example documentation and templates for sandbox pilot applications
+988 including red teaming documentation;
+989 (c) offering technical assistance to companies developing compliance documentation;
+990 (d) maintaining regular office hours for regulatory questions before application
+991 submission in coordination with the office;
+992 (e) connecting approved vendors with interested LEAs and facilitating introductions;
+993 (f) publishing case studies of successful sandbox pilots;
+994 (g) including state-based education technology companies in state education conferences
+995 and technology showcase events;
+996 (h) recognizing innovative pilots and successful implementations in state board
+997 publications and communications; and
+998 (i) coordinating with economic development agencies regarding education technology
+999 innovation.
+1000 (3) The state board may provide state-based education technology companies participating
+1001 in the sandbox:
+1002 (a) dedicated technical assistance from state education technology specialists during
+1003 application development;
+1004 (b) introductions to potential pilot partner LEAs based on product focus and LEA needs;
+1005 (c) inclusion in state education technology showcase events and conferences;
+1006 (d) recognition in state board publications, website, and communications;
+1007 (e) opportunities to present findings and best practices to the advisory council and state
+1008 board; and
+1009 (f) networking opportunities with other state education technology companies,
+1010 educators, and investors.
+1011 (4) The state board shall:
+1012 (a) develop and publish criteria for Utah-based company designations;
+1013 (b) establish processes for companies to demonstrate state-based status;
+1014 (c) ensure support programs are administered fairly and transparently;
+1015 (d) maintain data on participation by Utah-based companies in the sandbox; and
+- 30 -
+
+12-11 09:43 S.B. 64
+1016 (e) coordinate with the advisory council on recommendations for supporting state
+1017 education technology innovation.
+1018 (5) Nothing in this section:
+1019 (a) creates different approval standards or safety requirements based on company
+1020 location;
+1021 (b) exempts any company from compliance with this part;
+1022 (c) guarantees approval of any application; or
+1023 (d) prevents non-state companies from participating in the sandbox on equal terms
+1024 regarding safety and privacy standards.
+1025 (6) An innovation LEA as defined in Section 53G-7-221 may use budget flexibility
+1026 authorized under Section 53G-7-222 to support participation in sandbox pilots, subject
+1027 to the requirements of that section.
+1028 Section 20. Section 53E-11-217 is enacted to read:
+1029 53E-11-217 (Effective 05/05/27). Educational principles for artificial intelligence
+1030 deployment.
+1031 (1) This section states the following principles to guide the interpretation and
+1032 administration of this chapter:
+1033 (a) artificial intelligence in public education should support rather than replace human
+1034 teaching and learning relationships;
+1035 (b) artificial intelligence should serve student learning and well-being as the primary
+1036 objective;
+1037 (c) artificial intelligence should operate transparently and subject to meaningful human
+1038 oversight;
+1039 (d) artificial intelligence should respect parental authority, student dignity, and
+1040 nondiscriminatory access to education consistent with federal and state law; and
+1041 (e) when artificial intelligence supports instruction in history, civics, or social studies:
+1042 (i) the system shall prioritize historically accurate, period-relevant primary sources;
+1043 (ii) the system shall avoid presentism in a manner consistent with academic freedom,
+1044 meaning the practice of interpreting historical actors or events primarily through
+1045 contemporary ideological frameworks without grounding in period-relevant
+1046 evidence; and
+1047 (iii) the system shall support student engagement in objective evaluation of original
+1048 sources consistent with scholarly inquiry.
+1049 (2) This chapter implements the principles described in Subsection (1) through:
+- 31 -
+
+S.B. 64 12-11 09:43
+1050 (a) preservation of educator authority over grading and instructional decisions under
+1051 Section 53E-11-210;
+1052 (b) parental notice, access, and opt-out rights under Section 53E-11-209;
+1053 (c) student safety and crisis-response protections under Section 53E-11-208;
+1054 (d) student data privacy and vendor accountability under Section 53E-11-211;
+1055 (e) human review of student-impacting decisions under Section 53E-11-210; and
+1056 (f) historical source integrity in history, civics, and social studies instruction under
+1057 Subsection (1)(e).
+1058 (3) This section provides educational principles to guide the interpretation and
+1059 administration of this chapter, but does not create a legal duty or requirement beyond a
+1060 duty or requirement expressly established in this chapter.
+1061 (4) This section:
+1062 (a) does not create an independent cause of action;
+1063 (b) may not be construed to establish a standard of care for purposes of negligence,
+1064 professional malpractice, or other tort liability; and
+1065 (c) does not expand a duty or obligation of a sandbox participant, educator, or vendor
+1066 beyond a substantive requirement established in this chapter.
+1067 (5) For purposes of sandbox pilot authorization and operation, compliance with the
+1068 substantive requirements of this chapter, including:
+1069 (a) the approval criteria under Section 53E-11-206;
+1070 (b) the safety testing requirements under Section 53E-11-207; and
+1071 (c) parental rights under Section 53E-11-209.
+1072 (6) Subsections (4) and (5) do not limit:
+1073 (a) enforcement of a substantive requirement established in this chapter;
+1074 (b) the authority of the state board to adopt a rule implementing this chapter consistent
+1075 with Section 53E-11-215; or
+1076 (c) the authority of the Legislature to enact legislation addressing the use of artificial
+1077 intelligence in public education.
+1078 Section 21. Section 53E-11-218 is enacted to read:
+1079 53E-11-218 (Effective 05/05/27). Office rulemaking authority.
+1080 The office may make rules in accordance with Title 63G, Chapter 3, Utah
+1081 Administrative Rulemaking Act, to implement this part, including:
+1082 (1) pilot application procedures and approval criteria in coordination with the state board;
+1083 (2) expedited application processes under Subsection 53E-11-206(9);
+- 32 -
+
+12-11 09:43 S.B. 64
+1084 (3) joint application procedures under Subsection 53E-11-206(10);
+1085 (4) pilot monitoring and compliance verification procedures;
+1086 (5) coordination protocols with the state board for enforcement matters;
+1087 (6) public registry maintenance and reporting requirements;
+1088 (7) waiver documentation requirements under Subsection 53E-11-204(3)(b); and
+1089 (8) other administrative matters necessary to implement this part.
+1090 Section 22. Section 63I-1-253 is amended to read:
+1091 63I-1-253 (Effective 05/05/27). Repeal dates: Titles 53 through 53H.
+1092 (1) Section 53-1-122, Road Rage Awareness and Prevention Restricted Account, is
+1093 repealed July 1, 2028.
+1094 (2) Section 53-2a-105, Emergency Management Administration Council created --
+1095 Function -- Composition -- Expenses, is repealed July 1, 2029.
+1096 (3) Section 53-2a-1103, Search and Rescue Advisory Board -- Members -- Compensation,
+1097 is repealed July 1, 2030.
+1098 (4) Section 53-2a-1104, General duties of the Search and Rescue Advisory Board, is
+1099 repealed July 1, 2027.
+1100 (5) Title 53, Chapter 2a, Part 15, Grid Resilience Committee, is repealed July 1, 2027.
+1101 (6) Section 53-2d-104, State Emergency Medical Services Committee -- Membership --
+1102 Expenses, is repealed July 1, 2029.
+1103 (7) Section 53-3-235, Electronic license certificate or identification card, is repealed
+1104 January 1, 2027.
+1105 (8) Section 53-5a-302, Concealed Firearm Review Board -- Membership -- Compensation
+1106 -- Terms -- Duties, is repealed July 1, 2029.
+1107 (9) Subsection 53-5a-502(7), regarding collection of law enforcement firearm safe harbor
+1108 data, is repealed July 1, 2029.
+1109 (10) Subsection 53-5a-502(10)(d), regarding collection of law enforcement firearm safe
+1110 harbor data, is repealed July 1, 2029.
+1111 (11) Section 58-93-201, Board, is repealed July 1, 2029.
+1112 (12) Section 53-21-103, Grants to first responder agencies -- Rulemaking, is repealed July
+1113 1, 2027.
+1114 (13) Subsection 53-21-105(3)(d), describing certain funds related to grants for first
+1115 responder agencies, is repealed July 1, 2027.
+1116 (14) Title 53, Chapter 31, Department Interaction With Local Law Enforcement, is repealed
+1117 July 1, 2027.
+- 33 -
+
+S.B. 64 12-11 09:43
+1118 (15) Section 53-32-102, Cryptocurrency investigation reporting, is repealed July 1, 2030.
+1119 (16) Subsection 53C-3-203(4)(b)(vii), regarding the distribution of money from the Land
+1120 Exchange Distribution Account to the Geological Survey for test wells and other
+1121 hydrologic studies in the West Desert, is repealed July 1, 2030.
+1122 (17) Subsection 53E-1-201(1)(q), regarding the Higher Education and Corrections Council,
+1123 is repealed July 1, 2027.
+1124 (18) Subsection 53E-2-304(6), regarding foreclosing a private right of action or waiver of
+1125 governmental immunity, is repealed July 1, 2027.
+1126 (19) Subsection 53E-3-503(5), regarding coordinating councils for youth in care, is
+1127 repealed July 1, 2027.
+1128 (20) Subsection 53E-3-503(6), regarding coordinating councils for youth in care, is
+1129 repealed July 1, 2027.
+1130 (21) Subsection 53E-4-202(8)(b), regarding a standards review committee, is repealed
+1131 January 1, 2028.
+1132 (22) Section 53E-4-203, Standards review committee, is repealed January 1, 2028.
+1133 (23) Title 53E, Chapter 6, Part 5, Utah Professional Practices Advisory Commission, is
+1134 repealed July 1, 2033.
+1135 (24) Subsection 53E-7-207(7), regarding a private right of action or waiver of governmental
+1136 immunity, is repealed July 1, 2027.
+1137 (25) Title 53E, Chapter 11, Part 2, Educational Technology Regulatory Sandbox, is
+1138 repealed July 1, 2032.
+1139 [(25)] (26) Section 53F-5-215, Elementary teacher preparation assessment grant, is repealed
+1140 July 1, 2028.
+1141 [(26)] (27) Section 53F-5-219, Local Innovations Civics Education Pilot Program, is
+1142 repealed July 1, 2026.
+1143 [(27)] (28) Section 53F-5-225, Gold Medal Schools Pilot Program, is repealed July 1, 2031.
+1144 [(28)] (29) Section 53F-5-226, Dyslexia Screening Pilot Program, is repealed July 1, 2030.
+1145 [(29)] (30) Title 53F, Chapter 10, Part 2, Capital Projects Evaluation Panel, is repealed July
+1146 1, 2027.
+1147 [(30)] (31) Section 53G-9-212, Drinking water quality in schools, is repealed July 1, 2027.
+1148 [(31)] (32) Subsection 53G-9-703(4), regarding the parental video presentation concerning
+1149 student use of technology, is repealed January 1, 2030.
+1150 [(32)] (33) Subsection 53H-1-402(1)(j), regarding the Higher Education and Corrections
+1151 Council, is repealed July 1, 2027.
+- 34 -
+
+12-11 09:43 S.B. 64
+1152 [(33)] (34) Section 53H-1-604, Higher Education and Corrections Council, is repealed July
+1153 1, 2027.
+1154 [(34)] (35) Subsection 53H-4-210(3), regarding the creation of the SafeUT and School
+1155 Safety Commission, is repealed January 1, 2030.
+1156 [(35)] (36) Subsection 53H-4-210(4), regarding the appointment of the members of the
+1157 SafeUT and School Safety Commission, is repealed January 1, 2030.
+1158 [(36)] (37) Subsection 53H-4-210(5), regarding the attorney general designating the chair of
+1159 the SafeUT and School Safety Commission, is repealed January 1, 2030.
+1160 [(37)] (38) Subsection 53H-4-210(6), regarding the quorum requirements of the SafeUT and
+1161 School Safety Commission, is repealed January 1, 2030.
+1162 [(38)] (39) Subsection 53H-4-210(7), regarding a formal action of the SafeUT and School
+1163 Safety Commission, is repealed January 1, 2030.
+1164 [(39)] (40) Subsection 53H-4-210(8), regarding compensation for members of the SafeUT
+1165 and School Safety Commission, is repealed January 1, 2030.
+1166 [(40)] (41) Subsection 53H-4-210(9), regarding the support staff for the SafeUT and School
+1167 Safety Commission, is repealed January 1, 2030.
+1168 [(41)] (42) Section 53H-4-306.1, Definitions -- Electrification of Transportation
+1169 Infrastructure Research Center, is repealed July 1, 2028.
+1170 [(42)] (43) Section 53H-4-306.2, Electrification of Transportation Infrastructure Research
+1171 Center -- Designation -- Duties, is repealed July 1, 2028.
+1172 [(43)] (44) Section 53H-4-306.3, Electrification of Transportation Infrastructure Research
+1173 Center -- Steering committee, is repealed July 1, 2028.
+1174 [(44)] (45) Section 53H-4-306.4, Electrification of Transportation Infrastructure Research
+1175 Center -- Industry advisory board, is repealed July 1, 2028.
+1176 [(45)] (46) Section 53H-4-306.5, Electrification of Transportation Infrastructure Research
+1177 Center -- Duties of the project director, is repealed July 1, 2028.
+1178 [(46)] (47) Section 53H-4-306.6, Electrification of Transportation Infrastructure Research
+1179 Center -- Project development and strategic objectives -- Reporting requirements, is
+1180 repealed July 1, 2028.
+1181 [(47)] (48) Section 53H-4-307.1, Center for Civic Excellence, is repealed July 1, 2030.
+1182 [(48)] (49) Section 53H-4-307.2, Center for Civic Excellence -- Duties -- Authority, is
+1183 repealed July 1, 2030.
+1184 [(49)] (50) Section 53H-4-307.3, Center for Civic Excellence -- Leadership, is repealed July
+1185 1, 2030.
+- 35 -
+
+S.B. 64 12-11 09:43
+1186 [(50)] (51) Section 53H-4-307.4, Center for Civic Excellence -- Faculty, is repealed July 1,
+1187 2030.
+1188 [(51)] (52) Section 53H-4-307.5, Center for Civic Excellence -- Curriculum, is repealed July
+1189 1, 2030.
+1190 [(52)] (53) Section 53H-4-307.6, Center for Civic Excellence -- Oversight -- Reporting, is
+1191 repealed July 1, 2030.
+1192 [(53)] (54) Section 53H-4-313, Food Security Council, is repealed July 1, 2027.
+1193 [(54)] (55) Section 53H-7-603, Student housing crime reporting, is repealed January 1, 2031.
+1194 [(55)] (56) Subsection 53H-8-202(2)(b)(v), regarding enrollment funding, is repealed July 1,
+1195 2031.
+1196 [(56)] (57) Section 53H-8-211, Higher Education Research Funding Pilot Program, is
+1197 repealed July 1, 2030.
+1198 [(57)] (58) Section 53H-8-212, Enrollment funding, is repealed July 1, 2031.
+1199 [(58)] (59) Subsection 53H-8-304(2)(a), regarding performance funding metrics for the
+1200 five-year period ending June 30, 2027, is repealed July 1, 2028.
+1201 [(59)] (60) Section 53H-8-305, Five-year performance goals, is repealed July 1, 2027.
+1202 [(60)] (61) Subsection 53H-8-305(2)(a), regarding performance funding goals for the
+1203 five-year period ending June 30, 2027, is repealed July 1, 2028.
+1204 [(61)] (62) Subsection 53H-8-305(3)(a), regarding performance funding goals for the
+1205 five-year period ending June 30, 2027, is repealed July 1, 2028.
+1206 [(62)] (63) Title 53H, Chapter 10, Part 4, Education Savings Incentive Program, is repealed
+1207 July 1, 2028.
+1208 Section 23. Section 63N-16-104 is amended to read:
+1209 63N-16-104 (Effective 05/05/27). Creation and duties of advisory committee.
+1210 (1) There is created the General Regulatory Sandbox Program Advisory Committee.
+1211 (2) The advisory committee shall have 9 members as follows:
+1212 (a) four members appointed by the director who represent business interests and are
+1213 selected from a variety of industry clusters;
+1214 (b) three members appointed by the director who represent state agencies that regulate
+1215 businesses;
+1216 (c) the director of the Office of Artificial Intelligence Policy created under Section
+1217 13-72-201;
+1218 [(c)] (d) one member of the Senate, appointed by the president of the Senate; and
+1219 [(d)] (e) one member of the House of Representatives, appointed by the speaker of the
+- 36 -
+
+12-11 09:43 S.B. 64
+1220 House of Representatives.
+1221 (3)(a) Subject to Subsection (3)(b), members of the advisory committee who are not
+1222 legislators shall be appointed to a four-year term.
+1223 (b) Notwithstanding the requirements of Subsection (3)(a), the director may adjust the
+1224 length of terms of appointments and reappointments to the advisory committee so
+1225 that approximately half of the advisory committee is appointed every two years.
+1226 (4) Notwithstanding the requirements in Subsection (2), the director may temporarily
+1227 appoint up to three additional members to the advisory committee who represent
+1228 business interests, industry, or regulatory or compliance interests to which an application
+1229 for participation in the regulatory sandbox relates.
+1230 (5)(a) When considering applications related to education technology under Title 53E,
+1231 Chapter 11, Artificial Intelligence in Education, the council shall include at least one
+1232 ad-hoc member with expertise in K-12 education, classroom instruction, or
+1233 educational administration.
+1234 (b) Ad-hoc members appointed under Subsection (5)(a) may participate in council
+1235 deliberations and recommendations regarding education technology applications.
+1236 [(5)] (6) A majority of the advisory committee constitutes a quorum for the purpose of
+1237 conducting advisory committee business, and the action of the majority of a quorum
+1238 constitutes the action of the advisory committee.
+1239 [(6)] (7) The advisory committee shall:
+1240 (a) advise and make recommendations to the regulatory relief office as described in this
+1241 chapter;
+1242 (b) designate the laws and regulations of an industry for potential study by the regulatory
+1243 relief office as described in Section 63N-16-105; and
+1244 (c) annually select a chair of the advisory committee.
+1245 [(7)] (8) The regulatory relief office shall provide administrative staff support for the
+1246 advisory committee.
+1247 [(8)] (9)(a) A member may not receive compensation or benefits for the member's
+1248 service, but a member appointed under Subsection (2)(a) may receive per diem and
+1249 travel expenses in accordance with:
+1250 (i) Sections 63A-3-106 and 63A-3-107; and
+1251 (ii) rules made by the Division of Finance pursuant to Sections 63A-3-106 and
+1252 63A-3-107.
+1253 (b) Compensation and expenses of a member who is a legislator are governed by Section
+- 37 -
+
+S.B. 64 12-11 09:43
+1254 36-2-2 and Legislative Joint Rules, Title 5, Legislative Compensation and Expenses.
+1255 Section 24. Effective Date.
+1256 This bill takes effect on May 5, 2027.
+- 38 -

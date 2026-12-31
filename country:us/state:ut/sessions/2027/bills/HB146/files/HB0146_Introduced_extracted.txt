@@ -1,0 +1,905 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-23 11:27 H.B. 146
+1 Ballot Initiative Fiscal Disclosure Requirements
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Troy Shelley
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill provides for a consolidated fiscal impact disclosure that will, subject to an
+6 exception, appear on a ballot in relation to a statewide initiative.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ defines terms;
+1 0 ▸ requires the Office of the Legislative Fiscal Analyst to prepare a consolidated fiscal
+11 impact disclosure for a statewide initiative that estimates the ongoing appropriations and
+12 total one-time appropriations that will be needed if the law proposed by the initiative
+13 passes;
+1 4 ▸ establishes a process to:
+15 ● update the consolidated fiscal impact disclosure; and
+16 ● challenge the consolidated fiscal impact disclosure in court;
+1 7 ▸ requires that the consolidated fiscal impact disclosure appear on the ballot;
+1 8 ▸ provides an exception to the requirement for preparing or placing on the ballot a
+19 consolidated fiscal impact disclosure when the estimated fiscal impact is minimal; and
+2 0 ▸ makes technical and conforming changes.
+21 Money Appropriated in this Bill:
+22 None
+23 Other Special Clauses:
+24 None
+25 Utah Code Sections Affected:
+26 AMENDS:
+27 20A-7-101, as last amended by Laws of Utah 2026, Chapter 293
+28 20A-7-202.5, as last amended by Laws of Utah 2026, Chapter 293
+29 20A-7-202.7, as last amended by Laws of Utah 2026, Chapter 293
+30 20A-7-204, as last amended by Laws of Utah 2026, Chapter 293
+H.B.
+146
+
+H.B. 146 12-23 11:27
+31 20A-7-204.1, as last amended by Laws of Utah 2025, Chapter 448
+32 20A-7-209, as last amended by Laws of Utah 2024, Chapter 442
+33 20A-7-210, as last amended by Laws of Utah 2023, Chapter 45
+34 20A-7-702, as last amended by Laws of Utah 2026, Chapter 102
+35
+36 Be it enacted by the Legislature of the state of Utah:
+37 Section 1. Section 20A-7-101 is amended to read:
+38 20A-7-101 . Definitions.
+39 As used in this chapter:
+40 (1) "Approved device" means a device described in Subsection 20A-21-201(4) used to
+41 gather signatures for the electronic initiative process, the electronic referendum process,
+42 or the electronic candidate qualification process.
+43 (2) "Budget officer" means:
+44 (a) for a county, the person designated as finance officer as defined in Section 17-63-101;
+45 (b) for a city, the person designated as budget officer in Subsection 10-6-106(4); or
+46 (c) for a town, the town council.
+47 (3) "Certified" means that the county clerk has acknowledged a signature as being the
+48 signature of a registered voter.
+49 (4) "Circulation" means the process of submitting an initiative petition or a referendum
+50 petition to legal voters for their signature.
+51 (5) "Condensed initiative packet" means the following components, all of which are bound
+52 together as a unit in accordance with Subsection 20A-7-204(5)(b), for a statewide
+53 initiative, or Subsection 20A-7-504(5)(b), for a local initiative:
+54 (a) a copy of the initiative petition;
+55 (b) the signature sheets; and
+56 (c) the circulator verification sheet described in Subsection 20A-1-1004(1).
+57 (6) "Condensed referendum packet" means the following components, all of which are
+58 bound together as a unit in accordance with Subsection 20A-7-304(5)(b), for a statewide
+59 referendum, or Subsection 20A-7-604(5)(b), for a local referendum:
+60 (a) a copy of the referendum petition;
+61 (b) the signature sheets; and
+62 (c) the circulator verification sheet described in Subsection 20A-1-1004(1).
+63 (7) "Consolidated fiscal impact disclosure" means a disclosure described in Subsection
+64 20A-7-202.5(3)(a), including any update made under Subsection
+- 2 -
+
+12-23 11:27 H.B. 146
+65 20A-7-204.1(5)(b)(ii)(A).
+66 [(7)] (8) "Electronic initiative process" means:
+67 (a) as it relates to a statewide initiative, the process, described in Sections 20A-7-215
+68 and 20A-21-201, for gathering signatures; or
+69 (b) as it relates to a local initiative, the process, described in Sections 20A-7-514 and
+70 20A-21-201, for gathering signatures.
+71 [(8)] (9) "Electronic referendum process" means:
+72 (a) as it relates to a statewide referendum, the process, described in Sections 20A-7-313
+73 and 20A-21-201, for gathering signatures; or
+74 (b) as it relates to a local referendum, the process, described in Sections 20A-7-614 and
+75 20A-21-201, for gathering signatures.
+76 [(9)] (10) "Eligible voter" means a legal voter who resides in the jurisdiction of the county,
+77 city, or town that is holding an election on a ballot proposition.
+78 [(10)] (11) "Final fiscal impact statement" means a financial statement prepared after voters
+79 approve an initiative that contains the information required by Subsection
+80 20A-7-202.5(2) or 20A-7-502.5(2).
+81 [(11)] (12) "Initial fiscal impact statement" means a financial statement [prepared under
+82 Section 20A-7-202.5 after the filing of a statewide initiative application] described in
+83 Subsection 20A-7-202.5(2), including any update made under Subsection
+84 20A-7-204.1(5)(b)(ii)(A).
+85 [(12)] (13) "Initial fiscal impact and legal statement" means a financial and legal statement
+86 prepared under Section 20A-7-502.5 or 20A-7-602.5 for a local initiative or a local
+87 referendum.
+88 [(13)] (14) "Initiative" means a new law proposed for adoption by the public as provided in
+89 this chapter.
+90 [(14)] (15) "Initiative application" means:
+91 (a) for a statewide initiative, an application described in Subsection 20A-7-202(2) that
+92 includes all the information, statements, documents, and notarized signatures
+93 required under Subsection 20A-7-202(2); or
+94 (b) for a local initiative, an application described in Subsection 20A-7-502(2) that
+95 includes all the information, statements, documents, and notarized signatures
+96 required under Subsection 20A-7-502(2).
+97 [(15)] (16) "Initiative packet" means:
+98 (a) a traditional initiative packet; or
+- 3 -
+
+H.B. 146 12-23 11:27
+99 (b) a condensed initiative packet.
+100 [(16)] (17) "Initiative petition":
+101 (a) as it relates to a statewide initiative, using the manual initiative process:
+102 (i) means the form described in Subsection 20A-7-203(2)(a), petitioning for
+103 submission of the initiative to the Legislature or the legal voters;
+104 (ii) includes the statement described in Subsection 20A-7-203(2)(b), if the initiative
+105 proposes a tax increase; and
+106 (iii) includes the statement described in Subsection 20A-7-203(2)(c), if:
+107 (A) the initiative proposes a law other than a tax increase; and
+108 (B) the form described in Subsection 20A-7-203(2)(a) is part of a condensed
+109 initiative packet;
+110 (b) as it relates to a statewide initiative, using the electronic initiative process:
+111 (i) means the form described in Subsections 20A-7-215(2) and (3), petitioning for
+112 submission of the initiative to the Legislature or the legal voters; and
+113 (ii) if the initiative proposes a tax increase, includes the statement described in
+114 Subsection 20A-7-215(5)(b);
+115 (c) as it relates to a local initiative, using the manual initiative process:
+116 (i) means the form described in Subsection 20A-7-503(2)(a), petitioning for
+117 submission of the initiative to the legislative body or the legal voters;
+118 (ii) includes the statement described in Subsection 20A-7-503(2)(b), if the initiative
+119 proposes a tax increase; and
+120 (iii) includes the statement described in Subsection 20A-7-503(2)(c), if:
+121 (A) the initiative proposes a law other than a tax increase; and
+122 (B) the form described in Subsection 20A-7-503(2)(a) is part of a condensed
+123 initiative packet; or
+124 (d) as it relates to a local initiative, using the electronic initiative process:
+125 (i) means the form described in Subsection 20A-7-514(2)(a), petitioning for
+126 submission of the initiative to the legislative body or the legal voters; and
+127 (ii) if the initiative proposes a tax increase, includes the statement described in
+128 Subsection 20A-7-514(4)(a).
+129 [(17)] (18)(a) "Land use law" means a law of general applicability, enacted based on the
+130 weighing of broad, competing policy considerations, that relates to the use of land,
+131 including a land use regulation, a general plan, a land use development code, an
+132 annexation ordinance, the rezoning of a single property or multiple properties, or a
+- 4 -
+
+12-23 11:27 H.B. 146
+133 comprehensive zoning ordinance or resolution.
+134 (b) "Land use law" does not include a land use decision, as defined in Section 10-20-102
+135 or 17-79-102.
+136 [(18)] (19) "Legal signatures" means the number of signatures of legal voters that:
+137 (a) meet the numerical requirements of this chapter; and
+138 (b) have been obtained, certified, and verified as provided in this chapter.
+139 [(19)] (20) "Legal voter" means an individual who is registered to vote in Utah.
+140 [(20)] (21) "Legally referable to voters" means:
+141 (a) for a proposed local initiative, that the proposed local initiative is legally referable to
+142 voters under Section 20A-7-502.7; or
+143 (b) for a proposed local referendum, that the proposed local referendum is legally
+144 referable to voters under Section 20A-7-602.7.
+145 [(21)] (22) "Local attorney" means the county attorney, city attorney, or town attorney in
+146 whose jurisdiction a local initiative or referendum petition is circulated.
+147 [(22)] (23) "Local clerk" means the county clerk, city recorder, or town clerk in whose
+148 jurisdiction a local initiative or referendum petition is circulated.
+149 [(23)] (24)(a) "Local law" includes:
+150 (i) an ordinance;
+151 (ii) a resolution;
+152 (iii) a land use law;
+153 (iv) a land use regulation, as defined in Section 10-20-102; or
+154 (v) other legislative action of a local legislative body.
+155 (b) "Local law" does not include a land use decision, as defined in Section 10-20-102.
+156 [(24)] (25) "Local legislative body" means the legislative body of a county, city, or town.
+157 [(25)] (26) "Local obligation law" means a local law passed by the local legislative body
+158 regarding a bond that was approved by a majority of qualified voters in an election.
+159 [(26)] (27) "Local tax law" means a law, passed by a political subdivision with an annual or
+160 biannual calendar fiscal year, that increases a tax or imposes a new tax.
+161 [(27)] (28) "Manual initiative process" means the process for gathering signatures for an
+162 initiative using paper signature packets that a signer physically signs.
+163 [(28)] (29) "Manual referendum process" means the process for gathering signatures for a
+164 referendum using paper signature packets that a signer physically signs.
+165 [(29)] (30)(a) "Measure" means a proposed constitutional amendment, an initiative, or
+166 referendum.
+- 5 -
+
+H.B. 146 12-23 11:27
+167 (b) "Measure" does not include a ballot proposition for the creation of a new school
+168 district under Section 53G-3-301.1, 53G-3-301.3, or 53G-3-301.4.
+169 [(30)] (31) "Presiding officers" means the president of the Senate and the speaker of the
+170 House of Representatives.
+171 [(31)] (32) "Referendum" means a process by which a law passed by the Legislature or by a
+172 local legislative body is submitted or referred to the voters for their approval or rejection.
+173 [(32)] (33) "Referendum application" means:
+174 (a) for a statewide referendum, an application described in Subsection 20A-7-302(2) that
+175 includes all the information, statements, documents, and notarized signatures
+176 required under Subsection 20A-7-302(2); or
+177 (b) for a local referendum, an application described in Subsection 20A-7-602(2) that
+178 includes all the information, statements, documents, and notarized signatures
+179 required under Subsection 20A-7-602(2).
+180 [(33)] (34) "Referendum packet" means:
+181 (a) a traditional referendum packet; or
+182 (b) a condensed referendum packet.
+183 [(34)] (35) "Referendum petition" means:
+184 (a) as it relates to a statewide referendum, using the manual referendum process, the
+185 form described in Subsection 20A-7-303(2), petitioning for submission of a law
+186 passed by the Legislature to legal voters for their approval or rejection;
+187 (b) as it relates to a statewide referendum, using the electronic referendum process, the
+188 form described in Subsection 20A-7-313(2), petitioning for submission of a law
+189 passed by the Legislature to legal voters for their approval or rejection;
+190 (c) as it relates to a local referendum, using the manual referendum process, the form
+191 described in Subsection 20A-7-603(2), petitioning for submission of a local law to
+192 legal voters for their approval or rejection; or
+193 (d) as it relates to a local referendum, using the electronic referendum process, the form
+194 described in Subsection 20A-7-614(2), petitioning for submission of a local law to
+195 legal voters for their approval or rejection.
+196 [(35)] (36) "Signature":
+197 (a) for a statewide initiative:
+198 (i) as it relates to the electronic initiative process, means an electronic signature
+199 collected under Section 20A-7-215 and Subsection 20A-21-201(6)(c); or
+200 (ii) as it relates to the manual initiative process:
+- 6 -
+
+12-23 11:27 H.B. 146
+201 (A) means a holographic signature collected physically on a signature sheet
+202 described in Section 20A-7-203;
+203 (B) as it relates to an individual who, due to a qualifying disability under the
+204 Americans with Disabilities Act, is unable to fill out the signature sheet or to
+205 sign the voter's name consistently, the initials "AV," indicating that the voter's
+206 identity will be verified by an alternate verification process described in
+207 Section 20A-7-106; and
+208 (C) does not include an electronic signature;
+209 (b) for a statewide referendum:
+210 (i) as it relates to the electronic referendum process, means an electronic signature
+211 collected under Section 20A-7-313 and Subsection 20A-21-201(6)(c); or
+212 (ii) as it relates to the manual referendum process:
+213 (A) means a holographic signature collected physically on a signature sheet
+214 described in Section 20A-7-303;
+215 (B) as it relates to an individual who, due to a qualifying disability under the
+216 Americans with Disabilities Act, is unable to fill out the signature sheet or to
+217 sign the voter's name consistently, the initials "AV," indicating that the voter's
+218 identity will be verified by an alternate verification process described in
+219 Section 20A-7-106; and
+220 (C) does not include an electronic signature;
+221 (c) for a local initiative:
+222 (i) as it relates to the electronic initiative process, means an electronic signature
+223 collected under Section 20A-7-514 and Subsection 20A-21-201(6)(c); or
+224 (ii) as it relates to the manual initiative process:
+225 (A) means a holographic signature collected physically on a signature sheet
+226 described in Section 20A-7-503;
+227 (B) as it relates to an individual who, due to a qualifying disability under the
+228 Americans with Disabilities Act, is unable to fill out the signature sheet or to
+229 sign the voter's name consistently, the initials "AV," indicating that the voter's
+230 identity will be verified by an alternate verification process described in
+231 Section 20A-7-106; and
+232 (C) does not include an electronic signature; or
+233 (d) for a local referendum:
+234 (i) as it relates to the electronic referendum process, means an electronic signature
+- 7 -
+
+H.B. 146 12-23 11:27
+235 collected under Section 20A-7-614 and Subsection 20A-21-201(6)(c); or
+236 (ii) as it relates to the manual referendum process:
+237 (A) means a holographic signature collected physically on a signature sheet
+238 described in Section 20A-7-603;
+239 (B) as it relates to an individual who, due to a qualifying disability under the
+240 Americans with Disabilities Act, is unable to fill out the signature sheet or to
+241 sign the voter's name consistently, the initials "AV," indicating that the voter's
+242 identity will be verified by an alternate verification process described in
+243 Section 20A-7-106; and
+244 (C) does not include an electronic signature.
+245 [(36)] (37) "Signature sheets" means sheets in the form required by this chapter that are used
+246 under the manual initiative process or the manual referendum process to collect
+247 signatures in support of an initiative or referendum.
+248 [(37)] (38) "Special local ballot proposition" means a local ballot proposition that is not a
+249 standard local ballot proposition.
+250 [(38)] (39)(a) "Sponsor liaison" means an individual designated by the sponsors of an
+251 initiative or referendum to:
+252 (i) receive communications from Office of the Lieutenant Governor; and
+253 (ii) communicate with and act on behalf of the sponsors regarding the initiative or
+254 referendum.
+255 (b) "Sponsor liaison" includes a sponsor or another individual designated by the
+256 sponsors.
+257 [(39)] (40) "Sponsors" means the legal voters who support the initiative or referendum and
+258 who sign the initiative application or referendum application.
+259 [(40)] (41)(a) "Standard local ballot proposition" means a local ballot proposition for an
+260 initiative or a referendum.
+261 (b) "Standard local ballot proposition" does not include a property tax referendum
+262 described in Section 20A-7-613.
+263 [(41)] (42) "Traditional initiative packet" means the following components, all of which are
+264 bound together as a unit in accordance with Subsection 20A-7-204(5)(b), for a statewide
+265 initiative, or Subsection 20A-7-504(5)(b), for a local initiative:
+266 (a) a copy of:
+267 (i) the initiative petition; and
+268 (ii) the law proposed by the initiative petition;
+- 8 -
+
+12-23 11:27 H.B. 146
+269 (b) the signature sheets; and
+270 (c) the circulator verification sheet described in Subsection 20A-1-1004(1).
+271 [(42)] (43) "Traditional referendum packet" means the following components, all of which
+272 are bound together as a unit in accordance with Subsection 20A-7-304(5)(b), for a
+273 statewide referendum, or Subsection 20A-7-604(5)(b), for a local referendum:
+274 (a) a copy of:
+275 (i) the referendum petition; and
+276 (ii) the law being submitted or referred to the voters for approval or rejection;
+277 (b) the signature sheets; and
+278 (c) the circulator verification sheet described in Subsection 20A-1-1004(1).
+279 [(43)] (44) "Tax percentage difference" means the difference between the tax rate proposed
+280 by an initiative or an initiative petition and the current tax rate.
+281 [(44)] (45) "Tax percentage increase" means a number calculated by dividing the tax
+282 percentage difference by the current tax rate and rounding the result to the nearest
+283 thousandth.
+284 [(45)] (46) "Verified" means acknowledged by the person circulating the petition as required
+285 in Section 20A-7-105.
+286 Section 2. Section 20A-7-202.5 is amended to read:
+287 20A-7-202.5 . Initial fiscal impact statement -- Consolidated fiscal impact
+288 disclosure -- Preparation of statement and disclosure -- Challenge to statement or
+289 disclosure.
+290 (1) Within three business days after the day on which the lieutenant governor receives an
+291 initiative application, the lieutenant governor shall submit a copy of the initiative
+292 application to the Office of the Legislative Fiscal Analyst.
+293 (2)(a) Except as provided in Subsection (2)(b), the Office of the Legislative Fiscal
+294 Analyst shall prepare an unbiased, good faith initial fiscal impact statement for the
+295 proposed law, not exceeding 100 words plus 100 words per revenue source created or
+296 impacted by the proposed law, that contains:
+297 (i) a description of the total estimated fiscal impact of the proposed law over the time
+298 period or time periods determined by the Office of the Legislative Fiscal Analyst
+299 to be most useful in understanding the estimated fiscal impact of the proposed law;
+300 (ii) if the proposed law would increase taxes, decrease taxes, or impose a new tax, a
+301 dollar amount representing the total estimated increase or decrease for each type
+302 of tax affected under the proposed law, a dollar amount showing the estimated
+- 9 -
+
+H.B. 146 12-23 11:27
+303 amount of a new tax, and a dollar amount representing the total estimated increase
+304 or decrease in taxes under the proposed law;
+305 (iii) if the proposed law would increase a particular tax or tax rate, the tax percentage
+306 difference and the tax percentage increase for each tax or tax rate increased;
+307 (iv) if the proposed law will be funded, in whole or in part, from new revenues, a
+308 description of the amount and source of the new revenues;
+309 (v) if the proposed law will be funded, in whole or in part, from existing revenues, a
+310 description of:
+311 (A) the existing line items or programs that will receive less funding in order to
+312 fund the proposed law and the amount by which the funding will be reduced;
+313 and
+314 (B) the likely impact of the reduction in funding described in Subsection
+315 (2)(a)(v)(A);
+316 (vi) if the proposed law would result in the issuance or a change in the status of
+317 bonds, notes, or other debt instruments, a dollar amount representing the total
+318 estimated increase or decrease in public debt under the proposed law;
+319 (vii) a dollar amount representing the estimated cost or savings, if any, to state or
+320 local government entities under the proposed law;
+321 (viii) if the proposed law would increase costs to state government, a listing of all
+322 sources of funding for the estimated costs; and
+323 (ix) a concise description and analysis titled "Funding Source," not to exceed 100
+324 words for each funding source, of the funding source information described in
+325 Subsection 20A-7-202(2)(f)(ii).
+326 (b) If the proposed law is estimated to have fiscal impact of less than the amount specified by
+327 joint legislative rule for designating a bill as a fiscal note bill, the Office of the Legislative
+328 Fiscal Analyst shall prepare the initial fiscal impact statement to read substantially as follows:
+329 "The Office of the Legislative Fiscal Analyst estimates that the law proposed by this
+330 initiative would have no significant fiscal impact and would not result in either an increase or
+331 decrease in taxes or debt."
+332 (3)(a) Except as provided in Subsection (3)(b), the Office of the Legislative Fiscal
+333 Analyst shall, in an unbiased, good faith manner, prepare a consolidated fiscal impact
+334 disclosure, that, if the initiative qualifies for placement on the ballot, will appear on
+335 the ballot in accordance with Subsection 20A-7-210(1), as follows:
+336 (i) the phrase, "Fiscal impact:";
+- 10 -
+
+12-23 11:27 H.B. 146
+337 (ii) immediately to the right of the phrase described in Subsection (3)(a)(i), a dollar
+338 amount representing the total of all one-time appropriations needed to fund the
+339 law proposed by the initiative, followed by the phrase "(initial cost)"; and
+340 (iii) immediately below, and aligned with, the dollar amount described in Subsection
+341 (3)(a)(ii), a dollar amount representing the ongoing appropriations needed to fund
+342 the law proposed by the initiative, followed by the phrase "(annual cost)."
+343 (b) If the proposed law is estimated to have fiscal impact of less than the amount
+344 specified by joint legislative rule for designating a bill as a fiscal note bill, the Office
+345 of the Legislative Fiscal Analyst is not required to prepare a consolidated fiscal
+346 impact disclosure.
+347 [(3)] (4) [Within] No later than the first business day that is at least 25 calendar days after the
+348 day on which the lieutenant governor [delivers a copy of the initiative application]
+349 complies with Subsection (1), the Office of the Legislative Fiscal Analyst shall send to
+350 the lieutenant governor and the first five sponsors named in the initiative petition:
+351 (a) [send ]a copy of the initial fiscal impact statement[ to the lieutenant governor's office];
+352 and
+353 [(b) send a copy of the initial fiscal impact statement to the first five sponsors named in
+354 the initiative application.]
+355 (b) if a consolidated fiscal impact disclosure is required under Subsection (3), a copy of
+356 the consolidated fiscal impact disclosure.
+357 [(4)] (5)(a)[(i)] Three or more of the sponsors of the initiative petition may,[ within 20
+358 calendar days after the day on which the Office of the Legislative Fiscal Analyst
+359 delivers the initial fiscal impact statement to the lieutenant governor's office,] in
+360 accordance with Subsection (5)(b), file a petition with the appropriate court,
+361 alleging that[ ] :
+362 (i) the initial fiscal impact statement or the updated initial fiscal impact statement,
+363 taken as a whole, is an inaccurate estimate of the fiscal impact of the initiative[.] ;
+364 or
+365 (ii) the consolidated fiscal impact disclosure or the updated consolidated fiscal impact
+366 disclosure is an inaccurate estimate of the amounts described in Subsection
+367 (3)(a)(ii) or (iii).
+368 (b) Sponsors who file a petition with a court under Subsection (5)(a) shall file the
+369 petition:
+370 (i) in relation to an initial fiscal impact statement or a consolidated fiscal impact
+- 11 -
+
+H.B. 146 12-23 11:27
+371 disclosure sent under Subsection (4), no later than 20 calendar days after the day
+372 on which the Office of the Legislative Fiscal Analyst complies with Subsection (4);
+373 or
+374 (ii) in relation to an updated initial fiscal impact statement or an updated consolidated
+375 fiscal impact disclosure sent under Subsection 20A-7-204.1(5)(b)(ii), no later than
+376 20 calendar days after the day on which the Office of the Legislative Fiscal
+377 Analyst complies with Subsection 20A-7-204.1(5)(b)(ii).
+378 [(ii)] (c) After receipt of [the appeal] a petition described in Subsections (5)(a) and (b),
+379 the court shall direct the lieutenant governor to send notice of the petition filed with
+380 the court to:
+381 [(A)] (i) any person or group that has filed an argument with the lieutenant governor's
+382 office for or against the initiative that is the subject of the challenge; and
+383 [(B)] (ii) any political issues committee established under Section 20A-11-801 that
+384 has filed written or electronic notice with the lieutenant governor that identifies
+385 the name, mailing or email address, and telephone number of the person
+386 designated to receive notice about any issues relating to the initiative.
+387 [(b)] (d)[(i)] There is a presumption that the initial fiscal impact statement and the
+388 consolidated fiscal impact disclosure prepared by the Office of the Legislative
+389 Fiscal Analyst is based upon reasonable assumptions, uses reasonable data, and
+390 applies accepted analytical methods to present the estimated fiscal impact of the
+391 initiative.
+392 [(ii)] (e) The court may not revise the contents of, or direct the revision of[, ] :
+393 (i) the initial fiscal impact statement unless the plaintiffs rebut the presumption by
+394 clear and convincing evidence that establishes that the initial fiscal impact
+395 statement, taken as a whole, is an inaccurate statement of the estimated fiscal
+396 impact of the initiative[.] ; or
+397 (ii) the consolidated fiscal impact disclosure, unless the plaintiffs rebut the
+398 presumption by clear and convincing evidence that establishes that the
+399 consolidated fiscal impact disclosure is an inaccurate estimate of the amounts
+400 described in Subsection (3)(a)(ii) or (iii).
+401 [(iii)] (f) The court may refer an issue related to the initial fiscal impact statement or to
+402 the consolidated fiscal impact disclosure to a master to examine the issue and make a
+403 report in accordance with Utah Rules of Civil Procedure, Rule 53.
+404 [(c)] (g) The court shall certify to the lieutenant governor a fiscal impact statement and a
+- 12 -
+
+12-23 11:27 H.B. 146
+405 consolidated fiscal impact disclosure for the initiative that [meets] meet the
+406 requirements of this section.
+407 Section 3. Section 20A-7-202.7 is amended to read:
+408 20A-7-202.7 . Posting initiative information.
+409 (1) Within one business day after the day on which the lieutenant governor receives the
+410 initial fiscal impact statement under Subsection [20A-7-202.5(3)(a)] 20A-7-202.5(4)(a),
+411 the lieutenant governor shall post the following information together in a conspicuous
+412 place on the lieutenant governor's website:
+413 (a) the initiative application;
+414 (b) the initiative petition;
+415 (c) the text of the proposed law;
+416 (d) the initial fiscal impact statement;[ and]
+417 (e) the consolidated fiscal impact disclosure, if a consolidated fiscal impact disclosure is
+418 required under Subsection 20A-7-202.5(3); and
+419 [(e)] (f) information describing how an individual may remove the individual's signature
+420 from the initiative petition.
+421 (2) The lieutenant governor shall:
+422 (a) promptly update the information described in Subsection (1) if the information
+423 changes, including if the text of the proposed law is modified under Subsection
+424 20A-7-204.1(5); and
+425 (b) maintain the information described in Subsection (1) on the lieutenant governor's
+426 website until the initiative fails to qualify for the ballot or is passed or defeated at an
+427 election.
+428 Section 4. Section 20A-7-204 is amended to read:
+429 20A-7-204 . Manual initiative process -- Circulation requirements -- Lieutenant
+430 governor to provide sponsors with materials.
+431 (1) This section applies only to the manual initiative process.
+432 (2)(a) In order to obtain the necessary number of signatures required by this part, the
+433 sponsors or an agent of the sponsors shall, after the sponsors receive the documents
+434 described in Subsection (3), circulate initiative packets that meet the form
+435 requirements of this part.
+436 (b) The sponsors or an agent of the sponsors may circulate initiative packets using
+437 traditional initiative packets, condensed initiative packets, or both.
+438 (3) The lieutenant governor shall provide the sponsors with a copy of the initiative petition
+- 13 -
+
+H.B. 146 12-23 11:27
+439 and a signature sheet no later than the first business day that is at least three calendar
+440 days after the day on which the following conditions are fulfilled:
+441 (a) the sponsors hold the final hearing required under Section 20A-7-204.1;
+442 (b) the sponsors provide to the Office of the Lieutenant Governor the video tape, audio
+443 tape, or comprehensive minutes described in Subsection 20A-7-204.1(4) for each
+444 public hearing described in Section 20A-7-204.1;
+445 (c)(i) the sponsors give written notice to the Office of the Lieutenant Governor that
+446 the sponsors waive the opportunity to change the text of the proposed law under
+447 Subsection 20A-7-204.1(5);
+448 (ii) the deadline, described in Subsection 20A-7-204.1(5)(a), for changing the text of
+449 the proposed law passes without the sponsors filing an application addendum in
+450 accordance with Subsection 20A-7-204.1(5); or
+451 (iii) if the sponsors file an application addendum in accordance with Subsection
+452 20A-7-204.1(5), the Office of the Legislative Fiscal Analyst provides to the Office
+453 of the Lieutenant Governor:
+454 (A) an updated initial fiscal impact statement, in accordance with Subsection
+455 20A-7-204.1(5)(b); or
+456 (B) a written notice indicating that no changes to the initial fiscal impact statement
+457 are necessary;
+458 (d)(i) the sponsors give written notice to the Office of the Lieutenant Governor that
+459 the sponsors waive the opportunity to:
+460 (A) challenge the initial fiscal impact statement in court; and
+461 (B) if applicable, challenge the updated initial fiscal impact statement in court;
+462 (ii) the deadline, described in Subsection [20A-7-202.5(4)(a)(i)] 20A-7-202.5(5)(b),
+463 for filing a petition under Subsection 20A-7-202.5(5)(a):
+464 (A) challenging the initial fiscal impact statement or the consolidated fiscal impact
+465 disclosure in court passes without the sponsors filing a petition to challenge;
+466 and
+467 (B) if applicable, challenging the updated initial fiscal impact statement or the
+468 updated consolidated fiscal impact disclosure in court passes without the
+469 sponsors filing a petition to challenge; or
+470 (iii) if the sponsors timely file a petition challenging the initial fiscal impact
+471 statement or the consolidated fiscal impact disclosure in court or, if applicable, the
+472 updated initial fiscal impact statement or the updated consolidated fiscal impact
+- 14 -
+
+12-23 11:27 H.B. 146
+473 disclosure in court, and the court's decision becomes final; and
+474 (e) the sponsors sign the agreement described in Subsection (6)(a)(iii) with the Office of
+475 the Lieutenant Governor.
+476 (4) The sponsors of the initiative shall:
+477 (a) arrange and pay for the printing of all documents that are part of the initiative
+478 packets; and
+479 (b) ensure that the initiative packets and the documents described in Subsection (4)(a)
+480 meet the requirements of this part.
+481 (5)(a) The sponsors or an agent of the sponsors may prepare the initiative packets for
+482 circulation by creating multiple initiative packets.
+483 (b) The sponsors or an agent of the sponsors shall create initiative packets by:
+484 (i) binding the components of each initiative packet together at the top in a manner
+485 that secures all components of the initiative packet together;
+486 (ii) arranging the components in the following order:
+487 (A) a copy of the initiative petition;
+488 (B) if the initiative packet is a traditional initiative packet, a copy of the law
+489 proposed by the initiative petition, including any modification to the law made
+490 under Subsection 20A-7-204.1(5);
+491 (C) the signature sheets; and
+492 (D) the circulator verification sheet described in Subsection 20A-1-1004(1);
+493 (iii) including no more than 50 signature sheets in each initiative packet; and
+494 (iv) binding the initiative packet in a manner that allows the initiative packet to be
+495 conveniently opened for signing.
+496 (c) An initiative packet is not required to have a uniform number of signature sheets.
+497 (6)(a) The sponsors or an agent of the sponsors shall, before gathering signatures:
+498 (i) ensure that the sponsors or any agent of the sponsors who gathers signatures have
+499 completed the online training course described in Section 20A-1-1005;
+500 (ii) contact the lieutenant governor's office to receive a range of numbers that the
+501 sponsors may use to number initiative packets;
+502 (iii) sign an agreement with the Office of the Lieutenant Governor, specifying:
+503 (A) whether the sponsors or an agent of the sponsors will circulate initiative
+504 packets using traditional initiative packets, condensed initiative packets, or
+505 both; and
+506 (B) the range of numbers that the sponsors will use to number the initiative
+- 15 -
+
+H.B. 146 12-23 11:27
+507 packets; and
+508 (iv) number each initiative packet, sequentially, within the range of numbers
+509 provided by the lieutenant governor's office, starting with the lowest number in
+510 the range.
+511 (b) The sponsors or an agent of the sponsors may not:
+512 (i) number an initiative packet in a manner not directed by the lieutenant governor's
+513 office; or
+514 (ii) circulate or submit an initiative packet that is not numbered in the manner
+515 directed by the lieutenant governor's office.
+516 Section 5. Section 20A-7-204.1 is amended to read:
+517 20A-7-204.1 . Public hearings to be held before initiative petitions are circulated
+518 -- Changes to a proposed law or an initial fiscal impact statement.
+519 (1)(a) After issuance of the initial fiscal impact statement by the Office of the
+520 Legislative Fiscal Analyst and before circulating initiative packets for signature
+521 statewide, sponsors of the initiative shall hold at least seven public hearings
+522 throughout Utah as follows:
+523 (i) one in the Bear River region -- Box Elder, Cache, or Rich County;
+524 (ii) one in the Southwest region -- Beaver, Garfield, Iron, Kane, or Washington
+525 County;
+526 (iii) one in the Mountain region -- Summit, Utah, or Wasatch County;
+527 (iv) one in the Central region -- Juab, Millard, Piute, Sanpete, Sevier, or Wayne
+528 County;
+529 (v) one in the Southeast region -- Carbon, Emery, Grand, or San Juan County;
+530 (vi) one in the Uintah Basin region -- Daggett, Duchesne, or Uintah County; and
+531 (vii) one in the Wasatch Front region -- Davis, Morgan, Salt Lake, Tooele, or Weber
+532 County.
+533 (b) Of the seven public hearings, the sponsors of the initiative shall hold at least two of
+534 the public hearings in a first or second class county, but not in the same county.
+535 (c) The sponsors may not hold a public hearing described in this section until the later of:
+536 (i) the day after the day on which a sponsor receives a copy of the initial fiscal impact
+537 statement, and the consolidated fiscal impact disclosure if a consolidated fiscal
+538 impact disclosure is required under Subsection 20A-7-202.5(3), under Subsection [
+539 20A-7-202.5(3)(b)] 20A-7-202.5(4); or
+540 (ii) if three or more sponsors file a petition for an action challenging the accuracy of
+- 16 -
+
+12-23 11:27 H.B. 146
+541 the initial fiscal impact statement or the consolidated fiscal impact disclosure
+542 under [Section 20A-7-202.5] Subsection 20A-7-202.5(5)(b)(i), the day after the
+543 day on which the action is final.
+544 (2)(a) The sponsors shall, before 5 p.m. at least 10 calendar days before the date of the
+545 public hearing, provide written notice of the public hearing, including the date, time,
+546 and location of the public hearing:
+547 (i) to the lieutenant governor;
+548 (ii) to the county clerk of each county in the region where the public hearing will be
+549 held;
+550 (iii) each state senator, state representative, and county commission or county council
+551 member who is elected in whole or in part from the region where the public
+552 hearing will be held; and
+553 (iv) in accordance with Section 45-1-101, for at least three calendar days before the
+554 day of the public hearing.
+555 (b) The lieutenant governor shall post the notice described in Subsection (2)(a) on the
+556 lieutenant governor's website for at least three calendar days before the day of the
+557 public hearing.
+558 (c) The county clerk of each county in the region where the public hearing will be held:
+559 (i) shall post the notice described in Subsection (2)(a) for the county, as a class A
+560 notice under Section 63G-30-102, for at least three calendar days before the day of
+561 the public hearing; and
+562 (ii) may bill the sponsors of the initiative for the cost of preparing, printing, and
+563 posting the notice described in Subsection (2)(c)(i).
+564 (3) If the initiative proposes a tax increase, the written notice described in Subsection (2) shall
+565 include the following statement, in bold, in the same font and point size as the largest font and
+566 point size appearing in the notice:
+567 "This initiative seeks to increase the current (insert name of tax) rate by (insert the tax
+568 percentage difference) percent, resulting in a(n) (insert the tax percentage increase) percent
+569 increase in the current tax rate."
+570 (4)(a) During the public hearing, the sponsors shall either:
+571 (i) video tape or audio tape the public hearing; or
+572 (ii) take comprehensive minutes of the public hearing, detailing the names and titles
+573 of each speaker and summarizing each speaker's comments.
+574 (b) The lieutenant governor shall make copies of the tapes or minutes available to the
+- 17 -
+
+H.B. 146 12-23 11:27
+575 public.
+576 (c) For each public hearing, the sponsors shall:
+577 (i) during the entire time that the public hearing is held, post a copy of the initial
+578 fiscal impact statement in a conspicuous location at the entrance to the room
+579 where the sponsors hold the public hearing; and
+580 (ii) place at least 50 copies of the initial fiscal impact statement, for distribution to
+581 public hearing attendees, in a conspicuous location at the entrance to the room
+582 where the sponsors hold the public hearing.
+583 (d) Regardless of whether an individual is present to observe or speak at a public hearing:
+584 (i) the sponsors may not end the public hearing until at least one hour after the public
+585 hearing begins; and
+586 (ii) the sponsors shall provide at least one hour at the public hearing that is open for
+587 public comment.
+588 (5)(a) Before 5 p.m. within the first business day that is at least 14 calendar days after
+589 the day on which the sponsors conduct the seventh public hearing described in
+590 Subsection (1)(a), and before circulating an initiative signature packet for signatures,
+591 the sponsors of the initiative may change the text of the proposed law if:
+592 (i) a change to the text is:
+593 (A) germane to the text of the proposed law filed with the lieutenant governor
+594 under Section 20A-7-202; and
+595 (B) consistent with the requirements of Subsection 20A-7-202(5); and
+596 (ii) each sponsor signs, attested to by a notary public, an application addendum to
+597 change the text of the proposed law.
+598 (b)(i) Within three business days after the day on which the lieutenant governor
+599 receives an application addendum to change the text of the proposed law for an
+600 initiative, the lieutenant governor shall [submit] send a copy of the application
+601 addendum to the Office of the Legislative Fiscal Analyst.
+602 (ii) The Office of the Legislative Fiscal Analyst shall, no later than the first business
+603 day that is at least 25 calendar days after the day on which the lieutenant governor
+604 sends a copy of the application addendum to the Office of the Legislative Fiscal
+605 Analyst:
+606 (A) in accordance with Section 20A-7-202.5, update the initial fiscal impact
+607 statement[, by following the procedures and requirements of Section
+608 20A-7-202.5] and the consolidated fiscal impact disclosure to reflect a change
+- 18 -
+
+12-23 11:27 H.B. 146
+609 to the text of the proposed law; or
+610 (B) provide written notice to the Office of the Lieutenant Governor indicating that
+611 no changes to the initial fiscal impact statement or the consolidated fiscal
+612 impact disclosure are necessary.
+613 Section 6. Section 20A-7-209 is amended to read:
+614 20A-7-209 . Short title and summary of initiative -- Duties of lieutenant governor
+615 and Office of Legislative Research and General Counsel.
+616 (1) On or before June 5 before the regular general election, the lieutenant governor shall
+617 deliver a copy of all of the proposed laws that have qualified for the ballot to the Office
+618 of Legislative Research and General Counsel.
+619 (2)(a) The Office of Legislative Research and General Counsel shall:
+620 (i) entitle each statewide initiative that has qualified for the ballot "Proposition
+621 Number __" and give it a number as assigned under Section 20A-6-107;
+622 (ii) prepare for each initiative:
+623 (A) an impartial short title, not exceeding 25 words, that generally describes the
+624 subject of the initiative; and
+625 (B) an impartial summary of the contents of the initiative, not exceeding 125
+626 words; and
+627 (iii) provide each short title, and summary to the lieutenant governor on or before
+628 June 26.
+629 (b) The short title and summary may be distinct from the title of the proposed law.
+630 (c) If the initiative proposes a tax increase, the Office of Legislative Research and General
+631 Counsel shall include the following statement, in bold, in the summary:
+632 "This initiative seeks to increase the current (insert name of tax) rate by (insert the tax
+633 percentage difference) percent, resulting in a(n) (insert the tax percentage increase) percent
+634 increase in the current tax rate.".
+635 (d) Subject to Subsection (4) and Section 20A-7-209, for each statewide initiative, the
+636 official ballot shall show, in the following order:
+637 (i) the number of the initiative, determined in accordance with Section 20A-6-107;
+638 (ii) the short title;
+639 (iii) except as provided in Subsection (2)(e):
+640 (A) the summary;
+641 (B) the text of the proposed law; and
+642 (C) a link to a location on the lieutenant governor's website where a voter may
+- 19 -
+
+H.B. 146 12-23 11:27
+643 review additional information relating to each initiative, including the
+644 information described in Subsection 20A-7-202(2), the initial fiscal impact
+645 statement described in Section 20A-7-202.5, as updated under Section
+646 20A-7-204.1, and the arguments relating to the initiative that are included in
+647 the voter information pamphlet; and
+648 (iv) the initial fiscal impact statement prepared under Section 20A-7-202.5, as
+649 updated under Section 20A-7-204.1.
+650 (e) Unless the information described in Subsection (2)(d)(iii) is shown on the official
+651 ballot, the election officer shall include with the ballot a separate ballot proposition
+652 insert that includes the short title and summary for each initiative on the ballot and a
+653 link to a location on the lieutenant governor's website where a voter may review the
+654 additional information described in Subsection (2)(d)(iii)(C).
+655 (f) Unless the information described in Subsection (2)(d)(iii) for all initiatives on the
+656 ballot, and the information described in Subsection 20A-7-308(2)(c)(iii) for all
+657 referenda on the ballot, is printed on the ballot, the ballot shall include the following
+658 statement at the beginning of the portion of the ballot that includes ballot measures,
+659 "The ballot proposition sheet included with this ballot contains an impartial summary
+660 of each initiative and referendum on this ballot, unless the summary is printed
+661 directly on the ballot."
+662 (3) On or before June 27, the lieutenant governor shall send a copy of the short title and
+663 summary to any sponsor of the petition.
+664 (4)(a)(i) At least three of the sponsors of the petition may, on or before July 6,
+665 challenge the wording of the short title and summary prepared by the Office of
+666 Legislative Research and General Counsel to the appropriate court.
+667 (ii) After receipt of the challenge, the court shall direct the lieutenant governor to
+668 send notice of the challenge to:
+669 (A) any person or group that has filed an argument for or against the initiative that
+670 is the subject of the challenge; or
+671 (B) any political issues committee established under Section 20A-11-801 that has
+672 filed written or electronic notice with the lieutenant governor that identifies the
+673 name, mailing or email address, and telephone number of the individual
+674 designated to receive notice about any issues relating to the initiative.
+675 (b)(i) There is a presumption that the short title prepared by the Office of Legislative
+676 Research and General Counsel is an impartial description of the contents of the
+- 20 -
+
+12-23 11:27 H.B. 146
+677 initiative.
+678 (ii) The court may not revise the wording of the short title unless the plaintiffs rebut
+679 the presumption by clearly and convincingly establishing that the short title is
+680 false or biased.
+681 (iii) There is a presumption that the summary prepared by the Office of Legislative
+682 Research and General Counsel is an impartial summary of the contents of the
+683 initiative.
+684 (iv) The court may not revise the wording of the summary unless the plaintiffs rebut
+685 the presumption by clearly and convincingly establishing that the summary is
+686 false or biased.
+687 (c) The court shall:
+688 (i) examine the short title and summary;
+689 (ii) hear arguments; and
+690 (iii) enter an order consistent with the requirements of this section.
+691 (d) The lieutenant governor shall, in accordance with the court's order, certify the short
+692 title and summary to the county clerks for inclusion in the ballot or ballot proposition
+693 insert, as required by this section.
+694 Section 7. Section 20A-7-210 is amended to read:
+695 20A-7-210 . Form of ballot -- Manner of voting.
+696 (1) Except as provided in Subsection (2), a county clerk shall ensure that the information
+697 described in Subsection 20A-7-209(2)(d) is presented, as required, upon the official
+698 ballot with:
+699 (a) immediately adjacent to the information, the consolidated fiscal impact disclosure;
+700 and
+701 (b) immediately below the consolidated fiscal impact disclosure, the words "For" and
+702 "Against," each word presented with an adjacent square in which the voter may
+703 indicate the voter's vote.
+704 [(1)] (2) [A] If, under Subsection 20A-7-202.5(3)(b), a consolidated fiscal impact disclosure
+705 is not required, a county clerk shall ensure that the information described in Subsection
+706 20A-7-209(2)(d) is presented, as required, upon the official ballot with, immediately
+707 adjacent to the information, the words "For" and "Against," each word presented with an
+708 adjacent square in which the voter may indicate the voter's vote.
+709 [(2)] (3) A voter desiring to vote in favor of enacting the law proposed by the initiative
+710 petition shall mark the square adjacent to the word "For," and a voter desiring to vote
+- 21 -
+
+H.B. 146 12-23 11:27
+711 against enacting the law proposed by the initiative petition shall mark the square
+712 adjacent to the word "Against."
+713 Section 8. Section 20A-7-702 is amended to read:
+714 20A-7-702 . Voter information pamphlet -- Form -- Contents.
+715 The voter information pamphlet shall contain the following items in this order:
+716 (1) a cover title page;
+717 (2) an introduction to the pamphlet by the lieutenant governor;
+718 (3) a table of contents;
+719 (4) a list of all candidates for constitutional offices;
+720 (5) a list of candidates for each legislative district;
+721 (6) a 100-word statement of qualifications for each candidate for the office of governor,
+722 lieutenant governor, attorney general, state auditor, or state treasurer, if submitted by the
+723 candidate to the lieutenant governor's office before 5 p.m. on the first business day in
+724 August before the date of the election;
+725 (7) information pertaining to all measures to be submitted to the voters, beginning a new
+726 page for each measure and containing, in the following order for each measure:
+727 (a) a copy of the number and ballot title of the measure;
+728 (b) the final vote cast by the Legislature on the measure if it is a measure submitted by
+729 the Legislature or by referendum;
+730 (c)(i) for a measure other than a measure described in Section 20A-7-103, the
+731 impartial analysis of the measure prepared by the Office of Legislative Research
+732 and General Counsel; or
+733 (ii) for a measure described in Section 20A-7-103, the analysis of the measure
+734 prepared by the legislative general counsel;
+735 (d) the arguments in favor of the measure, the rebuttal to the arguments in favor of the
+736 measure, the arguments against the measure, and the rebuttal to the arguments against
+737 the measure, with the name and title of the authors at the end of each argument or
+738 rebuttal;
+739 (e) for each constitutional amendment, a complete copy of the text of the constitutional
+740 amendment, with all new language underlined, and all deleted language placed within
+741 brackets;
+742 (f) for each initiative qualified for the ballot:
+743 (i) a copy of the initiative as certified by the lieutenant governor[ and ] ;
+744 (ii) the consolidated fiscal impact disclosure, if a consolidated fiscal impact
+- 22 -
+
+12-23 11:27 H.B. 146
+745 disclosure is required under Subsection 20A-7-202.5(3);
+746 (iii) a copy of the initial fiscal impact statement[ prepared according to Section
+747 20A-7-202.5]; and
+748 [(ii)] (iv) if the initiative proposes a tax increase, the following statement in bold type:
+749 "This initiative seeks to increase the current (insert name of tax) rate by (insert the tax
+750 percentage difference) percent, resulting in a(n) (insert the tax percentage increase) percent
+751 increase in the current tax rate."; and
+752 (g) for each referendum qualified for the ballot, a complete copy of the text of the law
+753 being submitted to the voters for their approval or rejection, with all new language
+754 underlined and all deleted language placed within brackets, as applicable;
+755 (8) a description provided by the Judicial Performance Evaluation Commission of the
+756 selection and retention process for judges, including, in the following order:
+757 (a) a description of the judicial selection process;
+758 (b) a description of the judicial performance evaluation process;
+759 (c) a description of the judicial retention election process;
+760 (d) a list of the criteria of the judicial performance evaluation and the certification
+761 standards;
+762 (e) the names of the judges standing for retention election; and
+763 (f) for each judge:
+764 (i) a list of the counties in which the judge is subject to retention election;
+765 (ii) a short biography of professional qualifications and a recent photograph;
+766 (iii) a narrative concerning the judge's performance;
+767 (iv) for each certification standard under Section 78A-12-205, a statement identifying
+768 whether, under Section 78A-12-205, the judge met the standard and, if not, the
+769 manner in which the judge failed to meet the standard;
+770 (v) a statement that the Judicial Performance Evaluation Commission:
+771 (A) has determined that the judge meets or exceeds minimum performance
+772 standards;
+773 (B) has determined that the judge does not meet or exceed minimum performance
+774 standards; or
+775 (C) has not made a determination regarding whether the judge meets or exceeds
+776 minimum performance standards;
+777 (vi) any statement, described in Subsection 78A-12-206(3)(b), provided by a judge
+778 whom the Judicial Performance Evaluation Commission determines does not meet
+- 23 -
+
+H.B. 146 12-23 11:27
+779 or exceed minimum performance standards;
+780 (vii) in a bar graph, the average of responses to each survey category, displayed with
+781 an identification of the minimum acceptable score as set by Section 78A-12-205
+782 and the average score of all judges of the same court level; and
+783 (viii) a website address that contains the Judicial Performance Evaluation
+784 Commission's report on the judge's performance evaluation;
+785 (9) for each judge, a statement provided by the Utah Supreme Court identifying the
+786 cumulative number of informal reprimands, when consented to by the judge in
+787 accordance with Title 78A, Chapter 11, Judicial Conduct Commission, formal
+788 reprimands, and all orders of censure and suspension issued by the Utah Supreme Court
+789 under Utah Constitution, Article VIII, Section 13, during the judge's current term and the
+790 immediately preceding term, and a detailed summary of the supporting reasons for each
+791 violation of the Code of Judicial Conduct that the judge has received;
+792 (10) an explanation of ballot marking procedures prepared by the lieutenant governor,
+793 indicating the ballot marking procedure used by each county and explaining how to
+794 mark the ballot for each procedure;
+795 (11) voter registration information, including information on how to obtain a ballot;
+796 (12) a list of all county clerks' offices and phone numbers;
+797 (13) the address of the Statewide Electronic Voter Information Website, with a statement
+798 indicating that the election officer will post on the website any changes to the location of
+799 a polling place and the location of any additional polling place;
+800 (14) a phone number that a voter may call to obtain information regarding the location of a
+801 polling place; and
+802 (15) on the back cover page, a printed copy of the following statement signed by the lieutenant
+803 governor:
+804 "I, _______________ (print name), Lieutenant Governor of Utah, certify that the
+805 measures contained in this pamphlet will be submitted to the voters of Utah at the election to
+806 be held throughout the state on ____ (date of election), and that this pamphlet is complete and
+807 correct according to law.
+808 SEAL
+809 Witness my hand and the Great Seal of the State, at Salt Lake City, Utah this ____ day
+810 of ____ (month), ____ (year)
+811
+(signed) ____________________________________
+- 24 -
+
+12-23 11:27 H.B. 146
+812
+Lieutenant Governor".
+813 Section 9. Effective Date.
+814 This bill takes effect on May 5, 2027.
+- 25 -

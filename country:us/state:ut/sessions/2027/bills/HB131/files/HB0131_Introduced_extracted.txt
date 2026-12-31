@@ -1,0 +1,188 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-15 12:08 H.B. 131
+1 Presidential Fitness Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Katy Hall
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill requires each public school to administer the Presidential Fitness Test.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ defines a term;
+9 ▸ requires the State Board of Education to:
+10 ● instruct each public school to administer the Presidential Fitness Test; and
+11 ● create rules to implement and oversee the Presidential Fitness Test;
+1 2 ▸ provides funds to certain public schools to prepare for the implementation of the
+13 Presidential Fitness Test;
+1 4 ▸ provides a repeal date; and
+1 5 ▸ makes technical and conforming changes.
+16 Money Appropriated in this Bill:
+17 None
+18 Other Special Clauses:
+19 This bill provides a special effective date.
+20 Utah Code Sections Affected:
+21 AMENDS:
+22 63I-1-253, as last amended by Laws of Utah 2026, Chapter 44
+23 ENACTS:
+24 53E-4-316, Utah Code Annotated 1953
+25
+26 Be it enacted by the Legislature of the state of Utah:
+27 Section 1. Section 53E-4-316 is enacted to read:
+28 53E-4-316 . Presidential Fitness Test.
+29 (1) As used in this section, "Presidential Fitness Test" means the nationally recognized
+30 fitness program outlined in Executive Order No. 14327.
+H.B.
+131
+
+H.B. 131 12-15 12:08
+31 (2) Beginning no later than the 2028-29 school year, the state board shall require each
+32 public school to administer the Presidential Fitness Test to:
+33 (a) serve as a baseline for a student to set personal fitness goals;
+34 (b) build proficiency across key fitness components; and
+35 (c) promote the physical, mental, and civic benefits of daily movement and exercise.
+36 (3)(a) Subject to legislative appropriations, for the 2027-2028 school year only, the state
+37 board shall distribute $2,000 to each public school that does not participate in the
+38 Gold Medal Schools Pilot Program described in Section 53F-5-225.
+39 (b) A public school that receives funds under Subsection (3)(a) shall use the funds to
+40 prepare for the implementation of the Presidential Fitness Test in the school.
+41 (4) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+42 state board shall make rules necessary to implement this section.
+43 Section 2. Section 63I-1-253 is amended to read:
+44 63I-1-253 . Repeal dates: Titles 53 through 53H.
+45 (1) Section 53-1-122, Road Rage Awareness and Prevention Restricted Account, is
+46 repealed July 1, 2028.
+47 (2) Section 53-2a-105, Emergency Management Administration Council created --
+48 Function -- Composition -- Expenses, is repealed July 1, 2029.
+49 (3) Section 53-2a-1103, Search and Rescue Advisory Board -- Members -- Compensation,
+50 is repealed July 1, 2030.
+51 (4) Section 53-2a-1104, General duties of the Search and Rescue Advisory Board, is
+52 repealed July 1, 2027.
+53 (5) Title 53, Chapter 2a, Part 15, Grid Resilience Committee, is repealed July 1, 2027.
+54 (6) Section 53-2d-104, State Emergency Medical Services Committee -- Membership --
+55 Expenses, is repealed July 1, 2029.
+56 (7) Section 53-3-235, Electronic license certificate or identification card, is repealed
+57 January 1, 2027.
+58 (8) Section 53-5a-302, Concealed Firearm Review Board -- Membership -- Compensation
+59 -- Terms -- Duties, is repealed July 1, 2029.
+60 (9) Subsection 53-5a-502(7), regarding collection of law enforcement firearm safe harbor
+61 data, is repealed July 1, 2029.
+62 (10) Subsection 53-5a-502(10)(d), regarding collection of law enforcement firearm safe
+63 harbor data, is repealed July 1, 2029.
+64 (11) Section 58-93-201, Board, is repealed July 1, 2029.
+- 2 -
+
+12-15 12:08 H.B. 131
+65 (12) Section 53-21-103, Grants to first responder agencies -- Rulemaking, is repealed July
+66 1, 2027.
+67 (13) Subsection 53-21-105(3)(d), describing certain funds related to grants for first
+68 responder agencies, is repealed July 1, 2027.
+69 (14) Title 53, Chapter 31, Department Interaction With Local Law Enforcement, is repealed
+70 July 1, 2027.
+71 (15) Section 53-32-102, Cryptocurrency investigation reporting, is repealed July 1, 2030.
+72 (16) Subsection 53C-3-203(4)(b)(vii), regarding the distribution of money from the Land
+73 Exchange Distribution Account to the Geological Survey for test wells and other
+74 hydrologic studies in the West Desert, is repealed July 1, 2030.
+75 (17) Subsection 53E-1-201(1)(q), regarding the Higher Education and Corrections Council,
+76 is repealed July 1, 2027.
+77 (18) Subsection 53E-2-304(6), regarding foreclosing a private right of action or waiver of
+78 governmental immunity, is repealed July 1, 2027.
+79 (19) Subsection 53E-3-503(5), regarding coordinating councils for youth in care, is
+80 repealed July 1, 2027.
+81 (20) Subsection 53E-3-503(6), regarding coordinating councils for youth in care, is
+82 repealed July 1, 2027.
+83 (21) Subsection 53E-4-202(8)(b), regarding a standards review committee, is repealed
+84 January 1, 2028.
+85 (22) Section 53E-4-203, Standards review committee, is repealed January 1, 2028.
+86 (23) Section 53E-4-316, Presidential Fitness Test, is repealed July 1, 2031.
+87 [(23)] (24) Title 53E, Chapter 6, Part 5, Utah Professional Practices Advisory Commission,
+88 is repealed July 1, 2033.
+89 [(24)] (25) Subsection 53E-7-207(7), regarding a private right of action or waiver of
+90 governmental immunity, is repealed July 1, 2027.
+91 [(25)] (26) Section 53F-5-215, Elementary teacher preparation assessment grant, is repealed
+92 July 1, 2028.
+93 [(26) Section 53F-5-219, Local Innovations Civics Education Pilot Program, is repealed
+94 July 1, 2026.]
+95 (27) Section 53F-5-225, Gold Medal Schools Pilot Program, is repealed July 1, 2031.
+96 (28) Section 53F-5-226, Dyslexia Screening Pilot Program, is repealed July 1, 2030.
+97 (29) Title 53F, Chapter 10, Part 2, Capital Projects Evaluation Panel, is repealed July 1,
+98 2027.
+- 3 -
+
+H.B. 131 12-15 12:08
+99 (30) Section 53G-9-212, Drinking water quality in schools, is repealed July 1, 2027.
+100 (31) Subsection 53G-9-703(4), regarding the parental video presentation concerning student
+101 use of technology, is repealed January 1, 2030.
+102 (32) Subsection 53H-1-402(1)(j), regarding the Higher Education and Corrections Council,
+103 is repealed July 1, 2027.
+104 (33) Section 53H-1-604, Higher Education and Corrections Council, is repealed July 1,
+105 2027.
+106 (34) Subsection 53H-4-210(3), regarding the creation of the SafeUT and School Safety
+107 Commission, is repealed January 1, 2030.
+108 (35) Subsection 53H-4-210(4), regarding the appointment of the members of the SafeUT
+109 and School Safety Commission, is repealed January 1, 2030.
+110 (36) Subsection 53H-4-210(5), regarding the attorney general designating the chair of the
+111 SafeUT and School Safety Commission, is repealed January 1, 2030.
+112 (37) Subsection 53H-4-210(6), regarding the quorum requirements of the SafeUT and
+113 School Safety Commission, is repealed January 1, 2030.
+114 (38) Subsection 53H-4-210(7), regarding a formal action of the SafeUT and School Safety
+115 Commission, is repealed January 1, 2030.
+116 (39) Subsection 53H-4-210(8), regarding compensation for members of the SafeUT and
+117 School Safety Commission, is repealed January 1, 2030.
+118 (40) Subsection 53H-4-210(9), regarding the support staff for the SafeUT and School
+119 Safety Commission, is repealed January 1, 2030.
+120 (41) Section 53H-4-306.1, Definitions -- Electrification of Transportation Infrastructure
+121 Research Center, is repealed July 1, 2028.
+122 (42) Section 53H-4-306.2, Electrification of Transportation Infrastructure Research Center
+123 -- Designation -- Duties, is repealed July 1, 2028.
+124 (43) Section 53H-4-306.3, Electrification of Transportation Infrastructure Research Center
+125 -- Steering committee, is repealed July 1, 2028.
+126 (44) Section 53H-4-306.4, Electrification of Transportation Infrastructure Research Center
+127 -- Industry advisory board, is repealed July 1, 2028.
+128 (45) Section 53H-4-306.5, Electrification of Transportation Infrastructure Research Center
+129 -- Duties of the project director, is repealed July 1, 2028.
+130 (46) Section 53H-4-306.6, Electrification of Transportation Infrastructure Research Center
+131 -- Project development and strategic objectives -- Reporting requirements, is repealed
+132 July 1, 2028.
+- 4 -
+
+12-15 12:08 H.B. 131
+133 (47) Section 53H-4-307.1, Center for Civic Excellence, is repealed July 1, 2030.
+134 (48) Section 53H-4-307.2, Center for Civic Excellence -- Duties -- Authority, is repealed
+135 July 1, 2030.
+136 (49) Section 53H-4-307.3, Center for Civic Excellence -- Leadership, is repealed July 1,
+137 2030.
+138 (50) Section 53H-4-307.4, Center for Civic Excellence -- Faculty, is repealed July 1, 2030.
+139 (51) Section 53H-4-307.5, Center for Civic Excellence -- Curriculum, is repealed July 1,
+140 2030.
+141 (52) Section 53H-4-307.6, Center for Civic Excellence -- Oversight -- Reporting, is
+142 repealed July 1, 2030.
+143 (53) Section 53H-4-313, Food Security Council, is repealed July 1, 2027.
+144 (54) Section 53H-7-603, Student housing crime reporting, is repealed January 1, 2031.
+145 (55) Subsection 53H-8-202(2)(b)(v), regarding enrollment funding, is repealed July 1, 2031.
+146 (56) Section 53H-8-211, Higher Education Research Funding Pilot Program, is repealed
+147 July 1, 2030.
+148 (57) Section 53H-8-212, Enrollment funding, is repealed July 1, 2031.
+149 (58) Subsection 53H-8-304(2)(a), regarding performance funding metrics for the five-year
+150 period ending June 30, 2027, is repealed July 1, 2028.
+151 (59) Section 53H-8-305, Five-year performance goals, is repealed July 1, 2027.
+152 (60) Subsection 53H-8-305(2)(a), regarding performance funding goals for the five-year
+153 period ending June 30, 2027, is repealed July 1, 2028.
+154 (61) Subsection 53H-8-305(3)(a), regarding performance funding goals for the five-year
+155 period ending June 30, 2027, is repealed July 1, 2028.
+156 (62) Title 53H, Chapter 10, Part 4, Education Savings Incentive Program, is repealed July
+157 1, 2028.
+158 Section 3. Effective Date.
+159 This bill takes effect on July 1, 2027.
+- 5 -

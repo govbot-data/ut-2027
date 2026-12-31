@@ -1,0 +1,319 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-14 15:43 H.B. 126
+1 Government Surveillance on Private Property
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Scott H. Chew
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses when a government entity may place a surveillance camera on private
+6 property.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ establishes that a government entity must obtain either a search warrant or consent before
+10 the government entity may place a surveillance camera on private property;
+1 1 ▸ requires evidence to be excluded if the evidence was obtained by a surveillance camera
+12 placed on private property without a search warrant or consent;
+1 3 ▸ creates a right of action that an individual may bring for injunctive and other relief against
+14 a government entity that placed a surveillance camera, without a search warrant or
+15 consent, on private property owned or leased by the individual;
+1 6 ▸ requires certain notice to an individual if a government entity places a surveillance
+17 camera on private property owned or leased by the individual under a search warrant; and
+1 8 ▸ makes technical and conforming changes.
+19 Money Appropriated in this Bill:
+20 None
+21 Other Special Clauses:
+22 None
+23 Utah Code Sections Affected:
+24 AMENDS:
+25 63G-7-301, as last amended by Laws of Utah 2025, First Special Session, Chapter 9
+26 77-23d-102, as last amended by Laws of Utah 2024, Chapter 216
+27 77-23d-104, as enacted by Laws of Utah 2015, Chapter 447
+28 ENACTS:
+29 77-23d-103.5, Utah Code Annotated 1953
+30
+H.B.
+126
+
+H.B. 126 12-14 15:43
+31 Be it enacted by the Legislature of the state of Utah:
+32 Section 1. Section 63G-7-301 is amended to read:
+33 63G-7-301 . Waivers of immunity.
+34 (1)(a) Immunity from suit of each governmental entity is waived as to any contractual
+35 obligation.
+36 (b) Actions arising out of contractual rights or obligations are not subject to the
+37 requirements of Section 63G-7-401, 63G-7-402, 63G-7-403, or 63G-7-601.
+38 (c) The Division of Water Resources is not liable for failure to deliver water from a
+39 reservoir or associated facility authorized by Title 73, Chapter 26, Bear River
+40 Development Act, if the failure to deliver the contractual amount of water is due to
+41 drought, other natural condition, or safety condition that causes a deficiency in the
+42 amount of available water.
+43 (2) Immunity from suit of each governmental entity is waived:
+44 (a) as to any action brought to recover, obtain possession of, or quiet title to real or
+45 personal property;
+46 (b) as to any action brought to foreclose mortgages or other liens on real or personal
+47 property, to determine any adverse claim on real or personal property, or to obtain an
+48 adjudication about any mortgage or other lien that the governmental entity may have
+49 or claim on real or personal property;
+50 (c) as to any action based on the negligent destruction, damage, or loss of goods,
+51 merchandise, or other property while it is in the possession of any governmental
+52 entity or employee, if the property was seized for the purpose of forfeiture under any
+53 provision of state law;
+54 (d) subject to Section 63G-7-302, as to any action brought under the authority of Utah
+55 Constitution, Article I, Section 22, for the recovery of compensation from the
+56 governmental entity when the governmental entity has taken or damaged private
+57 property for public uses without just compensation;
+58 (e) as to any claim for attorney fees or costs under Section 63G-2-209, 63G-2-405, or
+59 63G-2-802;
+60 (f) for actual damages under Title 67, Chapter 21, Utah Protection of Public Employees
+61 Act;
+62 (g) as to any action brought to obtain relief from a land use regulation that imposes a
+63 substantial burden on the free exercise of religion under Title 63L, Chapter 5, Utah
+64 Religious Land Use Act;
+- 2 -
+
+12-14 15:43 H.B. 126
+65 (h) except as provided in Subsection 63G-7-201(3), as to any injury caused by:
+66 (i) a defective, unsafe, or dangerous condition of any highway, road, street, alley,
+67 crosswalk, sidewalk, culvert, tunnel, bridge, viaduct, or other structure located on
+68 them; or
+69 (ii) any defective or dangerous condition of a public building, structure, dam,
+70 reservoir, or other public improvement;
+71 (i) subject to Subsections 63G-7-101(4) and 63G-7-201(4), as to any injury proximately
+72 caused by a negligent act or omission of an employee committed within the scope of
+73 employment;
+74 (j) notwithstanding Subsection 63G-7-101(4), as to a claim for an injury resulting from a
+75 sexual battery, as provided in Section 76-5-418, committed:
+76 (i) against a student of a public elementary or secondary school, including a charter
+77 school; and
+78 (ii) by an employee of a public elementary or secondary school or charter school who:
+79 (A) at the time of the sexual battery, held a position of special trust, as defined in
+80 Section 76-5-404.1, with respect to the student;
+81 (B) is criminally charged in connection with the sexual battery; and
+82 (C) the public elementary or secondary school or charter school knew or in the
+83 exercise of reasonable care should have known, at the time of the employee's
+84 hiring, to be a sex offender, a kidnap offender, or a child abuse offender as
+85 described in Section 53-29-202, required to register under Title 53, Chapter 29,
+86 Sex, Kidnap, and Child Abuse Offender Registry, whose status as a sex
+87 offender, kidnap offender, or child abuse offender would have been revealed in
+88 a background check under Section 53G-11-402;
+89 (k) as to any action brought under Section 77-23d-103.5;
+90 [(k)] (l) as to any action brought under Section 78B-6-2303;
+91 [(l)] (m) as to any action brought to obtain relief under Title 53H, Chapter 7, Part 7,
+92 Student Legal Representation;
+93 [(m)] (n) as to any action brought under Section 53-30-301; and
+94 [(n)] (o) as to any action or suit brought under Section 20A-19-301 and as to any
+95 compensation or expenses awarded under Subsection 20A-19-301(5).
+96 (3)(a) As used in this Subsection (3):
+97 (i) "Code of conduct" means a code of conduct that:
+98 (A) is not less stringent than a model code of conduct, created by the State Board
+- 3 -
+
+H.B. 126 12-14 15:43
+99 of Education, establishing a professional standard of care for preventing the
+100 conduct described in Subsection (3)(a)(i)(D);
+101 (B) is adopted by the applicable local education governing body;
+102 (C) regulates behavior of a school employee toward a student; and
+103 (D) includes a prohibition against any sexual conduct between an employee and a
+104 student and against the employee and student sharing any sexually explicit or
+105 lewd communication, image, or photograph.
+106 (ii) "Local education agency" means:
+107 (A) a school district;
+108 (B) a charter school; or
+109 (C) the Utah Schools for the Deaf and the Blind.
+110 (iii) "Local education governing board" means:
+111 (A) for a school district, the local school board;
+112 (B) for a charter school, the charter school governing board; or
+113 (C) for the Utah Schools for the Deaf and the Blind, the state board.
+114 (iv) "Public school" means a public elementary or secondary school.
+115 (v) "Sexual abuse" means the offense described in Subsection 76-5-404.1(2).
+116 (vi) "Sexual battery" means the offense described in Section 76-5-418, considering
+117 the term "child" in that section to include an individual under 18 years old.
+118 (b) Notwithstanding Subsection 63G-7-101(4), immunity from suit is waived as to a
+119 claim against a local education agency for an injury resulting from a sexual battery or
+120 sexual abuse committed against a student of a public school by a paid employee of
+121 the public school who is criminally charged in connection with the sexual battery or
+122 sexual abuse, unless:
+123 (i) at the time of the sexual battery or sexual abuse, the public school was subject to a
+124 code of conduct; and
+125 (ii) before the sexual battery or sexual abuse occurred, the public school had:
+126 (A) provided training on the code of conduct to the employee; and
+127 (B) required the employee to sign a statement acknowledging that the employee
+128 has read and understands the code of conduct.
+129 (4)(a) As used in this Subsection (4):
+130 (i) "Institution of higher education" means the same as that term is defined in Section
+131 53H-1-101.
+132 (ii) "Policy governing behavior" means a policy adopted by a higher education
+- 4 -
+
+12-14 15:43 H.B. 126
+133 institution or the Utah Board of Higher Education that:
+134 (A) establishes a professional standard of care for preventing the conduct
+135 described in Subsections (4)(a)(ii)(C) and (D);
+136 (B) regulates behavior of a special trust employee toward a subordinate student;
+137 (C) includes a prohibition against any sexual conduct between a special trust
+138 employee and a subordinate student; and
+139 (D) includes a prohibition against a special trust employee and subordinate student
+140 sharing any sexually explicit or lewd communication, image, or photograph.
+141 (iii) "Sexual battery" means the offense described in Section 76-5-418.
+142 (iv) "Special trust employee" means an employee of an institution of higher education
+143 who is in a position of special trust, as defined in Section 76-5-404.1, with a
+144 higher education student.
+145 (v) "Subordinate student" means a student:
+146 (A) of an institution of higher education; and
+147 (B) whose educational opportunities could be adversely impacted by a special
+148 trust employee.
+149 (b) Notwithstanding Subsection 63G-7-101(4), immunity from suit is waived as to a
+150 claim for an injury resulting from a sexual battery committed against a subordinate
+151 student by a special trust employee, unless:
+152 (i) the institution of higher education proves that the special trust employee's
+153 behavior that otherwise would constitute a sexual battery was:
+154 (A) with a subordinate student who was at least 18 years old at the time of the
+155 behavior; and
+156 (B) with the student's consent; or
+157 (ii)(A) at the time of the sexual battery, the institution of higher education was
+158 subject to a policy governing behavior; and
+159 (B) before the sexual battery occurred, the higher education institution had taken
+160 steps to implement and enforce the policy governing behavior.
+161 Section 2. Section 77-23d-102 is amended to read:
+162 77-23d-102 . Definitions.
+163 As used in this chapter:
+164 (1) "Airport" means the same as that term is defined in Section 72-10-102.
+165 (2) "Authorized property" means:
+166 (a) a building or part of a building owned or leased by a law enforcement agency or a
+- 5 -
+
+H.B. 126 12-14 15:43
+167 correctional facility;
+168 (b) critical infrastructure if owned or operated by a government entity;
+169 (c) an elementary or secondary public or charter school;
+170 (d) a courthouse; or
+171 (e) an airport.
+172 (3) "Biometric surveillance information" means the analysis of surveillance information
+173 using biometric software to identify an individual's identity or location using the
+174 individual's physical attributes or manner.
+175 (4) "Critical infrastructure" means the same as that term is defined in Section 76-6-106.3.
+176 (5)(a) "Government entity" means the state, a county, a municipality, a higher education
+177 institution, a special district, a special service district, charter school, or any other
+178 political subdivision of the state or an administrative subunit of a political
+179 subdivision.
+180 (b) "Government entity" includes a law enforcement entity or any other investigative
+181 entity, agency, department, division, bureau, board, or commission, or an individual
+182 acting or purporting to act for or on behalf of a state or local agency.
+183 (6) "Imaging surveillance device" means a device that uses radar, sonar, infrared, or other
+184 remote sensing or detection technology used by the individual operating the device to
+185 obtain information, not otherwise directly observable, about individuals, items, or
+186 activities within a closed structure.
+187 (7)(a) "Private property" means privately owned real property.
+188 (b) "Private property" includes any unoccupied or undeveloped land that is not within
+189 the curtilage of a residence.
+190 [(7)] (8) "Public safety threat" means a documented reasonable articulable suspicion of:
+191 (a) a threat to commit a violent felony by a specific individual towards a person, a group
+192 of people, or a place; or
+193 (b) a threat by a specific individual to commit an offense under Section 76-5-107, Threat
+194 of violence.
+195 (9) "Search warrant" means a warrant issued in accordance with Rule 40 of the Utah Rules
+196 of Criminal Procedure.
+197 (10)(a) "Surveillance camera" means any device capable of observing, photographing,
+198 recording, or otherwise capturing an image, sound, or other information.
+199 (b) "Surveillance camera" includes a trail camera.
+200 (c) "Surveillance camera" does not include an imaging surveillance device.
+- 6 -
+
+12-14 15:43 H.B. 126
+201 [(8)] (11) "Surveillance information" means future, current, or historical information
+202 produced by the digital monitoring of an area that can be used to create biometric
+203 surveillance information.
+204 [(9)] (12) "Target" means a person or a structure upon which a government entity
+205 intentionally collects or attempts to collect information using an imaging surveillance
+206 device.
+207 (13) "Trail camera" means the same as that term is defined in Section 23A-5-307.
+208 [(10)] (14) "Violent felony" means the same as that term is defined in Section 76-3-203.5.
+209 Section 3. Section 77-23d-103.5 is enacted to read:
+210 77-23d-103.5 . Placing a surveillance camera on private property -- Warrant
+211 required -- Remedies.
+212 (1) A government entity may not place a surveillance camera on private property unless:
+213 (a) the government entity obtains a search warrant that allows the government entity to
+214 place the surveillance camera on the private property; or
+215 (b) the government entity obtains oral or written consent to place the surveillance
+216 camera on the private property from:
+217 (i) any owner or lessee of the private property; or
+218 (ii) a legally authorized representative of any owner or lessee of the private property.
+219 (2) Evidence obtained in violation of Subsection (1), and any evidence derived from that
+220 evidence, shall be subject to the rules governing exclusion as if the evidence was
+221 obtained in violation of the Fourth Amendment to the United States Constitution and
+222 Utah Constitution, Article I, Section 14.
+223 (3)(a) Subject to Subsection (3)(c), an individual has a right of action against a
+224 government entity that has placed a surveillance camera on property owned or leased
+225 by the individual in violation of Subsection (1).
+226 (b) If, in an action brought under Subsection (3)(a), the court finds by a preponderance
+227 of the evidence that the government entity violated Subsection (1), the court shall
+228 award to the plaintiff:
+229 (i) preliminary, declaratory, or other equitable relief;
+230 (ii) compensatory damages; and
+231 (iii) reasonable attorney fees and litigation costs.
+232 (c) In an action under Subsection (3)(a), it is a complete defense that the government
+233 official acted in good faith reliance on a search warrant under Subsection (1)(a).
+234 (d) A plaintiff may only bring an action under Subsection (3)(a) within three years after
+- 7 -
+
+H.B. 126 12-14 15:43
+235 the day on which the plaintiff first has a reasonable opportunity to discover the
+236 violation.
+237 Section 4. Section 77-23d-104 is amended to read:
+238 77-23d-104 . Notification required -- Delayed notification.
+239 (1) Except as provided in Subsection (2), a government entity that executes a search
+240 warrant that authorizes the use of an imaging surveillance device or the placement of a
+241 surveillance camera on private property shall, within 14 days after the day on which the
+242 warrant is executed, provide notice to the individual who owns, resides in, or rents the
+243 structure specified in the imaging surveillance device warrant, or to the owner or lessee
+244 of the private property in the surveillance camera warrant, that states:
+245 (a) that a warrant was applied for and granted;
+246 (b) the type of warrant issued;
+247 (c) the period of time during which the collection of data from the structure or the
+248 private property was authorized;
+249 (d) the offense specified in the application for the warrant;
+250 (e) the identity of the government entity that filed the application; and
+251 (f) the name of the court that issued the warrant.
+252 (2) A government entity seeking a warrant described in Subsection 77-23d-103(1) or
+253 Subsection 77-23d-103.5(1) may submit a request, and the court may grant permission,
+254 to delay the notification described in Subsection (1) for a period not to exceed 30 days,
+255 if the court determines that there is probable cause to believe that the notification may:
+256 (a) endanger the life or physical safety of an individual;
+257 (b) cause an individual to flee from prosecution;
+258 (c) lead to the destruction of or tampering with evidence;
+259 (d) result in the intimidation of a potential witness; or
+260 (e) otherwise seriously jeopardize an investigation or unduly delay a trial.
+261 (3) When a delay of notification is granted under Subsection (2), and upon application by
+262 the government entity, the court may grant additional extensions of up to 30 days each.
+263 (4) Upon expiration of the period of delayed notification granted under Subsection (2) or (3),
+264 the government entity shall serve upon or deliver by first-class mail to the individual [
+265 who owns, resides in, or rents the structure specified in the warrant] described in
+266 Subsection (1) a copy of the warrant together with a notice that:
+267 (a) states with reasonable specificity the nature of the law enforcement inquiry; and
+268 (b) contains:
+- 8 -
+
+12-14 15:43 H.B. 126
+269 (i) the information described in Subsections (1)(a) through (f);
+270 (ii) a statement that notification of the search was delayed;
+271 (iii) the name of the court that authorized the delay of notification; and
+272 (iv) a reference to the provision of this chapter that allowed the delay of notification.
+273 (5) A government entity is not required to notify the owner or lessee of a structure or
+274 private property that is the subject of a warrant issued under Subsection 77-23d-103(1)
+275 or Subsection 77-23d-103.5(1) if the owner or lessee is located outside of the United
+276 States.
+277 Section 5. Effective Date.
+278 This bill takes effect on May 5, 2027.
+- 9 -

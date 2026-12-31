@@ -1,0 +1,1894 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-07 11:29 S.B. 29
+1 Infrastructure Financing Districts Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Calvin R. Musselman
+House Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Political Subdivisions Interim Committee recommended this bill.
+6 Legislative Vote: 12 voting for 1 voting against 2 absent
+7 General Description:
+8 This bill deals with infrastructure financing districts.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ amends definitions;
+1 2 ▸ moves provisions governing infrastructure financing districts from Title 17B, Limited
+13 Purpose Local Government Entities - Special Districts, to Title 17D, Limited Purpose
+14 Local Government Entities - Other Entities;
+1 5 ▸ provides cross-references and clarifying language between provisions governing
+16 infrastructure financing districts; and
+1 7 ▸ makes technical and conforming changes.
+18 Money Appropriated in this Bill:
+19 None
+20 Other Special Clauses:
+21 None
+22 Utah Code Sections Affected:
+23 AMENDS:
+24 10-20-902, as last amended by Laws of Utah 2026, Chapter 166
+25 17-79-803, as last amended by Laws of Utah 2026, Chapter 166
+26 17B-1-102, as last amended by Laws of Utah 2026, Chapter 105
+27 17B-1-105, as last amended by Laws of Utah 2025, First Special Session, Chapter 16
+28 17B-1-202, as last amended by Laws of Utah 2025, Chapter 385
+29 17B-1-203, as last amended by Laws of Utah 2024, Chapter 388
+30 17B-1-204, as last amended by Laws of Utah 2024, Chapter 388
+S.B.
+29
+
+S.B. 29 12-07 11:29
+31 17B-1-205, as last amended by Laws of Utah 2026, Chapter 102
+32 17B-1-208, as last amended by Laws of Utah 2024, Chapter 388
+33 17B-1-209, as last amended by Laws of Utah 2024, Chapter 388
+34 17B-1-216, as last amended by Laws of Utah 2024, Chapter 388
+35 17B-1-302, as last amended by Laws of Utah 2024, Chapter 388
+36 17B-1-306.5, as last amended by Laws of Utah 2024, Chapters 382, 388
+37 17B-1-403, as last amended by Laws of Utah 2026, Chapter 105
+38 17B-1-506, as last amended by Laws of Utah 2026, Chapter 102
+39 17B-1-511, as last amended by Laws of Utah 2026, Chapter 319
+40 17B-1-1001, as last amended by Laws of Utah 2026, Chapter 329
+41 17B-1-1101, as last amended by Laws of Utah 2023, Chapter 15
+42 17B-1-1302, as last amended by Laws of Utah 2024, Chapter 388
+43 17B-1-1303, as last amended by Laws of Utah 2024, Chapter 388
+44 17B-1-1310, as last amended by Laws of Utah 2024, Chapter 388
+45 17D-5-101, as renumbered and amended by Laws of Utah 2026, Chapter 105
+46 17D-5-102, as renumbered and amended by Laws of Utah 2026, Chapter 105
+47 17D-5-201, as enacted by Laws of Utah 2026, Chapter 105
+48 17D-5-203, as renumbered and amended by Laws of Utah 2026, Chapter 105
+49 17D-5-204, as renumbered and amended by Laws of Utah 2026, Chapter 105
+50 ENACTS:
+51 17D-5-206, Utah Code Annotated 1953
+52 REPEALS:
+53 17B-1-219, as enacted by Laws of Utah 2024, Chapter 388
+54 17B-1-405.5, as enacted by Laws of Utah 2024, Chapter 388
+55
+56 Be it enacted by the Legislature of the state of Utah:
+57 Section 1. Section 10-20-902 is amended to read:
+58 10-20-902 . Applicant's entitlement to land use application approval --
+59 Municipality's requirements and limitations -- Vesting upon submission of development
+60 plan and schedule.
+61 (1)(a)(i) An applicant who has submitted a complete land use application as
+62 described in Subsection (1)(c), including the payment of all application fees, is
+63 entitled to substantive review of the application under the land use regulations:
+64 (A) in effect on the date that the application is complete; and
+- 2 -
+
+12-07 11:29 S.B. 29
+65 (B) applicable to the application or to the information shown on the application.
+66 (ii) An applicant is entitled to approval of a land use application if the application
+67 conforms to the requirements of the applicable land use regulations, land use
+68 decisions, and development standards in effect when the applicant submits a
+69 complete application and pays application fees, unless:
+70 (A) the land use authority, on the record, formally finds that a compelling,
+71 countervailing public interest would be jeopardized by approving the
+72 application and specifies the compelling, countervailing public interest in
+73 writing; or
+74 (B) in the manner provided by local ordinance and before the applicant submits
+75 the application, the municipality formally initiates proceedings to amend the
+76 municipality's land use regulations in a manner that would prohibit approval of
+77 the application as submitted.
+78 (b) The municipality shall process an application without regard to proceedings the
+79 municipality initiated to amend the municipality's ordinances as described in
+80 Subsection (1)(a)(ii)(B) if:
+81 (i) 180 days have passed since the municipality initiated the proceedings; and
+82 (ii)(A) the proceedings have not resulted in an enactment that prohibits approval
+83 of the application as submitted; or
+84 (B) during the 12 months before the municipality processing the application, or
+85 multiple applications of the same type, are impaired or prohibited under the
+86 terms of a temporary land use regulation adopted under Section 10-20-504.
+87 (c) A land use application is considered submitted and complete when the applicant
+88 provides the application in a form that complies with the requirements of applicable
+89 ordinances and pays all applicable fees.
+90 (d) A subsequent incorporation of a municipality or a petition that proposes the
+91 incorporation of a municipality does not affect a land use application approved by a
+92 county in accordance with Section 17-79-803.
+93 (e) Unless a phasing sequence is required in an executed development agreement, a
+94 municipality shall, without regard to any other separate and distinct land use
+95 application, accept and process a complete land use application.
+96 (f) The continuing validity of an approval of a land use application is conditioned upon
+97 the applicant proceeding after approval to implement the approval with reasonable
+98 diligence.
+- 3 -
+
+S.B. 29 12-07 11:29
+99 (g) A municipality may not impose on an applicant who has submitted a complete
+100 application a requirement that is not expressed in:
+101 (i) this chapter;
+102 (ii) a municipal ordinance in effect on the date that the applicant submits a complete
+103 application, subject to Subsection 10-20-902(1)(a)(ii); or
+104 (iii) a municipal specification for public improvements applicable to a subdivision or
+105 development that is in effect on the date that the applicant submits an application.
+106 (h) A municipality may not impose on a holder of an issued land use permit or a final,
+107 unexpired subdivision plat a requirement that is not expressed:
+108 (i) in a land use permit;
+109 (ii) on the subdivision plat;
+110 (iii) in a document on which the land use permit or subdivision plat is based;
+111 (iv) in the written record evidencing approval of the land use permit or subdivision
+112 plat;
+113 (v) in this chapter;
+114 (vi) in a municipal ordinance; or
+115 (vii) in a municipal specification for residential roadways in effect at the time a
+116 residential subdivision was approved.
+117 (i) Except as provided in Subsection (1)(j) or (k), a municipality may not withhold
+118 issuance of a certificate of occupancy or acceptance of subdivision improvements
+119 because of an applicant's failure to comply with a requirement that is not expressed:
+120 (i) in the building permit or subdivision plat, documents on which the building permit
+121 or subdivision plat is based, or the written record evidencing approval of the land
+122 use permit or subdivision plat; or
+123 (ii) in this chapter or the municipality's ordinances.
+124 (j) A municipality may not unreasonably withhold issuance of a certificate of occupancy
+125 where an applicant has met all requirements essential for the public health, public
+126 safety, and general welfare of the occupants, in accordance with this chapter, unless:
+127 (i) the applicant and the municipality have agreed in a written document to the
+128 withholding of a certificate of occupancy; or
+129 (ii) the applicant has not provided a financial assurance for required and uncompleted
+130 public landscaping improvements or infrastructure improvements in accordance
+131 with an applicable local ordinance.
+132 (k) A municipality may not conduct a final inspection required before issuing a
+- 4 -
+
+12-07 11:29 S.B. 29
+133 certificate of occupancy for a residential unit that is within the boundary of an
+134 infrastructure financing district, as defined in Section [17B-1-102] 17D-5-101, until
+135 the applicant for the certificate of occupancy provides adequate proof to the
+136 municipality that any lien on the unit arising from the infrastructure financing
+137 district's assessment against the unit under Title 11, Chapter 42, Assessment Area
+138 Act, has been released after payment in full of the infrastructure financing district's
+139 assessment against that unit.
+140 (l) A municipality:
+141 (i) may require the submission of a private landscaping plan, as defined in Section
+142 10-20-807, before landscaping is installed; and
+143 (ii) may not withhold an applicant's building permit or certificate of occupancy
+144 because the applicant has not submitted a private landscaping plan.
+145 (2) A municipality is bound by the terms and standards of applicable land use regulations
+146 and shall comply with mandatory provisions of those regulations.
+147 (3)(a) Beginning on October 1, 2026, and except as provided in Subsection (3)(b), a
+148 municipality shall publish on the municipality's website an application checklist for
+149 each land use application type that includes a checklist of all required plans and
+150 documents that make a complete application.
+151 (b) A municipality that does have a maintained and active website shall provide for
+152 inspection of the information described in Subsection (3)(a) at the municipality's
+153 place of business during normal business hours.
+154 (4) A municipality may not, as a condition of land use application approval, require a
+155 person filing a land use application to obtain documentation regarding a school district's
+156 willingness, capacity, or ability to serve the development proposed in the land use
+157 application.
+158 (5) Upon a specified public agency's submission of a development plan and schedule as
+159 required in Subsection 10-20-304(8) that complies with the requirements of that
+160 subsection, the specified public agency vests in the municipality's applicable land use
+161 maps, zoning map, hookup fees, impact fees, other applicable development fees, and
+162 land use regulations in effect on the date of submission.
+163 (6)(a) If sponsors of a referendum timely challenge a project in accordance with
+164 Subsection 20A-7-601(6), the project's affected owner may rescind the project's land
+165 use approval by delivering a written notice:
+166 (i) to the local clerk as defined in Section 20A-7-101; and
+- 5 -
+
+S.B. 29 12-07 11:29
+167 (ii) no later than seven days after the day on which a petition for a referendum is
+168 determined sufficient under Subsection 20A-7-607(5).
+169 (b) Upon delivery of a written notice described in Subsection (6)(a) the following are
+170 rescinded and are of no further force or effect:
+171 (i) the relevant land use approval; and
+172 (ii) any land use regulation enacted specifically in relation to the land use approval.
+173 (7)(a) After issuance of a building permit, a municipality may not:
+174 (i) change or add to the requirements expressed in the building permit, unless the
+175 change or addition is:
+176 (A) requested by the building permit holder; or
+177 (B) necessary to comply with an applicable state building code; or
+178 (ii) revoke the building permit or take action that has the effect of revoking the
+179 building permit.
+180 (b) Subsection (7)(a) does not prevent a municipality from issuing a building permit that
+181 contains an expiration date defined in the building permit.
+182 Section 2. Section 17-79-803 is amended to read:
+183 17-79-803 . Applicant's entitlement to land use application approval --
+184 Application relating to land in a high priority transportation corridor -- County's
+185 requirements and limitations -- Vesting upon submission of development plan and
+186 schedule.
+187 (1)(a)(i) Subject to Subsection (8), an applicant who has submitted a complete land
+188 use application, including the payment of all application fees, is entitled to
+189 substantive review of the application under the land use regulations:
+190 (A) in effect on the date that the application is complete; and
+191 (B) applicable to the application or to the information shown on the submitted
+192 application.
+193 (ii) An applicant is entitled to approval of a land use application if the application
+194 conforms to the requirements of the applicable land use regulations, land use
+195 decisions, and development standards in effect when the applicant submits a
+196 complete application and pays all application fees, unless:
+197 (A) the land use authority, on the record, formally finds that a compelling,
+198 countervailing public interest would be jeopardized by approving the
+199 application and specifies the compelling, countervailing public interest in
+200 writing; or
+- 6 -
+
+12-07 11:29 S.B. 29
+201 (B) in the manner provided by local ordinance and before the applicant submits
+202 the application, the county formally initiates proceedings to amend the county's
+203 land use regulations in a manner that would prohibit approval of the
+204 application as submitted.
+205 (b) The county shall process an application without regard to proceedings the county
+206 initiated to amend the county's ordinances as described in Subsection (1)(a)(ii)(B) if:
+207 (i) 180 days have passed since the county initiated the proceedings; and
+208 (ii)(A) the proceedings have not resulted in an enactment that prohibits approval
+209 of the application as submitted; or
+210 (B) during the 12 months before the county processing the application or multiple
+211 applications of the same type, the application is impaired or prohibited under
+212 the terms of a temporary land use regulation adopted under Section 17-79-504.
+213 (c) A land use application is considered submitted and complete when the applicant
+214 provides the application in a form that complies with the requirements of applicable
+215 ordinances and pays all applicable fees.
+216 (d) Unless a phasing sequence is required in an executed development agreement, a
+217 county shall, without regard to any other separate and distinct land use application,
+218 accept and process a complete land use application in accordance with this chapter.
+219 (e) The continuing validity of an approval of a land use application is conditioned upon
+220 the applicant proceeding after approval to implement the approval with reasonable
+221 diligence.
+222 (f) Subject to Subsection (8), a county may not impose on an applicant who has
+223 submitted a complete application a requirement that is not expressed in:
+224 (i) this chapter;
+225 (ii) a county ordinance in effect on the date that the applicant submits a complete
+226 application, subject to Subsection (1)(a)(ii); or
+227 (iii) a county specification for public improvements applicable to a subdivision or
+228 development that is in effect on the date that the applicant submits an application.
+229 (g) A county may not impose on a holder of an issued land use permit or a final,
+230 unexpired subdivision plat a requirement that is not expressed:
+231 (i) in a land use permit;
+232 (ii) on the subdivision plat;
+233 (iii) in a document on which the land use permit or subdivision plat is based;
+234 (iv) in the written record evidencing approval of the land use permit or subdivision
+- 7 -
+
+S.B. 29 12-07 11:29
+235 plat;
+236 (v) in this chapter;
+237 (vi) in a county ordinance; or
+238 (vii) in a county specification for residential roadways in effect at the time a
+239 residential subdivision was approved.
+240 (h) Except as provided in Subsection (1)(i) or (j), a county may not withhold issuance of
+241 a certificate of occupancy or acceptance of subdivision improvements because of an
+242 applicant's failure to comply with a requirement that is not expressed:
+243 (i) in the building permit or subdivision plat, documents on which the building permit
+244 or subdivision plat is based, or the written record evidencing approval of the
+245 building permit or subdivision plat; or
+246 (ii) in this chapter or the county's ordinances.
+247 (i) A county may not unreasonably withhold issuance of a certificate of occupancy
+248 where an applicant has met all requirements essential for the public health, public
+249 safety, and general welfare of the occupants, in accordance with this chapter, unless:
+250 (i) the applicant and the county have agreed in a written document to the withholding
+251 of a certificate of occupancy; or
+252 (ii) the applicant has not provided a financial assurance for required and uncompleted
+253 public landscaping improvements or infrastructure improvements in accordance
+254 with an applicable local ordinance.
+255 (j) A county may not conduct a final inspection required before issuing a certificate of
+256 occupancy for a residential unit that is within the boundary of an infrastructure
+257 financing district, as defined in Section [17B-1-102] 17D-5-101, until the applicant
+258 for the certificate of occupancy provides adequate proof to the county that any lien on
+259 the unit arising from the infrastructure financing district's assessment against the unit
+260 under Title 11, Chapter 42, Assessment Area Act, has been released after payment in
+261 full of the infrastructure financing district's assessment against that unit.
+262 (k) A county:
+263 (i) may require the submission of a private landscaping plan, as defined in Section
+264 17-79-707, before landscaping is installed; and
+265 (ii) may not withhold an applicant's building permit or certificate of occupancy
+266 because the applicant has not submitted a private landscaping plan.
+267 (2) A county is bound by the terms and standards of applicable land use regulations and
+268 shall comply with mandatory provisions of those regulations.
+- 8 -
+
+12-07 11:29 S.B. 29
+269 (3) Beginning on October 1, 2026, a county shall publish on the county's website an
+270 application checklist for each land use application type that includes a checklist of all
+271 required plans and documents that make a complete application.
+272 (4) A county may not, as a condition of land use application approval, require a person
+273 filing a land use application to obtain documentation regarding a school district's
+274 willingness, capacity, or ability to serve the development proposed in the land use
+275 application.
+276 (5) Subject to Subsection (8), a specified public agency's submission of a development plan
+277 and schedule as required in Subsection 17-79-305(8) that complies with the
+278 requirements of that subsection, the specified public agency vests in the county's
+279 applicable land use maps, zoning map, hookup fees, impact fees, other applicable
+280 development fees, and land use regulations in effect on the date of submission.
+281 (6)(a) If sponsors of a referendum timely challenge a project in accordance with
+282 Subsection 20A-7-601(6), the project's affected owner may rescind the project's land
+283 use approval by delivering a written notice:
+284 (i) to the local clerk as defined in Section 20A-7-101; and
+285 (ii) no later than seven days after the day on which a petition for a referendum is
+286 determined sufficient under Subsection 20A-7-607(4).
+287 (b) Upon delivery of a written notice described in Subsection (6)(a) the following are
+288 rescinded and are of no further force or effect:
+289 (i) the relevant land use approval; and
+290 (ii) any land use regulation enacted specifically in relation to the land use approval.
+291 (7)(a) After issuance of a building permit, a county may not:
+292 (i) change or add to the requirements expressed in the building permit, unless the
+293 change or addition is:
+294 (A) requested by the building permit holder; or
+295 (B) necessary to comply with an applicable state building code; or
+296 (ii) revoke the building permit or take action that has the effect of revoking the
+297 building permit.
+298 (b) Subsection (7)(a) does not prevent a county from issuing a building permit that
+299 contains an expiration date defined in the building permit.
+300 (8) A county shall comply with the provisions of this chapter regarding all pending land use
+301 applications and new land use applications submitted under this chapter.
+302 Section 3. Section 17B-1-102 is amended to read:
+- 9 -
+
+S.B. 29 12-07 11:29
+303 17B-1-102 . Definitions.
+304 As used in this title:
+305 (1) "Appointing authority" means the person or body authorized to make an appointment to
+306 the board of trustees.
+307 (2) "Basic special district":
+308 (a) means a special district that is not a specialized special district; and
+309 (b) includes an entity that was, under the law in effect before April 30, 2007, created and
+310 operated as a special district, as defined under the law in effect before April 30, 2007.
+311 (3) "Bond" means:
+312 (a) a written obligation to repay borrowed money, whether denominated a bond, note,
+313 warrant, certificate of indebtedness, or otherwise; and
+314 (b) a lease agreement, installment purchase agreement, or other agreement that:
+315 (i) includes an obligation by the district to pay money; and
+316 (ii) the district's board of trustees, in the board's discretion, treats as a bond for
+317 purposes of Title 11, Chapter 14, Local Government Bonding Act, or Title 11,
+318 Chapter 27, Utah Refunding Bond Act.
+319 (4) "Cemetery maintenance district" means a special district that operates under and is
+320 subject to the provisions of this chapter and Chapter 2a, Part 1, Cemetery Maintenance
+321 District Act, including an entity that was created and operated as a cemetery
+322 maintenance district under the law in effect before April 30, 2007.
+323 (5) "Drainage district" means a special district that operates under and is subject to the
+324 provisions of this chapter and Chapter 2a, Part 2, Drainage District Act, including an
+325 entity that was created and operated as a drainage district under the law in effect before
+326 April 30, 2007.
+327 (6) "Facility" or "facilities" includes any structure, building, system, land, water right,
+328 water, or other real or personal property required to provide a service that a special
+329 district is authorized to provide, including any related or appurtenant easement or
+330 right-of-way, improvement, utility, landscaping, sidewalk, road, curb, gutter, equipment,
+331 or furnishing.
+332 (7) "Fire protection district" means a special district that operates under and is subject to the
+333 provisions of this chapter and Chapter 2a, Part 3, Fire Protection District Act, including
+334 an entity that was created and operated as a fire protection district under the law in effect
+335 before April 30, 2007.
+336 (8) "General obligation bond":
+- 10 -
+
+12-07 11:29 S.B. 29
+337 (a) means a bond that is directly payable from and secured by ad valorem property taxes
+338 that are:
+339 (i) levied:
+340 (A) by the district that issues the bond; and
+341 (B) on taxable property within the district; and
+342 (ii) in excess of the ad valorem property taxes of the district for the current fiscal
+343 year; and
+344 (b) does not include:
+345 (i) a short-term bond;
+346 (ii) a tax and revenue anticipation bond; or
+347 (iii) a special assessment bond.
+348 (9) "Improvement assurance" means a surety bond, letter of credit, cash, or other security:
+349 (a) to guarantee the proper completion of an improvement;
+350 (b) that is required before a special district may provide a service requested by a service
+351 applicant; and
+352 (c) that is offered to a special district to induce the special district before construction of
+353 an improvement begins to:
+354 (i) provide the requested service; or
+355 (ii) commit to provide the requested service.
+356 (10) "Improvement assurance warranty" means a promise that the materials and
+357 workmanship of an improvement:
+358 (a) comply with standards adopted by a special district; and
+359 (b) will not fail in any material respect within an agreed warranty period.
+360 (11) "Improvement district" means a special district that operates under and is subject to the
+361 provisions of this chapter and Chapter 2a, Part 4, Improvement District Act, including an
+362 entity that was created and operated as a county improvement district under the law in
+363 effect before April 30, 2007.
+364 (12) "Infrastructure financing district" means a special district that operates under and is
+365 subject to the provisions of [this chapter and ]Title 17D, Chapter 5, Infrastructure
+366 Financing District Act.
+367 (13) "Irrigation district" means a special district that operates under and is subject to the
+368 provisions of this chapter and Chapter 2a, Part 5, Irrigation District Act, including an
+369 entity that was created and operated as an irrigation district under the law in effect
+370 before April 30, 2007.
+- 11 -
+
+S.B. 29 12-07 11:29
+371 (14) "Metropolitan water district" means a special district that operates under and is subject
+372 to the provisions of this chapter and Chapter 2a, Part 6, Metropolitan Water District Act,
+373 including an entity that was created and operated as a metropolitan water district under
+374 the law in effect before April 30, 2007.
+375 (15) "Mosquito abatement district" means a special district that operates under and is
+376 subject to the provisions of this chapter and Chapter 2a, Part 7, Mosquito Abatement
+377 District Act, including an entity that was created and operated as a mosquito abatement
+378 district under the law in effect before April 30, 2007.
+379 (16) "Municipal" means of or relating to a municipality.
+380 (17) "Municipality" means a city or town.
+381 (18) "Municipal services district" means a special district that operates under and is subject
+382 to the provisions of this chapter and Chapter 2a, Part 11, Municipal Services District Act.
+383 (19) "Person" means an individual, corporation, partnership, organization, association, trust,
+384 governmental agency, or other legal entity.
+385 (20) "Political subdivision" means a county, city, town, special district under this title,
+386 special service district under Title 17D, Chapter 1, Special Service District Act, an entity
+387 created by interlocal cooperation agreement under Title 11, Chapter 13, Interlocal
+388 Cooperation Act, or any other governmental entity designated in statute as a political
+389 subdivision of the state.
+390 (21) "Private," with respect to real property, means not owned by the United States or any
+391 agency of the federal government, the state, a county, or a political subdivision.
+392 (22) "Public entity" means:
+393 (a) the United States or an agency of the United States;
+394 (b) the state or an agency of the state;
+395 (c) a political subdivision of the state or an agency of a political subdivision of the state;
+396 (d) another state or an agency of that state; or
+397 (e) a political subdivision of another state or an agency of that political subdivision.
+398 (23) "Public transit district" means a special district that operates under and is subject to the
+399 provisions of this chapter and Chapter 2a, Part 8, Public Transit District Act, including
+400 an entity that was created and operated as a public transit district under the law in effect
+401 before April 30, 2007.
+402 (24)(a) "Revenue bond"[:]
+403 [(a)] means a bond payable from revenue generated by designated taxes or other
+404 revenues, other than the special district's ad valorem property [taxes; and] tax revenue.
+- 12 -
+
+12-07 11:29 S.B. 29
+405 (b) "Revenue bond" does not include:
+406 (i) an obligation constituting an indebtedness within the meaning of an applicable
+407 constitutional or statutory debt limit;
+408 (ii) a tax and revenue anticipation bond; or
+409 (iii) a special assessment bond.
+410 (25) "Rules of order and procedure" means a set of rules that govern and prescribe in a
+411 public meeting:
+412 (a) parliamentary order and procedure;
+413 (b) ethical behavior; and
+414 (c) civil discourse.
+415 (26) "Service applicant" means a person who requests that a special district provide a
+416 service that the special district is authorized to provide.
+417 (27) "Service area" means a special district that operates under and is subject to the
+418 provisions of this chapter and Chapter 2a, Part 9, Service Area Act, including an entity
+419 that was created and operated as a county service area or a regional service area under
+420 the law in effect before April 30, 2007.
+421 (28) "Short-term bond" means a bond that is required to be repaid during the fiscal year in
+422 which the bond is issued.
+423 (29) "Special assessment" means an assessment levied against property to pay all or a
+424 portion of the costs of making improvements that benefit the property.
+425 (30) "Special assessment bond" means a bond payable from special assessments.
+426 (31) "Special district" means a limited purpose local government entity, as described in
+427 Section 17B-1-103, that operates under, is subject to, and has the powers described in:
+428 (a) this chapter; or
+429 (b)(i) this chapter; and
+430 (ii)(A) Chapter 2a, Part 1, Cemetery Maintenance District Act;
+431 (B) Chapter 2a, Part 2, Drainage District Act;
+432 (C) Chapter 2a, Part 3, Fire Protection District Act;
+433 (D) Chapter 2a, Part 4, Improvement District Act;
+434 (E) Chapter 2a, Part 5, Irrigation District Act;
+435 (F) Chapter 2a, Part 6, Metropolitan Water District Act;
+436 (G) Chapter 2a, Part 7, Mosquito Abatement District Act;
+437 (H) Chapter 2a, Part 8, Public Transit District Act;
+438 (I) Chapter 2a, Part 9, Service Area Act;
+- 13 -
+
+S.B. 29 12-07 11:29
+439 (J) Chapter 2a, Part 10, Water Conservancy District Act;[ or]
+440 (K) Chapter 2a, Part 11, Municipal Services District Act[.] ; or
+441 (L) Title 17D, Chapter 5, Infrastructure Financing District Act.
+442 (32) "Specialized special district" means a special district that is:
+443 (a) a cemetery maintenance district, a drainage district, a fire protection district, an
+444 improvement district, an irrigation district, a metropolitan water district, a mosquito
+445 abatement district, a public transit district, a service area, a water conservancy
+446 district, [or ]a municipal services district[.] , or an infrastructure financing district; and
+447 (b) not a basic special district.
+448 (33) "Taxable value" means the taxable value of property as computed from the most recent
+449 equalized assessment roll for county purposes.
+450 (34) "Tax and revenue anticipation bond" means a bond:
+451 (a) issued in anticipation of the collection of taxes or other revenues or a combination of
+452 taxes and other revenues; and
+453 (b) that matures within the same fiscal year as the fiscal year in which the bond is issued.
+454 (35) "Unincorporated" means not included within a municipality.
+455 (36) "Water conservancy district" means a special district that operates under and is subject
+456 to the provisions of this chapter and Chapter 2a, Part 10, Water Conservancy District
+457 Act, including an entity that was created and operated as a water conservancy district
+458 under the law in effect before April 30, 2007.
+459 (37) "Works" includes a dam, reservoir, well, canal, conduit, pipeline, drain, tunnel, power
+460 plant, and any facility, improvement, or property necessary or convenient for supplying
+461 or treating water for any beneficial use, and for otherwise accomplishing the purposes of
+462 a special district.
+463 Section 4. Section 17B-1-105 is amended to read:
+464 17B-1-105 . Name of special district -- Name change.
+465 (1)(a) The name of each special district created on or after May 1, 2000, shall comply
+466 with Section 17-60-103.
+467 (b) The board of each special district affected by Section 17-60-103 shall ensure that
+468 after January 1, 2005, the special district name complies with the requirements of
+469 Section 17-60-103.
+470 (2) The name of a special district created after April 30, 2007, may not include the name of
+471 a county or municipality.
+472 (3) The name of a special district may include words descriptive of the type of service that
+- 14 -
+
+12-07 11:29 S.B. 29
+473 the district provides.
+474 (4) The name of an infrastructure financing district shall comply with Subsection [
+475 17B-1-208(1)(b)(ii)] 17D-5-201(1)(b).
+476 (5)(a) A special district board may change the name of that special district as provided in
+477 this Subsection (5).
+478 (b) To initiate a name change, the special district board shall:
+479 (i) hold a public hearing on the proposed name change;
+480 (ii) adopt a resolution approving the name change; and
+481 (iii) file with the lieutenant governor a notice of an impending name change, as
+482 defined in Section 67-1a-6.7, that meets the requirements of Subsection
+483 67-1a-6.7(3).
+484 (c) Upon the lieutenant governor's issuance of a certificate of name change under
+485 Section 67-1a-6.7, the special district board shall:
+486 (i) if the special district is located within the boundary of a single county, submit to
+487 the recorder of that county:
+488 (A) the original:
+489 (I) notice of an impending name change; and
+490 (II) certificate of name change; and
+491 (B) a certified copy of the resolution approving the name change; or
+492 (ii) if the special district is located within the boundaries of more than a single county:
+493 (A) submit to the recorder of one of those counties:
+494 (I) the original of the documents listed in Subsections (5)(c)(i)(A)(I) and (II);
+495 and
+496 (II) a certified copy of the resolution approving the name change; and
+497 (B) submit to the recorder of each other county:
+498 (I) a certified copy of the documents listed in Subsections (5)(c)(i)(A)(I) and
+499 (II); and
+500 (II) a certified copy of the resolution approving the name change.
+501 (d)(i) A name change under this Subsection (5) becomes effective upon the lieutenant
+502 governor's issuance of a certificate of name change under Section 67-1a-6.7.
+503 (ii) Notwithstanding Subsection (5)(d)(i), the special district may not operate under
+504 the new name until the documents listed in Subsection (5)(c) are recorded in the
+505 office of the recorder of each county in which the special district is located.
+506 Section 5. Section 17B-1-202 is amended to read:
+- 15 -
+
+S.B. 29 12-07 11:29
+507 17B-1-202 . Special district may be created -- Services that may be provided --
+508 Limitations.
+509 (1)(a) A special district may be created as provided in this part to provide within [its] the
+510 special district's boundaries service consisting of:
+511 (i) the operation of an airport;
+512 (ii) the operation of a cemetery;
+513 (iii) fire protection, paramedic, and emergency services, including consolidated 911
+514 and emergency dispatch services;
+515 (iv) garbage collection and disposal;
+516 (v) health care, including health department or hospital service;
+517 (vi) the operation of a library;
+518 (vii) abatement or control of mosquitos and other insects;
+519 (viii) the operation of parks or recreation facilities or services;
+520 (ix) the operation of a sewage system;
+521 (x) the operation of a propane system;
+522 (xi) the construction and maintenance of a right-of-way, including:
+523 (A) a curb;
+524 (B) a gutter;
+525 (C) a sidewalk;
+526 (D) a street;
+527 (E) a road;
+528 (F) a water line;
+529 (G) a sewage line;
+530 (H) a storm drain;
+531 (I) an electricity line;
+532 (J) a communications line;
+533 (K) a natural gas line; or
+534 (L) street lighting;
+535 (xii) transportation, including public transit and providing streets and roads;
+536 (xiii) the operation of a system, or one or more components of a system, for the
+537 collection, storage, retention, control, conservation, treatment, supplying,
+538 distribution, or reclamation of water, including storm, flood, sewage, irrigation,
+539 and culinary water, whether the system is operated on a wholesale or retail level
+540 or both;
+- 16 -
+
+12-07 11:29 S.B. 29
+541 (xiv) in accordance with Subsection (1)(c), the acquisition or assessment of a
+542 groundwater right for the development and execution of a groundwater
+543 management plan in cooperation with and approved by the state engineer in
+544 accordance with Section 73-5-15;
+545 (xv) law enforcement service;
+546 (xvi) subject to Subsection (1)(b), the underground installation of an electric utility
+547 line or the conversion to underground of an existing electric utility line;
+548 (xvii) the control or abatement of earth movement or a landslide;
+549 (xviii) the operation of animal control services and facilities;
+550 (xix) an energy efficiency upgrade, a clean energy system, or electric vehicle
+551 charging infrastructure as defined in Section 11-42a-102, in accordance with Title
+552 11, Chapter 42a, Commercial Property Assessed Clean Energy Act; or
+553 (xx) the financing of infrastructure, as provided in [Chapter 2a, Part 13, Infrastructure
+554 Financing Districts] Title 17D, Chapter 5, Infrastructure Financing District Act.
+555 (b) Each special district that provides the service of the underground installation of an
+556 electric utility line or the conversion to underground of an existing electric utility line
+557 shall, in installing or converting the line, provide advance notice to and coordinate
+558 with the utility that owns the line.
+559 (c) A groundwater management plan described in Subsection (1)(a)(xiv) may include the
+560 banking of groundwater rights by a special district in a critical management area as
+561 defined in Section 73-5-15 following the adoption of a groundwater management
+562 plan by the state engineer under Section 73-5-15.
+563 (i) A special district may manage the groundwater rights it acquires under Subsection
+564 17B-1-103(2)(a) or (b) consistent with the provisions of a groundwater
+565 management plan described in this Subsection (1)(c).
+566 (ii) A groundwater right held by a special district to satisfy the provisions of a
+567 groundwater management plan is not subject to the forfeiture provisions of
+568 Section 73-1-4.
+569 (iii)(A) A special district may divest itself of a groundwater right subject to a
+570 determination that the groundwater right is not required to facilitate the
+571 groundwater management plan described in this Subsection (1)(c).
+572 (B) The groundwater right described in Subsection (1)(c)(iii)(A) is subject to
+573 Section 73-1-4 beginning on the date of divestiture.
+574 (iv) Upon a determination by the state engineer that an area is no longer a critical
+- 17 -
+
+S.B. 29 12-07 11:29
+575 management area as defined in Section 73-5-15, a groundwater right held by the
+576 special district is subject to Section 73-1-4.
+577 (v) A special district created in accordance with Subsection (1)(a)(xiv) to develop
+578 and execute a groundwater management plan may hold or acquire a right to
+579 surface waters that are naturally tributary to the groundwater basin subject to the
+580 groundwater management plan if the surface waters are appropriated in
+581 accordance with Title 73, Water and Irrigation, and used in accordance with Title
+582 73, Chapter 3b, Groundwater Recharge and Recovery Act.
+583 (2) As used in this section:
+584 (a) "Operation" means all activities involved in providing the indicated service including
+585 acquisition and ownership of property reasonably necessary to provide the indicated
+586 service and acquisition, construction, and maintenance of facilities and equipment
+587 reasonably necessary to provide the indicated service.
+588 (b) "System" means the aggregate of interrelated components that combine together to
+589 provide the indicated service including, for a sewage system, collection and treatment.
+590 (3)(a) A special district may not be created to provide, and may not after [its] the district's
+591 creation provide, more than four of the services listed in Subsection (1).
+592 (b) Subsection (3)(a) may not be construed to prohibit a special district from providing
+593 more than four services if, before April 30, 2007, the special district was authorized
+594 to provide those services.
+595 (4)(a) Except as provided in Subsection (4)(b), a special district may not be created to
+596 provide and may not after [its] the district's creation provide to an area the same
+597 service that may already be provided to that area by another political subdivision,
+598 unless the other political subdivision gives [its ] the political subdivision's written
+599 consent.
+600 (b) For purposes of Subsection (4)(a), a special district does not provide the same
+601 service as another political subdivision if it operates a component of a system that is
+602 different from a component operated by another political subdivision but within the
+603 same:
+604 (i) sewage system; or
+605 (ii) water system.
+606 (5)(a) Except for a special district in the creation of which an election is not required
+607 under Subsection 17B-1-214(3)(d), the area of a special district may include all or
+608 part of the unincorporated area of one or more counties and all or part of one or more
+- 18 -
+
+12-07 11:29 S.B. 29
+609 municipalities.
+610 (b) The area of a special district need not be contiguous.
+611 (6) For a special district created before May 5, 2008, the authority to provide fire protection
+612 service also includes the authority to provide:
+613 (a) paramedic service; and
+614 (b) emergency service, including hazardous materials response service.
+615 (7) A special district created before May 11, 2010, authorized to provide the construction
+616 and maintenance of curb, gutter, or sidewalk may provide a service described in
+617 Subsection (1)(a)(xi) on or after May 11, 2010.
+618 (8) A special district created before May 10, 2011, authorized to provide culinary,
+619 irrigation, sewage, or storm water services may provide a service described in
+620 Subsection (1)(a)(xiii) on or after May 10, 2011.
+621 (9) A special district may not be created under this chapter for two years after the date on
+622 which a special district is dissolved as provided in Section 17B-1-217 if the special
+623 district proposed for creation:
+624 (a) provides the same or a substantially similar service as the dissolved special district;
+625 and
+626 (b) is located in substantially the same area as the dissolved special district.
+627 [(10) An infrastructure financing district may not be created unless the estimated cost of the
+628 public infrastructure and improvements to be constructed within the boundary of the
+629 proposed infrastructure financing district exceeds $1,000,000, as certified under
+630 Subsection 17B-1-208(1)(c).]
+631 [(11)(a) Except as provided in Subsection (11)(b), the inclusion of an area within an
+632 infrastructure financing district does not affect whether the area may be included
+633 within another special district.]
+634 [(b) An infrastructure financing district may not include an area included within another
+635 infrastructure financing district.]
+636 Section 6. Section 17B-1-203 is amended to read:
+637 17B-1-203 . Process to initiate the creation of a special district -- Petition or
+638 resolution.
+639 (1) The process to create a special district may be initiated by:
+640 (a) unless the proposed special district is a special district to acquire or assess a
+641 groundwater right under Section 17B-1-202, and subject to Section 17B-1-204, a
+642 petition signed by the owners of private real property that:
+- 19 -
+
+S.B. 29 12-07 11:29
+643 (i) is located within the proposed special district;
+644 (ii) covers at least 33% of the total private land area within the proposed special
+645 district as a whole and within each applicable area;
+646 (iii) is equal in value to at least 25% of the value of all private real property within
+647 the proposed special district as a whole and within each applicable area; and
+648 (iv) complies with the requirements of Subsection 17B-1-205(1) and Section
+649 17B-1-208;
+650 (b) subject to Section 17B-1-204, a petition that:
+651 (i) is signed by registered voters residing within the proposed special district as a
+652 whole and within each applicable area, equal in number to at least 33% of the
+653 number of votes cast in the proposed special district as a whole and in each
+654 applicable area, respectively, for the office of governor at the last regular general
+655 election prior to the filing of the petition; and
+656 (ii) complies with the requirements of Subsection 17B-1-205(1) and Section
+657 17B-1-208;
+658 (c) if the proposed special district is a special district to acquire or assess a groundwater
+659 right under Section 17B-1-202, and subject to Section 17B-1-204, a petition signed
+660 by the owners of groundwater rights that:
+661 (i) are diverted within the proposed special district;
+662 (ii) cover at least 33% of the total amount of groundwater diverted in accordance
+663 with groundwater rights within the proposed special district as a whole and within
+664 each applicable area; and
+665 (iii) comply with the requirements of Subsection 17B-1-205(1) and Section
+666 17B-1-208;
+667 (d) for the creation of an infrastructure financing district, a petition signed by 100% of
+668 the owners of surface property within the applicable area, as described in Section
+669 17D-5-201;
+670 (e) a resolution proposing the creation of a special district, adopted by the legislative
+671 body of each county whose unincorporated area, whether in whole or in part, includes
+672 and each municipality whose boundaries include any of the proposed special district;
+673 or
+674 (f) a resolution proposing the creation of a special district, adopted by the board of
+675 trustees of an existing special district whose boundaries completely encompass the
+676 proposed special district, if:
+- 20 -
+
+12-07 11:29 S.B. 29
+677 (i) the proposed special district is being created to provide one or more components
+678 of the same service that the initiating special district is authorized to provide; and
+679 (ii) the initiating special district is not providing to the area of the proposed special
+680 district any of the components that the proposed special district is being created to
+681 provide.
+682 (2)(a) Each resolution under Subsection (1)(e) or (f) shall:
+683 (i) describe the area proposed to be included in the proposed special district;
+684 (ii) be accompanied by a map that shows the boundaries of the proposed special
+685 district;
+686 (iii) describe the service proposed to be provided by the proposed special district;
+687 (iv) if the resolution proposes the creation of a specialized special district, specify the
+688 type of specialized special district proposed to be created;
+689 (v) explain the anticipated method of paying the costs of providing the proposed
+690 service;
+691 (vi) state the estimated average financial impact on a household within the proposed
+692 special district;
+693 (vii) state the number of members that the board of trustees of the proposed special
+694 district will have, consistent with the requirements of Subsection 17B-1-302(8);
+695 (viii) for a proposed basic special district:
+696 (A) state whether the members of the board of trustees will be elected or
+697 appointed or whether some members will be elected and some appointed, as
+698 provided in Section 17B-1-1402;
+699 (B) if one or more members will be elected, state the basis upon which each
+700 elected member will be elected; and
+701 (C) if applicable, explain how the election or appointment of board members will
+702 transition from one method to another based on stated milestones or events, as
+703 provided in Section 17B-1-1402;
+704 (ix) for a proposed improvement district whose remaining area members or county
+705 members, as those terms are defined in Section 17B-2a-404, are to be elected,
+706 state that those members will be elected; and
+707 (x) for a proposed service area that is entirely within the unincorporated area of a
+708 single county, state whether the initial board of trustees will be:
+709 (A) the county legislative body;
+710 (B) appointed as provided in Section 17B-1-304; or
+- 21 -
+
+S.B. 29 12-07 11:29
+711 (C) elected as provided in Section 17B-1-306.
+712 (b) Each county or municipal legislative body adopting a resolution under Subsection
+713 (1)(e) shall, on or before the first public hearing under Section 17B-1-210, mail or
+714 deliver a copy of the resolution to the responsible body if the county or municipal
+715 legislative body's resolution is one of multiple resolutions adopted by multiple county
+716 or municipal legislative bodies proposing the creation of the same special district.
+717 Section 7. Section 17B-1-204 is amended to read:
+718 17B-1-204 . Request for service required before filing of petition -- Request
+719 requirements.
+720 (1) Except [for a petition for the creation of an infrastructure financing district] as provided
+721 in Subsection (4), a petition to create a special district may not be filed with a
+722 responsible clerk in accordance with Section 17B-1-208 until after:
+723 (a) a request has been filed with:
+724 (i) the clerk of each county in whose unincorporated area any part of the proposed
+725 special district is located; and
+726 (ii) the clerk or recorder of each municipality in which any part of the proposed
+727 special district is located; and
+728 (b) each county and municipality with which a request under Subsection (1)(a) is filed:
+729 (i) has adopted a resolution under Subsection 17B-1-212(1) indicating whether [it] the
+730 county or municipality will provide the requested service; or
+731 (ii) is considered to have declined to provide the requested service under Subsection
+732 17B-1-212(2) or (3).
+733 (2) Each request under Subsection (1)(a) shall:
+734 (a) ask the county or municipality to provide the service proposed to be provided by the
+735 proposed special district within the applicable area; and
+736 (b) be signed by:
+737 (i) unless the request is a request to create a special district to acquire or assess a
+738 groundwater right under Section 17B-1-202, the owners of private real property
+739 that:
+740 (A) is located within the proposed special district;
+741 (B) covers at least 10% of the total private land area within the applicable area; and
+742 (C) is equal in value to at least 7% of the value of all private real property within
+743 the applicable area;
+744 (ii) if the request is a request to create a special district to acquire or assess a
+- 22 -
+
+12-07 11:29 S.B. 29
+745 groundwater right under Section 17B-1-202, the owners of groundwater rights that:
+746 (A) are diverted within the proposed special district; and
+747 (B) cover at least 10% of the amount of groundwater diverted in accordance with
+748 groundwater rights within the applicable area; or
+749 (iii) registered voters residing within the applicable area equal in number to at least
+750 10% of the number of votes cast in the applicable area for the office of governor at
+751 the last general election [prior to] preceding the filing of the request.
+752 (3) For purposes of Subsections (1) and (2), an area proposed to be annexed to a
+753 municipality in a petition under Section 10-2-403 filed before and still pending at the
+754 time of filing of a petition shall be considered to be part of that municipality.
+755 (4) A petition to create an infrastructure financing district may be filed with the responsible
+756 clerk without filing the request described in this section.
+757 Section 8. Section 17B-1-205 is amended to read:
+758 17B-1-205 . Petition and request requirements -- Removal or reinstatement of
+759 signature.
+760 (1) Each petition and request, if applicable, shall:
+761 (a) indicate the typed or printed name and current residence address of each property
+762 owner, groundwater right owner, or registered voter signing the petition;
+763 (b)(i) if it is a property owner request or petition, indicate the address of the property
+764 as to which the owner is signing the request or petition; or
+765 (ii) if it is a groundwater right owner request or petition, indicate the location of the
+766 diversion of the groundwater as to which the owner is signing the groundwater
+767 right owner request or petition;
+768 (c) describe the entire area of the proposed special district;
+769 (d) be accompanied by a map showing the boundaries of the entire proposed special
+770 district;
+771 (e) specify the service proposed to be provided by the proposed special district;
+772 (f) if the petition or request proposes the creation of a specialized special district, specify
+773 the type of specialized special district proposed to be created;
+774 (g) for a proposed basic special district:
+775 (i) state whether the members of the board of trustees will be elected or appointed or
+776 whether some members will be elected and some appointed, as provided in
+777 Section 17B-1-1402;
+778 (ii) if one or more members will be elected, state the basis upon which each elected
+- 23 -
+
+S.B. 29 12-07 11:29
+779 member will be elected; and
+780 (iii) if applicable, explain how the election or appointment of board members will
+781 transition from one method to another based on stated milestones or events, as
+782 provided in Section 17B-1-1402;
+783 (h) for a proposed improvement district whose remaining area members or county
+784 members, as those terms are defined in Section 17B-2a-404, are to be elected, state
+785 that those members will be elected;
+786 (i) for a proposed service area that is entirely within the unincorporated area of a single
+787 county, state whether the initial board of trustees will be:
+788 (i) the county legislative body;
+789 (ii) appointed as provided in Section 17B-1-304; or
+790 (iii) elected as provided in Section 17B-1-306;
+791 (j) designate up to five signers of the petition or request as sponsors, one of whom shall
+792 be designated as the contact sponsor, with the mailing address and telephone number
+793 of each;
+794 (k) if the petition or request is a groundwater right owner petition or request proposing
+795 the creation of a special district to acquire a groundwater right under Section
+796 17B-1-202, explain the anticipated method:
+797 (i) of paying for the groundwater right acquisition; and
+798 (ii) of addressing blowing dust created by the reduced use of water;
+799 (l) if the petition or request is a groundwater right owner petition or request proposing
+800 the creation of a special district to assess a groundwater right under Section
+801 17B-1-202, explain the anticipated method:
+802 (i) of assessing the groundwater right and securing payment of the assessment; and
+803 (ii) of addressing blowing dust created by the reduced use of water; and
+804 (m) for a proposed infrastructure financing district:
+805 (i) state whether the members of the board of trustees will be elected or appointed or
+806 whether some members will be elected and some appointed;
+807 (ii) if one or more members of the board will be elected, state the basis upon which
+808 each elected member will be elected;
+809 (iii) if applicable, explain how appointed board member positions will transition to
+810 elected board member positions based on stated milestones or events, as provided [
+811 in Section 17B-2a-1303] in the proposed infrastructure financing district's
+812 governing document;
+- 24 -
+
+12-07 11:29 S.B. 29
+813 (iv) state whether divisions will be established within the boundary of the
+814 infrastructure financing district so that some or all board members represent a
+815 division rather than the district at large and, if so, describe the boundary of each
+816 division; and
+817 (v) if applicable, be accompanied by the governing document prepared [according to
+818 Section 17B-2a-1303] in accordance with Section 17D-5-202.
+819 (2) The first page of a petition described in this section shall include the following statement in
+820 at least the same size type as the majority of the other statements on the page:
+821 "WARNING TO SIGNERS WITH PRIVATE VOTER REGISTRATION RECORDS
+822 If you sign this petition, your voter identification number and the date you signed may be
+823 publicly disclosed. This disclosure may occur even if you are an at-risk voter with a voter
+824 registration record that has been classified as a private record."
+825 (3)(a) Subject to Subsection (3)(b), a signer of a request or petition may remove or, once
+826 removed, reinstate the signer's signature at any time before the filing of the request or
+827 petition by filing a written statement for removal or reinstatement with:
+828 (i) in the case of a request:
+829 (A) the clerk of the county or the clerk or recorder of the municipality in whose
+830 applicable area the signer's property is located, if the request is a property
+831 owner request;
+832 (B) the clerk of the county or the clerk or recorder of the municipality in whose
+833 applicable area the signer's groundwater diversion point is located, if the
+834 request is a groundwater right owner request; or
+835 (C) the clerk of the county or the clerk or recorder of the municipality in whose
+836 applicable area the signer resides, if the request is a registered voter request; or
+837 (ii) in the case of a petition, the responsible clerk.
+838 (b) The time for a signer of a petition for the creation of an infrastructure financing
+839 district to remove or reinstate the signer's signature is any time before the petition is
+840 certified under Section 17B-1-209.
+841 (4)(a) A clerk of the county who receives a timely, valid written statement for removal
+842 or reinstatement from a signer of a registered voter request or registered voter petition
+843 shall use the procedures described in Subsection 20A-1-1003(3) to determine
+844 whether to remove or reinstate the individual's signature.
+845 (b) If a municipal clerk or recorder receives a timely, valid written statement for removal
+846 or reinstatement from a signer of a registered voter request or registered voter
+- 25 -
+
+S.B. 29 12-07 11:29
+847 petition, the clerk of the municipality's county shall assist the municipal clerk or
+848 recorder with determining whether to remove or reinstate the individual's signature
+849 using the procedures described in Subsection 20A-1-1003(3).
+850 Section 9. Section 17B-1-208 is amended to read:
+851 17B-1-208 . Additional petition requirements and limitations.
+852 (1)(a) Each petition shall:
+853 (i) be filed with the responsible clerk;
+854 (ii) separately group signatures by county and municipality, so that all signatures of
+855 the owners of real property located within or of registered voters residing within
+856 each county whose unincorporated area includes and each municipality whose
+857 boundaries include part of the proposed special district are grouped separately; and
+858 (iii)(A) state the number of members that the board of trustees of the proposed
+859 special district will have, consistent with the requirements of Subsection
+860 17B-1-302(8); and
+861 (B) for a petition proposing the creation of an infrastructure financing district,
+862 include the name and address of each of the proposed board members.
+863 (b) In addition to the requirements described in Subsection (1)(a), a petition for the
+864 creation of an infrastructure financing district shall comply with Section 17D-5-201.
+865 [(b)(i) A petition for the creation of an infrastructure financing district shall state the
+866 name of the proposed infrastructure financing district.]
+867 [(ii) The name of an infrastructure financing district shall include the phrase
+868 "infrastructure financing district."]
+869 [(c) A petition for the creation of an infrastructure financing district shall be
+870 accompanied by a written statement, signed by an engineer licensed under Title 58,
+871 Chapter 22, Professional Engineers and Professional Land Surveyors Licensing Act,
+872 certifying that the estimated cost of the public infrastructure and improvements to be
+873 constructed in the proposed infrastructure financing district exceeds $1,000,000.]
+874 (2)(a) A petition may not propose the creation of a special district that includes an area
+875 located within the unincorporated part of a county or within a municipality if the
+876 legislative body of that county or municipality has adopted a resolution under
+877 Subsection 17B-1-212(1) indicating that the county or municipality will provide to
+878 that area the service proposed to be provided by the proposed special district.
+879 (b) Subsection (2)(a) does not apply if the county or municipal legislative body is
+880 considered to have declined to provide the requested service under Subsection
+- 26 -
+
+12-07 11:29 S.B. 29
+881 17B-1-212(3).
+882 (c) Subsection (2)(a) may not be construed to prevent the filing of a petition that
+883 proposes the creation of a special district whose area excludes that part of the
+884 unincorporated area of a county or that part of a municipality to which the county or
+885 municipality has indicated, in a resolution adopted under Section 17B-1-212, it will
+886 provide the requested service.
+887 (3) A petition may not propose the creation of a special district whose area includes:
+888 (a) some or all of an area described in a previously filed petition that, subject to
+889 Subsection 17B-1-202(4)(b):
+890 (i) proposes the creation of a special district to provide the same service as proposed
+891 by the later filed petition; and
+892 (ii) is still pending at the time the later petition is filed; or
+893 (b) some or all of an area within a political subdivision that provides in that area the
+894 same service proposed to be provided by the proposed special district.
+895 (4) A petition may not be filed more than 12 months after a county or municipal legislative
+896 body declines to provide the requested service under Subsection 17B-1-212(1) or is
+897 considered to have declined to provide the requested service under Subsection
+898 17B-1-212(2) or (3).
+899 Section 10. Section 17B-1-209 is amended to read:
+900 17B-1-209 . Petition certification -- Amended petition.
+901 (1) No later than five days after the day on which a petition is filed, the responsible clerk
+902 shall mail a copy of the petition to the clerk of each other county and the clerk or
+903 recorder of each municipality in which any part of the proposed special district is located.
+904 (2)(a) No later than 35 days after the day on which a petition is filed, [the clerk of each
+905 county whose unincorporated area includes and the clerk or recorder of each
+906 municipality whose boundaries include part of the proposed special district] a clerk or
+907 recorder who receives a copy of a petition as described in Subsection (1) shall:
+908 (i) with the assistance of other county or municipal officers from whom the county
+909 clerk or municipal clerk or recorder requests assistance, determine, for the clerk or
+910 recorder's respective county or municipality, whether the petition complies with
+911 the requirements of Subsection 17B-1-203(1)(a), (b), (c), or (d), as the case may
+912 be, and Subsections 17B-1-208(2), (3), and (4); and
+913 (ii) notify the responsible clerk in writing of the clerk or recorder's determination
+914 under Subsection (2)(a)(i).
+- 27 -
+
+S.B. 29 12-07 11:29
+915 (b) The responsible clerk may rely on the determinations of other county clerks or
+916 municipal clerks or recorders under Subsection (2)(a) in making the responsible
+917 clerk's determinations and certification or rejection under Subsection (3).
+918 (3)(a) Within 45 days after the filing of a petition, the responsible clerk shall determine
+919 whether the petition complies with Subsection 17B-1-203(1)(a), (b), (c), or (d), as the
+920 case may be, Subsection 17B-1-205(1), and Section 17B-1-208.
+921 (b)(i) If the responsible clerk determines that the petition complies with the
+922 applicable requirements, the responsible clerk shall, within the time specified in
+923 Subsection (3)(a):
+924 (A) certify the petition as complying with all applicable requirements;
+925 (B) deliver the certified petition as provided in Subsection (3)(b)(iii); and
+926 (C) mail or deliver written notification of the certification and a copy of the
+927 certified petition to the contact sponsor.
+928 (ii) For each petition described in Subsection (3)(d)(i), the responsible clerk shall,
+929 within the time specified in Subsection (3)(a), deliver a copy of the petition to the
+930 legislative body of each county whose unincorporated area includes and each
+931 municipality whose boundaries include any of the proposed basic special district,
+932 with a notice indicating that the clerk has determined that the petition complies
+933 with all applicable requirements.
+934 (iii)[(A)] Except as provided in Subsection [(3)(b)(iii)(B)] (3)(b)(iv), the
+935 responsible clerk shall deliver the certified petition to the responsible body.
+936 [(B) For a petition proposing the creation of an infrastructure financing district,
+937 the responsible clerk shall deliver the certified petition to the lieutenant
+938 governor.]
+939 (iv) If the responsible clerk certifies a petition proposing the creation of an
+940 infrastructure financing district, the responsible clerk shall, within the time
+941 specified in Subsection (3)(a), deliver the certified petition to the lieutenant
+942 governor and file with the lieutenant governor[, in addition to the certified petition]:
+943 (A) a copy of a notice of an impending boundary action, as defined in Section
+944 67-1a-6.5, that meets the requirements of Subsection 67-1a-6.5(3); and
+945 (B) a copy of an approved final local entity plat, as defined in Section 67-1a-6.5.
+946 (c) If the responsible clerk determines that the petition fails to comply with any of the
+947 applicable requirements, the responsible clerk shall reject the petition and notify the
+948 contact sponsor in writing of the rejection and the reasons for the rejection.
+- 28 -
+
+12-07 11:29 S.B. 29
+949 (d)(i) A petition for which an election is not required under Subsection 17B-1-214(3)
+950 and that proposes the creation of a basic special district that has within [its] the
+951 proposed special district's boundaries fewer than one residential dwelling unit per
+952 10 acres of land may not be certified without the approval, by resolution, of the
+953 legislative body of each county whose unincorporated area includes and each
+954 municipality whose boundaries include any of the proposed special district.
+955 (ii) Before adopting a resolution giving [its ]approval under Subsection (3)(d)(i), a
+956 county or municipal legislative body may hold one or more public hearings on the
+957 petition.
+958 (iii) If a petition described in Subsection (3)(d)(i) is approved as provided in that
+959 subsection, the responsible clerk shall, within 10 days after[ its] approval:
+960 (A) certify the petition and deliver the certified petition to the responsible body;
+961 and
+962 (B) mail or deliver written notification of the certification to the contact sponsor.
+963 (4) Except for a petition described in Subsection (3)(d)(i), if the responsible clerk fails to
+964 certify or reject a petition within 45 days after the petition is filed, the petition is
+965 considered to be certified.
+966 (5)(a) If a petition for the creation of an infrastructure financing district is considered to
+967 be certified under Subsection (4) and the responsible clerk has failed to comply with
+968 the requirements of Subsection (3)(b)(iv), the petition sponsors may notify the
+969 lieutenant governor in writing that the petition is considered to be certified.
+970 (b) The petition [sponsors] sponsor's notification to the lieutenant governor under
+971 Subsection (5)(a) shall be accompanied by:
+972 (i) the petition proposing the creation of an infrastructure financing district;
+973 (ii) a statement indicating the date that the petition was filed and certifying that the
+974 responsible clerk failed to certify the petition within the time specified in
+975 Subsection (3)(a);
+976 (iii) a copy of the engineer's written statement described in Subsection [
+977 17B-1-208(1)(c)] 17D-5-201(1)(c);
+978 (iv) a copy of a notice of an impending boundary action, as defined in Section
+979 67-1a-6.5, that meets the requirements of Subsection 67-1a-6.5(3); and
+980 (v) a copy of an approved final local entity plat, as defined in Section 67-1a-6.5.
+981 (6) The responsible clerk shall certify or reject petitions in the order in which they are filed.
+982 (7)(a) If the responsible clerk rejects a petition under Subsection (3)(c), the petition may
+- 29 -
+
+S.B. 29 12-07 11:29
+983 be amended to correct the deficiencies for which it was rejected and then refiled.
+984 (b) A valid signature on a petition that was rejected under Subsection (3)(c) may be used
+985 toward fulfilling the applicable signature requirement of the petition as amended
+986 under Subsection [(6)(a)] (7)(a).
+987 (c) If a petition is amended and refiled under Subsection [(6)(a)] (7)(a) after having been
+988 rejected by the responsible clerk under Subsection (3)(c), the amended petition shall
+989 be considered as newly filed[,] and [its ]processing priority shall be determined by
+990 the date on which [it] the petition is refiled.
+991 (8) The responsible clerk and each county clerk and municipal clerk or recorder shall:
+992 (a) act in good faith in making the determinations under this section; and
+993 (b) with the assistance of the county clerk if necessary, and as applicable, use the
+994 procedures described in Section 20A-1-1002 to determine whether a signer is a
+995 registered voter.
+996 Section 11. Section 17B-1-216 is amended to read:
+997 17B-1-216 . Costs and expenses of creating a special district.
+998 (1)(a) Except as provided in Subsection (2) and subject to Subsection (1)(b), each county
+999 whose unincorporated area includes and each municipality whose boundaries include
+1000 some or all of the proposed special district shall bear their respective costs and
+1001 expenses associated with the procedure under this part for creating a special district.
+1002 (b) Within a year after [its] the creation of a special district, each special district shall
+1003 reimburse the costs and expenses associated with the preparation, certification, and
+1004 recording of the approved final local entity plat of the special district and
+1005 accompanying documents under Section 17B-1-215.
+1006 (2) Section 17D-5-201 governs the cost of creating an infrastructure financing district.
+1007 [(2)(a) Subject to Subsection (2)(b), the sponsors of a petition for the creation of an
+1008 infrastructure financing district shall bear the costs and expenses associated with the
+1009 procedure under this part for creating the infrastructure financing district.]
+1010 [(b) An infrastructure financing district may reimburse petition sponsors the costs and
+1011 expenses the petition sponsors paid under Subsection (2)(a).]
+1012 Section 12. Section 17B-1-302 is amended to read:
+1013 17B-1-302 . Board member qualifications -- Number of board members.
+1014 (1) Except as provided in Section 17B-2a-905, each member of a special district board of
+1015 trustees shall be:
+1016 (a) a registered voter at the location of the member's residence; and
+- 30 -
+
+12-07 11:29 S.B. 29
+1017 (b) except as otherwise provided in Subsection (2), (3), or (4), a resident within:
+1018 (i) the boundaries of the special district; and
+1019 (ii) if applicable, the boundaries of the division of the special district from which the
+1020 member is elected or appointed.
+1021 (2)(a) As used in this Subsection (2):
+1022 (i) "Proportional number" means the number of members of a board of trustees that
+1023 bears, as close as mathematically possible, the same proportion to all members of
+1024 the board that the number of seasonally occupied homes bears to all residences
+1025 within the district that receive service from the district.
+1026 (ii) "Seasonally occupied home" means a single-family residence:
+1027 (A) that is located within the special district;
+1028 (B) that receives service from the special district; and
+1029 (C) whose owner occupies the residence on a temporary or seasonal basis, rather
+1030 than as the principal place of residence as defined in Section 20A-2-105.
+1031 (b) If over 50% of the residences within a special district that receive service from the
+1032 special district are seasonally occupied homes, the requirement under Subsection
+1033 (1)(b) is replaced, for a proportional number of members of the board of trustees,
+1034 with the requirement that the member be an owner of land, or an agent or officer of
+1035 the owner of land:
+1036 (i) that receives, or intends to receive, service from the district; and
+1037 (ii) that is located within the special district and, if applicable, the division from
+1038 which the member is elected.
+1039 (3)(a) Subsection (3)(b) applies to a board of trustees member in:
+1040 (i) a basic special district;
+1041 (ii) any other type of special district that is located solely within a county of the
+1042 fourth, fifth, or sixth class, that has within the district's boundaries fewer than one
+1043 residential dwelling unit per 10 acres of land; or
+1044 (iii) an infrastructure financing district.
+1045 (b) For a board of trustees member in a special district listed in Subsection (3)(a), the
+1046 board of trustees may replace the requirement under Subsection (1)(b) with the
+1047 requirement that the member be:
+1048 (i) a resident within the boundaries of the special district; or
+1049 (ii) an owner of land, or an agent or officer of the owner of land, that:
+1050 (A) is located within the special district[ ]; and
+- 31 -
+
+S.B. 29 12-07 11:29
+1051 (B) receives, or is expected to receive, service from the district.
+1052 (4) A board member of an infrastructure financing district is not required to be a resident
+1053 within the boundary of the infrastructure financing district if[:] the exception described
+1054 in Subsection 17D-5-203(3) applies.
+1055 [(a) all owners of surface property within the district waive the residency requirement;]
+1056 [(b) the district boundary does not include any residents; or]
+1057 [(c)(i) in the case of an appointed board position, no qualified individual timely files
+1058 to be considered for appointment to the board; or]
+1059 [(ii) in the case of an elected board position, no qualified individual files a declaration
+1060 of candidacy for the board position under Subsection 17B-1-306(5).]
+1061 (5) A member of the board of trustees of a service area described in Subsection
+1062 17B-2a-905(2)(a) or (3)(a), who is an elected official of the county appointing the
+1063 individual, is not subject to the requirements described in Subsection (1)(b) if the elected
+1064 official was elected at large by the voters of the county.
+1065 (6) Notwithstanding Subsection (1)(b) and except as provided in Subsection (7), the county
+1066 legislative body may appoint to the special district board one of the county legislative
+1067 body's own members, regardless of whether the member resides within the boundaries
+1068 described in Subsection (1)(b), if:
+1069 (a) the county legislative body satisfies the procedures to fill a vacancy described in:
+1070 (i) for the appointment of a new board member, Subsections 17B-1-304(2) and (3); or
+1071 (ii) for an appointment to fill a midterm vacancy, Subsection 20A-1-512(1)(a)(ii) or
+1072 Subsection 20A-1-512(2);
+1073 (b) fewer qualified candidates timely file to be considered for appointment to the special
+1074 district board than are necessary to fill the board;
+1075 (c) the county legislative body appoints each of the qualified candidates who timely filed
+1076 to be considered for appointment to the board; and
+1077 (d) the county legislative body appoints a member of the body to the special district
+1078 board, in accordance with Subsection 17B-1-304(6) or Subsection 20A-1-512(1)(c),
+1079 who was:
+1080 (i) elected at large by the voters of the county;
+1081 (ii) elected from a division of the county that includes more than 50% of the
+1082 geographic area of the special district; or
+1083 (iii) if the special district is divided into divisions under Section 17B-1-306.5, elected
+1084 from a division of the county that includes more than 50% of the geographic area
+- 32 -
+
+12-07 11:29 S.B. 29
+1085 of the division of the special district in which there is a board vacancy.
+1086 (7) If it is necessary to reconstitute the board of trustees of a special district located solely
+1087 within a county of the fourth, fifth, or sixth class because the term of a majority of the
+1088 members of the board has expired without new trustees having been elected or appointed
+1089 as required by law, even if sufficient qualified candidates timely file to be considered for
+1090 a vacancy on the board, the county legislative body may appoint to the special district
+1091 board no more than one of the county legislative body's own members who does not
+1092 satisfy the requirements of Subsection (1).
+1093 (8)(a) Except as otherwise provided by statute, the number of members of each board of
+1094 trustees of a special district that has nine or fewer members shall have an odd number
+1095 of members that is no fewer than three.
+1096 (b) If a board of trustees of a special district has more than nine members, the number of
+1097 members may be odd or even.
+1098 (9) For a newly created special district, the number of members of the initial board of
+1099 trustees shall be the number specified:
+1100 (a) for a special district whose creation was initiated by a petition under Subsection
+1101 17B-1-203(1)(a), (b), (c), or (d), in the petition; or
+1102 (b) for a special district whose creation was initiated by a resolution under Subsection
+1103 17B-1-203(1)(e) or (f), in the resolution.
+1104 (10)(a) For an existing special district, the number of members of the board of trustees
+1105 may be changed by a two-thirds vote of the board of trustees.
+1106 (b) No change in the number of members of a board of trustees under Subsection (10)(a)
+1107 may:
+1108 (i) violate Subsection (8); or
+1109 (ii) serve to shorten the term of any member of the board.
+1110 Section 13. Section 17B-1-306.5 is amended to read:
+1111 17B-1-306.5 . Dividing a special district into divisions.
+1112 (1) Subject to Subsection (3), the board of trustees of a special district that has elected
+1113 board members may, upon a vote of two-thirds of the members of the board, divide the
+1114 special district, or the portion of the special district represented by elected board of
+1115 trustees members, into divisions so that some or all of the elected members of the board
+1116 of trustees may be elected by division rather than at large.
+1117 (2)(a) As used in this Subsection (2):
+1118 (i) "Appointed board division" means the dividing of a special district with appointed
+- 33 -
+
+S.B. 29 12-07 11:29
+1119 board members, or the dividing of the portion of the special district represented by
+1120 appointed board members, into divisions so that some or all of the appointed
+1121 members of the board of trustees may be appointed by division rather than at large.
+1122 (ii) "Appointing body" means an appointing authority that is a body.
+1123 (iii) "Appointing individual" means an appointing authority that is an individual.
+1124 (b) Subject to Subsection (3), an appointing body may, by a vote of two-thirds of the
+1125 members of the appointing body, approve an appointed board division.
+1126 (c)(i) Subject to Subsection (3), the board of trustees of a special district with
+1127 appointed members may recommend an appointed board division to the
+1128 appointing individual.
+1129 (ii) After receiving a recommendation under Subsection (2)(c)(i), an appointing
+1130 individual may approve an appointed board division.
+1131 (3) Before approving or recommending an appointed board division or before changing the
+1132 boundaries of divisions already established, the board of trustees, under Subsection (1)
+1133 or (2)(c)(i), or the appointing [authority,] body under Subsection (2)(b), shall:
+1134 (a) prepare a proposal that describes the boundaries of the proposed divisions; and
+1135 (b) hold a public hearing at which any interested person may appear and speak for or
+1136 against the proposal.
+1137 (4)(a) The board of trustees under Subsection (1) or (2)(c)(i), or the appointing [authority]
+1138 body under Subsection (2)(b), shall review the division boundaries at least every 10
+1139 years.
+1140 (b) Except for changes in the divisions necessitated by annexations to or withdrawals
+1141 from the special district, the boundaries of divisions established under Subsection (1)
+1142 or (2) may not be changed more often than every five years.
+1143 (c) Changes to the boundaries of divisions already established under Subsection (1) or (2)
+1144 are not subject to the two-thirds vote requirement of Subsection (1) or (2)(b).
+1145 (5) Section 17D-5-206 governs the process for the board of an infrastructure financing
+1146 district to divide the infrastructure financing district into divisions.
+1147 [(5)(a) Notwithstanding Subsections (1) through (4), after the creation of an
+1148 infrastructure financing district the board of trustees may divide the infrastructure
+1149 financing district into divisions, as provided in the petition to create the infrastructure
+1150 financing district under Subsection 17B-1-205(1)(m), so that some or all board
+1151 members represent a division rather than the district at large.]
+1152 [(b) No more frequently than every four years, the board of an infrastructure financing
+- 34 -
+
+12-07 11:29 S.B. 29
+1153 district may modify division boundaries to ensure that each division has as nearly as
+1154 possible the same number of registered voters.]
+1155 [(c) In dividing an infrastructure financing district into divisions or in modifying
+1156 division boundaries, the board shall consider the anticipated future number of
+1157 registered voters within divisions based on proposed development within the
+1158 divisions.]
+1159 Section 14. Section 17B-1-403 is amended to read:
+1160 17B-1-403 . Initiation of annexation process -- Petition and resolution.
+1161 (1) Except as provided in Sections 17B-1-415, 17B-1-416, and 17B-1-417, the process to
+1162 annex an area to a special district may be initiated by a petition, as provided in
+1163 Subsection (2), or a resolution, as provided in Subsection (3).
+1164 (2)(a) For a district whose board of trustees is elected by electors based on the acre-feet
+1165 of water allotted to the land owned by the elector and subject to Subsection (4), the
+1166 process to annex an area to the special district is initiated by a petition signed by the
+1167 owners of all of the acre-feet of water allotted to the land proposed for annexation.
+1168 (b) For an infrastructure financing district, the process to annex an area to the
+1169 infrastructure financing district is initiated by a petition signed by 100% of the
+1170 owners of all surface property within the area proposed for annexation that is within
+1171 the designated expansion area, as defined in Section 17D-5-101.
+1172 (c) For [all other districts] a special district not described in Subsection (2)(a) or (b), the
+1173 process to annex an area to the special district may be initiated by a petition signed
+1174 by:
+1175 (i) the owners of private real property that:
+1176 (A) is located within the area proposed to be annexed;
+1177 (B) covers at least 10% of the total private land area within the entire area
+1178 proposed to be annexed and within each applicable area; and
+1179 (C) is equal in assessed value to at least 10% of the assessed value of all private
+1180 real property within the entire area proposed to be annexed and within each
+1181 applicable area;
+1182 (ii) the owner of all the publicly owned real property, if all the real property within
+1183 the area proposed for annexation is owned by a public entity other than the federal
+1184 government; or
+1185 (iii) registered voters residing within the entire area proposed to be annexed and
+1186 within each applicable area equal in number to at least 10% of the number of
+- 35 -
+
+S.B. 29 12-07 11:29
+1187 votes cast within the entire area proposed to be annexed and within each
+1188 applicable area, respectively, for the office of governor at the last regular general
+1189 election before the filing of the petition.
+1190 (3) The process to annex an area to a special district may be initiated by:
+1191 (a) a resolution adopted by the legislative body of each county whose unincorporated
+1192 area includes and each municipality whose boundaries include any of the area
+1193 proposed to be annexed; or
+1194 (b) a resolution adopted by the board of trustees of the proposed annexing special district
+1195 if, for at least 12 consecutive months immediately preceding adoption of the
+1196 resolution, the special district has provided:
+1197 (i) retail service to the area; or
+1198 (ii) a wholesale service to a provider of the same service that has provided that
+1199 service on a retail basis to the area.
+1200 (4) If an association representing all acre-feet of water allotted to the land that is proposed
+1201 to be annexed to a special district signs a petition under Subsection (2)(a), pursuant to a
+1202 proper exercise of authority as provided in the bylaws or other rules governing the
+1203 association, the petition shall be considered to have been signed by the owners of all of
+1204 the acre-feet of water allotted to the land proposed for annexation, even though less than
+1205 all of the owners within the association consented to the association signing the petition.
+1206 (5) Each petition under Subsection (2) and resolution under Subsection (3) shall:
+1207 (a) describe the area proposed to be annexed; and
+1208 (b) be accompanied by a map of the boundaries of the area proposed to be annexed.
+1209 (6) The legislative body of each county and municipality that adopts a resolution under
+1210 Subsection (3) shall, within five days after adopting the resolution, mail or deliver a
+1211 copy of the resolution to the board of trustees of the proposed annexing special district.
+1212 Section 15. Section 17B-1-506 is amended to read:
+1213 17B-1-506 . Withdrawal petition requirements -- Removal or reinstatement of
+1214 signature.
+1215 (1) Each petition under Section 17B-1-504 shall:
+1216 (a) indicate the typed or printed name and current address of each owner of acre-feet of
+1217 water, property owner, registered voter, or authorized representative of the governing
+1218 body signing the petition;
+1219 (b) separately group signatures by municipality and, in the case of unincorporated areas,
+1220 by county;
+- 36 -
+
+12-07 11:29 S.B. 29
+1221 (c) if it is a petition signed by the owners of land, the assessment of which is based on
+1222 acre-feet of water, indicate the address of the property and the property tax
+1223 identification parcel number of the property as to which the owner is signing the
+1224 request;
+1225 (d) designate up to three signers of the petition as sponsors, or in the case of a petition
+1226 filed under Subsection 17B-1-504(1)(a)(iv), designate a governmental representative
+1227 as a sponsor, and in each case, designate one sponsor as the contact sponsor with the
+1228 mailing address and telephone number of each;
+1229 (e) state the reasons for withdrawal;
+1230 (f) when the petition is filed with the special district board of trustees, be accompanied
+1231 by a map generally depicting the boundaries of the area proposed to be withdrawn
+1232 and a legal description of the area proposed to be withdrawn; and
+1233 (g) include the following statement on the first page of the petition in at least the same size
+1234 type as the majority of the other statements on the page:
+1235 "WARNING TO SIGNERS WITH PRIVATE VOTER REGISTRATION RECORDS
+1236 If you sign this petition, your voter identification number and the date you signed may be
+1237 publicly disclosed. This disclosure may occur even if you are an at-risk voter with a voter
+1238 registration record that has been classified as a private record."
+1239 (2)(a)(i) The special district may prepare an itemized list of expenses, other than
+1240 attorney expenses, that will necessarily be incurred by the special district in the
+1241 withdrawal proceeding.
+1242 (ii) The itemized list of expenses may be submitted to the contact sponsor.[ ]
+1243 (iii) If the list of expenses is submitted to the contact sponsor within 21 days after
+1244 receipt of the petition, the contact sponsor on behalf of the petitioners shall be
+1245 required to pay the expenses to the special district within 90 days of receipt.
+1246 (iv) Until funds to cover the expenses are delivered to the special district, the district
+1247 will have no obligation to proceed with the withdrawal and the time limits on the
+1248 district stated in this part will be tolled.
+1249 (v) If the expenses are not paid within the 90 days, or within 90 days from the
+1250 conclusion of any arbitration under Subsection (2)(b), the petition requesting the
+1251 withdrawal shall be considered to have been withdrawn.
+1252 (b) If there is no agreement between the board of trustees of the special district and the
+1253 contact sponsor on the amount of expenses that will necessarily be incurred by the
+1254 special district in the withdrawal proceeding, either the board of trustees or the
+- 37 -
+
+S.B. 29 12-07 11:29
+1255 contact sponsor may submit the matter to binding arbitration in accordance with Title
+1256 78B, Chapter 6, Part 2, Alternative Dispute Resolution Act, provided that, if the
+1257 parties cannot agree upon an arbitrator and the rules and procedures that will control
+1258 the arbitration, either party may pursue arbitration under Title 78B, Chapter 11, Utah
+1259 Uniform Arbitration Act.
+1260 (3)(a) A signer of a petition may remove or, once removed, reinstate the signer's
+1261 signature at any time before the public hearing under Section 17B-1-508 by
+1262 submitting a written statement requesting removal or reinstatement with the board of
+1263 trustees of the special district in which the area proposed to be withdrawn is located.
+1264 (b) A statement described in Subsection (3)(a) shall comply with the requirements
+1265 described in Subsection 20A-1-1003(2).
+1266 (c) As applicable and using the procedures described in Subsection 20A-1-1003(3), the
+1267 county clerk shall assist the board of trustees to determine whether to remove or
+1268 reinstate a registered voter's signature after the voter submits a timely, valid statement
+1269 described in Subsection (3)(a).
+1270 (4)(a) If it reasonably appears that, if the withdrawal which is the subject of a petition
+1271 filed under Subsection 17B-1-504(1)(a)(i) or (ii) is granted, it will be necessary for a
+1272 municipality to provide to the withdrawn area the service previously supplied by the
+1273 special district, the board of trustees of the special district may, within 21 days after
+1274 receiving the petition, notify the contact sponsor in writing that, before it will be
+1275 considered by the board of trustees, the petition shall be presented to and approved by
+1276 the governing body of the municipality as provided in Subsection 17B-1-504(1)(a)(iv)
+1277 before it will be considered by the special district board of trustees.
+1278 (b) If the notice is timely given to the contact sponsor, the petition shall be considered to
+1279 have been withdrawn until the municipality files a petition with the special district
+1280 under Subsection 17B-1-504(1)(a)(iv).
+1281 (5)(a) After receiving the notice required by Subsection 17B-1-504(2), unless
+1282 specifically allowed by law, a public entity may not make expenditures from public
+1283 funds to support or oppose the gathering of signatures on a petition for withdrawal.
+1284 (b) Nothing in this section prohibits a public entity from providing factual information
+1285 and analysis regarding a withdrawal petition to the public, so long as the information
+1286 grants equal access to both the opponents and proponents of the petition for
+1287 withdrawal.
+1288 (c) Nothing in this section prohibits a public official from speaking, campaigning,
+- 38 -
+
+12-07 11:29 S.B. 29
+1289 contributing personal money, or otherwise exercising the public official's
+1290 constitutional rights.
+1291 (6) Notwithstanding Subsections (2), (3), (4), and (5), [do not apply to] Section 17D-5-201
+1292 governs a petition seeking the withdrawal of an area from an infrastructure financing
+1293 district.
+1294 Section 16. Section 17B-1-511 is amended to read:
+1295 17B-1-511 . Continuation of tax levy or assessment after withdrawal to pay for
+1296 proportionate share of district bonds.
+1297 (1) Other than as provided in Subsection (2), and unless an escrow trust fund is established
+1298 and funded pursuant to Subsection 17B-1-510(5)(j), property within the withdrawn area
+1299 shall continue after withdrawal to be taxable by the special district:
+1300 (a) for the purpose of paying the withdrawn area's just proportion of the special district's
+1301 general obligation bonds or lease obligations payable from property taxes with
+1302 respect to lease revenue bonds issued by a local building authority on behalf of the
+1303 special district, other than those bonds treated as revenue bonds under Subsection
+1304 17B-1-510(5)(i), until the bonded indebtedness has been satisfied; and
+1305 (b) to the extent and for the years necessary to generate sufficient revenue that, when
+1306 combined with the revenues from the district remaining after withdrawal, is sufficient
+1307 to provide for the payment of principal and interest on the district's general obligation
+1308 bonds that are treated as revenue bonds under Subsection 17B-1-510(5)(i).
+1309 (2) For a special district funded predominately by revenues other than property taxes,
+1310 service charges, or assessments based upon an allotment of acre-feet of water, property
+1311 within the withdrawn area shall continue to be taxable by the special district for
+1312 purposes of paying the withdrawn area's proportionate share of bonded indebtedness or
+1313 judgments against the special district incurred before:
+1314 (a) the date the petition was filed; or
+1315 (b) the date the garbage disposal district's board of trustees received the notice of intent
+1316 to withdraw under Section 17B-1-505.7.
+1317 (3) An area withdrawn from an infrastructure financing district remains subject to any
+1318 taxes, fees, and assessments imposed by the infrastructure financing district until
+1319 obligations allocable to the withdrawn area are paid, in accordance with Section
+1320 17D-5-201.
+1321 (4) Except as provided in Subsections (1), (2), and (3), upon withdrawal, the withdrawing
+1322 area is relieved of all other taxes, assessments, and charges levied by the district,
+- 39 -
+
+S.B. 29 12-07 11:29
+1323 including taxes and charges for the payment of revenue bonds and maintenance and
+1324 operation cost of the special district.
+1325 Section 17. Section 17B-1-1001 is amended to read:
+1326 17B-1-1001 . Provisions applicable to property tax levy.
+1327 (1) Each special district that levies and collects property taxes shall levy and collect the
+1328 taxes according to the provisions of Title 59, Chapter 2, Property Tax Act.
+1329 (2) As used in this section:
+1330 (a) "Appointed board of trustees" means a board of trustees of a special district that
+1331 includes a member who is appointed to the board of trustees in accordance with
+1332 Section 17B-1-304, Subsection 17B-1-303(5), Subsection 17B-1-306(5)(g), or any of
+1333 the applicable provisions in[ Title 17B,] Chapter 2a, Provisions Applicable to
+1334 Different Types of Special Districts.
+1335 (b) "Elected board of trustees" means a board of trustees of a special district that consists
+1336 entirely of members who are elected to the board of trustees in accordance with
+1337 Subsection (4), Section 17B-1-306, or any of the applicable provisions in[ Title 17B,]
+1338 Chapter 2a, Provisions Applicable to Different Types of Special Districts.
+1339 (3)(a) For a taxable year beginning on or after January 1, 2018, a special district may not
+1340 levy or collect property tax revenue that exceeds the certified tax rate unless:
+1341 (i) to the extent that the revenue from the property tax was pledged before January 1,
+1342 2018, the special district pledges the property tax revenue to pay for bonds or
+1343 other obligations of the special district; or
+1344 (ii) the proposed tax or increase in the property tax rate has been approved by:
+1345 (A) an elected board of trustees;
+1346 (B) subject to Subsection (3)(b), an appointed board of trustees;
+1347 (C) a majority of the registered voters within the special district who vote in an
+1348 election held for that purpose on a date specified in Section 20A-1-204;
+1349 (D) the legislative body of the appointing authority; or
+1350 (E) the legislative body of:
+1351 (I) a majority of the municipalities partially or completely included within the
+1352 boundary of the specified special district; or
+1353 (II) the county in which the specified special district is located, if the county
+1354 has some or all of the county's unincorporated area included within the
+1355 boundary of the specified special district.
+1356 (b) For a special district with an appointed board of trustees, each appointed member of
+- 40 -
+
+12-07 11:29 S.B. 29
+1357 the board of trustees shall comply with the trustee reporting requirements described
+1358 in Section 17B-1-1003 before the special district may impose a property tax levy that
+1359 exceeds the certified tax rate.
+1360 (4)(a) Notwithstanding provisions to the contrary in[ Title 17B,] Chapter 2a, Provisions
+1361 Applicable to Different Types of Special Districts, and subject to Subsection (4)(b),
+1362 members of the board of trustees of a special district shall be elected, if:
+1363 (i) two-thirds of all members of the board of trustees of the special district vote in
+1364 favor of changing to an elected board of trustees; and
+1365 (ii) the legislative body of each municipality or county that appoints a member to the
+1366 board of trustees adopts a resolution approving the change to an elected board of
+1367 trustees.
+1368 (b) A change to an elected board of trustees under Subsection (4)(a) may not shorten the
+1369 term of any member of the board of trustees serving at the time of the change.
+1370 (5) Subsections (2), (3), and (4) do not apply to:
+1371 (a) [Title 17B, ]Chapter 2a, Part 6, Metropolitan Water District Act;
+1372 (b) [Title 17B, ]Chapter 2a, Part 10, Water Conservancy District Act; or
+1373 (c) a special district in which:
+1374 (i) the board of trustees consists solely of:
+1375 (A) land owners or the land owners' agents; or
+1376 (B) as described in Subsection 17B-1-302(3), (5), (6), or (7), land owners or the
+1377 land owners' agents or officers; and
+1378 (ii) there are no residents within the special district at the time a property tax is levied.
+1379 (6) An infrastructure financing district may not pledge or otherwise use any [property tax ]
+1380 revenue from a property tax levied by the infrastructure district for the payment of bonds.
+1381 Section 18. Section 17B-1-1101 is amended to read:
+1382 17B-1-1101 . Provisions applicable to a special district's issuance of bonds.
+1384 (1) Subject to the provisions of this part:
+1385 [(1)] (a) each special district that issues bonds shall:
+1386 [(a)] (i) issue [them] the bonds as provided in, as applicable:
+1387 [(i)] (A) Title 11, Chapter 14, Local Government Bonding Act; or
+1388 [(ii)] (B) Title 11, Chapter 42, Assessment Area Act; and
+1389 [(b)] (ii) receive the benefits of Title 11, Chapter 30, Utah Bond Validation Act; and
+1390 [(2)] (b) each special district that issues refunding bonds shall issue [them] the refunding
+1391 bonds as provided in Title 11, Chapter 27, Utah Refunding Bond Act.
+- 41 -
+
+S.B. 29 12-07 11:29
+1392 (2) An infrastructure financing district:
+1393 (a) may only issue bonds as described in Section 17D-5-102; and
+1394 (b) may not pledge or otherwise use any property tax revenue for the payment of bonds.
+1395 Section 19. Section 17B-1-1302 is amended to read:
+1396 17B-1-1302 . Special district dissolution.
+1397 (1) A special district may be dissolved as provided in this part.
+1398 [(2) No later than 180 days after the payment of all debt of an infrastructure financing
+1399 district, the board of trustees of the infrastructure financing district shall adopt a
+1400 resolution to dissolve the infrastructure financing district.]
+1401 (2) An infrastructure financing district is required to be dissolved after the payment of all
+1402 the infrastructure financing district's debt, as described in Section 17D-5-201.
+1403 Section 20. Section 17B-1-1303 is amended to read:
+1404 17B-1-1303 . Initiation of dissolution process.
+1405 The process to dissolve a special district may be initiated by:
+1406 (1) for an inactive special district:
+1407 (a)(i) for a special district whose board of trustees is elected by electors based on the
+1408 acre-feet of water allotted to the land owned by the elector, a petition signed by
+1409 the owners of 25% of the acre-feet of water allotted to the land within the special
+1410 district; or
+1411 (ii) for all other districts:
+1412 (A) a petition signed by the owners of private real property that:
+1413 (I) is located within the special district proposed to be dissolved;
+1414 (II) covers at least 25% of the private land area within the special district; and
+1415 (III) is equal in assessed value to at least 25% of the assessed value of all
+1416 private real property within the special district; or
+1417 (B) a petition signed by registered voters residing within the special district
+1418 proposed to be dissolved equal in number to at least 25% of the number of
+1419 votes cast in the district for the office of governor at the last regular general
+1420 election before the filing of the petition; or
+1421 (b) a resolution adopted by the administrative body;
+1422 (2) for an active special district, a petition signed by:
+1423 (a) for a special district whose board of trustees is elected by electors based on the
+1424 acre-feet of water allotted to the land owned by the elector, the owners of 33% of the
+1425 acre-feet of water allotted to the land within the special district;
+- 42 -
+
+12-07 11:29 S.B. 29
+1426 (b) for a special district created to acquire or assess a groundwater right for the
+1427 development and execution of a groundwater management plan in coordination with
+1428 the state engineer in accordance with Section 73-5-15, the owners of groundwater
+1429 rights that:
+1430 (i) are diverted within the district; and
+1431 (ii) cover at least 33% of the total amount of groundwater diverted in accordance
+1432 with the groundwater rights within the district as a whole; or
+1433 (c) for all [other ]districts not described in Subsection (1), (2)(a), (2)(b), or (3):
+1434 (i) the owners of private real property that:
+1435 (A) is located within the special district proposed to be dissolved;
+1436 (B) covers at least 33% of the private land area within the special district; and
+1437 (C) is equal in assessed value to at least 25% of the assessed value of all private
+1438 real property within the special district; or
+1439 (ii) 33% of registered voters residing within the special district proposed to be
+1440 dissolved; or
+1441 (3) for an infrastructure financing district, a resolution adopted by the board of trustees as
+1442 described in Section 17D-5-201.
+1443 Section 21. Section 17B-1-1310 is amended to read:
+1444 17B-1-1310 . Notice to lieutenant governor -- Recording requirements --
+1445 Distribution of remaining assets.
+1446 (1)(a) Within the time specified in Subsection (1)(b), an administrative body shall file
+1447 with the lieutenant governor a copy of a notice of an impending boundary action, as
+1448 defined in Section 67-1a-6.5, that meets the requirements of Subsection 67-1a-6.5(3).
+1449 (b) The administrative body shall file a notice of an impending boundary action under
+1450 Subsection (1)(a) within 30 days after the day on which, as applicable:
+1451 (i) the administrative body adopts a resolution approving the dissolution of an
+1452 inactive special district;
+1453 (ii) a majority of the voters within an active special district approve the dissolution of
+1454 the special district in an election described in Subsection 17B-1-1309(2); or
+1455 (iii) for an infrastructure financing district, the [administrative body] board of trustees
+1456 adopts a resolution to dissolve the infrastructure financing district as described in
+1457 Section 17D-5-201.
+1458 (2) Upon the lieutenant governor's issuance of a certificate of dissolution under Section
+1459 67-1a-6.5, the administrative body shall:
+- 43 -
+
+S.B. 29 12-07 11:29
+1460 (a) if the special district was located within the boundary of a single county, submit to
+1461 the recorder of that county:
+1462 (i) the original:
+1463 (A) notice of an impending boundary action; and
+1464 (B) certificate of dissolution; and
+1465 (ii) a certified copy of the resolution that the administrative body adopts under
+1466 Subsection 17B-1-1308(1); or
+1467 (b) if the special district was located within the boundaries of more than a single county:
+1468 (i) submit to the recorder of one of those counties:
+1469 (A) the original notice of an impending boundary action and certificate of
+1470 dissolution; and
+1471 (B) if applicable, a certified copy of the resolution that the administrative body
+1472 adopts under Subsection 17B-1-1308(1); and
+1473 (ii) submit to the recorder of each other county:
+1474 (A) a certified copy of the notice of an impending boundary action and certificate
+1475 of dissolution; and
+1476 (B) if applicable, a certified copy of the resolution that the administrative body
+1477 adopts under Subsection 17B-1-1308(1).
+1478 (3) Upon the lieutenant governor's issuance of the certificate of dissolution under Section
+1479 67-1a-6.5, the special district is dissolved.
+1480 (4)(a) After the dissolution of a special district under this part, the administrative body
+1481 shall use any assets of the special district remaining after paying all debts and other
+1482 obligations of the special district to pay costs associated with the dissolution process.
+1483 (b) If the administrative body is not the board of trustees of the dissolved special district,
+1484 the administrative body shall pay any costs of the dissolution process remaining after
+1485 exhausting the remaining assets of the special district as described in Subsection
+1486 (4)(a).
+1487 (c) If the administrative body is the board of trustees of the dissolved special district,
+1488 each entity that has committed to provide a service that the dissolved special district
+1489 previously provided, as described in Subsection 17B-1-1308(2)(b), shall pay, in the
+1490 same proportion that the services the entity commits to provide bear to all of the
+1491 services the special district provided, any costs of the dissolution process remaining
+1492 after exhausting the remaining assets of the dissolved [ ]special district described in
+1493 Subsection (4)(a).
+- 44 -
+
+12-07 11:29 S.B. 29
+1494 (5) The administrative body shall distribute any assets of the special district that remain
+1495 after the payment of debts, obligations, and costs under Subsection (4) in the following
+1496 order of priority:
+1497 (a) if there is a readily identifiable connection between the remaining assets and a
+1498 financial burden borne by the real property owners in the dissolved special district,
+1499 proportionately to those real property owners;
+1500 (b) if there is a readily identifiable connection between the remaining assets and a
+1501 financial burden borne by the recipients of a service that the dissolved special district
+1502 provided, proportionately to those recipients; and
+1503 (c) subject to Subsection (6), to each entity that has committed to provide a service that
+1504 the dissolved special district previously provided, as described in Subsection
+1505 17B-1-1308(2)(b)(i), in the same proportion that the services the entity commits to
+1506 provide bear to all of the services the special district provided.
+1507 (6) An entity that receives cash reserves of the dissolved special district under Subsection [
+1508 (5)(a)(iii)] (5)(c) may not use the cash reserves:
+1509 (a) in any way other than for the purpose the special district originally intended; or
+1510 (b) in any area other than within the area that the dissolved special district previously
+1511 served.
+1512 Section 22. Section 17D-5-101 is amended to read:
+1513 17D-5-101 . Definitions.
+1514 As used in this chapter:
+1515 (1) "Assessment bond" means the same as that term is defined in Section 11-42-102.
+1516 (2) "Board" means the board of trustees of an infrastructure financing district.
+1517 (3) "Designated expansion area" means an area that is:
+1518 (a) outside and contiguous to the original district boundary; and
+1519 (b) designated and described in a governing document as an area that may be subject to
+1520 future annexation to the infrastructure financing district.
+1521 (4) "Governing document" means a document described in Section 17D-5-202.
+1522 (5) "Infrastructure financing district" means a special district that operates under and is
+1523 subject to the provisions of this chapter.
+1524 [(5)] (6) "Original district boundary" means the boundary of an infrastructure financing
+1525 district as described in the approved final local entity plat, as defined in Section
+1526 67-1a-6.5.
+1527 [(6)] (7)(a) "Public infrastructure and improvements" means infrastructure,
+- 45 -
+
+S.B. 29 12-07 11:29
+1528 improvements, facilities, or buildings that:
+1529 (i) benefit the public; and
+1530 (ii)(A) are or will be owned by a public entity or a utility; or
+1531 (B) are publicly maintained or operated by a public entity.
+1532 (b) "Public infrastructure and improvements" includes facilities, lines, or systems that
+1533 provide:
+1534 (i) sewer, storm drainage, natural gas, electricity, energy storage, renewable energy,
+1535 microgrids, or telecommunications service;
+1536 (ii) streets, roads, curb, gutter, sidewalk, solid waste facilities, parking facilities, or
+1537 public transportation facilities; and
+1538 (iii) green space, parks, trails, recreational amenities, or other similar facilities.
+1539 (c) "Public infrastructure and improvements" does not include any infrastructure,
+1540 improvements, facilities, or buildings owned or to be owned by a private person,
+1541 including a homeowner association.
+1542 [(7)] (8) "Residential district" means an infrastructure financing district that contains or is
+1543 projected to contain owner-occupied residential units within the boundary of the
+1544 infrastructure financing district.
+1545 Section 23. Section 17D-5-102 is amended to read:
+1546 17D-5-102 . Provisions applicable to infrastructure financing district --
+1547 Exceptions -- Conflicting provisions.
+1548 (1) An infrastructure financing district is governed by and has the powers stated in:
+1549 (a) this chapter; and
+1550 (b) Title 17B, Chapter 1, Provisions Applicable to All Special Districts, except as
+1551 provided in [Subsection (5)] this section.
+1552 (2)(a) The following provisions of Title 17B, Chapter 1, Part 2, Creation of a Special
+1553 District, do not apply to the creation of an infrastructure financing district:
+1554 (i) Section 17B-1-210, regarding public hearing requirements;
+1555 (ii) Section 17B-1-211, regarding notice of public hearings and publication of
+1556 resolutions;
+1557 (iii) Section 17B-1-212, regarding resolution requirements; and
+1558 (iv) Section 17B-1-213, regarding protests after adoption of resolutions creating a
+1559 special district.
+1560 (b) The following provisions of Title 17B, Chapter 1, Part 4, Annexation, do not apply
+1561 to a proposed annexation to an infrastructure financing district:
+- 46 -
+
+12-07 11:29 S.B. 29
+1562 (i) Section 17B-1-406, regarding notice requirements to counties and municipalities;
+1563 (ii) Section 17B-1-407, regarding notice and public hearing requirements;
+1564 (iii) Section 17B-1-408, regarding resolution requirements;
+1565 (iv) Section 17B-1-409, regarding a public hearing on the proposed annexation;
+1566 (v) Section 17B-1-410, regarding notice of a public hearing;
+1567 (vi) Section 17B-1-411, regarding modifications to a proposed annexation;
+1568 (vii) Section 17B-1-412, regarding protests and elections; and
+1569 (viii) Section 17B-1-413, regarding particular annexation petitions.
+1570 [(2)] (3)(a) Notwithstanding Subsection 17B-1-103(2)(f) and except as provided in
+1571 Subsection [(2)(b)] (3)(b), an infrastructure financing district may issue bonds only as
+1572 provided in Title 11, Chapter 42, Assessment Area Act, subject to Subsection [(2)(c)]
+1573 (3)(c), and Title 11, Chapter 42a, Commercial Property Assessed Clean Energy Act.
+1574 (b)(i) If an infrastructure financing district is created to facilitate a regionally
+1575 significant development zone, as described in Title 17C, Chapter 6, Regionally
+1576 Significant Development[ Zone] Zones Act, the infrastructure financing district
+1577 may issue negotiable bonds in accordance with Title 11, Chapter 14, Local
+1578 Government Bonding Act, to pay all or part of the costs of acquiring, acquiring an
+1579 interest in, improving, or extending any of the improvements, facilities, or
+1580 property allowed under Section 11-14-103.
+1581 (ii) An infrastructure financing that receives zone revenue from an agency as
+1582 described in Section 17C-6-203 and expends the funds as described in Subsection
+1583 (3)(b)(i) does not violate the prohibition on an infrastructure financing district
+1584 pledge or otherwise using property tax revenue for the payment of bonds in
+1585 Subsection 17B-1-1001(6).
+1586 (c) To the extent that the provisions of Title 11, Chapter 42, Assessment Area Act, apply
+1587 to the use of funds from an assessment or an assessment bond for infrastructure
+1588 operation and maintenance costs or for the cost of conducting economic promotion
+1589 activities, those provisions do not apply to an infrastructure financing district.
+1590 (d) Before a county or municipality's final inspection required for the issuance of a
+1591 certificate of occupancy for a residential unit that is subject to an assessment levied
+1592 by an infrastructure financing district under Title 11, Chapter 42, Assessment Area
+1593 Act, the infrastructure financing district shall ensure that the assessment allocable to
+1594 that unit is paid in full and that any assessment lien on that unit is satisfied and
+1595 released.
+- 47 -
+
+S.B. 29 12-07 11:29
+1596 [(3)] (4) Notwithstanding Subsection 17B-1-103(2)(h), an infrastructure financing district
+1597 may not exercise the power of eminent domain.
+1598 [(4) The name of an infrastructure financing district shall comply with Subsection
+1599 17B-1-208(1)(b)(ii).]
+1600 (5) If there is a conflict between a provision in Title 17B, Chapter 1, Provisions Applicable
+1601 to All Special Districts, and a provision in this chapter, the provision in this chapter
+1602 governs.
+1603 [(6) An infrastructure financing district may contract with another governmental entity for
+1604 the other governmental entity to provide administrative services to the infrastructure
+1605 financing district.]
+1606 Section 24. Section 17D-5-201 is amended to read:
+1607 17D-5-201 . Creation and creation costs -- Annexation -- Withdrawal --
+1608 Dissolution.
+1609 (1)(a) An infrastructure financing district shall be created in accordance with Title 17B,
+1610 Chapter 1, Part 2, Creation of a Special District, subject to the exclusions described in [
+1611 Section 17B-1-219] Subsection 17D-5-102(2)(a).
+1612 (b)(i) A petition for the creation of an infrastructure financing district shall state the
+1613 name of the proposed infrastructure financing district.
+1614 (ii) The name of an infrastructure financing district shall include the phrase
+1615 "infrastructure financing district."
+1616 (c) A petition for the creation of an infrastructure financing district shall:
+1617 (i) be signed by 100% of the owners of surface property within the applicable area;
+1618 (ii) meet the requirements of Subsection 17B-1-205(1)(m); and
+1619 (iii) be accompanied by a written statement, signed by an engineer licensed under
+1620 Title 58, Chapter 22, Professional Engineers and Professional Land Surveyors
+1621 Licensing Act, certifying that the estimated cost of the public infrastructure and
+1622 improvements to be constructed in the proposed infrastructure financing district
+1623 exceeds $1,000,000.
+1624 (2) An infrastructure financing district may not be created unless the estimated cost of the
+1625 public infrastructure and improvements to be constructed within the boundary of the
+1626 proposed infrastructure financing district exceeds $1,000,000, as certified under
+1627 Subsection (1)(c).
+1628 (3)(a) Except as provided in Subsection (3)(b), the inclusion of an area within an
+1629 infrastructure financing district does not affect whether the area may be included
+- 48 -
+
+12-07 11:29 S.B. 29
+1630 within another special district created under Title 17B, Limited Purpose Local
+1631 Government Entities - Special Districts.
+1632 (b) An infrastructure financing district may not include an area included within another
+1633 infrastructure financing district.
+1634 (4)(a) Subject to Subsection (4)(b), the sponsors of a petition for the creation of an
+1635 infrastructure financing district shall bear the costs and expenses associated with the
+1636 procedure under Title 17B, Chapter 1, Part 2, Creation of a Special District, and this
+1637 chapter for creating the infrastructure financing district.
+1638 (b) An infrastructure financing district may reimburse petition sponsors the costs and
+1639 expenses the petition sponsors paid under Subsection (4)(a).
+1640 (5) An infrastructure financing district may annex an area into the infrastructure financing
+1641 district's boundaries in accordance with Title 17B, Chapter 1, Part 4, Annexation, subject
+1642 to the exclusions described in [Section 17B-1-405.5] Subsection 17D-5-102(2)(b).
+1643 [(3)] (6)(a) An area may be withdrawn from the boundaries of an infrastructure financing
+1644 district in accordance with Title 17B, Chapter 1, Part 5, Withdrawal, except
+1645 Subsections 17B-1-506(2), (3), (4), and (5) do not apply.
+1646 (b) An area withdrawn from an infrastructure financing district remains subject to any
+1647 taxes, fees, and assessments imposed by the infrastructure financing district until
+1648 obligations allocable to the withdrawn area are paid.
+1649 (7)(a)(i) The process to dissolve an infrastructure financing district may be initiated
+1650 by a resolution adopted by the board.
+1651 (ii) No later than 180 days after the payment of all debt of an infrastructure financing
+1652 district, the board of trustees of the infrastructure financing district shall adopt a
+1653 resolution to dissolve the infrastructure financing district.
+1654 (b) After adopting a resolution described in Subsection (7)(a), the board shall comply
+1655 with the requirements of Section 17B-1-1310 to effectuate the dissolution of the
+1656 infrastructure financing district.
+1657 Section 25. Section 17D-5-203 is amended to read:
+1658 17D-5-203 . Board of trustees -- Conflict of interest -- Compensation -- Board
+1659 member not required to be a resident.
+1660 (1) A board member with a personal investment described in Section 67-16-9 is not in
+1661 violation of Section 67-16-9 if:
+1662 (a) before beginning service as a board member, the board member complies with the
+1663 disclosure requirements of Section 67-16-7, as though that section applied to the
+- 49 -
+
+S.B. 29 12-07 11:29
+1664 board member's ownership of a personal investment described in Section 67-16-9; and
+1665 (b) during the board member's service, the board member complies with:
+1666 (i) the disclosure requirements of Section 67-16-7, as provided in Subsection (1)(a),
+1667 upon any significant change in the board member's personal investment; and
+1668 (ii) applicable requirements of this part and the governing document.
+1669 (2) An infrastructure financing district may not compensate a board member for the
+1670 member's service on the board unless the board member is a resident within the
+1671 boundary of the infrastructure financing district.
+1672 (3) A board member of an infrastructure financing district is not required to be a resident
+1673 within the boundary of the infrastructure financing district if:
+1674 (a) all owners of surface property within the district waive the residency requirement;
+1675 (b) the district boundary does not include any residents; or
+1676 (c)(i) in the case of an appointed board position, no qualified individual timely files
+1677 to be considered for appointment to the board; or
+1678 (ii) in the case of an elected board position, no qualified individual files a declaration
+1679 of candidacy for the board position under Subsection 17B-1-306(5).
+1680 Section 26. Section 17D-5-204 is amended to read:
+1681 17D-5-204 . Relationship with other local entities -- Contract for administrative
+1682 services.
+1683 (1) The applicability of local land use regulations under Title 10, Chapter 20, Municipal
+1684 Land Use, Development, and Management Act, or Title 17, Chapter 79, County Land
+1685 Use, Development, and Management Act, is not affected by:
+1686 (a) the creation or operation of an infrastructure financing district; or
+1687 (b) the infrastructure financing district's provision of funding for the development of
+1688 infrastructure within the infrastructure financing district boundary.
+1689 (2) The boundary of an infrastructure financing district is not affected by:
+1690 (a) a municipality's annexation of an unincorporated area of a county; or
+1691 (b) the adjustment of a boundary shared by more than one municipality.
+1692 (3) A debt, obligation, or other financial burden of an infrastructure financing district,
+1693 including any liability of or claim or judgment against an infrastructure financing district:
+1694 (a) is borne solely by the infrastructure financing district; and
+1695 (b) is not the debt, obligation, or other financial burden of any other political subdivision
+1696 of the state or of the state.
+1697 (4)(a) Nothing in this chapter affects the requirement for infrastructure for which an
+- 50 -
+
+12-07 11:29 S.B. 29
+1698 infrastructure financing district provides funding to comply with all applicable
+1699 standards and design, inspection, and other requirements of the county, municipality,
+1700 special district, or special service district that will own and operate the infrastructure
+1701 after the infrastructure is completed.
+1702 (b) Upon the completion of infrastructure for which an infrastructure financing district
+1703 has provided funding, the infrastructure shall be conveyed:
+1704 (i) to the county, municipality, special district, or special service district that will
+1705 operate the infrastructure; and
+1706 (ii) at no cost to the county, municipality, special district, or special service district.
+1707 (5) An infrastructure financing district may contract with another governmental entity for
+1708 the other governmental entity to provide administrative services to the infrastructure
+1709 financing district.
+1710 Section 27. Section 17D-5-206 is enacted to read:
+1711 17D-5-206 . Dividing an infrastructure financing district into divisions.
+1712 (1) Notwithstanding Section 17B-1-306.5, after the creation of an infrastructure financing
+1713 district, the board of trustees may divide the infrastructure financing district into
+1714 divisions, as provided in the petition to create the infrastructure financing district under
+1715 Subsection 17B-1-205(1)(m), so that some or all board members represent a division
+1716 rather than the district at large.
+1717 (2) No more frequently than every four years, the board of an infrastructure financing
+1718 district may modify division boundaries to ensure that each division has as nearly as
+1719 possible the same number of registered voters.
+1720 (3) In dividing an infrastructure financing district into divisions or in modifying division
+1721 boundaries, the board shall consider the anticipated future number of registered voters
+1722 within divisions based on proposed development within the divisions.
+1723 Section 28. Repealer.
+1724 This bill repeals:
+1725 Section 17B-1-219, Provisions not applicable to the creation of an infrastructure
+1726 Section 17B-1-405.5, Provisions not applicable to infrastructure financing district
+1727 Section 29. Effective Date.
+1728 This bill takes effect on May 5, 2027.
+- 51 -

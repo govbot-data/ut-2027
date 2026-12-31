@@ -1,0 +1,572 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-03 13:44 H.B. 15
+1 Sexual Abuse of a Child Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Paul A. Cutler
+Senate Sponsor: Heidi Balderree
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Judiciary Interim Committee recommended this bill.
+6 Legislative Vote: 13 voting for 0 voting against 3 absent
+7 General Description:
+8 This bill amends provisions relating to sexual abuse of a child.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ amends the definition of "position of special trust" for the offense of aggravated sexual
+12 abuse of a child;
+1 3 ▸ updates cross references to the definition of "position of special trust" in other sections;
+14 and
+1 5 ▸ makes technical and conforming changes.
+16 Money Appropriated in this Bill:
+17 None
+18 Other Special Clauses:
+19 None
+20 Utah Code Sections Affected:
+21 AMENDS:
+22 53-22-106, as last amended by Laws of Utah 2026, Chapter 324
+23 63G-7-301, as last amended by Laws of Utah 2025, First Special Session, Chapter 9
+24 76-3-203.13, as last amended by Laws of Utah 2025, Chapters 223, 320
+25 76-5-404.1, as last amended by Laws of Utah 2026, Chapter 155
+26 76-5-404.3, as last amended by Laws of Utah 2025, Chapter 277
+27 76-5-406, as last amended by Laws of Utah 2020, Chapter 92
+28 76-5b-204.1, as enacted by Laws of Utah 2026, Chapter 330
+29
+30 Be it enacted by the Legislature of the state of Utah:
+H.B.
+15
+
+H.B. 15 12-03 13:44
+31 Section 1. Section 53-22-106 is amended to read:
+32 53-22-106 . Substantial threats against a school reporting requirements --
+33 Exceptions.
+34 (1) As used in this section[, "substantial ] :
+35 (a) "Position of special trust" means the same as that term is defined in Section
+36 76-5-404.3.
+37 (b) "Substantial threat" means a threat made with serious intent to cause harm.
+38 (2) Except as provided in Subsection (3), if a state employee or person in a position of
+39 special trust[ as defined in Section 76-5-404.1], including an individual licensed under
+40 Title 58, Chapter 31b, Nurse Practice Act, or Title 58, Chapter 67, Utah Medical
+41 Practice Act, has reason to believe a substantial threat against a school, school
+42 employee, or student attending a school or is aware of circumstances that would
+43 reasonably result in a substantial threat against a school, school employee, or student
+44 attending a school, the state employee or person in a position of special trust shall
+45 immediately report the suspected substantial threat to:
+46 (a) the local education agency that the substantial threat would impact;
+47 (b) the nearest peace officer or law enforcement agency; and
+48 (c) the state security chief.
+49 (3)(a)(i) If the state security chief, a peace officer, or law enforcement agency
+50 receives a report under Subsection (2), the state security chief, peace officer, or
+51 law enforcement agency shall immediately notify the local education agency that
+52 the substantial threat would impact.
+53 (ii) If the local education agency that the substantial threat would impact receives a
+54 report under Subsection (2), the local education agency that the substantial threat
+55 would impact shall immediately notify the appropriate local law enforcement
+56 agency and the state security chief.
+57 (b)(i) A local education agency that the substantial threat would impact shall
+58 coordinate with the law enforcement agency on the law enforcement agency's
+59 investigation of the report described in Subsection (2).
+60 (ii) If a law enforcement agency undertakes an investigation of a report under
+61 Subsection (2), the law enforcement agency shall provide a final investigatory
+62 report to the local education agency that the substantial threat would impact upon
+63 request.
+64 (4) Subject to Subsection (5), the reporting requirement described in Subsection (2) does
+- 2 -
+
+12-03 13:44 H.B. 15
+65 not apply to:
+66 (a) a member of the clergy with regard to any confession an individual makes to the
+67 member of the clergy while functioning in the ministerial capacity of the member of
+68 the clergy if:
+69 (i) the individual made the confession directly to the member of the clergy;
+70 (ii) the member of the clergy is, under canon law or church doctrine or practice,
+71 bound to maintain the confidentiality of the confession; and
+72 (iii) the member of the clergy does not have the consent of the individual making the
+73 confession to disclose the content of the confession; or
+74 (b) an attorney, or an individual whom the attorney employs, if:
+75 (i) the knowledge or belief of the substantial threat arises from the representation of a
+76 client; and
+77 (ii) if disclosure of the substantial threat would not reveal the substantial threat to
+78 prevent reasonably certain death or substantial bodily harm in accordance with
+79 Utah Rules of Professional Conduct, Rule 1.6.
+80 (5)(a) When a member of the clergy receives information about the substantial threat
+81 from any source other than a confession, the member of the clergy shall report the
+82 information even if the member of the clergy also received information about the
+83 substantial threat from the confession of the perpetrator.
+84 (b) Exemption of the reporting requirement for an individual described in Subsection (4)
+85 does not exempt the individual from any other actions required by law to prevent
+86 further substantial threats or actual harm related to the substantial threat.
+87 (6) The physician-patient privilege does not:
+88 (a) excuse an individual who is licensed under Title 58, Chapter 67, Utah Medical
+89 Practice Act, or Title 58, Chapter 68, Utah Osteopathic Medical Practice Act, from
+90 reporting under this section; or
+91 (b) constitute grounds for excluding evidence in a judicial or administrative proceeding
+92 resulting from a report under this section.
+93 Section 2. Section 63G-7-301 is amended to read:
+94 63G-7-301 . Waivers of immunity.
+95 (1)(a) Immunity from suit of each governmental entity is waived as to any contractual
+96 obligation.
+97 (b) Actions arising out of contractual rights or obligations are not subject to the
+98 requirements of Section 63G-7-401, 63G-7-402, 63G-7-403, or 63G-7-601.
+- 3 -
+
+H.B. 15 12-03 13:44
+99 (c) The Division of Water Resources is not liable for failure to deliver water from a
+100 reservoir or associated facility authorized by Title 73, Chapter 26, Bear River
+101 Development Act, if the failure to deliver the contractual amount of water is due to
+102 drought, other natural condition, or safety condition that causes a deficiency in the
+103 amount of available water.
+104 (2) Immunity from suit of each governmental entity is waived:
+105 (a) as to any action brought to recover, obtain possession of, or quiet title to real or
+106 personal property;
+107 (b) as to any action brought to foreclose mortgages or other liens on real or personal
+108 property, to determine any adverse claim on real or personal property, or to obtain an
+109 adjudication about any mortgage or other lien that the governmental entity may have
+110 or claim on real or personal property;
+111 (c) as to any action based on the negligent destruction, damage, or loss of goods,
+112 merchandise, or other property while it is in the possession of any governmental
+113 entity or employee, if the property was seized for the purpose of forfeiture under any
+114 provision of state law;
+115 (d) subject to Section 63G-7-302, as to any action brought under the authority of Utah
+116 Constitution, Article I, Section 22, for the recovery of compensation from the
+117 governmental entity when the governmental entity has taken or damaged private
+118 property for public uses without just compensation;
+119 (e) as to any claim for attorney fees or costs under Section 63G-2-209, 63G-2-405, or
+120 63G-2-802;
+121 (f) for actual damages under Title 67, Chapter 21, Utah Protection of Public Employees
+122 Act;
+123 (g) as to any action brought to obtain relief from a land use regulation that imposes a
+124 substantial burden on the free exercise of religion under Title 63L, Chapter 5, Utah
+125 Religious Land Use Act;
+126 (h) except as provided in Subsection 63G-7-201(3), as to any injury caused by:
+127 (i) a defective, unsafe, or dangerous condition of any highway, road, street, alley,
+128 crosswalk, sidewalk, culvert, tunnel, bridge, viaduct, or other structure located on
+129 them; or
+130 (ii) any defective or dangerous condition of a public building, structure, dam,
+131 reservoir, or other public improvement;
+132 (i) subject to Subsections 63G-7-101(4) and 63G-7-201(4), as to any injury proximately
+- 4 -
+
+12-03 13:44 H.B. 15
+133 caused by a negligent act or omission of an employee committed within the scope of
+134 employment;
+135 (j) notwithstanding Subsection 63G-7-101(4), as to a claim for an injury resulting from a
+136 sexual battery, as provided in Section 76-5-418, committed:
+137 (i) against a student of a public elementary or secondary school, including a charter
+138 school; and
+139 (ii) by an employee of a public elementary or secondary school or charter school who:
+140 (A) at the time of the sexual battery, held a position of special trust, as defined in
+141 Section [76-5-404.1] 76-5-404.3, with respect to the student;
+142 (B) is criminally charged in connection with the sexual battery; and
+143 (C) the public elementary or secondary school or charter school knew or in the
+144 exercise of reasonable care should have known, at the time of the employee's
+145 hiring, to be a sex offender, a kidnap offender, or a child abuse offender as
+146 described in Section 53-29-202, required to register under Title 53, Chapter 29,
+147 Sex, Kidnap, and Child Abuse Offender Registry, whose status as a sex
+148 offender, kidnap offender, or child abuse offender would have been revealed in
+149 a background check under Section 53G-11-402;
+150 (k) as to any action brought under Section 78B-6-2303;
+151 (l) as to any action brought to obtain relief under Title 53H, Chapter 7, Part 7, Student
+152 Legal Representation;
+153 (m) as to any action brought under Section 53-30-301; and
+154 (n) as to any action or suit brought under Section 20A-19-301 and as to any
+155 compensation or expenses awarded under Subsection 20A-19-301(5).
+156 (3)(a) As used in this Subsection (3):
+157 (i) "Code of conduct" means a code of conduct that:
+158 (A) is not less stringent than a model code of conduct, created by the State Board
+159 of Education, establishing a professional standard of care for preventing the
+160 conduct described in Subsection (3)(a)(i)(D);
+161 (B) is adopted by the applicable local education governing body;
+162 (C) regulates behavior of a school employee toward a student; and
+163 (D) includes a prohibition against any sexual conduct between an employee and a
+164 student and against the employee and student sharing any sexually explicit or
+165 lewd communication, image, or photograph.
+166 (ii) "Local education agency" means:
+- 5 -
+
+H.B. 15 12-03 13:44
+167 (A) a school district;
+168 (B) a charter school; or
+169 (C) the Utah Schools for the Deaf and the Blind.
+170 (iii) "Local education governing board" means:
+171 (A) for a school district, the local school board;
+172 (B) for a charter school, the charter school governing board; or
+173 (C) for the Utah Schools for the Deaf and the Blind, the state board.
+174 (iv) "Public school" means a public elementary or secondary school.
+175 (v) "Sexual abuse" means the offense described in Subsection 76-5-404.1(2).
+176 (vi) "Sexual battery" means the offense described in Section 76-5-418, considering
+177 the term "child" in that section to include an individual under 18 years old.
+178 (b) Notwithstanding Subsection 63G-7-101(4), immunity from suit is waived as to a
+179 claim against a local education agency for an injury resulting from a sexual battery or
+180 sexual abuse committed against a student of a public school by a paid employee of
+181 the public school who is criminally charged in connection with the sexual battery or
+182 sexual abuse, unless:
+183 (i) at the time of the sexual battery or sexual abuse, the public school was subject to a
+184 code of conduct; and
+185 (ii) before the sexual battery or sexual abuse occurred, the public school had:
+186 (A) provided training on the code of conduct to the employee; and
+187 (B) required the employee to sign a statement acknowledging that the employee
+188 has read and understands the code of conduct.
+189 (4)(a) As used in this Subsection (4):
+190 (i) "Institution of higher education" means the same as that term is defined in Section
+191 53H-1-101.
+192 (ii) "Policy governing behavior" means a policy adopted by a higher education
+193 institution or the Utah Board of Higher Education that:
+194 (A) establishes a professional standard of care for preventing the conduct
+195 described in Subsections (4)(a)(ii)(C) and (D);
+196 (B) regulates behavior of a special trust employee toward a subordinate student;
+197 (C) includes a prohibition against any sexual conduct between a special trust
+198 employee and a subordinate student; and
+199 (D) includes a prohibition against a special trust employee and subordinate student
+200 sharing any sexually explicit or lewd communication, image, or photograph.
+- 6 -
+
+12-03 13:44 H.B. 15
+201 (iii) "Sexual battery" means the offense described in Section 76-5-418.
+202 (iv) "Special trust employee" means an employee of an institution of higher education
+203 who is in a position of special trust, as defined in Section [76-5-404.1] 76-5-404.3,
+204 with a higher education student.
+205 (v) "Subordinate student" means a student:
+206 (A) of an institution of higher education; and
+207 (B) whose educational opportunities could be adversely impacted by a special
+208 trust employee.
+209 (b) Notwithstanding Subsection 63G-7-101(4), immunity from suit is waived as to a
+210 claim for an injury resulting from a sexual battery committed against a subordinate
+211 student by a special trust employee, unless:
+212 (i) the institution of higher education proves that the special trust employee's
+213 behavior that otherwise would constitute a sexual battery was:
+214 (A) with a subordinate student who was at least 18 years old at the time of the
+215 behavior; and
+216 (B) with the student's consent; or
+217 (ii)(A) at the time of the sexual battery, the institution of higher education was
+218 subject to a policy governing behavior; and
+219 (B) before the sexual battery occurred, the higher education institution had taken
+220 steps to implement and enforce the policy governing behavior.
+221 Section 3. Section 76-3-203.13 is amended to read:
+222 76-3-203.13 . Enhanced penalty for unlawful sexual contact with a student.
+223 (1) An actor convicted of a sexual offense described in Section 76-5-401.1 or 76-5-401.2
+224 may be subject to an enhanced penalty if, at the time of the commission of the sexual
+225 offense, the actor:
+226 (a) was 18 years old or older;
+227 (b) held a position of special trust as a teacher, employee, or volunteer at a school, as
+228 that position is defined in Subsection [76-5-404.1(1)(a)(v)(S)] 76-5-404.3(1)(a)(vii)(R);
+229 and
+230 (c) committed the offense against an individual who at the time of the offense was
+231 enrolled as a student at the school where the actor was employed or was acting as a
+232 volunteer.
+233 (2) The enhancement of a penalty described in Subsection (1) shall be an enhancement of
+234 one classification higher than the offense of which the actor was convicted.
+- 7 -
+
+H.B. 15 12-03 13:44
+235 Section 4. Section 76-5-404.1 is amended to read:
+236 76-5-404.1 . Sexual abuse of a child.
+237 (1)(a) As used in this section:
+238 [(i) "Adult" means an individual 18 years old or older.]
+239 [(ii)] (i) "Child" means an individual younger than 14 years old.
+240 [(iii)] (ii) "Female breast" means the same as that term is defined in Section
+241 76-5-401.1.
+242 [(iv)] (iii) "Indecent liberties" means the same as that term is defined in Section
+243 76-5-401.1.
+244 [(v) "Position of special trust" means:]
+245 [(A) an adoptive parent;]
+246 [(B) an athletic manager who is an adult;]
+247 [(C) an aunt;]
+248 [(D) a babysitter;]
+249 [(E) a coach;]
+250 [(F) a cohabitant of a parent if the cohabitant is an adult;]
+251 [(G) a counselor;]
+252 [(H) a doctor or physician;]
+253 [(I) an employer;]
+254 [(J) a foster parent;]
+255 [(K) a grandparent;]
+256 [(L) a legal guardian;]
+257 [(M) a parent;]
+258 [(N) a recreational leader who is an adult;]
+259 [(O) a religious leader;]
+260 [(P) a sibling or a stepsibling who is an adult;]
+261 [(Q) a scout leader who is an adult;]
+262 [(R) a stepparent;]
+263 [(S) a teacher or any other individual employed by or volunteering at a public or
+264 private elementary school or secondary school, and who is 18 years old or
+265 older;]
+266 [(T) an instructor, professor, or teaching assistant at a public or private institution
+267 of higher education;]
+268 [(U) an uncle;]
+- 8 -
+
+12-03 13:44 H.B. 15
+269 [(V) a youth leader who is an adult; or]
+270 [(W) any individual in a position of authority, other than those individuals listed in
+271 Subsections (1)(a)(v)(A) through (V), which enables the individual to exercise
+272 undue influence over the child.]
+273 (b) Terms defined in Section 76-1-101.5 apply to this section.
+274 (2)(a) Under circumstances not amounting to an offense listed in Subsection (4), an actor
+275 commits sexual abuse of a child if the actor:
+276 (i)(A) touches, whether over or under the clothing, the buttocks or pubic area of a
+277 child;
+278 (B) touches, whether over or under the clothing, the female breast of a child;
+279 (C) touches the anus or genitals of a child over the clothing; or
+280 (D) otherwise takes indecent liberties with a child whether over or under the
+281 clothing; and
+282 (ii) the actor's conduct is with intent to:
+283 (A) cause substantial emotional or bodily pain to any individual; or
+284 (B) arouse or gratify the sexual desire of any individual.
+285 (b) Any touching, however slight, is sufficient to constitute the relevant element of a
+286 violation of Subsection (2)(a).
+287 (3) A violation of Subsection (2) is a second degree felony.
+288 (4) The offenses referred to in Subsection (2)(a) are:
+289 (a) rape of a child, in violation of Section 76-5-402.1;
+290 (b) object rape of a child, in violation of Section 76-5-402.3;
+291 (c) sodomy on a child, in violation of Section 76-5-403.1; or
+292 (d) an attempt to commit an offense listed in Subsections (4)(a) through (4)(c).
+293 Section 5. Section 76-5-404.3 is amended to read:
+294 76-5-404.3 . Aggravated sexual abuse of a child.
+295 (1)(a) As used in this section:
+296 (i) "Adult" means [the same as that term is defined in Section 76-5-404.1.] an
+297 individual 18 years old or older.
+298 (ii) "Child" means the same as that term is defined in Section 76-5-404.1.
+299 (iii) "Coresident" means an individual who:
+300 (A) resides or has resided in the same residence as another individual; and
+301 (B) is not the other individual's family relation, partner, or relative.
+302 (iv) "Family relation" means an individual who is related by blood or marriage to
+- 9 -
+
+H.B. 15 12-03 13:44
+303 another individual:
+304 (A) as the other individual's relative; or
+305 (B) through another type of familial relationship defined by consanguinity or
+306 affinity to the second degree.
+307 (v) "Parent" means an individual who:
+308 (A) has a parent-child relationship, as defined in Section 81-5-102, with a child;
+309 (B) is a foster parent of a child; or
+310 (C) is a stepparent of a child.
+311 (vi) "Partner" means an individual who:
+312 (A) is or was a spouse of another individual;
+313 (B) is or was living as if a spouse of another individual;
+314 (C) has or had one or more children in common with another individual;
+315 (D) is the biological parent of another individual's unborn minor child; or
+316 (E) is or was in a consensual sexual relationship with another individual.
+317 [(iii)] (vii) "Position of special trust" means[ the same as that term is defined in
+318 Section 76-5-404.1.] :
+319 (A) an adult who resides or has resided in the same residence as a child;
+320 (B) an adult athletic manager;
+321 (C) a babysitter;
+322 (D) a coach;
+323 (E) an adult coresident of a child's parent or legal guardian;
+324 (F) a counselor;
+325 (G) a doctor or physician;
+326 (H) an employer;
+327 (I) an adult family relation of a child's parent or legal guardian;
+328 (J) an instructor, professor, or teaching assistant at a public or private institution of
+329 higher education;
+330 (K) a legal guardian;
+331 (L) a parent;
+332 (M) an adult partner of a child's parent or legal guardian;
+333 (N) an adult recreational leader;
+334 (O) a relative;
+335 (P) a religious leader;
+336 (Q) an adult scout leader;
+- 10 -
+
+12-03 13:44 H.B. 15
+337 (R) an adult teacher or any adult who is employed by or volunteering at a public
+338 or private elementary school or secondary school;
+339 (S) an adult youth leader; or
+340 (T) any individual in a position of authority, other than those individuals listed in
+341 Subsections (1)(a)(vii)(A) through (S), that enables the individual to exercise
+342 undue influence over the child.
+343 (viii) "Relative" means a biological, adoptive, legal, half, foster, or step:
+344 (A) aunt;
+345 (B) grandparent;
+346 (C) sibling who is an adult; or
+347 (D) uncle.
+348 (b) Terms defined in Section 76-1-101.5 apply to this section.
+349 (2) An actor commits aggravated sexual abuse of a child if, in conjunction with the offense
+350 described in Subsection 76-5-404.1(2)(a), any of the following circumstances have been
+351 charged and admitted or found true in the action for the offense:
+352 (a) the actor committed the offense:
+353 (i) by the use of a dangerous weapon;
+354 (ii) by force, duress, violence, intimidation, coercion, menace, or threat of harm; or
+355 (iii) during the course of a kidnapping;
+356 (b) the actor caused bodily injury or severe psychological injury to the child during or as
+357 a result of the offense;
+358 (c) the actor was a stranger to the child or made friends with the child for the purpose of
+359 committing the offense;
+360 (d) the actor used, showed, or displayed pornography or caused the child to be
+361 photographed in a lewd condition during the course of the offense;
+362 (e) the actor, [prior to] before sentencing for this offense, was previously convicted of
+363 any sexual offense;
+364 (f) the actor committed the same or similar sexual act upon two or more individuals at
+365 the same time or during the same course of conduct;
+366 (g) the actor committed, in Utah or elsewhere, more than five separate acts, which if
+367 committed in Utah would constitute an offense described in this chapter, and were
+368 committed at the same time, or during the same course of conduct, or before or after
+369 the instant offense;
+370 (h) the actor occupied a position of special trust in relation to the child; or
+- 11 -
+
+H.B. 15 12-03 13:44
+371 (i) the actor encouraged, aided, allowed, or benefited from acts of prostitution or sexual
+372 acts by the child with any other individual, sexual performance by the child before
+373 any other individual, human trafficking, or human smuggling.
+374 (3) Except as provided in Subsection (6), a violation of Subsection (2) is a first degree
+375 felony punishable by a term of imprisonment of:
+376 (a) except as provided in Subsection (3)(b), (3)(c), or (4), not less than 15 years and
+377 which may be for life;
+378 (b) except as provided in Subsection (3)(c) or (4), life without parole, if the trier of fact
+379 finds that during the course of the commission of the aggravated sexual abuse of a
+380 child the defendant caused serious bodily injury to another; or
+381 (c) life without parole, if the trier of fact finds that at the time of the commission of the
+382 aggravated sexual abuse of a child, the defendant was previously convicted of a
+383 grievous sexual offense.
+384 (4) If, when imposing a sentence under Subsection (3)(a) or (b), a court finds that a lesser
+385 term than the term described in Subsection (3)(a) or (b) is in the interests of justice and
+386 states the reasons for this finding on the record, the court may impose a term of
+387 imprisonment of not less than:
+388 (a) for purposes of Subsection (3)(b), 15 years and which may be for life; or
+389 (b) for purposes of Subsection (3)(a) or (b):
+390 (i) 10 years and which may be for life; or
+391 (ii) six years and which may be for life.
+392 (5) The provisions of Subsection (4) do not apply if a defendant is sentenced under
+393 Subsection (3)(c).
+394 (6) Subsection (3)(b) or (3)(c) does not apply if the defendant was younger than 18 years
+395 old at the time of the offense.
+396 (7) Imprisonment under this section is mandatory in accordance with Section 76-3-406.
+397 Section 6. Section 76-5-406 is amended to read:
+398 76-5-406 . Sexual offenses against the victim without consent of victim --
+399 Circumstances.
+400 (1) As used in this section:
+401 (a) "Health professional" means an individual who is licensed or who holds the
+402 individual out to be licensed, or who otherwise provides professional physical or
+403 mental health services, diagnosis, treatment, or counseling, including an athletic
+404 trainer, physician, osteopathic physician, physician assistant, nurse, dentist, physical
+- 12 -
+
+12-03 13:44 H.B. 15
+405 therapist, chiropractor, mental health therapist, social service worker, clinical social
+406 worker, certified social worker, marriage and family therapist, professional
+407 counselor, psychiatrist, psychologist, psychiatric mental health nurse specialist, or
+408 substance abuse counselor.
+409 (b) "Religious counselor" means a minister, priest, rabbi, bishop, or other recognized
+410 member of the clergy.
+411 (c) "To retaliate" includes threats of physical force, kidnapping, or extortion.
+412 (2) An act of sexual intercourse, rape, attempted rape, rape of a child, attempted rape of a
+413 child, object rape, attempted object rape, object rape of a child, attempted object rape of
+414 a child, forcible sodomy, attempted forcible sodomy, sodomy on a child, attempted
+415 sodomy on a child, forcible sexual abuse, attempted forcible sexual abuse, sexual abuse
+416 of a child, attempted sexual abuse of a child, aggravated sexual abuse of a child,
+417 attempted aggravated sexual abuse of a child, or simple sexual abuse is without consent
+418 of the victim under any of the following circumstances:
+419 (a) the victim expresses lack of consent through words or conduct;
+420 (b) the actor overcomes the victim through the actual application of physical force or
+421 violence;
+422 (c) the actor is able to overcome the victim through concealment or by the element of
+423 surprise;
+424 (d)(i) the actor coerces the victim to submit by threatening to retaliate in the
+425 immediate future against the victim or any other person, and the victim perceives
+426 at the time that the actor has the ability to execute this threat; or
+427 (ii) the actor coerces the victim to submit by threatening to retaliate in the future
+428 against the victim or any other person, and the victim believes at the time that the
+429 actor has the ability to execute this threat;
+430 (e) the actor knows the victim is unconscious, unaware that the act is occurring, or is
+431 physically unable to resist;
+432 (f) the actor knows or reasonably should know that the victim has a mental disease or
+433 defect, which renders the victim unable to:
+434 (i) appraise the nature of the act;
+435 (ii) resist the act;
+436 (iii) understand the possible consequences to the victim's health or safety; or
+437 (iv) appraise the nature of the relationship between the actor and the victim;
+438 (g) the actor knows that the victim participates because the victim erroneously believes
+- 13 -
+
+H.B. 15 12-03 13:44
+439 that the actor is someone else;
+440 (h) the actor intentionally impaired the power of the victim to appraise or control [his or
+441 her] the victim's conduct by administering any substance without the victim's
+442 knowledge;
+443 (i) the victim is younger than 14 years [of age] old;
+444 (j) the victim is younger than 18 years [of age] old and at the time of the offense the actor
+445 was the victim's parent, stepparent, adoptive parent, or legal guardian or occupied a
+446 position of special trust in relation to the victim as defined in Section [76-5-404.1]
+447 76-5-404.3;
+448 (k) the victim is 14 years [of age] old or older, but younger than 18 years [of age] old, and
+449 the actor is more than three years older than the victim and entices or coerces the
+450 victim to submit or participate, under circumstances not amounting to the force or
+451 threat required under Subsection (2)(b) or (d); or
+452 (l) the actor is a health professional or religious counselor, the act is committed under
+453 the guise of providing professional diagnosis, counseling, or treatment, and at the
+454 time of the act the victim reasonably believed that the act was for medically or
+455 professionally appropriate diagnosis, counseling, or treatment to the extent that
+456 resistance by the victim could not reasonably be expected to have been manifested.
+457 (3) Consent to any sexual act or prior consensual activity between or with any party does
+458 not necessarily constitute consent to any other sexual act. Consent may be initially given
+459 but may be withdrawn through words or conduct at any time [prior to] before or during
+460 sexual activity.
+461 Section 7. Section 76-5b-204.1 is amended to read:
+462 76-5b-204.1 . Aggravated sexual extortion.
+463 (1)(a) As used in this section:
+464 (i) "Adult" means an individual 18 years old or older.
+465 (ii) "Child" means an individual under 18 years old.
+466 (iii) "Position of special trust" means the same as that term is defined in Section [
+467 76-5-404.1] 76-5-404.3.
+468 (b) Terms defined in Section 76-1-101.5 apply to this section.
+469 (2) An actor commits aggravated sexual extortion when, in conjunction with the offense
+470 described in Subsection 76-5b-204(2), any of the following circumstances have been
+471 charged and admitted or found true in the action for the offense:
+472 (a) the victim is a child or vulnerable adult;
+- 14 -
+
+12-03 13:44 H.B. 15
+473 (b) the offense was committed by the use of a dangerous weapon or by violence,
+474 intimidation, menace, fraud, or threat of physical harm, or was committed during the
+475 course of a kidnapping;
+476 (c) the victim suffered bodily injury or severe psychological injury during, or as a result
+477 of, the offense;
+478 (d) the actor was a stranger to the victim, or became a friend of the victim, for the
+479 purpose of committing the offense;
+480 (e) the actor, before sentencing for the offense, was previously convicted of any sexual
+481 offense;
+482 (f) the actor occupied a position of special trust in relation to the victim;
+483 (g) the actor encouraged, aided, allowed, or benefited from:
+484 (i) acts of prostitution or sexual acts by the victim with any other individual;
+485 (ii) a sexual performance by the victim before any other individual; or
+486 (iii) human trafficking or human smuggling; or
+487 (h) the actor caused the penetration, however slight, of the genital or anal opening of the
+488 victim by any part or parts of the human body, or by any other object.
+489 (3)(a) If the actor is an adult:
+490 (i) a violation of Subsection (2) in which the victim is a child or a vulnerable adult is
+491 a first degree felony with a mandatory fine of not less than $20,000;
+492 (ii) a violation of Subsection (2)(c) in which the victim is an adult who is not a
+493 vulnerable adult is a first degree felony with a mandatory fine of not less than
+494 $20,000; or
+495 (iii) a violation of Subsection (2)(b), (d), (e), (f), (g), or (h) in which the victim is an
+496 adult who is not a vulnerable adult is a second degree felony with a mandatory
+497 fine of not less than $10,000.
+498 (b) If the actor is a child, a violation of Subsection (2) is a third degree felony if there is
+499 more than a two-year age gap between the actor and the victim.
+500 (4) Upon a conviction for a violation of Subsection (2), the court shall order the imposition
+501 of at least the applicable minimum fine amount described in Subsection (3)(a) and may
+502 not waive or suspend the fine.
+503 (5) This section does not preclude an actor from being charged and convicted of a separate
+504 criminal act if the actor commits the separate criminal act while the actor violates or
+505 attempts to violate this section.
+506 (6) An interactive computer service, as defined in 47 U.S.C. Sec. 230, is not subject to
+- 15 -
+
+H.B. 15 12-03 13:44
+507 liability under this section related to content provided by a user of the interactive
+508 computer service.
+509 Section 8. Effective Date.
+510 This bill takes effect on May 5, 2027.
+- 16 -

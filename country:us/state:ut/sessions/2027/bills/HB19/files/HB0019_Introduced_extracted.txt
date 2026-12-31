@@ -1,0 +1,561 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-03 15:33 H.B. 19
+1 Criminal Penalty Adjustments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Ryan D. Wilcox
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Law Enforcement and Criminal Justice Interim Committee recommended this bill.
+6 Legislative Vote: 11 voting for 0 voting against 3 absent
+7 General Description:
+8 This bill amends criminal penalties.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ reduces certain penalties related to failing to file certain information by state office
+12 candidates, legislative office candidates, current public office holders, and school board
+13 office candidates;
+1 4 ▸ reduces certain penalties for the unlawful sale or furnishing liquor from a third degree
+15 felony to a class A misdemeanor;
+1 6 ▸ reduces the penalty for unlawful consumption of liquor in a public place from a class C
+17 misdemeanor to an infraction;
+1 8 ▸ reduces the penalty for unlawfully providing certain information regarding the
+19 educator-protector program from a class A misdemeanor to a class B misdemeanor;
+2 0 ▸ reduces the penalty for illegally using or defacing the seal of the State of Utah, from a
+21 third degree felony to a class A misdemeanor;
+2 2 ▸ reduces the penalty for certain conduct related to gates on class B and D roads from a
+23 class B misdemeanor to a class C misdemeanor;
+2 4 ▸ repeals a class C misdemeanor penalty applicable to a violation of Title 26B, Chapter 5,
+25 Part 3, Utah State Hospital and Other Mental Health Facilities; and
+2 6 ▸ makes technical and conforming changes.
+27 Money Appropriated in this Bill:
+28 None
+29 Other Special Clauses:
+30 None
+H.B.
+19
+
+H.B. 19 12-03 15:33
+31 Utah Code Sections Affected:
+32 AMENDS:
+33 20A-11-206, as last amended by Laws of Utah 2025, Chapter 448
+34 20A-11-305, as last amended by Laws of Utah 2025, Chapter 448
+35 20A-11-403, as last amended by Laws of Utah 2025, Chapter 448
+36 20A-11-1305, as last amended by Laws of Utah 2025, Chapter 448
+37 26B-5-324, as renumbered and amended by Laws of Utah 2023, Chapter 308
+38 32B-4-401, as last amended by Laws of Utah 2016, Chapter 266
+39 32B-4-421, as enacted by Laws of Utah 2010, Chapter 276
+40 53-22-107, as last amended by Laws of Utah 2026, Chapter 170
+41 67-1a-7, as last amended by Laws of Utah 2026, Chapter 329
+42 72-7-106, as last amended by Laws of Utah 2003, Chapter 239
+43 REPEALS:
+44 26B-5-323, as renumbered and amended by Laws of Utah 2023, Chapter 308
+45
+46 Be it enacted by the Legislature of the state of Utah:
+47 Section 1. Section 20A-11-206 is amended to read:
+48 20A-11-206 . State office candidate -- Failure to file reports -- Penalties.
+49 (1) A state office candidate who fails to file a financial statement before the deadline is
+50 subject to a fine imposed in accordance with Section 20A-11-1005.
+51 (2) If a state office candidate fails to file an interim report described in Subsections
+52 20A-11-204(2)(b) through (d), the lieutenant governor may send an electronic notice to
+53 the state office candidate and the political party of which the state office candidate is a
+54 member, if any, that states:
+55 (a) that the state office candidate failed to timely file the report; and
+56 (b) that, if the state office candidate fails to file the report within 24 hours after the
+57 deadline for filing the report, the state office candidate will be disqualified and the
+58 political party will not be permitted to replace the candidate.
+59 (3)(a) The lieutenant governor shall disqualify a state office candidate and inform the
+60 county clerk and other appropriate election officials that the state office candidate is
+61 disqualified if the state office candidate fails to file an interim report described in
+62 Subsections 20A-11-204(2)(b) through (d) within 24 hours after the deadline for
+63 filing the report.
+64 (b) The political party of a state office candidate who is disqualified under Subsection
+- 2 -
+
+12-03 15:33 H.B. 19
+65 (3)(a) may not replace the state office candidate.
+66 (4) If a state office candidate is disqualified under Subsection (3)(a), the election officer
+67 shall:
+68 (a) notify every opposing candidate for the state office that the state office candidate is
+69 disqualified;
+70 (b) send an email notification to each voter who is eligible to vote in the state office race
+71 for whom the lieutenant governor has an email address informing the voter that the
+72 state office candidate is disqualified and that votes cast for the state office candidate
+73 will not be counted;
+74 (c) post notice of the disqualification on the lieutenant governor's website; and
+75 (d) if practicable, remove the state office candidate's name from the ballot.
+76 (5) An election officer may fulfill the requirement described in Subsection (4) in relation to
+77 a mailed ballot, including a military or overseas ballot, by including with the ballot a
+78 written notice directing the voter to the lieutenant governor's website to inform the voter
+79 whether a candidate on the ballot is disqualified.
+80 (6) A state office candidate is not disqualified if:
+81 (a) the state office candidate timely files the reports described in Subsections
+82 20A-11-204(2)(b) through (d) no later than 24 hours after the applicable deadlines for
+83 filing the reports;
+84 (b) the reports are completed, detailing accurately and completely the information
+85 required by this part except for inadvertent omissions or insignificant errors or
+86 inaccuracies; and
+87 (c) the omissions, errors, or inaccuracies described in Subsection (6)(b) are corrected in
+88 an amended report or the next scheduled report.
+89 (7)(a) Within 60 calendar days after a deadline for the filing of a summary report, the
+90 lieutenant governor shall review each filed summary report to ensure that:
+91 (i) each state office candidate that is required to file a summary report has filed one;
+92 and
+93 (ii) each summary report contains the information required by this part.
+94 (b) If it appears that any state office candidate has failed to file the summary report
+95 required by law, if it appears that a filed summary report does not conform to the law,
+96 or if the lieutenant governor has received a written complaint alleging a violation of
+97 the law or the falsity of any summary report, the lieutenant governor shall, no later
+98 than the first business day that is at least five days after the day on which the
+- 3 -
+
+H.B. 19 12-03 15:33
+99 lieutenant governor discovers the violation or receives the written complaint, notify
+100 the state office candidate of the violation or written complaint and direct the state
+101 office candidate to file a summary report correcting the problem.
+102 (c)(i) It is unlawful for a state office candidate to fail to file or amend a summary
+103 report within seven calendar days after receiving notice from the lieutenant
+104 governor described in this Subsection (7).
+105 (ii) Each state office candidate who violates Subsection (7)(c)(i) is guilty of a class [
+106 B] C misdemeanor.
+107 (iii) The lieutenant governor shall report all violations of Subsection (7)(c)(i) to the
+108 attorney general.
+109 (iv) In addition to the criminal penalty described in Subsection (7)(c)(ii), the
+110 lieutenant governor shall impose a civil fine of $100 against a state office
+111 candidate who violates Subsection (7)(c)(i).
+112 Section 2. Section 20A-11-305 is amended to read:
+113 20A-11-305 . Legislative office candidate -- Failure to file report -- Penalties.
+114 (1) A legislative office candidate who fails to file a financial statement before the deadline
+115 is subject to a fine imposed in accordance with Section 20A-11-1005.
+116 (2) If a legislative office candidate fails to file an interim report described in Subsections
+117 20A-11-303(2)(b) through (d), the lieutenant governor may send an electronic notice to
+118 the legislative office candidate and the political party of which the legislative office
+119 candidate is a member, if any, that states:
+120 (a) that the legislative office candidate failed to timely file the report; and
+121 (b) that, if the legislative office candidate fails to file the report within 24 hours after the
+122 deadline for filing the report, the legislative office candidate will be disqualified and
+123 the political party will not be permitted to replace the candidate.
+124 (3)(a) The lieutenant governor shall disqualify a legislative office candidate and inform
+125 the county clerk and other appropriate election officials that the legislative office
+126 candidate is disqualified if the legislative office candidate fails to file an interim
+127 report described in Subsections 20A-11-303(2)(b) through (d) within 24 hours after
+128 the deadline for filing the report.
+129 (b) The political party of a legislative office candidate who is disqualified under
+130 Subsection (3)(a) may not replace the legislative office candidate.
+131 (4) If a legislative office candidate is disqualified under Subsection (3)(a), the election
+132 officer shall:
+- 4 -
+
+12-03 15:33 H.B. 19
+133 (a) notify every opposing candidate for the legislative office that the legislative office
+134 candidate is disqualified;
+135 (b) send an email notification to each voter who is eligible to vote in the legislative
+136 office race for whom the election officer has an email address informing the voter
+137 that the legislative office candidate is disqualified and that votes cast for the
+138 legislative office candidate will not be counted;
+139 (c) post notice of the disqualification on the election officer's website; and
+140 (d) if practicable, remove the legislative office candidate's name from the ballot.
+141 (5) An election officer may fulfill the requirement described in Subsection (4) in relation to
+142 a mailed ballot, including a military or overseas ballot, by including with the ballot a
+143 written notice directing the voter to the election officer's website to inform the voter
+144 whether a candidate on the ballot is disqualified.
+145 (6) A legislative office candidate is not disqualified if:
+146 (a) the legislative office candidate files the reports described in Subsections
+147 20A-11-303(2)(b) through (d) no later than 24 hours after the applicable deadlines for
+148 filing the reports;
+149 (b) the reports are completed, detailing accurately and completely the information
+150 required by this part except for inadvertent omissions or insignificant errors or
+151 inaccuracies; and
+152 (c) the omissions, errors, or inaccuracies described in Subsection (6)(b) are corrected in
+153 an amended report or the next scheduled report.
+154 (7)(a) Within 60 calendar days after a deadline for the filing of a summary report, the
+155 lieutenant governor shall review each filed summary report to ensure that:
+156 (i) each legislative office candidate that is required to file a summary report has filed
+157 one; and
+158 (ii) each summary report contains the information required by this part.
+159 (b) If it appears that any legislative office candidate has failed to file the summary report
+160 required by law, if it appears that a filed summary report does not conform to the law,
+161 or if the lieutenant governor has received a written complaint alleging a violation of
+162 the law or the falsity of any summary report, the lieutenant governor shall, no later
+163 than the first business day that is at least five calendar days after the day on which the
+164 lieutenant governor discovers the violation or receives the written complaint, notify
+165 the legislative office candidate of the violation or written complaint and direct the
+166 legislative office candidate to file a summary report correcting the problem.
+- 5 -
+
+H.B. 19 12-03 15:33
+167 (c)(i) It is unlawful for a legislative office candidate to fail to file or amend a
+168 summary report within seven calendar days after receiving notice from the
+169 lieutenant governor described in this Subsection (7).
+170 (ii) Each legislative office candidate who violates Subsection (7)(c)(i) is guilty of a
+171 class [B] C misdemeanor.
+172 (iii) The lieutenant governor shall report all violations of Subsection (7)(c)(i) to the
+173 attorney general.
+174 (iv) In addition to the criminal penalty described in Subsection (7)(c)(ii), the
+175 lieutenant governor shall impose a civil fine of $100 against a legislative office
+176 candidate who violates Subsection (7)(c)(i).
+177 Section 3. Section 20A-11-403 is amended to read:
+178 20A-11-403 . Failure to file -- Penalties.
+179 (1) Within 60 calendar days after a deadline for the filing of a summary report, the
+180 lieutenant governor shall review each filed summary report to ensure that:
+181 (a) each officeholder that is required to file a summary report has filed one; and
+182 (b) each summary report contains the information required by this part.
+183 (2) If it appears that any officeholder has failed to file the summary report required by law,
+184 if it appears that a filed summary report does not conform to the law, or if the lieutenant
+185 governor has received a written complaint alleging a violation of the law or the falsity of
+186 any summary report, the lieutenant governor shall, if the lieutenant governor determines
+187 that a violation has occurred:
+188 (a) impose a fine against the filing entity in accordance with Section 20A-11-1005; and
+189 (b) no later than the first business day that is at least five calendar days after the day on
+190 which the lieutenant governor discovers the violation or receives the written
+191 complaint, notify the officeholder of the violation or written complaint and direct the
+192 officeholder to file a summary report correcting the problem.
+193 (3)(a) It is unlawful for any officeholder to fail to file or amend a summary report within
+194 seven calendar days after receiving notice from the lieutenant governor under this
+195 section.
+196 (b) Each officeholder who violates Subsection (3)(a) is guilty of a class [B] C
+197 misdemeanor.
+198 (c) The lieutenant governor shall report all violations of Subsection (3)(a) to the attorney
+199 general.
+200 (d) In addition to the criminal penalty described in Subsection (3)(b), the lieutenant
+- 6 -
+
+12-03 15:33 H.B. 19
+201 governor shall impose a civil fine of $100 against an officeholder who violates
+202 Subsection (3)(a).
+203 Section 4. Section 20A-11-1305 is amended to read:
+204 20A-11-1305 . School board office candidate -- Failure to file statement --
+205 Penalties.
+206 (1) A school board office candidate who fails to file a financial statement by the deadline is
+207 subject to a fine imposed in accordance with Section 20A-11-1005.
+208 (2) If a school board office candidate fails to file an interim report described in Subsections
+209 20A-11-1303(1)(c)(i) through (iv), the lieutenant governor may send an electronic notice
+210 to the school board office candidate and the political party of which the school board
+211 office candidate is a member, if any, that states:
+212 (a) that the school board office candidate failed to timely file the report; and
+213 (b) that, if the school board office candidate fails to file the report within 24 hours after
+214 the deadline for filing the report, the school board office candidate will be
+215 disqualified and the political party will not be permitted to replace the candidate.
+216 (3)(a) The lieutenant governor shall disqualify a school board office candidate and
+217 inform the county clerk and other appropriate election officials that the school board
+218 office candidate is disqualified if the school board office candidate fails to file an
+219 interim report described in Subsections 20A-11-1303(1)(c)(i) through (iv) within 24
+220 hours after the deadline for filing the report.
+221 (b) The political party of a school board office candidate who is disqualified under
+222 Subsection (3)(a) may not replace the school board office candidate.
+223 (4) If a school board office candidate is disqualified under Subsection (3)(a), the election
+224 officer shall:
+225 (a) notify every opposing candidate for the school board office that the school board
+226 office candidate is disqualified;
+227 (b) send an email notification to each voter who is eligible to vote in the school board
+228 office race for whom the election officer has an email address informing the voter
+229 that the school board office candidate is disqualified and that votes cast for the school
+230 board office candidate will not be counted;
+231 (c) post notice of the disqualification on the election officer's website; and
+232 (d) if practicable, remove the school board office candidate's name from the ballot.
+233 (5) An election officer may fulfill the requirement described in Subsection (4) in relation to
+234 a mailed ballot, including a military or overseas ballot, by including with the ballot a
+- 7 -
+
+H.B. 19 12-03 15:33
+235 written notice directing the voter to the election officer's website to inform the voter
+236 whether a candidate on the ballot is disqualified.
+237 (6) A school board office candidate is not disqualified if:
+238 (a) the school board office candidate files the reports described in Subsections
+239 20A-11-1303(1)(c)(i) through (iv) no later than 24 hours after the applicable
+240 deadlines for filing the reports;
+241 (b) the reports are completed, detailing accurately and completely the information
+242 required by this part except for inadvertent omissions or insignificant errors or
+243 inaccuracies; and
+244 (c) the omissions, errors, or inaccuracies described in Subsection (6)(b) are corrected in
+245 an amended report or the next scheduled report.
+246 (7)(a) Within 60 calendar days after a deadline for the filing of a summary report, the
+247 lieutenant governor shall review each filed summary report to ensure that:
+248 (i) each school board office candidate who is required to file a summary report has
+249 filed the report; and
+250 (ii) each summary report contains the information required by this part.
+251 (b) If it appears that a school board office candidate has failed to file the summary report
+252 required by law, if it appears that a filed summary report does not conform to the law,
+253 or if the lieutenant governor has received a written complaint alleging a violation of
+254 the law or the falsity of any summary report, the lieutenant governor shall, the first
+255 business day that is at least five calendar days after the day on which the lieutenant
+256 governor discovers the violation or receives the written complaint, notify the school
+257 board office candidate of the violation or written complaint and direct the school
+258 board office candidate to file a summary report correcting the problem.
+259 (c)(i) It is unlawful for a school board office candidate to fail to file or amend a
+260 summary report within seven calendar days after receiving the notice described in
+261 Subsection [ ](7)(b) from the lieutenant governor.
+262 (ii) Each school board office candidate who violates Subsection [ ](7)(c)(i) is guilty
+263 of a class [B] C misdemeanor.
+264 (iii) The lieutenant governor shall report all violations of Subsection [ ](7)(c)(i) to the
+265 attorney general.
+266 (iv) In addition to the criminal penalty described in Subsection (7)(c)(ii), the
+267 lieutenant governor shall impose a civil fine of $100 against a school board office
+268 candidate who violates Subsection (7)(c)(i).
+- 8 -
+
+12-03 15:33 H.B. 19
+269 Section 5. Section 26B-5-324 is amended to read:
+270 26B-5-324 . Local mental health authority -- Supervision and treatment of
+271 persons with a mental illness.
+272 (1) Each local mental health authority has responsibility for supervision and treatment of
+273 persons with a mental illness who have been committed to its custody under the
+274 provisions of this part, whether residing in the state hospital or elsewhere.
+275 (2) The division, in administering and supervising the security responsibilities of the state
+276 hospital under its authority provided by Section 26B-5-303, shall enforce Sections
+277 26B-5-320 through [26B-5-323] 26B-5-322 and Section 26B-5-342 to the extent they
+278 pertain to the state hospital.
+279 Section 6. Section 32B-4-401 is amended to read:
+280 32B-4-401 . Unlawful sale or furnishing.
+281 (1) It is unlawful for a retail licensee, a permittee, or staff of a retail licensee or permittee to
+282 keep for sale, or to directly or indirectly, sell, offer for sale, or furnish to another, an
+283 alcoholic product, except as otherwise provided by this title.
+284 (2) It is unlawful for a person in the business of selling liquor, a manufacturer, a supplier,
+285 an importer of liquor, or staff of the person, manufacturer, supplier, or importer to sell,
+286 ship, transport, or cause to be sold, shipped, or transported liquor from an out-of-state
+287 location directly or indirectly into this state except to the extent authorized by this title to:
+288 (a) the department;
+289 (b) a military installation;
+290 (c) a holder of a special use permit, to the extent authorized in the special use permit; or
+291 (d) a liquor warehouser licensee licensed to distribute and transport liquor to:
+292 (i) the department; or
+293 (ii) an out-of-state wholesaler or retailer.
+294 (3)(a) It is unlawful for a person in the business of selling beer, a manufacturer, a
+295 supplier, an importer of beer, or staff of the person, manufacturer, or importer to sell,
+296 ship, transport, or cause to be sold, shipped, or transported beer from an out-of-state
+297 location directly or indirectly into this state except to the extent authorized by this
+298 title to:
+299 (i) a beer wholesaler licensee;
+300 (ii) a military installation; or
+301 (iii) a holder of a special use permit, to the extent authorized in the special use permit.
+302 (b) Subsection (3)(a) does not preclude a small brewer that holds a certificate of
+- 9 -
+
+H.B. 19 12-03 15:33
+303 approval from selling, shipping, or transporting beer to the extent authorized by
+304 Subsection 32B-11-503(5) directly to:
+305 (i) a beer retailer; or
+306 (ii) an event permittee.
+307 (4)(a) It is unlawful for a manufacturer, supplier, or importer of liquor in this state, or
+308 staff of the manufacturer, supplier, or importer to sell, ship, transport, or cause to be
+309 sold, shipped, or transported liquor directly or indirectly to a person in this state
+310 except to the extent authorized by this title to:
+311 (i) the department;
+312 (ii) a military installation;
+313 (iii) a holder of a special use permit, to the extent authorized in the special use
+314 permit; or
+315 (iv) a liquor warehouser licensee who is licensed to distribute and transport liquor to:
+316 (A) the department; or
+317 (B) an out-of-state wholesaler or retailer.
+318 (b) Subsection (4)(a) does not preclude a winery manufacturing licensee located in this
+319 state from selling wine to a person on its winery premises:
+320 (i) to the extent authorized by Subsection 32B-11-303(4); or
+321 (ii) under a package agency issued by the commission on the winery premises.
+322 (c) Subsection (4)(a) does not preclude a distillery manufacturing licensee located in this
+323 state from selling liquor on its distillery premises:
+324 (i) to the extent authorized in Subsection 32B-11-403(5); or
+325 (ii) under a package agency issued by the commission on the distillery premises.
+326 (d) Subsection (4)(a) does not preclude a brewery manufacturing licensee located in this
+327 state from selling heavy beer or flavored malt beverages on its brewery premises:
+328 (i) to the extent authorized under Subsection 32B-11-503(4); or
+329 (ii) under a package agency issued by the commission on its brewery premises.
+330 (5)(a) It is unlawful for a manufacturer, supplier, or importer of beer in this state, or staff
+331 of the manufacturer, supplier, or importer to sell, ship, transport, or cause to be sold,
+332 shipped, or transported beer directly or indirectly to a person in this state except to
+333 the extent authorized by this title to:
+334 (i) a beer wholesaler licensee;
+335 (ii) a military installation; or
+336 (iii) a holder of a special use permit, to the extent authorized in the special use permit.
+- 10 -
+
+12-03 15:33 H.B. 19
+337 (b) Subsection (5)(a) does not preclude:
+338 (i) a small brewer who is a brewery manufacturing licensee located in this state from
+339 selling, shipping, and transporting beer to the extent authorized by Subsection
+340 32B-11-503(5) directly to one of the following in this state:
+341 (A) a beer retailer; or
+342 (B) an event permittee; or
+343 (ii) a brewery manufacturing licensee from selling beer to a person on its
+344 manufacturing premises under Subsection 32B-11-503(4)(c).
+345 (6) It is unlawful for a person other than a person described in Subsection (2) or (3) to sell,
+346 ship, transport, or cause to be sold, shipped, or transported an alcoholic product from an
+347 out-of-state location directly or indirectly into this state, except as otherwise provided by
+348 this title.
+349 (7) It is unlawful for a person in this state other than a person described in Subsection (4) or
+350 (5) to sell, ship, transport, or cause to be sold, shipped, or transported an alcoholic
+351 product directly or indirectly to another person in this state, except as otherwise
+352 provided by this title.
+353 (8)(a) A violation of Subsection (1) is a class B misdemeanor, except when otherwise
+354 provided by this title.
+355 (b) A violation of Subsection (2), (3), (4), or (5) is a [third degree felony] class A
+356 misdemeanor.
+357 (c) A violation of Subsection (6) or (7) is a class B misdemeanor.
+358 Section 7. Section 32B-4-421 is amended to read:
+359 32B-4-421 . Unlawful consumption in public place.
+360 (1) A person may not consume liquor in a public building, park, or stadium, except as
+361 provided by this title.
+362 (2) A violation of this section is [a class C misdemeanor] an infraction.
+363 Section 8. Section 53-22-107 is amended to read:
+364 53-22-107 . Educator-Protector Program.
+365 (1) As used in this section:
+366 (a) "Annual classroom response training" means a training for a school employee:
+367 (i) that is held at least once a year and is administered, at no cost to a school
+368 employee, by the individual identified by the county sheriff as described in
+369 Section 53-22-103; and
+370 (ii) where the school employee is trained:
+- 11 -
+
+H.B. 19 12-03 15:33
+371 (A) on how to defend a classroom against active threats emphasizing the school
+372 employee's role in stationary defense; and
+373 (B) on the safe loading, unloading, storage, and carrying of firearms in a school
+374 setting.
+375 (b) "Bureau" means the Bureau of Criminal Identification created in Section 53-10-201.
+376 (c) "Local education agency" means the same as that term is defined in Section
+377 53E-1-102.
+378 (d) "Program" means the Educator-Protector Program created under this section.
+379 (e) "School employee" means the same as that term is defined in Section 53-22-105.
+380 (2) There is created the Educator-Protector Program to incentivize a school employee to
+381 responsibly secure or carry a firearm on the grounds of the school where the school
+382 employee is employed.
+383 (3)(a) To participate in the program, a school employee shall:
+384 (i) have completed an annual classroom response training within six months before
+385 the day on which the school employee joins the program;
+386 (ii) have a valid concealed carry permit issued under Title 53, Chapter 5a, Part 3,
+387 Concealed Firearm Permits; and
+388 (iii) certify to the department that:
+389 (A) the school employee satisfies the requirements described in Subsections
+390 (3)(a)(i) and (3)(a)(ii); and
+391 (B) if applicable, intends to securely store or carry a firearm on the grounds of a
+392 school where the school employee is employed.
+393 (b) After joining the program, to retain the school employee's active status in the
+394 program, a school employee shall:
+395 (i) participate in annual classroom response training; and
+396 (ii) comply with any rules established by the department in accordance with
+397 Subsection (10).
+398 (4)(a) The state security chief shall:
+399 (i) track each school employee that participates in the program by collecting a
+400 photograph, name, and contact information for each school employee;
+401 (ii) make the information described in Subsection (4)(a)(i) readily available to each
+402 law enforcement agency in the state; and
+403 (iii) provide reasonable reimbursement, using funds appropriated by the Legislature,
+404 to a county sheriff for providing a school employee with annual classroom
+- 12 -
+
+12-03 15:33 H.B. 19
+405 response training.
+406 (b) The state security chief shall categorize the information described in Subsection
+407 (4)(a)(i) by school.
+408 (5) A school employee participating in the program:
+409 (a) may store the school employee's firearm on the grounds of a school only if:
+410 (i) the firearm is stored in a biometric gun safe;
+411 (ii) the biometric gun safe is located in the school employee's classroom or office; and
+412 (iii) the school employee is physically present on the grounds of the school while the
+413 firearm is stored in the biometric gun safe; and
+414 (b) shall carry the school employee's firearm in a concealed manner unless during an
+415 active threat.
+416 (6) This section does not prohibit an individual who has a valid concealed carry permit but
+417 is not participating in the program from carrying firearms on the grounds of a school as
+418 described in Subsection 76-11-205(4).
+419 (7)(a) A school employee who has active status in the program is not liable for any civil
+420 damages or penalties if the school employee:
+421 (i) when carrying or storing a firearm:
+422 (A) is acting in good faith; and
+423 (B) is not grossly negligent; or
+424 (ii) threatens, draws, or otherwise uses a firearm reasonably believing the action to be
+425 necessary in compliance with Section 76-2-402.
+426 (b) A local education agency is not liable for civil damages or penalties resulting from a
+427 school employee who is participating in the program carrying, using, or storing a
+428 firearm at a school.
+429 (8) A local education agency may not prevent a school employee from participating in the
+430 program under this section.
+431 (9)(a) Any information or record created detailing a school employee's participation in
+432 the program is:
+433 (i) a private, controlled, or protected record under Title 63G, Chapter 2, Government
+434 Records Access and Management Act; and
+435 (ii) available only to:
+436 (A) the state security chief;
+437 (B) school guardians under Section 53-22-105 at the same school;
+438 (C) a local law enforcement agency that would respond to the school in case of an
+- 13 -
+
+H.B. 19 12-03 15:33
+439 emergency; and
+440 (D) the individual identified by the county sheriff as described in Section
+441 53-22-103.
+442 (b) The information or record described in Subsection (9)(a) includes the information
+443 described in Subsection (4)(a)(i) and any personal identifying information of a school
+444 employee participating in the program collected or obtained during annual classroom
+445 response training.
+446 (c) An individual who intentionally or knowingly provides the information described in
+447 Subsection (9)(a) to an individual or entity not listed in Subsection (9)(a)(ii) is guilty
+448 of a class [A] B misdemeanor.
+449 (10) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+450 department may adopt rules to administer this section.
+451 Section 9. Section 67-1a-7 is amended to read:
+452 67-1a-7 . Use and custody of The Great Seal of the State of Utah -- Penalty for
+453 misuse or defacing -- Rulemaking authority.
+454 (1) As used in this section, "seal" means the Great Seal of the State of Utah, established in
+455 Utah Constitution, Article VII, Section 20.
+456 (2) In accordance with Utah Constitution, Article VII, Section 20, the Legislature
+457 designates the lieutenant governor as the officer responsible to keep the seal.
+458 (3) In accordance with the requirements of law, the lieutenant governor, or the lieutenant
+459 governor's designee, is authorized to use or affix the seal to any document.
+460 (4) A person who illegally uses the seal, or who defaces the seal, is guilty of a [third degree
+461 felony] class A misdemeanor.
+462 (5) The director of elections, within the Office of the Lieutenant Governor, may make rules,
+463 in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, that:
+464 (a) regulate the use and application of the seal;
+465 (b) establish permitted and prohibited uses of the seal; and
+466 (c) establish requirements for obtaining authorization to use the seal or a replica of the
+467 seal.
+468 Section 10. Section 72-7-106 is amended to read:
+469 72-7-106 . Gates on class B and D roads.
+470 (1) As used in this section, "county road" means:
+471 (a) a class B road as defined in Section 72-3-103; and
+472 (b) a class D road as defined in Section 72-3-105.
+- 14 -
+
+12-03 15:33 H.B. 19
+473 (2) The county executive of a county may authorize the erection or maintenance of a gate
+474 on a county road in order to avoid the necessity of building highway fences.
+475 (3) The person for whose immediate benefit a gate is erected or maintained shall in all cases
+476 bear the expense.
+477 (4) Nothing contained in Section 72-7-105 shall be construed to prohibit a person from
+478 placing an unlocked, nonrestrictive gate across a county road, or maintaining the same,
+479 with the authorization of the county executive of that county.
+480 (5)(a) A gate is not allowed on a county road unless authorized by the county executive
+481 in accordance with the provisions of this section.
+482 (b) If the expense of the erection and maintenance of the gate is not paid or if a lock or
+483 other device is placed upon the gate so as to make it restrictive, the county executive
+484 of that county shall notify the responsible party that county approval is terminated
+485 and the gate is considered to be an obstruction under Section 72-7-105.
+486 (6) The placement or maintenance of a gate with the authorization of the county executive
+487 across a county road does not constitute or establish an abandonment under Section
+488 72-5-105 or 72-5-305 by the county and does not establish an easement on behalf of the
+489 person establishing the gate.
+490 (7) A person who commits any of the following acts is guilty of a class [B] C misdemeanor
+491 and is liable for all damages suffered by a party as a result of the acts:
+492 (a) leaves open a gate, erected or maintained under this section;
+493 (b) unnecessarily drives over the ground adjoining the highway on which a gate is
+494 erected;
+495 (c) places a lock or other restrictive device on a gate; or
+496 (d) violates a rule or regulation of a county legislative body relating to the gates within
+497 the county.
+498 Section 11. Repealer.
+499 This bill repeals:
+500 Section 26B-5-323, Violations of this part -- Penalty.
+501 Section 12. Effective Date.
+502 This bill takes effect on May 5, 2027.
+- 15 -

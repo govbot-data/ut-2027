@@ -1,0 +1,287 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-15 11:47 S.B. 77
+1 Uniform Unlawful Restrictions in Land Records
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Stephanie Hollist
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses unlawful restrictions in land records.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ defines terms;
+9 ▸ allows a property owner to amend a land record to remove an unlawful restriction;
+1 0 ▸ allows the governing body of an association of property owners to amend a governing
+11 instrument to remove an unlawful restriction without a vote of the members of the
+12 association;
+1 3 ▸ establishes requirements and limitations for an amendment that removes an unlawful
+14 restriction;
+1 5 ▸ provides an optional form for a property owner to remove an unlawful restriction;
+1 6 ▸ establishes duties and limits liability for a county recorder relating to an amendment that
+17 removes an unlawful restriction;
+1 8 ▸ modifies condominium and community association provisions to allow a management
+19 committee or board to amend a declaration as provided under the Uniform Unlawful
+20 Restrictions in Land Records Act;
+2 1 ▸ provides for uniform application and construction;
+2 2 ▸ addresses the relationship between the Uniform Unlawful Restrictions in Land Records
+23 Act and the federal Electronic Signatures in Global and National Commerce Act;
+2 4 ▸ modifies provisions relating to unlawful restrictions in recorded documents; and
+2 5 ▸ makes technical and conforming changes.
+26 Money Appropriated in this Bill:
+27 None
+28 Other Special Clauses:
+29 None
+30 Utah Code Sections Affected:
+S.B.
+77
+
+S.B. 77 12-15 11:47
+31 AMENDS:
+32 57-3-107, as last amended by Laws of Utah 1999, Chapter 163
+33 57-8-39, as last amended by Laws of Utah 2025, Chapter 226
+34 57-8a-104, as last amended by Laws of Utah 2025, Chapter 226
+35 ENACTS:
+36 57-3-301, Utah Code Annotated 1953
+37 57-3-302, Utah Code Annotated 1953
+38 57-3-303, Utah Code Annotated 1953
+39 57-3-304, Utah Code Annotated 1953
+40 57-3-305, Utah Code Annotated 1953
+41 57-3-306, Utah Code Annotated 1953
+42 57-3-307, Utah Code Annotated 1953
+43 57-3-308, Utah Code Annotated 1953
+44
+45 Be it enacted by the Legislature of the state of Utah:
+46 Section 1. Section 57-3-107 is amended to read:
+47 57-3-107 . Unlawful restriction -- Definition -- Inclusion in recorded document.
+48 (1) As used in this chapter, ["unenforceable covenant" ] "unlawful restriction" means a
+49 restriction on alienation of real property, whether recited in a document to be recorded
+50 under this chapter, or recited in a document of record under this chapter, which is based
+51 on race, gender, national origin, marital status, or a similar classification determined to
+52 be unenforceable under state or federal law.
+53 (2) A document which recites an [unenforceable covenant] unlawful restriction may be
+54 recorded as provided in this chapter.
+55 (3) [Any unenforceable covenant ] An unlawful restriction recited in a document [to be ]
+56 recorded under this chapter or recited in a document of record is considered void, but
+57 does not invalidate the remainder of the document.
+58 (4) An unlawful restriction may be removed in accordance with Sections 57-3-302 through
+59 57-3-306.
+60 Section 2. Section 57-3-301 is enacted to read:
+61 Part 3. Uniform Unlawful Restrictions in Land Records Act
+62 57-3-301 . Definitions.
+63 As used in this part:
+64 (1) "Amendment" means a document that removes an unlawful restriction.
+- 2 -
+
+12-15 11:47 S.B. 77
+65 (2) "Document" means a record recorded or eligible to be recorded in land records.
+66 (3) "Governing instrument" means a document recorded in land records that:
+67 (a) establishes a governing body responsible for management of common areas or
+68 facilities used by more than one owner of a property interest affected by the
+69 document; and
+70 (b) requires contribution, enforceable by a lien on a separate property interest, of a share
+71 of taxes, insurance premiums, maintenance, or improvement of, or services or other
+72 expenses for the common benefit of, the real property described in the document.
+73 (4) "Index" means a system that enables a search for a document in land records.
+74 (5) "Land records" means documents and indexes maintained by a recorder.
+75 (6) "Owner" means a person that has a fee interest in real property.
+76 (7) "Record," used as a noun, means information:
+77 (a) inscribed on a tangible medium; or
+78 (b) stored in an electronic or other medium and retrievable in perceivable form.
+79 (8) "Recorder" means an officer authorized under other law of this state to accept a
+80 document for recordation in land records.
+81 (9) "Remove" means to eliminate any apparent or purportedly continuing effect on title to
+82 real property.
+83 (10) "Unlawful restriction" means a prohibition, restriction, covenant, or condition in a
+84 document that purports to interfere with or restrict the transfer, use, or occupancy of real
+85 property:
+86 (a) on the basis of race, color, religion, national origin, sex, familial status, disability, or
+87 other personal characteristics; and
+88 (b) in violation of other law of this state or federal law.
+89 Section 3. Section 57-3-302 is enacted to read:
+90 57-3-302 . Amendment by owner.
+91 Except with respect to property to which Section 57-3-303 applies, an owner of real
+92 property subject to an unlawful restriction may submit to the recorder for recordation in the
+93 land records an amendment to remove the unlawful restriction, but only as to the owner's
+94 property.
+95 Section 4. Section 57-3-303 is enacted to read:
+96 57-3-303 . Amendment by association of owners.
+97 (1) The governing body of an association of owners identified in a governing instrument
+98 may, without a vote of the members of the association, amend the governing instrument
+- 3 -
+
+S.B. 77 12-15 11:47
+99 to remove an unlawful restriction.
+100 (2) A member of an association of owners may request, in a record that sufficiently
+101 identifies an unlawful restriction in the governing instrument, that the governing body
+102 exercise the governing body's authority under Subsection (1). Not later than 90 days
+103 after the governing body receives the request, the governing body shall determine
+104 reasonably and in good faith whether the governing instrument includes the unlawful
+105 restriction. If the governing body determines the governing instrument includes the
+106 unlawful restriction, the governing body not later than 90 days after the determination
+107 shall amend the governing instrument to remove the unlawful restriction.
+108 (3) Notwithstanding any provision of the governing instrument or other law of this state, the
+109 governing body may execute an amendment under this section.
+110 (4) An amendment under this section is effective notwithstanding any provision of the
+111 governing instrument or other law of this state that requires a vote of the members of the
+112 association of owners to amend the governing instrument.
+113 Section 5. Section 57-3-304 is enacted to read:
+114 57-3-304 . Requirements and limitations of amendment.
+115 (1) An amendment under this part must identify the owner, the real property affected, and
+116 the document containing the unlawful restriction. The amendment must include a
+117 conspicuous statement in substantially the following form:
+118 "This amendment removes from this deed or other document affecting title to real
+119 property an unlawful restriction as defined under the Uniform Unlawful Restrictions in
+120 Land Records Act. This amendment does not affect the validity or enforceability of a
+121 restriction that is not an unlawful restriction."
+122 (2) The amendment must be executed and acknowledged in the manner required for
+123 recordation of a document in the land records. The amendment must be recorded in the
+124 land records of each county in which the document containing the unlawful restriction is
+125 recorded.
+126 (3) The amendment does not affect the validity or enforceability of any restriction that is
+127 not an unlawful restriction.
+128 (4) The amendment or a future conveyance of the affected real property is not a
+129 republication of a restriction that otherwise would expire by passage of time under other
+130 law of this state.
+131 Section 6. Section 57-3-305 is enacted to read:
+132 57-3-305 . Optional form for amendment by owner.
+- 4 -
+
+12-15 11:47 S.B. 77
+133 The following form may be used by an owner to make an amendment under Section
+134 57-3-302:
+135 Amendment by Owner to Remove an Unlawful Restriction
+136 This Amendment is recorded under Title 57, Real Estate, Chapter 3, Recording of
+137 Documents, Part 3, Uniform Unlawful Restrictions in Land Records Act (the Act), by an
+138 Owner of an interest in real property subject to an unlawful restriction as defined under the Act.
+139 (1) Name of Owner:_______________________________________________________
+140 (2) Owner's property that is subject to the unlawful restriction is described as follows:
+141 Address:_________________________________________________________________
+142 Legal Description:_______________________________________________________
+143 (3) This Amendment amends the following document:____________________________
+144 Title of document being amended:___________________________________________
+145 Recording date of document being amended:___________________________________
+146 Recording information (book/page or instrument number):______________________
+147 This Amendment removes from the document described in paragraph (3) all unlawful
+148 restrictions as defined under the Act. Removal of an unlawful restriction through this
+149 Amendment does not affect the validity and enforceability of any other restriction that is not
+150 an unlawful restriction as defined under the Act, at the time of filing this Amendment. This
+151 Amendment is not effective if the property is subject to a governing instrument as defined
+152 under the Act.
+153 ____________________________________________________
+154 Owner's Signature
+155 ____________________________________________________
+156 Date
+157 ____________________________________________________
+158 Notary Acknowledgment
+159 Section 7. Section 57-3-306 is enacted to read:
+160 57-3-306 . Duty and liability of recorder.
+161 (1) The recorder shall record an amendment submitted under this part, add the amendment
+162 to the index, and cross-reference the amendment to the document containing the
+163 unlawful restriction.
+164 (2) The recorder and the recorder's jurisdiction are not liable for recording an amendment
+165 under this part.
+166 Section 8. Section 57-3-307 is enacted to read:
+- 5 -
+
+S.B. 77 12-15 11:47
+167 57-3-307 . Uniformity of application and construction.
+168 In applying and construing this uniform act, a court shall consider the promotion of
+169 uniformity of the law among jurisdictions that enact it.
+170 Section 9. Section 57-3-308 is enacted to read:
+171 57-3-308 . Relation to Electronic Signatures in Global and National Commerce
+172 Act.
+173 This part modifies, limits, or supersedes the Electronic Signatures in Global and
+174 National Commerce Act, 15 U.S.C. Sec. 7001 et seq, as amended, but does not modify, limit,
+175 or supersede 15 U.S.C. Sec. 7001(c), or authorize electronic delivery of any of the notices
+176 described in 15 U.S.C. Sec. 7003(b).
+177 Section 10. Section 57-8-39 is amended to read:
+178 57-8-39 . Limitation on requirements for amending governing documents --
+179 Limitation on contracts.
+180 (1)(a)(i) To amend the governing documents, the governing documents may not
+181 require:
+182 (A) for an amendment adopted after the period of administrative control, the vote
+183 or approval of unit owners with more than 67% of the voting interests;
+184 (B) the approval of any specific unit owner; or
+185 (C) the vote or approval of lien holders holding more than 67% of the first
+186 position security interests secured by a mortgage or trust deed in the
+187 association of unit owners.
+188 (ii) An amendment to the declaration after the period of administrative control may
+189 be adopted by a majority vote of voters, or a greater percentage if required in the
+190 declaration, at a meeting where at least 51% of the voting interests are present.
+191 (iii) Any provision in the governing documents that prohibits a vote or approval to
+192 amend any part of the governing documents during a particular time period is
+193 invalid.
+194 (b) Subsection (1)(a) does not apply to an amendment affecting only:
+195 (i) the undivided interest of each unit owner in the common areas and facilities, as
+196 expressed in the declaration;
+197 (ii) unit boundaries; or
+198 (iii) unit owners' voting rights.
+199 (c) [The ] Except as provided in Section 57-3-303, the management committee may not
+200 amend a declaration.
+- 6 -
+
+12-15 11:47 S.B. 77
+201 (2)(a) A contract for services such as garbage collection, maintenance, lawn care, or
+202 snow removal executed on behalf of the association of unit owners during a period of
+203 administrative control is binding beyond the period of administrative control unless
+204 terminated by the management committee after the period of administrative control
+205 ends.
+206 (b) Subsection (2)(a) does not apply to golf course and amenity management, utilities,
+207 cable services, and other similar services that require an investment of infrastructure
+208 or capital.
+209 (3) Voting interests under Subsection (1) are calculated in the manner required by the
+210 governing documents.
+211 (4) Nothing in this section affects any other rights reserved by the declarant.
+212 (5) This section applies to an association of unit owners regardless of when the association
+213 of unit owners is created.
+214 Section 11. Section 57-8a-104 is amended to read:
+215 57-8a-104 . Limitation on requirements for amending governing documents --
+216 Limitation on contracts.
+217 (1)(a)(i) To amend the governing documents, the governing documents may not
+218 require:
+219 (A) for an amendment adopted after the period of administrative control, the vote
+220 or approval of lot owners with more than 67% of the voting interests;
+221 (B) the approval of any specific lot owner; or
+222 (C) the vote or approval of lien holders holding more than 67% of the first
+223 position security interests secured by a mortgage or trust deed in the
+224 association.
+225 (ii) An amendment to the declaration after the period of administrative control may
+226 be adopted by a majority vote of voters, or a greater percentage if required in the
+227 declaration, at a meeting where at least 51% of the voting interests are present.
+228 (iii) Any provision in the governing documents that prohibits a vote or approval to
+229 amend any part of the governing documents during a particular time period is
+230 invalid.
+231 (iv) [The board may not amend the declaration] Except as provided in Section
+232 57-3-303, the board may not amend the declaration.
+233 (b) Subsection (1)(a) does not apply to an amendment affecting only:
+234 (i) lot boundaries; or
+- 7 -
+
+S.B. 77 12-15 11:47
+235 (ii) lot owner's voting rights.
+236 (2)(a) A contract for services such as garbage collection, maintenance, lawn care, or
+237 snow removal executed on behalf of the association during a period of administrative
+238 control is binding beyond the period of administrative control unless terminated by
+239 the board of directors after the period of administrative control ends.
+240 (b) Subsection (2)(a) does not apply to golf course and amenity management, utilities,
+241 cable services, and other similar services that require an investment of infrastructure
+242 or capital.
+243 (3) Voting interests under Subsection (1) are calculated in the manner required by the
+244 governing documents.
+245 (4) Nothing in this section affects any other rights reserved by the person who filed the
+246 association's original governing documents or a successor in interest.
+247 (5) This section applies to an association regardless of when the association is created.
+248 Section 12. Effective Date.
+249 This bill takes effect on May 5, 2027.
+- 8 -

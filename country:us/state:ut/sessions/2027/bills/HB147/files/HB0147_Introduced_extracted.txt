@@ -1,0 +1,303 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-23 11:36 H.B. 147
+1 Wildfire Economic Impact Mitigation Funding
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Carl R. Albrecht
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses economic relief for losses associated with wildfire, flooding, or related
+6 events.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ defines terms;
+1 0 ▸ creates the Wildfire, Flooding, and Related Economic Relief Account;
+1 1 ▸ provides for the Governor's Office of Economic Development to give grants to counties
+12 to fund grants to businesses that experience business losses, including business losses
+13 resulting from emergency restrictions;
+1 4 ▸ provides for a one-time application window for certain business losses during 2026;
+1 5 ▸ addresses the issuance by counties of grants to businesses that experience business losses;
+1 6 ▸ provides for monitoring and reporting;
+1 7 ▸ grants rulemaking authority; and
+1 8 ▸ makes technical and conforming changes.
+19 Money Appropriated in this Bill:
+20 None
+21 Other Special Clauses:
+22 This bill provides retrospective operation.
+23 Utah Code Sections Affected:
+24 AMENDS:
+25 63I-2-263 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 379
+26 ENACTS:
+27 63N-25-101 (Effective 05/05/27), Utah Code Annotated 1953
+28 63N-25-201 (Effective 05/05/27), Utah Code Annotated 1953
+29 63N-25-202 (Effective 05/05/27), Utah Code Annotated 1953
+30 63N-25-203 (Effective 05/05/27), Utah Code Annotated 1953
+H.B.
+147
+
+H.B. 147 12-23 11:36
+31 63N-25-204 (Effective 05/05/27), Utah Code Annotated 1953
+32 63N-25-205 (Effective 05/05/27) (Applies beginning 01/01/26), Utah Code Annotated
+33 1953
+34 63N-25-301 (Effective 05/05/27), Utah Code Annotated 1953
+35 63N-25-302 (Effective 05/05/27), Utah Code Annotated 1953
+36
+37 Be it enacted by the Legislature of the state of Utah:
+38 Section 1. Section 63I-2-263 is amended to read:
+39 63I-2-263 (Effective 05/05/27). Repeal dates: Titles 63A through 63O.
+40 (1) Section 63A-5b-807, Eminent domain of unincorporated city owned land, is repealed
+41 January 1, 2027.
+42 (2) Section 63A-17-806, Definitions -- Infant at Work Pilot Program -- Administration --
+43 Report, is repealed June 30, 2026.
+44 (3) Subsection 63H-7a-403(2)(b), regarding the charge to maintain the public safety
+45 communications network, is repealed July 1, 2033.
+46 (4) Subsection 63J-1-602.2(34), regarding funding the Enterprise Zone Act, is repealed
+47 December 31, 2026.
+48 (5) Subsection 63J-1-602.2(27), regarding appropriations to the State Tax Commission for
+49 deferral reimbursements, is repealed July 1, 2027.
+50 (6) Title 63N, Chapter 2, Part 2, Enterprise Zone Act, is repealed December 31, 2026.
+51 (7) Subsection 63N-3a-201(3)(c), regarding a county legislative body making certain
+52 findings regarding proposed economic development projects, is repealed July 1, 2027.
+53 (8) Section 63N-25-205, Business losses from 2026 qualifying emergencies, is repealed
+54 July 1, 2029.
+55 Section 2. Section 63N-25-101 is enacted to read:
+56 CHAPTER 25. Wildfire, Flooding, and Related Economic Relief
+57 Part 1. General Provisions
+58 63N-25-101 (Effective 05/05/27). Definitions.
+59 As used in this chapter:
+60 (1) "Account" means the Wildfire, Flooding, and Related Economic Relief Account created
+61 in Section 63N-25-201.
+62 (2) "Administrator" means the Governor's Office of Economic Development.
+63 (3) "Agricultural operation" means the same as that term is defined in Section 78B-6a-101.
+- 2 -
+
+12-23 11:36 H.B. 147
+64 (4) "Business" means a person engaged in a lawful activity, except an agricultural
+65 operation, conducted primarily:
+66 (a) for the purchase, sale, lease, or rental of personal or real property, including the
+67 wholesale distribution or retail sale of goods;
+68 (b) for the manufacture, processing, or marketing of a good, commodity, or other
+69 personal property;
+70 (c) for the sale of services to the public; or
+71 (d) by a nonprofit organization.
+72 (5) "Business losses" means a loss experienced by a business because of a qualifying
+73 emergency or an emergency restriction, including:
+74 (a) a lost sale;
+75 (b) lost revenue reimbursement;
+76 (c) destroyed, unsellable, or stranded inventory;
+77 (d) a canceled event or booking;
+78 (e) a business interruption;
+79 (f) destroyed capital assets or infrastructure;
+80 (g) seasonal employee wages or payroll continuity; and
+81 (h) a lost wholesale or retail sale of a good, or a canceled or reduced order for a good,
+82 resulting from an emergency restriction on the sale, use, or discharge of a good.
+83 (6) "Council" means an Emergency Response Advisory Council created under Section
+84 63N-25-204.
+85 (7)(a) "Emergency restriction" means a prohibition or restriction on the sale, use, or
+86 discharge of a good, or on another lawful business activity that is imposed by the
+87 governor, the state forester, or a political subdivision under the authority of, or as
+88 authorized by, a qualifying emergency.
+89 (b) "Emergency restriction" includes a prohibition or restriction of the discharge of a
+90 firework.
+91 (8) "Qualifying emergency" means a state of emergency that is declared by one of the
+92 following in response to a wildfire, the imminent threat of a wildfire, or a flood related
+93 to wildfire damage:
+94 (a) the president of the United States;
+95 (b) the governor in an executive order under Title 53, Chapter 2a, Part 2, Disaster
+96 Response and Recovery Act; or
+97 (c) the chief executive officer of a political subdivision in a proclamation under Title 53,
+- 3 -
+
+H.B. 147 12-23 11:36
+98 Chapter 2a, Part 2, Disaster Response and Recovery Act.
+99 Section 3. Section 63N-25-201 is enacted to read:
+100 Part 2. State Grants to Counties
+101 63N-25-201 (Effective 05/05/27). Wildfire, Flooding, and Related Economic
+102 Relief Account.
+103 (1) There is created a restricted account within the General Fund known as the "Wildfire,
+104 Flooding, and Related Economic Relief Account."
+105 (2) The account consists of appropriations made by the Legislature.
+106 (3) The administrator shall administer the account.
+107 (4) The administrator may hire appropriate support staff to perform the duties required
+108 under this chapter.
+109 (5) The account shall fund grants issued under this chapter and pay the cost of
+110 administering the account.
+111 (6) Interest accrued from investment of money in the account shall remain in the account.
+112 (7) The administrator shall:
+113 (a) review the activities and progress of a county that receives money under this chapter
+114 on a regular basis; and
+115 (b) as part of the administrator's annual written report described in Section 63N-1a-306,
+116 report on the economic impact of:
+117 (i) activities funded by each grant issued by that county; and
+118 (ii) a grant issued by the administrator under Subsection 63N-25-301(5).
+119 Section 4. Section 63N-25-202 is enacted to read:
+120 63N-25-202 (Effective 05/05/27). Qualifications for assistance -- Application
+121 requirements -- Rulemaking.
+122 (1)(a) Subject to the requirements of this chapter, the administrator may provide grants
+123 from the account to a county if:
+124 (i) a qualifying emergency has been declared in the county;
+125 (ii) the county applies to the administrator in a form approved by the administrator;
+126 and
+127 (iii) the county meets the qualifications of Subsection (2).
+128 (b) Except as provided in Section 63N-25-205, the administrator shall provide a 60-day
+129 window beginning on the day the qualifying emergency is declared during which a
+130 county may seek a grant under this part.
+131 (2) As part of an application for receiving a grant under this part, a county shall
+- 4 -
+
+12-23 11:36 H.B. 147
+132 demonstrate the following to the satisfaction of the administrator:
+133 (a) the nature of the business losses experienced in the county by providing evidence
+134 documenting the lost revenue or expenditure of money necessitated by the business
+135 losses;
+136 (b) how providing money to address the business losses acts in concert with other state,
+137 federal, or local agencies to achieve economic relief;
+138 (c) that the county will issue grants to businesses located within the county to
+139 compensate for business losses; and
+140 (d) any other criteria the administrator considers appropriate.
+141 (3) The council shall make recommendations to the administrator regarding applications for
+142 grants from the account.
+143 (4) Before awarding any money under this chapter, the administrator shall:
+144 (a) make findings as to whether an applicant has satisfied the requirements of Subsection
+145 (2);
+146 (b) establish benchmarks and timeframes in which progress toward the completion of the
+147 agreed upon activity is to occur; and
+148 (c) enter into an agreement with a county as provided by Subsection 63N-25-203(2) that
+149 provides for monitoring of compliance with the benchmarks and timeframes
+150 described in Subsection (4)(b).
+151 (5) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+152 administrator shall make rules to administer the program by establishing:
+153 (a) eligibility criteria for a county or business applying for a grant under this chapter;
+154 (b) application requirements for a county or business applying for a grant under this
+155 chapter;
+156 (c) a process for prioritizing a grant; and
+157 (d) monitoring and reporting requirements.
+158 Section 5. Section 63N-25-203 is enacted to read:
+159 63N-25-203 (Effective 05/05/27). Structure of grants to counties -- Agreements.
+160 (1) Subject to the other provisions of this chapter, the administrator may determine the
+161 structure, amount, and nature of a grant from the account as advised by the council.
+162 (2) The administrator shall enter into an agreement with a county that has an approved
+163 application with specific terms and conditions for each grant under this chapter,
+164 including:
+165 (a) requirements for compliance monitoring;
+- 5 -
+
+H.B. 147 12-23 11:36
+166 (b) repayment for nonperformance; and
+167 (c) other terms and conditions considered appropriate by the administrator.
+168 (3) The council and emergency response experts may assess the need for grants and the
+169 administrator may limit the amount that may be awarded by rule made in accordance
+170 with Title 63G, Chapter 3, Utah Administrative Rulemaking Act.
+171 Section 6. Section 63N-25-204 is enacted to read:
+172 63N-25-204 (Effective 05/05/27). Emergency response advisory councils.
+173 (1) For each qualifying emergency, the administrator shall form an Emergency Response
+174 Advisory Council that consists of the following appointed by the administrator:
+175 (a) a county commissioner of each county within which the qualifying emergency is
+176 declared, except that for a qualifying emergency declared statewide, the administrator
+177 shall appoint not more than five county commissioners representing counties in
+178 which a business loss occurs;
+179 (b) an emergency services director from one of the counties within which the qualifying
+180 emergency is declared;
+181 (c) a mayor of a municipality within which the qualifying emergency is declared; and
+182 (d) at least three representatives of the administrator.
+183 (2)(a) A majority of council members, not including a vacancy, constitutes a quorum for
+184 the purpose of conducting council business.
+185 (b) The action of a majority of a quorum constitutes the action of the council.
+186 (3) The administrator shall provide staff support for the council.
+187 (4) A council member may not receive compensation or benefits for the member's service
+188 on the council, but may receive per diem and travel expenses in accordance with:
+189 (a) Sections 63A-3-106 and 63A-3-107; and
+190 (b) rules made by the Division of Finance in accordance with Sections 63A-3-106 and
+191 63A-3-107.
+192 Section 7. Section 63N-25-205 is enacted to read:
+193 63N-25-205 (Effective 05/05/27) (Applies beginning 01/01/26). Business losses
+194 from 2026 qualifying emergencies.
+195 (1) As used in this section, "2026 qualifying emergency" means a qualifying emergency
+196 declared on or after January 1, 2026, and before December 31, 2026, including the state
+197 of emergency declared by the governor:
+198 (a) on June 25, 2026, in Executive Order 2026-04, in response to the imminent threat of
+199 a wildfire caused by the discharge of fireworks; and
+- 6 -
+
+12-23 11:36 H.B. 147
+200 (b) on July 22, 2026, in Beaver, Piute, and Sevier counties in response to wildfires and
+201 flooding related to wildfires.
+202 (2) A 2026 qualifying emergency is a qualifying emergency for purposes of this chapter
+203 regardless of whether the state of emergency expired or was terminated before May 5,
+204 2027.
+205 (3) Notwithstanding Subsection 63N-25-202(1)(b), a county may apply for a grant under
+206 this part for a business loss resulting from a 2026 qualifying emergency, or from an
+207 emergency restriction imposed under a 2026 qualifying emergency, during the 90-day
+208 period beginning on May 5, 2027.
+209 (4) A grant under this chapter for a business loss resulting from a 2026 qualifying
+210 emergency may compensate only a business loss incurred on or after January 1, 2026,
+211 but on or before December 31, 2026.
+212 (5) The administrator may form a single council under Section 63N-25-204 for all 2026
+213 qualifying emergencies.
+214 (6) In establishing a process for prioritizing grants under Subsection 63N-25-202(5)(c), the
+215 administrator shall ensure that money remains available in the account for qualifying
+216 emergencies declared on or after May 5, 2027.
+217 Section 8. Section 63N-25-301 is enacted to read:
+218 Part 3. Grants Issued by Counties
+219 63N-25-301 (Effective 05/05/27). County to issue grants to businesses
+220 experiencing business losses -- Administrator issuing grants direct to a business.
+221 (1) Subject to the provisions of this chapter, if a county receives a grant under this chapter,
+222 the county may use the grants received to issue a grant to a business that has business
+223 losses.
+224 (2) To issue a grant under this section, the county shall require a business seeking a grant to:
+225 (a) apply for the grant in writing in a form approved by the administrator;
+226 (b) establish that the business:
+227 (i) has a physical location within the county;
+228 (ii) provides services directly in the county; or
+229 (iii) for a business loss resulting from an emergency restriction, sells or distributes
+230 goods within the county;
+231 (c) demonstrate the business losses are not covered by insurance proceeds, Federal
+232 Emergency Management Agency assistance, Small Business Administration disaster
+233 loans, or other federal or state relief to be received by the business; and
+- 7 -
+
+H.B. 147 12-23 11:36
+234 (d) provide a plan to use the grant to address the business losses described in Subsection
+235 (2)(c).
+236 (3) The county shall enter into an agreement with an applicant for a grant that has an
+237 approved application with specific terms and conditions for the grant, including:
+238 (a) requirements for compliance monitoring;
+239 (b) repayment for nonperformance;
+240 (c) collateral or security, if any; and
+241 (d) other terms and conditions considered appropriate by the county.
+242 (4) A county may not issue a grant to a business that is in excess of the scope of work
+243 submitted to the administrator and approved by the council.
+244 (5)(a) The administrator, upon the recommendation of the council, may issue a grant
+245 from the account directly to a business if:
+246 (i) a qualifying emergency is declared statewide; and
+247 (ii) the business experiences a business loss resulting from an emergency restriction
+248 imposed in more than one county.
+249 (b) When issuing a grant under this Subsection (5), the administrator shall apply
+250 Subsections (2) through (4) as if the administrator were the county.
+251 Section 9. Section 63N-25-302 is enacted to read:
+252 63N-25-302 (Effective 05/05/27). Reporting by county.
+253 (1) As part of the agreement under Subsection 63N-25-301(3), the county shall agree to
+254 monitor a business that receives a grant under this part to determine compliance with the
+255 terms and conditions of the grant.
+256 (2) The county shall report at least annually to the administrator the:
+257 (a) amount of grants from the state that have not been issued as grants under this part;
+258 (b) amount of grants that have been issued under this part; and
+259 (c) compliance by a business that receives a grant under this part with the terms and
+260 conditions of the grant.
+261 Section 10. Effective Date.
+262 This bill takes effect on May 5, 2027.
+263 Section 11. Retrospective operation.
+264 Section 63N-25-205 (Effective 05/05/27) (Applies beginning 01/01/26) has retrospective
+265 operation to January 1, 2026.
+- 8 -

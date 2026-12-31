@@ -1,0 +1,287 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-21 14:34 S.B. 88
+1 Imagination Library of Utah Program
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Heidi Balderree
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill creates the Imagination Library of Utah Program.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ defines terms;
+9 ▸ creates the Imagination Library of Utah Program (program) within the state system of
+10 public education;
+1 1 ▸ requires the State Board of Education (state board) to select a statewide coordinator to
+12 coordinate operation of the program, including to contract with a national nonprofit
+13 organization and establish affiliate programs throughout the state;
+1 4 ▸ allows the statewide coordinator to coordinate the program with existing affiliate
+15 programs;
+1 6 ▸ gives an existing affiliate program established before a certain date the option to
+17 participate in the program;
+1 8 ▸ requires the state board to submit a written report each year to certain committees
+19 regarding certain criteria; and
+2 0 ▸ makes technical and conforming changes.
+21 Money Appropriated in this Bill:
+2 2 This bill transfers funds from the Governors Office of Economic Development - Economic
+2 3 Prosperity to the State Board of Education - Contracted Initiatives and Grants in the amount of
+2 4 $2,600,000 for fiscal year 2028.
+25 Other Special Clauses:
+26 None
+27 Utah Code Sections Affected:
+28 AMENDS:
+29 53E-1-201 (Effective 05/05/27) (Partially Repealed 07/01/27), as last amended by Laws
+30 of Utah 2026, Chapter 169
+S.B.
+88
+
+S.B. 88 12-21 14:34
+31 53E-1-202 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 475
+32 ENACTS:
+33 53F-4-601 (Effective 05/05/27), Utah Code Annotated 1953
+34 53F-4-602 (Effective 05/05/27), Utah Code Annotated 1953
+35
+36 Be it enacted by the Legislature of the state of Utah:
+37 Section 1. Section 53E-1-201 is amended to read:
+38 53E-1-201 (Effective 05/05/27) (Partially Repealed 07/01/27). Reports to and
+39 action required of the Education Interim Committee.
+40 (1) In accordance with applicable provisions and Section 68-3-14, the following recurring
+41 reports are due to the Education Interim Committee:
+42 (a) the report described in Section 9-22-109 by the STEM Action Center Board,
+43 including the information described in Section 9-22-113 on the status of the computer
+44 science initiative and Section 9-22-114 on the Computing Partnerships Grants
+45 Program;
+46 (b) the prioritized list of data research described in Section 53H-15-303 and the report
+47 on research and activities described in Section 53H-15-305 by the Utah Data
+48 Research Center;
+49 (c) the report described in Section 53H-1-203 by the Utah Board of Higher Education on
+50 career and technical education issues and addressing workforce needs;
+51 (d) the annual report of the Utah Board of Higher Education described in Section
+52 53H-1-203;
+53 (e) the reports described in Section 53H-7-603 by the Utah Board of Higher Education
+54 regarding activities related to campus safety;
+55 (f) the State Superintendent's Annual Report by the state board described in Section
+56 53E-1-203;
+57 (g) the annual report described in Section 53E-2-202 by the state board on the strategic
+58 plan to improve student outcomes;
+59 (h) the report described in Section 53E-3-501 by the state board on students in an LEA
+60 who receive academic credit through the packet method;
+61 (i) the report described in Section 53E-8-204 by the state board on the Utah Schools for
+62 the Deaf and the Blind;
+63 (j) the report described in Section 53E-10-703 by the Utah Leading through Effective,
+64 Actionable, and Dynamic Education director on research and other activities;
+- 2 -
+
+12-21 14:34 S.B. 88
+65 (k) the report described in Section 53E-3-1101 by the state board regarding prohibited
+66 discriminatory practices, submissions, and training;
+67 (l) the report described in Section 53F-2-522 regarding mental health screening
+68 programs;
+69 (m) the report described in Section 53F-4-203 by the state board and the independent
+70 evaluator on an evaluation of early interactive reading software;
+71 (n) the report described in Section 53F-4-602 by the state board regarding the
+72 Imagination Library of Utah Program;
+73 [(n)] (o) the reports described in Section 53F-5-226 by the state board and a district and
+74 charter school regarding the Dyslexia Screening Pilot Program;
+75 [(o)] (p) the report described in Section 53F-6-412 by the program manager of the Utah
+76 Fits All Scholarship Program;
+77 [(p)] (q) the report described in Section 63N-20-107 by the Governor's Office of
+78 Economic Development on UPSTART;
+79 [(q)] (r) the report described in Section 53F-5-215 by the state board related to a grant for
+80 an elementary teacher preparation assessment;
+81 [(r) upon request, the report described in Section 53F-5-219 by the state board on the
+82 Local Innovations Civics Education Pilot Program;]
+83 (s) the report described in Section 53F-5-405 by the state board regarding an evaluation
+84 of a partnership that receives a grant to improve educational outcomes for students
+85 who are low-income;
+86 (t) the report described in Section 53H-1-502 by the Utah Board of Higher Education
+87 regarding prohibited discriminatory practices, submissions, and training;
+88 (u) the report described in Section 53H-1-604 regarding the Higher Education and
+89 Corrections Council;
+90 (v) the report described in Section 53G-7-221 by the state board regarding innovation
+91 plans;
+92 (w) the reports described in Section 53F-6-412 regarding the Utah Fits All Scholarship
+93 Program; and
+94 (x) the report described in Subsection 53G-8-806(7)(e) regarding operation and
+95 effectiveness of the student threat information.
+96 (2) In accordance with applicable provisions and Section 68-3-14, the following occasional
+97 reports are due to the Education Interim Committee:
+98 (a) in 2027, 2030, 2033, and 2035, the reports described in Sections 53H-1-502,
+- 3 -
+
+S.B. 88 12-21 14:34
+99 53H-1-503, and 53H-1-504 regarding campus expression climate surveys;
+100 (b) in 2025, the report described in Section 53H-6-203 by a degree-granting institution
+101 regarding policies on abusive coaching practices;
+102 (c) upon request, the report described in Section 53E-3-527 by the state board regarding
+103 the study on software in a public school;
+104 (d) if required, the report described in Section 53E-4-309 by the state board explaining
+105 the reasons for changing the grade level specification for the administration of
+106 specific assessments;
+107 (e) if required, the report described in Section 53E-5-210 by the state board of an
+108 adjustment to the minimum level that demonstrates proficiency for each statewide
+109 assessment;
+110 (f) the report described in Section 53E-10-702 by Utah Leading through Effective,
+111 Actionable, and Dynamic Education;
+112 (g) if required, the report described in Section 53F-2-513 by the state board evaluating
+113 the effects of salary bonuses on the recruitment and retention of effective teachers in
+114 high-poverty schools;
+115 (h) upon request, the report described in Section 53F-5-225 by the state board regarding
+116 implementation, progress, and health outcomes of the Gold Medal Schools Pilot
+117 Program;
+118 (i) upon request, the report described in Section 53F-10-303 by the state board regarding
+119 the Rural School Sports Facilities Grant Program;
+120 (j) upon request, a report described in Section 53G-7-222 by an LEA regarding
+121 expenditure of a percentage of state restricted funds to support an innovative
+122 education program;
+123 (k) the reports described in Section 53G-11-304 by the state board regarding proposed
+124 rules and results related to educator exit surveys; and
+125 (l) the report described in Section 26B-5-113 by the Office of Substance Use and Mental
+126 Health, the state board, and the Department of Health and Human Services regarding
+127 recommendations related to Medicaid reimbursement for school-based health
+128 services.
+129 (3) In accordance with applicable provisions and Section 68-3-14, every five years the
+130 Education Interim Committee shall review the programs described in the following
+131 sections of code:
+132 (a) beginning July 1, 2027, Chapter 10, Part 3, Concurrent Enrollment;
+- 4 -
+
+12-21 14:34 S.B. 88
+133 (b) beginning July 1, 2027, Section 53F-2-408, Enhancement for Accelerated Students
+134 Program;
+135 (c) beginning July 1, 2027, Section 53F-2-409, Concurrent enrollment funding;
+136 (d) beginning July 1, 2027, Section 53F-2-415, Student health and counseling support --
+137 Qualifying personnel -- Distribution formula -- Rulemaking;
+138 (e) beginning July 1, 2028, Section 53F-2-416, Appropriation and distribution for the
+139 Teacher and Student Success Program;
+140 (f) beginning July 1, 2028, Section 53F-9-306, Teacher and Student Success Account;
+141 (g) beginning July 1, 2028, Title 53G, Chapter 7, Part 13, Teacher and Student Success
+142 Program; and
+143 (h) beginning July 1, 2029, Section 53F-2-502, Dual language immersion.
+144 Section 2. Section 53E-1-202 is amended to read:
+145 53E-1-202 (Effective 05/05/27). Reports to and action required of the Public
+146 Education Appropriations Subcommittee.
+147 (1) In accordance with applicable provisions and Section 68-3-14, the following recurring
+148 reports are due to the Public Education Appropriations Subcommittee:
+149 (a) the State Superintendent's Annual Report by the state board described in Section
+150 53E-1-203;
+151 (b) the state superintendent's required report described in Subsection [63J-1-206(3)(b)]
+152 63J-1-206(3)(a)(iii) related to transferring money appropriated to the Minimum
+153 School Program for fiscal years 2027 and 2028;
+154 (c) the report described in Section 53E-8-204 by the state board regarding student
+155 personnel and data standards for the Utah Schools for the Deaf and the Blind;
+156 (d) the state board's report described in Section 53E-10-307 regarding the cost of
+157 expanding the dual language immersion proficiency assessment;
+158 (e) the report described in Section 53E-10-703 by the Utah Leading through Effective,
+159 Actionable, and Dynamic Education director on research and other activities;
+160 (f) the report described in Section 53F-4-602 by the state board regarding the
+161 Imagination Library of Utah Program; and
+162 [(f)] (g) the report by the STEM Action Center Board described in Section 9-22-109,
+163 including the information described in Section 9-22-113 on the status of the computer
+164 science initiative.
+165 (2) In accordance with applicable provisions, the Public Education Appropriations
+166 Subcommittee shall complete, if required, the study described in Section 53F-4-304 of
+- 5 -
+
+S.B. 88 12-21 14:34
+167 scholarship payments.
+168 Section 3. Section 53F-4-601 is enacted to read:
+169 Part 6. Imagination Library of Utah Program
+170 53F-4-601 (Effective 05/05/27). Definitions.
+171 As used in this part:
+172 (1) "Affiliate program" means a local entity that partners with a national nonprofit
+173 foundation to participate in an imagination library program.
+174 (2) "Eligible child" means a child who is younger than five years old and who is a resident
+175 of Utah.
+176 (3) "National nonprofit foundation" means a national foundation that exists for the purpose
+177 of working with local entities to identify an eligible child and mail age-appropriate,
+178 high-quality books each month to the child at no cost to the child's family.
+179 (4) "Program" means the Imagination Library of Utah Program created in Section
+180 53F-4-602.
+181 (5) "Statewide coordinator" means a Utah-based 501(c)(3) nonprofit organization
+182 contracted by the state board to create and operate the program.
+183 Section 4. Section 53F-4-602 is enacted to read:
+184 53F-4-602 (Effective 05/05/27). Creation of the Imagination Library of Utah
+185 Program -- Reporting.
+186 (1) There is created the Imagination Library of Utah Program within the state system of
+187 public education to encourage early literacy.
+188 (2) Subject to appropriations by the Legislature, the state board shall, in accordance with
+189 Title 63G, Chapter 6a, Utah Procurement Code, contract with a third party to be the
+190 statewide coordinator to perform the duties described in this section.
+191 (3) The statewide coordinator shall:
+192 (a) manage the daily operations of the program;
+193 (b) establish affiliate programs in areas across the state not served by an existing affiliate
+194 program;
+195 (c) subject to Subsection (6), coordinate with any existing affiliate programs in the state;
+196 (d) develop, promote, and coordinate public outreach with public libraries, community
+197 organizations, private foundations, individual donors, and other organizations to
+198 make the public aware of opportunities to:
+199 (i) register an eligible child to receive books under the program; and
+200 (ii) donate money to affiliate programs; and
+- 6 -
+
+12-21 14:34 S.B. 88
+201 (e) contract with a national nonprofit foundation to provide an age-appropriate book
+202 each month to an eligible child who is enrolled in the program at no cost to the
+203 eligible child's family.
+204 (4) Subject to available funds, the statewide coordinator shall provide payment to the
+205 national nonprofit foundation described in Subsection (3)(e) equal to 50% of the cost to
+206 provide books to an eligible child who is enrolled in the program.
+207 (5) Each affiliate program shall provide payment to the program through the statewide
+208 coordinator that equals the remaining cost to provide books to eligible children enrolled
+209 in the program.
+210 (6) Subject to the requirements of an existing contract with a national nonprofit foundation,
+211 an affiliate program established before May 5, 2027, that chooses to participate in the
+212 program described in this part:
+213 (a) may coordinate with the statewide coordinator to transfer some or all of the existing
+214 affiliate's responsibilities to the program;
+215 (b) may continue to administer the existing affiliate program within the affiliate's
+216 existing service area;
+217 (c) may participate in the program without being required to dissolve, reorganize, or
+218 relinquish the affiliate's existing service area solely as a condition of participation;
+219 (d) is eligible to receive the benefit of state funding appropriated for the program under
+220 this part on the same basis as an affiliate established after May 5, 2027; and
+221 (e) is subject to the requirement under Subsection (5).
+222 (7)(a) On or before November 1 of each year, the state board, in collaboration with the
+223 statewide coordinator, shall submit an annual written report to the Public Education
+224 Appropriations Subcommittee and the Education Interim Committee.
+225 (b) The report shall include:
+226 (i) the number of affiliate programs established by the program;
+227 (ii) the number of existing affiliate programs that participate in the program;
+228 (iii) the number of eligible children enrolled in each affiliate program; and
+229 (iv) the total number of books distributed.
+230 (8) The state board may accept gifts, grants, donations, or contributions from any source for
+231 the program.
+232 Section 5. FY 2028 Appropriations.
+233 The following sums of money are appropriated for the fiscal year beginning July 1,
+234 2027, and ending June 30, 2028. These are additions to amounts previously appropriated for
+- 7 -
+
+S.B. 88 12-21 14:34
+235 fiscal year 2028.
+236 Subsection 5(a). Operating and Capital Budgets
+237 Under the terms and conditions of Title 63J, Chapter 1, Budgetary Procedures Act, the
+238 Legislature appropriates the following sums of money from the funds or accounts indicated for
+239 the use and support of the government of the state of Utah.
+240 ITEM 1 To Governor's Office of Economic Development - Economic Prosperity
+241 F rom Income Tax Fund, One-time (2,600,000)
+242 Schedule of Programs:
+243 S trategic Initiatives (2,600,000)
+244 ITEM 2 To State Board of Education - Contracted Initiatives and Grants
+245 F rom Income Tax Fund, One-time 2,600,000
+246 Schedule of Programs:
+247 I magination Library 2,600,000
+248 Section 6. Effective Date.
+249 This bill takes effect on May 5, 2027.
+- 8 -

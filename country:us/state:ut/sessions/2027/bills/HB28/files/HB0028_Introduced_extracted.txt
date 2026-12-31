@@ -1,0 +1,78 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-04 12:41 H.B. 28
+1 Water Rights Restricted Account Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Carl R. Albrecht
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Legislative Water Development Commission recommended this bill.
+6 Legislative Vote: 8 voting for 0 voting against 6 absent
+7 General Description:
+8 This bill addresses the Water Rights Restricted Account.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ modifies purposes for the use of money in the Water Rights Restricted Account;
+1 2 ▸ prioritizes water rights adjudications; and
+1 3 ▸ makes technical and conforming amendments.
+14 Money Appropriated in this Bill:
+15 None
+16 Other Special Clauses:
+17 None
+18 Utah Code Sections Affected:
+19 AMENDS:
+20 73-2-1.6, as last amended by Laws of Utah 2025, Chapter 285
+21
+22 Be it enacted by the Legislature of the state of Utah:
+23 Section 1. Section 73-2-1.6 is amended to read:
+24 73-2-1.6 . Water Rights Restricted Account.
+25 (1) As used in this section:
+26 (a) "Account" means the Water Rights Restricted Account created by this section.
+27 (b) "Division" means the Division of Water Rights.
+28 (2) There is created in the General Fund a restricted account known as the "Water Rights
+29 Restricted Account."
+30 (3) The account shall consist of the money deposited into the account under Subsection
+H.B.
+28
+
+H.B. 28 12-04 12:41
+31 59-12-103(4)(b).
+32 (4)(a) Upon appropriation, the division may use money in the account for[:]
+33 [(a)] costs incurred by the division [that benefit] for water rights adjudications under
+34 Chapter 4, Determination of Water Rights, or to carry out the state engineer's
+35 responsibilities under Subsection 73-2-1(3)(a), including:
+36 (i) employing and retaining technical staff;
+37 (ii) acquiring equipment;
+38 (iii) conducting studies;
+39 (iv) installing, operating, and maintaining measurement infrastructure; [and]
+40 (v) sharing the costs of installed United States Geological Survey stream gauges;
+41 (vi) acquiring, managing, and analyzing surface and groundwater data; and
+42 (vii) obtaining legal support.
+43 [(b) not to exceed 5% of the money deposited into the account under Subsection
+44 59-12-103(4)(b) in the fiscal year preceding the fiscal year of appropriation, costs
+45 incurred by the division to acquire, manage, and analyze surface and groundwater
+46 data, not limited to geographic areas of adjudication; and]
+47 [(c) costs incurred by the division to obtain legal support, not limited to geographic areas
+48 of adjudication.]
+49 (b) An appropriation from the account for a purpose described in Subsection (4)(a) shall
+50 prioritize costs that benefit water rights adjudication under Chapter 4, Determination
+51 of Water Rights.
+52 (5)(a) The account may not exceed $8,000,000 at the end of a fiscal year.
+53 (b) If the account exceeds $8,000,000 at the end of a fiscal year, the Division of Finance
+54 shall deposit into the Water Resources Conservation and Development Fund, created
+55 in Section 73-10-24, the money in excess of the amount necessary to maintain the
+56 account balance at $8,000,000.
+57 Section 2. Effective Date.
+58 This bill takes effect on May 5, 2027.
+- 2 -

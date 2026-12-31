@@ -1,0 +1,259 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-18 10:43 S.C.R. 3
+1 Concurrent Resolution Regarding Artificial
+Intelligence Policies in Public Education
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Lincoln Fillmore
+House Sponsor: Ariel Defay
+2
+3 LONG TITLE
+4 General Description:
+5 This resolution supports the Student AI Policy Congress and urges the State Board of
+6 Education to act on student recommendations relating to artificial intelligence in public
+7 education.
+8 Highlighted Provisions:
+9 This resolution:
+1 0 ▸ recognizes the benefits and potential pitfalls of artificial intelligence in public education;
+1 1 ▸ states the importance of educating students on the use of artificial intelligence;
+1 2 ▸ recognizes the work of the Student AI Policy Congress and the State Board of Education's
+13 Artificial Intelligence Student Task Force; and
+1 4 ▸ urges the state board to:
+15 use the work of certain student groups when the board develops artificial intelligence
+●
+16 policy;
+17 make or amend rules that address artificial intelligence literacy, student safeguards,
+●
+18 academic integrity, privacy, access, human oversight, student and parent
+19 participation, elementary education, and student well-being; and
+20 propose legislation when the board determines that the state board needs additional
+●
+21 statutory authority.
+22 Money Appropriated in this Bill:
+23 None
+24 Other Special Clauses:
+25 None
+26
+27 Be it resolved by the Legislature of the state of Utah, the Governor concurring therein:
+28 WHEREAS, artificial intelligence can assist instruction, tutoring, research, accessibility,
+29 and preparation for future education and employment, but artificial intelligence can undermine
+S.C.R.
+3
+
+S.C.R. 3 12-18 10:43
+30 independent learning when students use it to perform their intellectual work;
+31 WHEREAS, students need foundational academic skills and an understanding of artificial
+32 intelligence's capabilities, limitations, biases, and potential for error;
+33 WHEREAS, elementary students need particular protection while they develop
+34 foundational reading, writing, mathematics, reasoning, and creative skills;
+35 WHEREAS, human judgment, professional responsibility, and meaningful student-teacher
+36 relationships strengthen public education;
+37 WHEREAS, artificial intelligence developers, vendors, and users can collect or
+38 commercially exploit identifiable student data, creating significant privacy concerns;
+39 WHEREAS, excessive reliance on artificial intelligence companions and simulated
+40 relationships can harm students and merits age-appropriate instruction and human support;
+41 WHEREAS, clear expectations, meaningful participation, and equitable alternatives help
+42 parents and students make informed choices about optional generative artificial intelligence
+43 activities;
+44 WHEREAS, the State Board of Education can establish statewide minimum protections
+45 while allowing local education agencies and public schools to tailor practices to student and
+46 instructional needs;
+47 WHEREAS, the State Board of Education has published an Artificial Intelligence
+48 Framework for Utah P-12 Education and has adopted Rule R277-334, Classroom Technology
+49 and Artificial Intelligence Governance, to guide responsible artificial intelligence use and
+50 establish statewide standards for local education agency policies;
+51 WHEREAS, the State Board of Education created the Artificial Intelligence Student Task
+52 Force as an offshoot of the state board's Student Advisory Council to provide student
+53 perspectives on artificial intelligence use, policy, and support in public schools;
+54 WHEREAS, the Student AI Policy Congress brought together students from throughout the
+55 state to study artificial intelligence policy in public education and adopted recommendations
+56 on November 21, 2026;
+57 WHEREAS, the following 24 students participated in the Student AI Policy Congress:
+58 ▸Darcy Miller, Connor Earl, Gavin Willis, Daniel Lomax, William Hannan, Logan
+59 Wong, Jason Getz, John Alley, Lydia Bartholomew, Natalia Monrreal-Gomez, Madison
+60 Smith, Andrea Perez Barranco, Zakia Mohammad, Emi Alfaro, Erynne Ruiz, Emmaline
+61 Hayes, Naomi Bagalwa, Annabelle Shaw, Landon Johnston, Caleb Hoopes, Sione Lagos,
+62 Parker Utt, Gavin Phillips, and Aaron Tingey;
+63 WHEREAS, the Student AI Policy Congress and the Artificial Intelligence Student Task
+- 2 -
+
+12-18 10:43 S.C.R. 3
+64 Force offer distinct student perspectives that can inform the State Board of Education's
+65 continuing work and policy on artificial intelligence in public education; and
+66 WHEREAS, the Legislature values student participation in public policy and recognizes
+67 that the State Board of Education must exercise independent judgment when the board
+68 considers student recommendations:
+69 NOW, THEREFORE, BE IT RESOLVED that the Legislature of the state of Utah, the
+70 Governor concurring therein, supports the work of the Student AI Policy Congress and
+71 independently urges the State Board of Education to consider and act on the recommendations
+72 of the Student AI Policy Congress and the Artificial Intelligence Student Task Force.
+73 BE IT FURTHER RESOLVED that the Legislature urges the State Board of Education to
+74 make or amend rules, consistent with state and federal law, to implement the following
+75 recommendations from the Student AI Policy Congress:
+76 • Regarding artificial intelligence literacy and coursework, the state board should enact rules
+77 that:
+78 ▸ establish a dedicated one-half-credit artificial intelligence literacy course in middle
+79 school;
+80 ▸ revise high school digital studies requirements to provide substantial instruction on
+81 artificial intelligence;
+82 ▸ address artificial intelligence capabilities, limitations, bias, misinformation, source
+83 verification, privacy, ethics, responsible prompting, and effects on education, careers, and
+84 society;
+85 ▸ require instruction to emphasize independent academic work, critical thinking, and the
+86 use of artificial intelligence to support rather than replace student reasoning; and
+87 ▸ allow age-appropriate artificial intelligence literacy instruction in other courses.
+88 • Regarding statewide safeguards and local authority, the state board should enact rules that:
+89 ▸ establish minimum safeguards for student privacy, academic integrity, fairness,
+90 accessibility, and human oversight;
+91 ▸ require each local education agency to adopt and publish an artificial intelligence policy
+92 that creates consistent expectations across classrooms;
+93 ▸ allow each public school to tailor instructional artificial intelligence practices to the
+94 school's students and instructional needs within the local education agency policy;
+95 ▸ preserve educator discretion over instructional strategies and assignment-specific
+96 artificial intelligence permissions within the applicable policy; and
+97 ▸ prohibit a local policy from waiving statewide minimum student protections.
+- 3 -
+
+S.C.R. 3 12-18 10:43
+98 • Regarding classroom use, educator discretion, and independent thinking, the state board
+99 should enact rules that:
+100 ▸ require secondary educators to communicate the level of artificial intelligence
+101 assistance that they permit for graded work by using an assignment-specific framework that
+102 includes No AI, AI Guidance, AI Assistance, AI Generation, and Open AI;
+103 ▸ require each designation to identify the tools a student may use, the work the student
+104 must produce independently, and the disclosure the student must provide;
+105 ▸ encourage educators, when appropriate, to use a Commit-Then-Compare protocol under
+106 which a student first records an independent answer, prediction, draft, or solution and then
+107 compares the student's work with an artificial intelligence response, verifies supporting
+108 evidence, identifies disagreements, and explains any revision to the student's reasoning;
+109 ▸ require each student to take responsibility for the accuracy, understanding, and
+110 originality of work that the student submits; and
+111 ▸ prohibit a student from using artificial intelligence as a substitute for demonstrating
+112 independent competence.
+113 • Regarding academic integrity and student process, the state board should enact rules that:
+114 ▸ prohibit a local education agency or educator from imposing an academic penalty solely
+115 because an artificial intelligence detection tool produced a particular output;
+116 ▸ require an educator or administrator to consider relevant evidence, conduct meaningful
+117 human review, and allow the student to explain the student's reasoning and work process
+118 before the educator or administrator determines that a student used artificial intelligence
+119 without authorization;
+120 ▸ require notice, a fair opportunity to respond, and a meaningful review or appeal before a
+121 local education agency imposes a consequential academic integrity sanction; and
+122 ▸ require an investigation to protect student privacy and avoid unnecessarily intrusive
+123 access to a personal device, account, or unrelated communication.
+124 • Regarding student privacy, data security, and vendor restrictions, the state board should
+125 enact rules that:
+126 ▸ require an approved educational artificial intelligence system and a related vendor
+127 contract to protect student information through appropriate security, limited data collection,
+128 purpose restrictions, access controls, retention limits, and deletion requirements;
+129 ▸ prohibit a vendor from selling or commercially exploiting identifiable student
+130 information without authorization;
+131 ▸ prohibit a vendor from using identifiable student information without authorization to
+- 4 -
+
+12-18 10:43 S.C.R. 3
+132 train a general-purpose commercial artificial intelligence model;
+133 ▸ require a contract to identify permissible uses, third-party access, retention, security,
+134 and deletion practices;
+135 ▸ require a local education agency to give students and parents clear notice of relevant
+136 data practices;
+137 ▸ require a local education agency to assess educational value and privacy risks before the
+138 local education agency approves an artificial intelligence tool; and
+139 ▸ prohibit a local education agency or educator from requiring a student to disclose
+140 sensitive personal information to an unapproved system.
+141 • Regarding equitable access, parental choice, and alternatives, the state board should enact
+142 rules that:
+143 ▸ require a school that mandates artificial intelligence use for an educational activity to
+144 provide an approved tool without additional cost or to provide a substantially equivalent
+145 alternative;
+146 ▸ require a local education agency to address accessibility, legally required
+147 accommodations, and barriers to technology access;
+148 ▸ require a local education agency to disclose approved artificial intelligence tools,
+149 educational purposes, and data practices to parents or guardians;
+150 ▸ require a local education agency to obtain parental consent when the law requires
+151 consent;
+152 ▸ require a local education agency to establish reasonable procedures through which a
+153 student may decline an optional generative artificial intelligence activity; and
+154 ▸ require a local education agency to provide a substantially equivalent educational
+155 alternative without academic penalty to a student who declines an optional artificial
+156 intelligence-supported activity.
+157 • Regarding human learning, judgment, and educator responsibility, the state board should
+158 enact rules that:
+159 ▸ require artificial intelligence to supplement rather than replace teachers, counselors, and
+160 other qualified personnel;
+161 ▸ prohibit an artificial intelligence system from independently determining a
+162 consequential grade, discipline, eligibility decision, or other significant educational outcome;
+163 ▸ require an authorized educator or administrator to exercise independent judgment when
+164 making a significant educational decision;
+165 ▸ require an educator to accept professional responsibility for the educator's use of
+- 5 -
+
+S.C.R. 3 12-18 10:43
+166 artificial intelligence, including the selection, verification, accuracy, appropriateness, required
+167 disclosure, and educational consequences of artificial intelligence-assisted lessons,
+168 assignments, feedback, grading support, communications, and instructional materials; and
+169 ▸ clarify that an educator's use of an artificial intelligence system does not transfer or
+170 diminish the educator's professional accountability.
+171 • Regarding student and parent participation, the state board should enact rules that require a
+172 local education agency to provide meaningful opportunities for students and parents to
+173 participate in the development and periodic review of artificial intelligence policies, including
+174 policies that address academic integrity, access, fairness, privacy, and student well-being.
+175 • Regarding periodic review and accountability, the state board should enact rules that:
+176 ▸ require the State Board of Education and each local education agency to review
+177 artificial intelligence policies periodically in light of research, educational outcomes, student
+178 and educator experience, technological changes, and privacy or safety risks;
+179 ▸ require the State Board of Education and each local education agency to update policies
+180 transparently; and
+181 ▸ require meaningful opportunities for public feedback during policy review.
+182 • Regarding elementary school restrictions on generative artificial intelligence, the state
+183 board should enact rules that:
+184 ▸ prohibit an elementary student from using generative artificial intelligence to perform
+185 an ordinary classroom assignment, essay, artwork, examination, or other assessment that
+186 measures the student's independent knowledge, reasoning, or creativity;
+187 ▸ allow age-appropriate instruction about artificial intelligence, an educator-led
+188 demonstration, or a specifically approved instructional use that does not substitute artificial
+189 intelligence-generated work for the student's own performance; and
+190 ▸ require a local education agency to provide legally required accommodations and
+191 comply with applicable disability law.
+192 • Regarding student mental health and artificial intelligence companionship, the state board
+193 should enact rules that:
+194 ▸ require a local education agency to provide age-appropriate instruction about the risks
+195 of excessive reliance on artificial intelligence companions, simulated relationships, and
+196 conversational systems;
+197 ▸ encourage a student to seek support from trusted adults, peers, family members, and
+198 qualified counselors; and
+199 ▸ prohibit a school-approved artificial intelligence system from representing itself as a
+- 6 -
+
+12-18 10:43 S.C.R. 3
+200 human counselor or replacing access to a qualified mental health professional.
+201 BE IT FURTHER RESOLVED that the Legislature urges the State Board of Education to
+202 seek an appropriation from the Legislature and issue a request for proposals for the statewide
+203 deployment of a student-use technology tool that documents a student's work process,
+204 including the development and revision of the student's work, to help students demonstrate
+205 authentic learning and help educators evaluate academic integrity without relying solely on
+206 artificial intelligence detection tools.
+207 BE IT FURTHER RESOLVED that the Legislature urges the State Board of Education to
+208 propose legislation to the Legislature when the state board determines that existing law does
+209 not authorize a recommendation in this resolution or that legislation would implement the
+210 recommendation more effectively.
+211 BE IT FURTHER RESOLVED that the Legislature urges the State Board of Education to
+212 coordinate the state board's consideration of these recommendations with the state board's
+213 existing Artificial Intelligence Framework for Utah P-12 Education, Rule R277-334,
+214 Classroom Technology and Artificial Intelligence Governance, the Artificial Intelligence
+215 Student Task Force, the Student Advisory Council, and other relevant student, parent, and
+216 educator engagement.
+217 BE IT FURTHER RESOLVED that the secretary of the Senate send a copy of this
+218 resolution to the chair of the State Board of Education, the state superintendent of public
+219 instruction, the members of the Student AI Policy Congress, and the members of the Artificial
+220 Intelligence Student Task Force.
+- 7 -

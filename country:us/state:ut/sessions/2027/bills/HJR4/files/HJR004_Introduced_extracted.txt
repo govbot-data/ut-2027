@@ -1,0 +1,107 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-10 13:34 H.J.R. 4
+1 Joint Resolution Amending the Rules of Criminal Procedure
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Grant Amjad Miller
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This resolution amends court rules regarding sentencing.
+6 Highlighted Provisions:
+7 This resolution:
+8 ▸ amends Rule 22 of the Utah Rules of Criminal Procedure to extend the time within which
+9 a court will impose a sentence after a conviction; and
+1 0 ▸ makes technical and conforming changes.
+11 Money Appropriated in this Bill:
+12 None
+13 Other Special Clauses:
+14 This resolution provides a special effective date.
+15 Utah Rules of Criminal Procedure Affected:
+16 AMENDS:
+17 Rule 22, Utah Rules of Criminal Procedure
+18
+19 Be it resolved by the Legislature of the state of Utah, two-thirds of all members elected to each
+20 of the two houses voting in favor thereof:
+21 As provided in Utah Constitution Article VIII, Section 4, the Legislature may amend rules of
+22 procedure and evidence adopted by the Utah Supreme Court upon a two-thirds vote of all
+23 members of both houses of the Legislature:
+24 Section 1. Rule 22, Utah Rules of Criminal Procedure is amended to read:
+25 Rule 22 . Sentence, judgment, and commitment.
+26 (a) Time for sentencing. Upon the entry of a plea or verdict of guilty or plea of no contest,
+27 the court [must] will set a time for imposing sentence which [may be] will not be less than two
+28 nor more than [45] 60 days after the verdict or plea, unless the court, with the defendant's
+29 concurrence[ of the defendant], otherwise orders. Pending sentence, the court may commit the
+30 defendant or may continue or alter bail or recognizance. Before imposing sentence the court [
+H.J.R.
+4
+
+H.J.R. 4 12-10 13:34
+31 must] will afford the defendant an opportunity to make a statement and to present any
+32 information in mitigation of punishment, or to show any legal cause why sentence should not
+33 be imposed. The [prosecuting attorney must also be given] court will also give the prosecuting
+34 attorney an opportunity to present any information material to the imposition of sentence.
+35 (b) Defendant's absence. On the same grounds that a court may try a defendant [may be
+36 tried ]in defendant's absence, [defendant ] a court may likewise [be sentenced] sentence a
+37 defendant in defendant's absence. If a defendant fails to appear for sentence, the court may
+38 issue a warrant for defendant's arrest[ may be issued by the court].
+39 (c) Sentencing advisories.
+40 [(c)](1) Upon a verdict or plea of guilty or plea of no contest, the court [must] will impose
+41 sentence and [must ]enter a judgment of conviction which [must] will include the plea or the
+42 verdict, if any, and the sentence. Following imposition of sentence, the court [must] will advise
+43 the defendant of defendant's right to appeal, the time within which the defendant must file any
+44 appeal[ must be filed] , and the defendant's right to retain counsel or have counsel appointed by
+45 the court if indigent.
+46 [(c)](2) If the defendant is convicted of a misdemeanor crime of domestic violence, as
+47 defined in Utah Code [§] Section 77-36-1, the court [must] will advise the defendant orally or in
+48 writing that, if the case meets the criteria of 18 U.S.C. [§] Sec. 921(a)(33) or [Utah Code §
+49 76-10-503] Title 76, Chapter 11, Part 3, Persons Restricted Regarding Dangerous Weapons,
+50 then pursuant to federal law or state law it is unlawful for the defendant to possess, receive, or
+51 transport any firearm or ammunition. The failure to advise does not render the plea invalid or
+52 form the basis for withdrawal of the plea.
+53 (d) Commitment. When a jail or prison sentence is imposed, the court [must] will issue its
+54 commitment setting forth the sentence. The officer delivering the defendant to the jail or
+55 prison must deliver a true copy of the commitment to the jail or prison and must make the
+56 officer's return on the commitment and file it with the court.
+57 (e) Correcting a sentence.
+58 [(e)](1) Types of sentences. The court [must] will correct a sentence when the [sentenced]
+59 sentence imposed:
+60 [(e)(1)](A) exceeds the statutorily authorized maximums;
+61 [(e)(1)](B) is less than statutorily required minimums;
+62 [(e)(1)](C) violates [Double Jeopardy] double jeopardy;
+63 [(e)(1)](D) is ambiguous as to the time and manner in which it is to be served;
+64 [(e)(1)](E) is internally contradictory; or
+- 2 -
+
+12-10 13:34 H.J.R. 4
+65 [(e)(1)](F) omits a condition required by statute or includes a condition prohibited by
+66 statute.
+67 [(e)](2) Post-sentence appellate decisions. The court [must] will correct the sentence of a
+68 defendant who can prove that the sentence is unconstitutional under a rule established or ruling
+69 issued by the United States Supreme Court, the Utah Supreme Court, or the Utah Court of
+70 Appeals after sentence was imposed, and the rule or ruling was not dictated by precedent
+71 existing at the time the defendant's conviction or sentence became final.
+72 [(e)](3) Time for filing. A defendant must file a motion under paragraph (e)(1)(C),
+73 (e)(1)(D), or (e)(1)(E) [must be filed ]no later than one year from the date the facts supporting
+74 the claim could have been discovered through the exercise of due diligence. A defendant may
+75 file a motion under the other provisions [may be filed ]at any time.
+76 (f) Sentencing and mentally ill offenders. Upon a verdict or plea of guilty and mentally ill,
+77 the court [must] will impose sentence in accordance with Title 77, Chapter 16a, [Utah Code]
+78 Commitment and Treatment of Individuals with a Mental Condition. If the court retains
+79 jurisdiction over a mentally ill offender committed to the Department of Health and Human
+80 Services as provided by Utah Code [§ 77-16a-202(1)(b)] Section 77-16a-202, the court [must]
+81 will so specify in the sentencing order.
+82 Section 2. Effective Date.
+83 As provided in Utah Constitution, Article VIII, Section 4, this resolution takes effect
+84 upon a two-thirds vote of all members elected to each house.
+- 3 -

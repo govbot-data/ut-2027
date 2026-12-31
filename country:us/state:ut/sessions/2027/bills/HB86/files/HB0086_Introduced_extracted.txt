@@ -1,0 +1,384 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-14 13:57 H.B. 86
+1 Unlicensed Construction Penalties
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Paul A. Cutler
+Senate Sponsor: Calvin R. Musselman
+2
+3 LONG TITLE
+4 General Description:
+5 This bill modifies provisions related to unlicensed construction activity.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ prohibits an unlicensed contractor from recovering compensation for work requiring
+9 licensure;
+1 0 ▸ prohibits an unlicensed contractor from claiming, recording, maintaining, or enforcing a
+11 construction lien arising from unlicensed construction work;
+1 2 ▸ prohibits a claimant from bringing or maintaining an action to enforce a construction lien
+13 that is barred because of unlicensed construction work;
+1 4 ▸ establishes that knowingly continuing to engage in work requiring a construction trade
+15 license after the Division of Professional Licensing (division) issues a final
+16 cease-and-desist order is unlawful conduct;
+1 7 ▸ provides that an individual who knowingly continues unlicensed construction activity in
+18 violation of a final cease-and-desist order commits a third degree felony;
+1 9 ▸ establishes minimum requirements for a cease-and-desist order and provides notice and
+20 administrative review rights;
+2 1 ▸ authorizes the division to seek district court enforcement of a final cease-and-desist order;
+22 and
+2 3 ▸ makes technical and conforming changes.
+24 Money Appropriated in this Bill:
+25 None
+26 Other Special Clauses:
+27 None
+28 Utah Code Sections Affected:
+29 AMENDS:
+30 38-1a-301, as last amended by Laws of Utah 2022, Chapter 429
+H.B.
+86
+
+H.B. 86 12-14 13:57
+31 38-1a-701, as renumbered and amended by Laws of Utah 2012, Chapter 278
+32 58-55-210, as enacted by Laws of Utah 2026, Chapter 42
+33 58-55-601, as repealed and reenacted by Laws of Utah 2026, Chapter 42
+34 58-55-602, as repealed and reenacted by Laws of Utah 2026, Chapter 42
+35 58-55-604, as repealed and reenacted by Laws of Utah 2026, Chapter 42
+36 58-55-605, as repealed and reenacted by Laws of Utah 2026, Chapter 42
+37
+38 Be it enacted by the Legislature of the state of Utah:
+39 Section 1. Section 38-1a-301 is amended to read:
+40 38-1a-301 . Those entitled to lien -- What may be attached.
+41 (1) Except as provided in Section 38-11-107, a person who provides preconstruction service
+42 or construction work on or for a project property has a lien on the project property for
+43 the reasonable value of the preconstruction service or construction work, respectively, as
+44 provided in this chapter.
+45 (2) A person may claim a preconstruction lien and a separate construction lien on the same
+46 project property.
+47 (3)(a) A construction lien may include an amount claimed for a preconstruction service.
+48 (b) A preconstruction lien may not include an amount claimed for construction work.
+49 (4)(a) A preconstruction or construction lien attaches only to the interest that the owner
+50 has in the project property that is the subject of the lien.
+51 (b) If an owner possesses an interest in the project property that is less than fee simple, a
+52 preconstruction or construction lien attaches only to the lesser interest of the owner
+53 and does not attach to the fee simple interest.
+54 (c) Notwithstanding Subsection (4)(b), a preconstruction or construction lien may attach
+55 to the fee simple interest in the project property, if the person who provides
+56 preconstruction service or construction work can demonstrate that the preconstruction
+57 service or construction work:
+58 (i) was authorized by the person possessing the fee simple interest in the project
+59 property; and
+60 (ii) provides a substantial benefit to the person who owns the fee simple interest
+61 beyond the time period of the lesser interest possessed by the owner.
+62 (5) In accordance with Section 58-55-210, a person that performs construction work
+63 requiring a license under Title 58, Chapter 55, Utah Construction Trades Licensing Act,
+64 without holding the required license:
+- 2 -
+
+12-14 13:57 H.B. 86
+65 (a) forfeits the right to a construction lien arising from the unlicensed construction work;
+66 and
+67 (b) may not claim, record, maintain, or enforce a construction lien arising from the
+68 unlicensed construction work.
+69 Section 2. Section 38-1a-701 is amended to read:
+70 38-1a-701 . Action to enforce lien -- Time for filing action -- Notice of pendency
+71 of action -- Action involving a residence.
+72 (1) As used in this section:
+73 (a) "Owner" has the same meaning as defined in Section 38-11-102.
+74 (b) "Residence" has the same meaning as defined in Section 38-11-102.
+75 (2) In order to enforce a preconstruction lien or construction lien, a claimant shall file an
+76 action to enforce the lien:
+77 (a) except as provided in Subsection (2)(b), within 180 days after the day on which the
+78 claimant files:
+79 (i) a notice of preconstruction lien under Section 38-1a-402, for a preconstruction
+80 lien; or
+81 (ii) a notice of construction lien under Section 38-1a-502, for a construction lien; or
+82 (b) if an owner files for protection under the bankruptcy laws of the United States before
+83 the expiration of the 180-day period under Subsection (2)(a), within 90 days after the
+84 automatic stay under the bankruptcy proceeding is lifted or expires.
+85 (3)(a)(i) Within the time period provided in Subsection (2) for filing an action, a
+86 claimant shall file for record with each applicable county recorder a notice of the
+87 pendency of the action, in the manner provided for actions affecting the title or
+88 right to possession of real property.
+89 (ii) If a claimant fails to file for record a notice of the pendency of the action, as
+90 required in Subsection (3)(a)(i), the preconstruction lien or construction lien, as
+91 applicable, is void, except as to persons who have been made parties to the action
+92 and persons having actual knowledge of the commencement of the action.
+93 (b) The burden of proof is upon the claimant and those claiming under the claimant to
+94 show actual knowledge under Subsection (3)(a)(ii).
+95 (4)(a) A preconstruction lien or construction lien is automatically and immediately void
+96 if an action to enforce the lien is not filed within the time required by this section.
+97 (b) Notwithstanding Section 78B-2-111, a court has no subject matter jurisdiction to
+98 adjudicate a preconstruction or construction lien that becomes void under Subsection
+- 3 -
+
+H.B. 86 12-14 13:57
+99 (4)(a).
+100 (5)(a) This section may not be interpreted to impair or affect the right of any person to
+101 whom a debt may be due for any preconstruction service or construction work to
+102 maintain a personal action to recover the debt.
+103 (b) Notwithstanding Subsection (5)(a), a claimant may not begin or maintain an action to
+104 enforce a construction lien prohibited under Subsection 38-1a-301(5).
+105 (6)(a) If a claimant files an action to enforce a preconstruction or construction lien
+106 involving a residence, the claimant shall include with the service of the complaint on
+107 the owner of the residence:
+108 (i) instructions to the owner of the residence relating to the owner's rights under Title
+109 38, Chapter 11, Residence Lien Restriction and Lien Recovery Fund Act; and
+110 (ii) a form to enable the owner of the residence to specify the grounds upon which the
+111 owner may exercise available rights under Title 38, Chapter 11, Residence Lien
+112 Restriction and Lien Recovery Fund Act.
+113 (b) The instructions and form required by Subsection (6)(a) shall meet the requirements
+114 established by the division by rule.
+115 (c) If a claimant fails to provide to the owner of the residence the instructions and form
+116 required by Subsection (6)(a), the claimant is barred from maintaining or enforcing
+117 the preconstruction or construction lien upon the residence.
+118 (d) A court shall stay an action to determine the rights and liabilities of an owner of a
+119 residence under this chapter, Title 38, Chapter 11, Residence Lien Restriction and
+120 Lien Recovery Fund Act, and Title 14, Chapter 2, Private Contracts, until after the
+121 owner is given a reasonable period of time to:
+122 (i) establish compliance with Subsections 38-11-204(4)(a) and (4)(b) through an
+123 informal proceeding, as set forth in Title 63G, Chapter 4, Administrative
+124 Procedures Act, commenced at the division within 30 days after the owner is
+125 served with summons in the foreclosure action; and
+126 (ii) obtain a certificate of compliance or denial of certificate of compliance, as
+127 defined in Section 38-11-102.
+128 (e) An owner applying for a certificate of compliance under Subsection (6)(d) shall send
+129 by certified mail to all claimants:
+130 (i) a copy of the application for a certificate of compliance; and
+131 (ii) all materials filed in connection with the application.
+132 (f) The division shall notify all claimants listed in an owner's application for a certificate
+- 4 -
+
+12-14 13:57 H.B. 86
+133 of compliance under Subsection (6)(d) of the issuance or denial of a certificate of
+134 compliance.
+135 Section 3. Section 58-55-210 is amended to read:
+136 58-55-210 . Proof of licensure to begin or maintain litigation.
+138 (1) A contractor may not bring or maintain a court action to collect compensation for work
+139 requiring a license under this chapter unless the contractor alleges and proves that the
+140 contractor held the required license:
+141 [(1)] (a) when entering into the contract; and
+142 [(2)] (b) when the cause of action arose.
+143 (2) A contractor that performs work requiring a license under this chapter without holding
+144 the required license may not bring or maintain a court action to recover compensation
+145 arising from the work.
+146 (3) Subsection (2) applies regardless of whether the contractor seeks recovery under:
+147 (a) a contract;
+148 (b) quantum meruit;
+149 (c) unjust enrichment; or
+150 (d) another legal or equitable theory.
+151 Section 4. Section 58-55-601 is amended to read:
+152 58-55-601 . Unlawful conduct.
+153 A person engages in unlawful conduct if the person:
+154 (1) engages in a construction trade, acts as a contractor, or represents that the person
+155 engages in a construction trade or acts as a contractor in a trade requiring licensure
+156 without holding a license or qualifying for an exemption under this chapter;
+157 (2) acts in a construction trade beyond the scope of the license the person holds;
+158 (3) hires or employs an unlicensed person to perform work that requires a license, unless
+159 that person is an employee of a licensed person, paid wages, and is not otherwise
+160 required to hold a license;
+161 (4) applies for or obtains a building permit without holding a license or qualifying for an
+162 exemption under this chapter;
+163 (5) issues a building permit to a person that does not provide evidence of a current license
+164 or exemption;
+165 (6) applies for or obtains a building permit to benefit or assist a person that must hold a
+166 license under this chapter but does not hold one or does not otherwise qualify;
+167 (7) fails to obtain a building permit when required by law or rule;
+- 5 -
+
+H.B. 86 12-14 13:57
+168 (8) submits a bid for work requiring a license without holding a license or qualifying for an
+169 exemption;
+170 (9) willfully or deliberately misrepresents or omits a material fact when applying to obtain
+171 or renew a license;
+172 (10) allows another person to use the person's license, except as permitted by statute or rule;
+173 (11) does business under a name other than the name on the license, unless statute or rule
+174 allows otherwise;
+175 (12) fails to directly supervise an apprentice electrician or an apprentice plumber or exceeds
+176 the permitted number of apprentices to supervisor;
+177 (13) as a contractor, receives funds from a person to pay for work performed or materials
+178 and services provided for a specific project, and after receiving the funds, fails to pay all
+179 amounts due to those who performed the work or provided materials or services within a
+180 reasonable time;
+181 (14) willfully or deliberately disregards or violates:
+182 (a) state or local building or construction laws;
+183 (b) safety and labor laws applicable to a project;
+184 (c) health laws applicable to a project;
+185 (d) workers' compensation insurance laws;
+186 (e) laws governing employee income tax, unemployment tax, Social Security tax, or
+187 other required withholdings; or
+188 (f) state or federal reporting, notification, and filing laws;
+189 (15) engages in residential construction of up to two units without registering as a qualified
+190 beneficiary or obtaining an exemption under Title 38, Chapter 11, Residence Lien
+191 Restriction and Lien Recovery Fund Act;
+192 (16) as an original contractor, as defined in Section 38-11-102, fails to include the notice
+193 required under Section 38-11-108 in a written contract;
+194 (17) wrongfully files a preconstruction or construction lien in violation of Section 38-1a-308;
+195 (18) as a contractor, fails to complete required continuing education under this chapter;
+196 (19) as an unincorporated entity licensed under this chapter:
+197 (a) allows an interest owner to engage in a construction trade in the state while not
+198 lawfully present in the United States; or
+199 (b) provides labor to another licensed entity by supplying an interest owner to engage in
+200 a construction trade in the state while not lawfully present in the United States;
+201 (20) as an unincorporated entity, fails to provide for an individual who engages or will
+- 6 -
+
+12-14 13:57 H.B. 86
+202 engage in a construction trade in the state:
+203 (a) workers' compensation coverage as required under Title 34A, Chapter 2, Workers'
+204 Compensation Act, or Title 34A, Chapter 3, Utah Occupational Disease Act, or as
+205 would be required if licensed under this chapter; or
+206 (b) unemployment compensation under Title 35A, Chapter 4, Employment Security Act,
+207 for an individual who owns less than an 8% interest in the entity, as defined by rule;
+208 (21) as an unincorporated entity:
+209 (a) allows an owner to engage in a construction trade using a social security number that
+210 does not belong to that individual; or
+211 (b) provides labor to another licensed entity by supplying an individual who uses a
+212 social security number that does not belong to that individual;
+213 (22) as a sign installation contractor or nonelectrical outdoor advertising sign contractor, as
+214 described by rule the division makes in accordance with Title 63G, Chapter 3, Utah
+215 Administrative Rulemaking Act, fails to:
+216 (a) prominently display the contractor's business name and license number on a vehicle
+217 used for business; or
+218 (b) carry a copy of the contractor's license in any vehicle used at a job site;
+219 (23) as a contractor, fails to comply with requirements a political subdivision, state agency,
+220 or board of education imposes in accordance with Section 58-55-206;
+221 (24) as a contractor, fails to comply in a timely manner with requirements described in
+222 Section 58-55-211;
+223 (25) engages in the installation, repair, maintenance, cleaning, or replacement of a
+224 residential or a commercial gas appliance or a combustion system without the
+225 certification described in Section 58-55-503, or allows an employee to do so; [or]
+226 (26) operates a crane without the certification described in Section 58-55-504[.] ; or
+227 (27) violates a final cease-and-desist order issued under Subsection 58-55-604(2) of which
+228 the person has notice.
+229 Section 5. Section 58-55-602 is amended to read:
+230 58-55-602 . Penalty for unlawful conduct.
+231 (1)(a) An individual commits a class A misdemeanor by violating:
+232 (i) Section 58-55-503;
+233 (ii) Section 58-55-504;
+234 (iii) Subsections 58-55-601(1) through (7), (9), (10),[ and ] (12), (14)(e), or (21)
+235 through (24); or
+- 7 -
+
+H.B. 86 12-14 13:57
+236 (iv) failing to comply with a citation issued under this chapter.
+237 (b) An individual who violates Subsection 58-55-601(8) may not receive or accept a
+238 contract to perform work or act as a qualifier.
+239 (2)(a) An individual commits an infraction by violating Subsection 58-55-601(13).
+240 (b) An individual commits theft under Section 76-6-404 if the individual violates
+241 Subsection 58-55-601(13) and intends to deprive the payee of money owed.
+242 (3) An individual commits a third degree felony if the individual intentionally violates
+243 Subsection 58-55-601(27).
+244 Section 6. Section 58-55-604 is amended to read:
+245 58-55-604 . Citations -- Fines -- License suspension-- License revocation.
+246 (1) As used in this section, "qualifying violation" means a violation of:
+247 (a) Section 58-55-503;
+248 (b) Section 58-55-504;
+249 (c) Subsections 58-55-601(1) through (3), (7), (9), (10), (12), (14)(e), [and ](16), and (27),
+250 or Subsection 58-55-601(18) through (24); or
+251 (d) Subsection [58-55-602(4) or (6)] 58-55-603(4) or (6).
+252 (2)(a) If an investigation shows a person committed a qualifying violation, or violated a
+253 division rule or order related to a qualifying violation, the division shall:
+254 (i) issue a citation;
+255 (ii) attempt a stipulated settlement; or
+256 (iii) require the person to appear in an adjudicative proceeding in accordance with
+257 Title 63G, Chapter 4, Administrative Procedures Act.
+258 (b) The division may assess a fine and issue a cease-and-desist order based on:
+259 (i) an uncontested citation;
+260 (ii) a stipulated settlement; or
+261 (iii) a violation finding in an adjudicative proceeding regarding a qualifying violation.
+262 (3)(a) Each citation shall:
+263 (i) be in writing;
+264 (ii) describe the qualifying violation with specific reference to statute, rule, or order;
+265 (iii) instruct the recipient to request a hearing in writing within 20 calendar days after
+266 the day on which the division issues the citation if the recipient contests; and
+267 (iv) state the consequences of failing to contest or pay fines.
+268 (b) The division may serve the citation:
+269 (i) according to the Utah Rules of Civil Procedure;
+- 8 -
+
+12-14 13:57 H.B. 86
+270 (ii) in person or through an agent; or
+271 (iii) by mail.
+272 (c) If the recipient does not request a hearing within 20 calendar days after the day on
+273 which the citation is issued, the citation becomes a final division order.
+274 (d) The division may extend the 20 calendar day period for cause.
+275 (4)(a) The division may deny, suspend, revoke, place on probation, or refuse to issue or
+276 renew the license of a person that does not comply with a final citation.
+277 (b) The division shall issue a citation within one year of the reported qualifying violation.
+278 (5) The director or the director's designee shall assess fines as follows:
+279 (a) except as provided in Subsection (5)(b), for a qualifying violation:
+280 (i) for a first offense, up to $1,000;
+281 (ii) for a second offense, up to $2,000; and
+282 (iii) for an additional qualifying violation, other than a violation described in
+283 Subsection 58-55-601(14)(e) or (24), up to $2,000 per day of continued offense;
+284 and
+285 (b) for a violation of Subsection 58-55-601(14)(e) or (24):
+286 (i) for a first offense, up to $2,000;
+287 (ii) for a second offense, up to $4,000; and
+288 (iii) for an additional violation of Subsection 58-55-601(14)(e) or (24), up to $4,000
+289 per day of continued qualifying violation.
+290 (6)(a) Except as provided in Subsection (8), the division shall consider a qualifying
+291 violation a second or additional offense if:
+292 (i) a prior final order established a qualifying violation; or
+293 (ii) the division initiated an action for an earlier offense and finds a second qualifying
+294 violation during a new investigation before resolving the initial case.
+295 (b) The division shall follow this section when issuing final orders for repeated
+296 qualifying violations.
+297 (7)(a) The division shall revoke a license if the licensee violates Subsection
+298 58-55-601(19) or (20) two or more times in a 12-month period.
+299 (b) The division may exempt a licensee from revocation under Subsection 58-55-601(19)
+300 if the licensee proves the licensee verified the individual's federal work status using a
+301 status verification system under Section 13-47-102.
+302 (c) Each qualifying violation under Subsection 58-55-601(20) or (21) involving a
+303 different individual counts as a separate qualifying violation.
+- 9 -
+
+H.B. 86 12-14 13:57
+304 (d) Each qualifying violation under Subsection 58-55-601(27) involving a different
+305 contract counts as a separate qualifying violation.
+306 (8) If five or more years pass between qualifying violations, the division may not treat a
+307 new qualifying violation as a second or additional qualifying violation.
+308 (9) The division may treat each instance of the same type of qualifying violation under
+309 Section 58-55-601 as a separate offense and may impose a separate penalty for each.
+310 (10) The division and commission may suspend a license if:
+311 (a) the licensee receives a citation for violating:
+312 (i) Section 58-55-503;
+313 (ii) Section 58-55-504; or
+314 (iii) Section 58-55-601; or
+315 (b) the licensee fails to:
+316 (i) apply for a new license for a new business structure;
+317 (ii) maintain or demonstrate financial responsibility in accordance with Section
+318 58-55-205, while holding a contractor license under Part 2, Contractors; or
+319 (iii) notify the division of insurance loss or change in qualifier.
+320 Section 7. Section 58-55-605 is amended to read:
+321 58-55-605 . Grounds for denial of license and disciplinary proceedings.
+322 (1) In accordance with Section 58-1-401, if an applicant or licensee does not meet the
+323 qualifications for licensure, the division may:
+324 (a) refuse to issue or renew a license;
+325 (b) revoke the right of a licensee to recover from the Residence Lien Recovery Fund
+326 created by Section 38-11-201;
+327 (c) revoke, suspend, or restrict a license;
+328 (d) issue a public or private reprimand to an applicant or a licensee; and
+329 (e) issue a cease-and-desist order.
+330 (2) In addition to an action taken under Subsection (1), the division may take an action
+331 described in Subsection 58-1-401(2) in relation to a contractor license, if:
+332 (a) the applicant or licensee is an unincorporated entity; and
+333 (b) an individual who holds an ownership interest in or is the qualifier under Section
+334 58-55-108 engages in:
+335 (i) unlawful conduct as described in Section 58-55-601; or
+336 (ii) unprofessional conduct as described in Section [58-55-602] 58-55-603.
+337 Section 8. Effective Date.
+- 10 -
+
+12-14 13:57 H.B. 86
+338 This bill takes effect on May 5, 2027.
+- 11 -

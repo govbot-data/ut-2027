@@ -1,0 +1,162 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-18 10:52 H.B. 142
+1 Trailer Registration Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Scott H. Chew
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill removes the inflationary adjustment of the registration fee of an intrastate
+6 commercial trailer registered for the life of the trailer.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ removes the inflationary adjustment of the registration fee of an intrastate commercial
+10 trailer registered for the life of the trailer.
+11 Money Appropriated in this Bill:
+12 None
+13 Other Special Clauses:
+14 None
+15 Utah Code Sections Affected:
+16 AMENDS:
+17 41-1a-1206, as last amended by Laws of Utah 2026, Chapter 256
+18
+19 Be it enacted by the Legislature of the state of Utah:
+20 Section 1. Section 41-1a-1206 is amended to read:
+21 41-1a-1206 . Registration fees -- Fees by weight rating.
+22 (1) Except as provided in Subsections (2) and (3), at the time application is made for
+23 registration or renewal of registration of a vehicle or combination of vehicles under this
+24 chapter, a registration fee shall be paid to the division as follows:
+25 (a) $46.00 for each motorcycle;
+26 (b) $44 for each motor vehicle of 14,000 pounds or less gross combined weight rating,
+27 excluding motorcycles;
+28 (c) unless the semitrailer or trailer is exempt from registration under Section 41-1a-202
+29 or is registered under Section 41-1a-301:
+30 (i) $31 for each trailer or semitrailer over 750 pounds shipping weight; or
+H.B.
+142
+
+H.B. 142 12-18 10:52
+31 (ii) $28.50 for each commercial trailer or commercial semitrailer of 750 pounds or
+32 less shipping weight;
+33 (d)(i) $53 for each farm truck over 14,000 pounds, but not exceeding 16,000 pounds
+34 gross combined weight rating; plus
+35 (ii) $9 for each 2,000 pounds over 16,000 pounds gross combined weight rating;
+36 (e)(i) $69.50 for each motor vehicle or combination of motor vehicles, excluding
+37 farm trucks, over 14,000 pounds, but not exceeding 16,000 pounds gross
+38 combined weight rating; plus
+39 (ii) $19 for each 2,000 pounds over 16,000 pounds gross combined weight rating;
+40 (f)(i) $69.50 for each park model recreational vehicle over 14,000 pounds, but not
+41 exceeding 16,000 pounds gross combined weight rating; plus
+42 (ii) $19 for each 2,000 pounds over 16,000 pounds gross combined weight rating;
+43 (g) in addition to the fee described in Subsection (1)(b):
+44 (i) an amount equal to the road usage charge cap described in Section 72-1-213.1 for:
+45 (A) each electric motor vehicle;
+46 (B) each electric vehicle with a gross combined weight rating of 6,001 pounds or
+47 more that is a commercial vehicle; and
+48 (C) each motor vehicle not described in this Subsection (1)(g) that is fueled
+49 exclusively by a source other than motor fuel, diesel fuel, natural gas, or
+50 propane;
+51 (ii) $21.75 for each hybrid electric motor vehicle; and
+52 (iii) $56.50 for each plug-in hybrid electric motor vehicle; and
+53 (h) $28.50 for each roadable aircraft.
+54 (2)(a) At the time application is made for registration or renewal of registration of a
+55 vehicle under this chapter for a six-month registration period under Section
+56 41-1a-215.5, a registration fee shall be paid to the division as follows:
+57 (i) $34.50 for each motorcycle; and
+58 (ii) $33.50 for each motor vehicle of 14,000 pounds or less gross combined weight
+59 rating, excluding motorcycles.
+60 (b) In addition to the fee described in Subsection (2)(a)(ii), for registration or renewal of
+61 registration of a vehicle under this chapter for a six-month registration period under
+62 Section 41-1a-215.5 a registration fee shall be paid to the division as follows:
+63 (i) an amount equal to the road usage charge cap described in Section 72-1-213.1 for:
+64 (A) each electric motor vehicle;
+- 2 -
+
+12-18 10:52 H.B. 142
+65 (B) each electric vehicle with a gross combined weight rating of 6,001 pounds or
+66 more that is a commercial vehicle; and
+67 (C) each motor vehicle not described in this Subsection (2)(b) that is fueled
+68 exclusively by a source other than motor fuel, diesel fuel, natural gas, or
+69 propane;
+70 (ii) $16.50 for each hybrid electric motor vehicle; and
+71 (iii) $43.50 for each plug-in hybrid electric motor vehicle.
+72 (3)(a) At the time of registration:
+73 (i) in addition to the amounts described in Subsections (1)(a), (1)(b), (1)(c)(i),
+74 (1)(c)(ii), (1)(d)(i), (1)(e)(i), (1)(f)(i), (1)(g), (4)(a), and (9), the individual shall
+75 also pay an additional:
+76 (A) $7 as part of the registration fee; and
+77 (B) $0.50 as part of the registration fee; and
+78 (ii) in addition to the amounts described in Subsection (2)(a), the individual shall also
+79 pay an additional:
+80 (A) $5 as part of the registration fee; and
+81 (B) $0.25 as part of the registration fee.
+82 (b) The commission shall, on January 1, annually adjust the registration fees described
+83 in Subsections (1)(a), (1)(b), (1)(c)(i), (1)(c)(ii), (1)(d)(i), (1)(e)(i), (1)(f)(i), (1)(g)(ii),
+84 (1)(g)(iii), (1)(h), (2)(a), (2)(b)(ii), (2)(b)(iii), (3)(a), and (4)(a), [and (9), ]by taking
+85 the registration fee rate for the previous year and adding an amount equal to the
+86 greater of:
+87 (i) an amount calculated by multiplying the registration fee of the previous year by
+88 the actual percentage change during the previous fiscal year in the Consumer Price
+89 Index; and
+90 (ii) 0.
+91 (c) The amounts calculated as described in Subsection (3)(b) shall be rounded up to the
+92 nearest 25 cents.
+93 (4)(a) The initial registration fee for a classic vehicle is $40.
+94 (b) A classic vehicle is exempt from the renewal of registration fees under Subsection (1).
+95 (5) A vehicle with a Purple Heart special group license plate issued on or before December
+96 31, 2023, or issued in accordance with Part 16, Sponsored Special Group License Plates,
+97 is exempt from the registration fees under Subsection (1).
+98 (6) A camper is exempt from the registration fees under Subsection (1).
+- 3 -
+
+H.B. 142 12-18 10:52
+99 (7) If a motor vehicle is operated in combination with a semitrailer or trailer, a motor
+100 vehicle shall register for the total gross combined weight rating of all units of the
+101 combination if the total gross combined weight rating of the combination exceeds
+102 14,000 pounds.
+103 (8)(a) Registration fee categories under this section are based on the gross combined
+104 weight rating declared in the licensee's application for registration.
+105 (b)(i) Gross combined weight rating shall be computed in units of 2,000 pounds.
+106 (ii) For purposes of Subsection (8)(b)(i), a fractional part of 2,000 pounds is a full
+107 unit.
+108 (9) The owner of a trailer described in Section 41-1a-228 may, as an alternative to
+109 registering under Subsection (1)(c), apply for and obtain a special registration and
+110 license plate, as provided in Section 41-1a-228, for a fee of $130.
+111 (10)(a) For a vehicle registered for a 24-month period as provided in Section 41-1a-215.5,
+112 the fee amounts are double the amounts due for a 12-month registration of the same
+113 vehicle.
+114 (b) For a vehicle registered for the lifetime of the vehicle as provided in Section
+115 41-1a-215.5, the amounts deposited under this section for the same vehicle for a
+116 12-month registration are multiplied by four.
+117 (11) Except as provided in Section 41-6a-1642, a truck may not be registered as a farm
+118 truck unless:
+119 (a) the truck meets the definition of a farm truck under Section 41-1a-102; and
+120 (b)(i) the truck has a gross vehicle weight rating of more than 14,000 pounds; or
+121 (ii) the truck has a gross vehicle weight rating of 14,000 pounds or less and the owner
+122 submits to the division a certificate of emissions inspection or a waiver in
+123 compliance with Section 41-6a-1642.
+124 (12) A violation of Subsection (11) is an infraction that shall be punished by a fine of not
+125 less than $200.
+126 (13) A motor vehicle registered as a street-legal all-terrain vehicle is:
+127 (a) subject to the registration and other fees described in Section 41-22-9; and
+128 (b) not required to pay an additional registration fee under this section.
+129 (14) Trucks used exclusively to pump cement, bore wells, or perform crane services with a
+130 crane lift capacity of five or more tons, are exempt from 50% of the amount of the fees
+131 required for those vehicles under this section.
+132 Section 2. Effective Date.
+- 4 -
+
+12-18 10:52 H.B. 142
+133 This bill takes effect on May 5, 2027.
+- 5 -

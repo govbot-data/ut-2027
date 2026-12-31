@@ -1,0 +1,1904 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-09 11:05 H.B. 68
+1 School Board Election Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: John Arthur
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions relating to the State Board of Education.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ makes the office of State Board of Education member a nonpartisan office;
+9 ▸ repeals provisions making the office of State Board of Education member a partisan
+10 office;
+1 1 ▸ requires the governor to fill a vacancy in the office of State Board of Education member
+12 by appointing, with the advice and consent of the Senate, an individual who meets the
+13 office's eligibility and residency requirements;
+1 4 ▸ in certain circumstances, requires a candidate for an office on the State Board of
+15 Education to participate in a nonpartisan primary election to narrow the number of
+16 candidates that appear on the general election ballot; and
+1 7 ▸ makes technical and conforming changes.
+18 Money Appropriated in this Bill:
+19 None
+20 Other Special Clauses:
+21 This bill provides a special effective date.
+22 Utah Code Sections Affected:
+23 AMENDS:
+24 20A-1-102, as last amended by Laws of Utah 2026, Chapter 293
+25 20A-1-504, as last amended by Laws of Utah 2025, Chapter 90
+26 20A-1-510.1, as last amended by Laws of Utah 2025, Chapter 448
+27 20A-5a-102, as enacted by Laws of Utah 2026, Chapter 329
+28 20A-8-401, as last amended by Laws of Utah 2025, Chapter 448
+29 20A-9-201, as last amended by Laws of Utah 2026, Chapter 329
+30 20A-9-202, as last amended by Laws of Utah 2026, Chapter 329
+H.B.
+68
+
+H.B. 68 12-09 11:05
+31 20A-9-403, as last amended by Laws of Utah 2026, Chapter 329
+32 20A-9-406, as last amended by Laws of Utah 2026, Chapter 329
+33 20A-9-408, as last amended by Laws of Utah 2026, Chapter 102
+34 20A-11-1301, as last amended by Laws of Utah 2026, Chapter 283
+35 20A-11-1303, as last amended by Laws of Utah 2025, Chapters 90, 448
+36 20A-11-1305, as last amended by Laws of Utah 2025, Chapter 448
+37 20A-14-104.1, as last amended by Laws of Utah 2019, Chapter 507
+38 20A-14-202, as last amended by Laws of Utah 2022, Chapter 265
+39 20A-14-203, as last amended by Laws of Utah 2025, Second Special Session, Chapter 2
+40
+41 Be it enacted by the Legislature of the state of Utah:
+42 Section 1. Section 20A-1-102 is amended to read:
+43 20A-1-102 . Definitions.
+44 As used in this title:
+45 (1) "Active voter" means a registered voter who has not been classified as an inactive voter
+46 by the county clerk.
+47 (2) "Automatic tabulating equipment" means apparatus that automatically examines and
+48 counts votes recorded on ballots and tabulates the results.
+49 (3)(a) "Ballot" means the storage medium, including a paper, mechanical, or electronic
+50 storage medium, that records an individual voter's vote.
+51 (b) "Ballot" does not include a record to tally multiple votes.
+52 (4) "Ballot proposition" means a question, issue, or proposal that is submitted to voters on
+53 the ballot for their approval or rejection including:
+54 (a) an opinion question specifically authorized by the Legislature;
+55 (b) a constitutional amendment;
+56 (c) an initiative;
+57 (d) a referendum;
+58 (e) a bond proposition;
+59 (f) a judicial retention question;
+60 (g) an incorporation of a city or town; or
+61 (h) any other ballot question specifically authorized by the Legislature.
+62 (5) "Bind," "binding," or "bound" means securing more than one piece of paper together
+63 using staples, a spiral binder, or another means in at least three places across the top of
+64 the paper in the blank space reserved for securing the paper.
+- 2 -
+
+12-09 11:05 H.B. 68
+65 (6) "Board of canvassers" means the entities established by Sections 20A-4-301 and
+66 20A-4-306 to canvass election returns.
+67 (7) "Bond election" means an election held for the purpose of approving or rejecting the
+68 proposed issuance of bonds by a government entity.
+69 (8) "Business day" means a Monday, Tuesday, Wednesday, Thursday, or Friday that is not
+70 a holiday.
+71 (9) "Business reply mail envelope" means an envelope that may be mailed free of charge by
+72 the sender.
+73 (10) "Calendar day" means any day, regardless of whether the day is a weekend, a holiday,
+74 a business day, or any other type of day.
+75 (11) "Canvass" means the review of election returns and the official declaration of election
+76 results by the board of canvassers.
+77 (12) "Canvassing judge" means a poll worker designated to assist in counting ballots at the
+78 canvass.
+79 (13) "Contracting election officer" means an election officer who enters into a contract or
+80 interlocal agreement with a provider election officer.
+81 (14) "Convention" means the political party convention at which party officers and
+82 delegates are selected.
+83 (15) "Counting center" means one or more locations selected by the election officer in
+84 charge of the election for the automatic counting of ballots.
+85 (16) "Counting judge" means a poll worker designated to count the ballots during election
+86 day.
+87 (17) "Counting room" means a suitable and convenient private place or room for use by the
+88 poll workers and counting judges to count ballots.
+89 (18) "County officers" means those county officers that are required by law to be elected.
+90 (19) "Date of the election" or "election day" or "day of the election":
+91 (a) means the day that is specified in the calendar year as the day on which the election
+92 occurs; and
+93 (b) does not include:
+94 (i) deadlines established for voting by mail, military-overseas voting, or emergency
+95 voting; or
+96 (ii) any early voting or early voting period as provided under Chapter 3a, Part 6,
+97 Early Voting.
+98 (20) "Documentary proof of United States citizenship" means:
+- 3 -
+
+H.B. 68 12-09 11:05
+99 (a) a Utah driver license number that verifies United States citizenship;
+100 (b) a Utah state identification card number that verifies United States citizenship;
+101 (c) a legible copy of an individual's birth certificate that verifies United States
+102 citizenship;
+103 (d) a legible copy of the pages of an individual's United States passport that identifies
+104 the individual and the individual's passport number;
+105 (e) an alien registration number that verifies United States citizenship;
+106 (f) a legible copy of the voter's United States naturalization documents;
+107 (g) a Bureau of Indian Affairs card number, tribal treaty card number, or tribal
+108 enrollment number;
+109 (h) a legible copy of a certificate of degree of Indian blood or a Bureau of Indian Affairs
+110 affidavit of birth;
+111 (i) verification of citizenship from the Systematic Alien Verification for Entitlements
+112 program, operated by the United States Department of Homeland Security; or
+113 (j) other documents or methods of proving United States citizenship that are established
+114 in accordance with the Immigration Reform and Control Act of 1986.
+115 (21) "Elected official" means:
+116 (a) a person elected to an office under Section 20A-1-303 or, before the pilot project was
+117 repealed, the Municipal Alternate Voting Methods Pilot Project;
+118 (b) a person who is considered to be elected to a municipal office in accordance with
+119 Subsection 20A-1-206(1)(c)(ii); or
+120 (c) a person who is considered to be elected to a special district office in accordance
+121 with Subsection 20A-1-206(3)(b)(ii).
+122 (22) "Election" means a regular general election, a municipal general election, a statewide
+123 special election, a local special election, a regular primary election, a municipal primary
+124 election, and a special district election.
+125 (23) "Election Assistance Commission" means the commission established by the Help
+126 America Vote Act of 2002, Pub. L. No. 107-252.
+127 (24) "Election cycle" means the period beginning on the first day on which individuals are
+128 eligible to file declarations of candidacy and ending when the canvass is completed.
+129 (25) "Election judge" means a poll worker that is assigned to:
+130 (a) preside over other poll workers at a polling place;
+131 (b) act as the presiding election judge; or
+132 (c) serve as a canvassing judge, counting judge, or receiving judge.
+- 4 -
+
+12-09 11:05 H.B. 68
+133 (26) "Election material" includes:
+134 (a) the verification documentation described in Subsection 20A-3a-401(9)(b)(iv);
+135 (b) the list of voters contacted to cure a ballot described in Subsection 20A-3a-401(10)(b);
+136 (c) the record of rejected and resolved ballots described in Subsection 20A-3a-401(11)(a);
+137 (d) any chain of custody documentation described in Section 20A-3a-401.1, including:
+138 (i) the count of ballots described in Subsection 20A-3a-401.1(3); and
+139 (ii) the batch log described in Subsection 20A-3a-401.1(5);
+140 (e) the record of signature verification audits described in Subsection 20A-3a-402.5(4);
+141 (f) the affidavit of compliance described in Subsection 20A-3a-404(2);
+142 (g) the physical and electronic log of replicated ballots described in Subsection
+143 20A-4-104(3);
+144 (h) the physical or electronic log of adjudicated ballots described in Section 20A-5-802.5;
+145 (i) the record of voter database access described in Subsection 20A-5-905(2);
+146 (j) the reports on military and overseas voters described in Section 20A-16-202;
+147 (k) scanned copies of return envelopes;
+148 (l) a copy of the final election results database described in Section 20A-5-802.5; and
+149 (m) the materials used in the programming of the automatic tabulating equipment.
+150 (27) "Election officer" means:
+151 (a) the lieutenant governor, for all statewide ballots and elections;
+152 (b) the county clerk for:
+153 (i) a county ballot and election; and
+154 (ii) a ballot and election as a provider election officer as provided in Section
+155 20A-5-400.1 or 20A-5-400.5;
+156 (c) the municipal clerk for:
+157 (i) a municipal ballot and election; and
+158 (ii) a ballot and election as a provider election officer as provided in Section
+159 20A-5-400.1 or 20A-5-400.5;
+160 (d) the special district clerk or chief executive officer for:
+161 (i) a special district ballot and election; and
+162 (ii) a ballot and election as a provider election officer as provided in Section
+163 20A-5-400.1 or 20A-5-400.5; or
+164 (e) the business administrator or superintendent of a school district for:
+165 (i) a school district ballot and election; and
+166 (ii) a ballot and election as a provider election officer as provided in Section
+- 5 -
+
+H.B. 68 12-09 11:05
+167 20A-5-400.1 or 20A-5-400.5.
+168 (28) "Election official" means any election officer, election judge, or poll worker.
+169 (29) "Election results" means:
+170 (a) for an election other than a bond election, the count of votes cast in the election and
+171 the election returns requested by the board of canvassers; or
+172 (b) for bond elections, the count of those votes cast for and against the bond proposition
+173 plus any or all of the election returns that the board of canvassers may request.
+174 (30) "Election results database" means the following information generated by voting
+175 equipment:
+176 (a) one or more electronic files that contains a digital interpretation of each ballot that is
+177 counted in an election;
+178 (b) a ballot image; and
+179 (c) other information related to a ballot that is adjudicated under Section 20A-4-105.
+180 (31) "Election returns" means:
+181 (a) the pollbook;
+182 (b) the military and overseas absentee voter registration and voting certificates;
+183 (c) one of the tally sheets;
+184 (d) any unprocessed ballots;
+185 (e) all counted ballots;
+186 (f) all excess ballots;
+187 (g) all unused ballots;
+188 (h) all spoiled ballots;
+189 (i) all ballot disposition forms, including any provisional ballot disposition forms;
+190 (j) the final election results database described in Section 20A-5-802.5;
+191 (k) all return envelopes;
+192 (l) any provisional ballot envelopes; and
+193 (m) the total votes cast form.
+194 (32) "Electronic signature" means an electronic sound, symbol, or process attached to or
+195 logically associated with a record and executed or adopted by a person with the intent to
+196 sign the record.
+197 (33) "Federal ballot" means a ballot that includes only the federal races that are to be
+198 presented for a vote in a particular election.
+199 (34) "Holiday" means a legal holiday described in Subsections 63G-1-301(1) and (2).
+200 (35) "Inactive voter" means a registered voter who is listed as inactive by a county clerk
+- 6 -
+
+12-09 11:05 H.B. 68
+201 under Subsection 20A-2-505(4)(a) or (b).
+202 (36) "Judicial office" means the office filled by any judicial officer.
+203 (37) "Judicial officer" means any justice or judge of a court of record or any county court
+204 judge.
+205 (38) "Local election" means a regular county election, a regular municipal election, a
+206 municipal primary election, a local special election, a special district election, and a
+207 bond election.
+208 (39) "Local political subdivision" means a county, a municipality, a special district, or a
+209 local school district.
+210 (40) "Local special election" means a special election called by the governing body of a
+211 local political subdivision in which all registered voters of the local political subdivision
+212 may vote.
+213 (41) "Manual ballot" means a paper document produced by an election officer on which an
+214 individual records an individual's vote by directly placing a mark on the paper document
+215 using a pen or other marking instrument.
+216 (42) "Mechanical ballot" means a record, including a paper record, electronic record, or
+217 mechanical record, that:
+218 (a) is created via electronic or mechanical means; and
+219 (b) records an individual voter's vote cast via a method other than an individual directly
+220 placing a mark, using a pen or other marking instrument, to record an individual
+221 voter's vote.
+222 (43) "Municipal executive" means:
+223 (a) the mayor in the council-mayor form of government defined in Section 10-3b-102; or
+224 (b) the mayor in the council-manager form of government defined in Subsection
+225 10-3b-103(6).
+226 (44) "Municipal general election" means the election held in municipalities and, as
+227 applicable, special districts on the first Tuesday after the first Monday in November of
+228 each odd-numbered year for the purposes established in Section 20A-1-202.
+229 (45) "Municipal legislative body" means the council of the city or town in any form of
+230 municipal government.
+231 (46) "Municipal office" means an elective office in a municipality.
+232 (47) "Municipal officers" means those municipal officers that are required by law to be
+233 elected.
+234 (48) "Municipal primary election" means an election held to nominate candidates for
+- 7 -
+
+H.B. 68 12-09 11:05
+235 municipal office.
+236 (49) "Municipality" means a city or town.
+237 (50) "Official ballot" means the ballots distributed by the election officer for voters to
+238 record their votes.
+239 (51) "Official endorsement" means the information on the ballot that identifies:
+240 (a) the ballot as an official ballot;
+241 (b) the date of the election; and
+242 (c)(i) for a ballot prepared by an election officer other than a county clerk, applicable
+243 information described in:
+244 (A) Subsection 20A-6-401(1)(a)(iii) or (iv);
+245 (B) Subsection 20A-6-401.1(1)(d)(iii) or (iv); or
+246 (C) Subsection 20A-6-402(2)(a)(iii) or (iv); or
+247 (ii) for a ballot prepared by a county clerk, the applicable statement described in
+248 Subsection 20A-6-301(1)(b)(iii) or (iv).
+249 (52) "Official register" means the official record furnished to election officials by the
+250 election officer that contains the information required by Section 20A-5-401.
+251 (53) "Political party" means an organization of registered voters that has qualified to
+252 participate in an election by meeting the requirements of Chapter 8, Political Party
+253 Formation and Procedures.
+254 (54)(a) "Poll worker" means a person assigned by an election official to assist with an
+255 election, voting, or counting votes.
+256 (b) "Poll worker" includes election judges.
+257 (c) "Poll worker" does not include a watcher.
+258 (55) "Pollbook" means a record of the names of voters in the order that the voters appear to
+259 cast votes.
+260 (56) "Polling place" means a building where voting is conducted.
+261 (57) "Position" means a square, circle, rectangle, or other geometric shape on a ballot in
+262 which the voter marks the voter's choice.
+263 (58) "Presidential Primary Election" means the election established in Chapter 9, Part 8,
+264 Presidential Primary Election.
+265 (59) "Primary convention" means the political party conventions held during the year of the
+266 regular general election.
+267 (60) "Protective counter" means a separate counter, which cannot be reset, that:
+268 (a) is built into a voting machine; and
+- 8 -
+
+12-09 11:05 H.B. 68
+269 (b) records the total number of movements of the operating lever.
+270 (61) "Provider election officer" means an election officer who enters into a contract or
+271 interlocal agreement with a contracting election officer to conduct an election for the
+272 contracting election officer's local political subdivision in accordance with Section
+273 20A-5-400.1.
+274 (62) "Provisional ballot" means a ballot voted provisionally by a person:
+275 (a) whose name is not listed on the official register at the polling place;
+276 (b) whose legal right to vote is challenged as provided in this title; or
+277 (c) whose identity was not sufficiently established by a poll worker.
+278 (63) "Provisional ballot envelope" means an envelope printed in the form required by
+279 Section 20A-6-105 that is used to identify provisional ballots and to provide information
+280 to verify a person's legal right to vote.
+281 (64)(a) "Public figure" means an individual who, due to the individual being considered
+282 for, holding, or having held a position of prominence in a public or private capacity,
+283 or due to the individual's celebrity status, has an increased risk to the individual's
+284 safety.
+285 (b) "Public figure" includes an individual who is elected to public office, appointed to
+286 fill a vacancy in an elected public office, or employed by a government entity if, in
+287 relation to the individual's service in public office or employment as an employee of
+288 a government entity, the individual has received a threat of harm to a person or
+289 property.
+290 (65) "Qualify" or "qualified" means to take the oath of office and begin performing the
+291 duties of the position for which the individual was elected.
+292 (66) "Receiving judge" means the poll worker that checks the voter's name in the official
+293 register at a polling place and provides the voter with a ballot.
+294 (67) "Registration form" means a form by which an individual may register to vote under
+295 this title.
+296 (68) "Regular ballot" means a ballot that is not a provisional ballot.
+297 (69) "Regular general election" means the election held throughout the state on the first
+298 Tuesday after the first Monday in November of each even-numbered year for the
+299 purposes established in Section 20A-1-201.
+300 (70) "Regular primary election" means the election, held on the date specified in Section
+301 20A-1-201.5, to nominate candidates of political parties and candidates for nonpartisan
+302 State Board of Education and local school board positions to advance to the regular
+- 9 -
+
+H.B. 68 12-09 11:05
+303 general election.
+304 (71) "Resident" means a person who resides within a specific voting precinct in Utah.
+305 (72) "Return envelope" means the envelope, described in Subsection 20A-3a-202(4),
+306 provided to a voter with a manual ballot:
+307 (a) into which the voter places the manual ballot after the voter has voted the manual
+308 ballot in order to preserve the secrecy of the voter's vote; and
+309 (b) that includes the voter affidavit and a place for the voter's signature.
+310 (73) "Sample ballot" means a mock ballot similar in form to the official ballot, published as
+311 provided in Section 20A-5-405.
+312 (74) "Special district" means a local government entity under Title 17B, Limited Purpose
+313 Local Government Entities - Special Districts, and includes a special service district
+314 under Title 17D, Chapter 1, Special Service District Act.
+315 (75) "Special district officers" means those special district board members who are required
+316 by law to be elected.
+317 (76) "Special election" means an election held as authorized by Section 20A-1-203.
+318 (77) "Spoiled ballot" means each ballot that:
+319 (a) is spoiled by the voter;
+320 (b) is unable to be voted because it was spoiled by the printer or a poll worker; or
+321 (c) lacks the official endorsement.
+322 (78) "Standard ballot" means a ballot that includes all races and ballot propositions that are
+323 to be presented for a vote in a particular election.
+324 (79) "Statewide special election" means a special election called by the governor or the
+325 Legislature in which all registered voters in Utah may vote.
+326 (80) "Tabulation system" means a device or system designed for the sole purpose of
+327 tabulating votes cast by voters at an election.
+328 (81) "Ticket" means a list of:
+329 (a) political parties;
+330 (b) candidates for an office; or
+331 (c) ballot propositions.
+332 (82) "Transfer case" means the sealed box used to transport voted ballots to the counting
+333 center.
+334 (83) "Vacancy" means:
+335 (a) except as provided in Subsection (83)(b), the absence of an individual to serve in a
+336 position created by state constitution or state statute, whether that absence occurs
+- 10 -
+
+12-09 11:05 H.B. 68
+337 because of death, disability, disqualification, resignation, or other cause; or
+338 (b) in relation to a candidate for a position created by state constitution or state statute,
+339 the removal of a candidate due to the candidate's death, resignation, or
+340 disqualification.
+341 (84) "Valid voter identification" means:
+342 (a) a form of identification that bears the name and photograph of the voter which may
+343 include:
+344 (i) a currently valid Utah driver license;
+345 (ii) a currently valid identification card issued under Title 53, Chapter 3, Part 8,
+346 Identification Card Act;
+347 (iii) a currently valid identification card that is issued by:
+348 (A) the state; or
+349 (B) a branch, department, or agency of the United States;
+350 (iv) a currently valid Utah permit to carry a concealed weapon;
+351 (v) a currently valid United States passport; or
+352 (vi) a currently valid United States military identification card;
+353 (b) one of the following identification cards, regardless of whether the card includes a
+354 photograph of the voter:
+355 (i) a valid tribal identification card;
+356 (ii) a Bureau of Indian Affairs card; or
+357 (iii) a tribal treaty card; or
+358 (c) two forms of identification not listed under Subsection (84)(a) or (b) but that bear the
+359 name of the voter and provide evidence that the voter resides in the voting precinct,
+360 which may include:
+361 (i) a certified birth certificate;
+362 (ii) a valid social security card;
+363 (iii) an original or copy of a check issued by the state or the federal government,
+364 dated no more than 90 calendar days before the date of the election;
+365 (iv) an original or copy of a paycheck from the voter's employer, dated no more than
+366 90 calendar days before the date of the election;
+367 (v) a currently valid Utah hunting or fishing license;
+368 (vi) certified naturalization documentation;
+369 (vii) a currently valid license issued by an authorized agency of the United States;
+370 (viii) a certified copy of court records showing the voter's adoption or name change;
+- 11 -
+
+H.B. 68 12-09 11:05
+371 (ix) a valid Medicaid card, Medicare card, or Electronic Benefits Transfer card;
+372 (x) a currently valid identification card issued by:
+373 (A) a local government within the state;
+374 (B) an employer for an employee; or
+375 (C) a college, university, technical school, or professional school located within
+376 the state; or
+377 (xi) a current Utah vehicle registration.
+378 (85) "Valid write-in candidate" means a candidate who has qualified as a write-in candidate
+379 by following the procedures and requirements of this title.
+380 (86) "Vote by mail" means to vote, using a manual ballot that is mailed to the voter, by:
+381 (a) mailing the ballot to the location designated in the mailing; or
+382 (b) depositing the ballot in a ballot drop box designated by the election officer.
+383 (87) "Voter" means an individual who:
+384 (a) meets the requirements for voting in an election;
+385 (b) meets the requirements of election registration;
+386 (c) is registered to vote; and
+387 (d) is listed in the official register.
+388 (88) "Voter registration deadline" means the registration deadline provided in Section
+389 20A-2-102.5.
+390 (89) "Voting area" means the area within six feet of the voting booths, voting machines,
+391 and ballot box.
+392 (90) "Voting booth" means:
+393 (a) the space or compartment within a polling place that is provided for the preparation
+394 of ballots, including the voting enclosure or curtain; or
+395 (b) a voting device that is free standing.
+396 (91) "Voting device" means any device provided by an election officer for a voter to vote a
+397 mechanical ballot.
+398 (92) "Voting precinct" means the smallest geographical voting unit, established under
+399 Chapter 5, Part 3, Duties of the County and Municipal Legislative Bodies.
+400 (93) "Watcher" means an individual who complies with the requirements described in
+401 Section 20A-3a-801 to become a watcher for an election.
+402 (94) "Write-in ballot" means a ballot containing any write-in votes.
+403 (95) "Write-in vote" means a vote cast for an individual, whose name is not printed on the
+404 ballot, in accordance with the procedures established in this title.
+- 12 -
+
+12-09 11:05 H.B. 68
+405 Section 2. Section 20A-1-504 is amended to read:
+406 20A-1-504 . Midterm vacancies in the offices of attorney general, state treasurer,
+407 state auditor, State Board of Education member, and lieutenant governor.
+408 (1)(a) When a vacancy occurs for any reason in the office of attorney general, state
+409 treasurer, state auditor, or State Board of Education member, the vacancy shall be
+410 filled for the unexpired term at the next regular general election.
+411 (b) The governor shall fill the vacancy until the next regular general election by:
+412 (i) [appointing a person] for a vacancy in the office of attorney general, state treasurer,
+413 or state auditor, appointing an individual who meets the qualifications for the
+414 office from three [persons] individuals nominated by the state central committee of
+415 the same political party as the prior officeholder; or
+416 (ii) for a State Board of Education vacancy, [if the individual who is being replaced:]
+417 appointing an individual, with the advice and consent of the Senate, who meets
+418 the qualifications and residency requirements for filling the vacancy described in
+419 Section 20A-14-103.
+420 [(A) was elected at a nonpartisan State Board of Education election, by
+421 appointing, with the advice and consent of the Senate, an individual who meets
+422 the qualifications and residency requirements for filling the vacancy described
+423 in Section 20A-14-103;]
+424 [(B) was elected at a partisan State Board of Education election, but is not a
+425 member of a political party, by appointing, with the advice and consent of the
+426 Senate, an individual who meets the qualifications and residency requirements
+427 for filling the vacancy described in Section 20A-14-103; or]
+428 [(C) was elected at a partisan State Board of Education election, and is a member
+429 of a political party, by appointing an individual who meets the qualifications
+430 for the office from three persons nominated by the state central committee of
+431 the same political party as the prior officeholder.]
+432 (2) If a vacancy occurs in the office of lieutenant governor, the governor shall, with the
+433 advice and consent of the Senate, appoint a person to hold the office until the next
+434 regular general election at which the governor stands for election.
+435 (3)(a) Except as provided in Subsection (3)(b), an individual seeking appointment to fill
+436 a vacancy described in this section shall make a complete conflict of interest
+437 disclosure on the website described in Section 20A-11-1602.5:
+438 (i) for a vacancy in the office of lieutenant governor, attorney general, state treasurer,
+- 13 -
+
+H.B. 68 12-09 11:05
+439 or state auditor, no later than the deadline for the individual to file an interim
+440 report under Subsection 20A-11-204(3)(a); or
+441 (ii) for a vacancy in the office of State Board of Education member, no later than the
+442 deadline for the individual to file an interim report under Subsection
+443 20A-11-1303(2)(a).
+444 (b) An individual described in Subsection (3)(a) is not required to comply with
+445 Subsection (3)(a) if the individual:
+446 (i) currently holds an office described in Subsection (1)(a) or (2);
+447 (ii) already, that same year, filed a conflict of interest disclosure for the office
+448 described in Subsection (3)(b)(i), in accordance with Section 20A-11-1604; and
+449 (iii) no later than the deadline described in Subsection (3)(a), indicates, in a written
+450 statement, that the conflict of interest disclosure described in Subsection (3)(b)(ii)
+451 is updated and accurate as of the date of the written statement.
+452 (4) The lieutenant governor shall make each conflict of interest disclosure made by an
+453 individual described in Subsection (3)(a) available for public inspection in accordance
+454 with Subsection 20A-11-1603(4).
+455 (5) A vacancy in an office described in Subsection (1)(a) or (2) does not occur unless the
+456 individual occupying the office:
+457 (a) has left the office; or
+458 (b) submits an irrevocable letter of resignation to the governor.
+459 Section 3. Section 20A-1-510.1 is amended to read:
+460 20A-1-510.1 . Candidate vacancies in State Board of Education or local office.
+461 (1) [A] Except as provided in Section 20A-11-1305, a vacancy that occurs in a candidacy
+462 for an elected office in a local political subdivision or on the State Board of Education
+463 may be filled in accordance with the requirements of this section if:
+464 (a) a nonpartisan primary election is held for the office;
+465 (b) the vacancy occurs after the date of the primary election but before:
+466 (i) for a State Board of Education office or county office, August 31; or
+467 (ii) for all other offices, 65 calendar days before the day of the applicable general
+468 election; and
+469 (c) after the vacancy occurs, the number of remaining candidates for the office is less
+470 than or equal to the number of open positions to be filled for that office in the
+471 applicable general election.
+472 (2) An election officer shall:
+- 14 -
+
+12-09 11:05 H.B. 68
+473 (a) fill a candidate vacancy described in Subsection (1) by certifying the next available
+474 candidate for the office for the general election ballot who received the highest
+475 number of votes in the primary election without receiving a sufficient number of
+476 votes to qualify for the general election ballot; and
+477 (b) immediately notify the candidate described in Subsection (2)(a) that the candidate is
+478 certified for the general election ballot.
+479 Section 4. Section 20A-5a-102 is amended to read:
+480 20A-5a-102 . Notice of election -- Publication required by election officer.
+481 (1) Except as otherwise provided for an election described in Section 20A-7-609.5, the
+482 election officer for an election shall publish notice of the election, as described in
+483 Subsection (2), for the jurisdiction as a class A notice under Section 63G-30-102, for at
+484 least 30 calendar days before the day of the election.
+485 (2) The election notice shall include:
+486 (a) the heading "Election Notice," in bold;
+487 (b) for an election notice given by a county clerk:
+488 (i) if the election is a regular primary election, the following statement:
+489 "Notice is given that a regular primary election will be held on Tuesday, [insert date] to
+490 nominate party candidates for the parties and candidates for nonpartisan State Board of
+491 Education and local school board positions listed on the regular primary election ballot.";
+492 (ii) if the election is a regular general election, the following statement:
+493 "Notice is given that a regular general election will be held on Tuesday, [insert date] to
+494 elect candidates to the offices listed on the regular general election ballot."; or
+495 (iii) if the election is a special election or a presidential primary election, a statement,
+496 similar to a statement described in Subsection (2)(b)(i) or (ii) that states the day,
+497 date, and purpose of the election;
+498 (c) for an election notice given by a municipal clerk:
+499 (i) if the election is a municipal primary election, the following statement:
+500 "Notice is given that a municipal primary election will be held on Tuesday, [insert date] to
+501 nominate candidates for the municipal offices listed on the municipal primary election ballot.";
+502 (ii) if the election is a municipal general election, the following statement: "Notice is
+503 given that a municipal general election will be held on Tuesday, [insert date] to
+504 elect candidates to the offices listed on the municipal general election ballot."; or
+505 (iii) if the election is a special election, a statement, similar to a statement described
+506 in Subsection (2)(c)(i) or (ii) that states the day, date, and purpose of the election;
+- 15 -
+
+H.B. 68 12-09 11:05
+507 (d) for an election notice given by a special district clerk, a statement similar to the
+508 statements described in Subsection (2)(b) or (c) that states the day, date, and purpose
+509 of the election;
+510 (e) after the statement described in Subsection (2)(b), (c), or (d), as applicable, the following
+511 statement:
+512 "For voters receiving a ballot by mail, ballots will be mailed beginning 21 calendar days
+513 before the election. The location of ballot drop boxes, the location and hours of polling places,
+514 including early voting polling places and hours, and qualifications of individuals who may
+515 vote in the election can be found at [insert name of election officer's or jurisdiction's website, if
+516 any, and a state voting website designated by the lieutenant governor], by calling [insert phone
+517 number for election officer's office], or at [insert street address of the election officer's office].
+518 On the day of the election, the polls will open at 7 a.m. and continue open until 8 p.m. Attest:
+519 [insert "County Clerk," "Municipal Clerk," or "Special District Clerk"]."; and
+520 (f) after the statement described in Subsection (2)(e), instructions regarding how an
+521 individual with a disability, who is not able to vote a manual ballot by mail, may
+522 obtain information on voting in an accessible manner.
+523 (3) The notice described in this section may not include the name of the election officer.
+524 (4) The election officer shall include in the notice of election the notice of pre-election and
+525 post-election automatic tabulating equipment testing described in Subsection
+526 20A-4-104(1).
+527 Section 5. Section 20A-8-401 is amended to read:
+528 20A-8-401 . Registered political parties -- Bylaws -- Report name of midterm
+529 vacancy candidate.
+530 (1)(a) Each new or unregistered state political party that seeks to become a registered
+531 political party under the authority of this chapter shall file a copy of the party's
+532 proposed constitution and bylaws at the time the party files the party's registration
+533 information.
+534 (b) Each registered state political party shall file revised copies of the party's constitution
+535 or bylaws with the lieutenant governor no later than 5 p.m. on the first business day
+536 that is at least 15 calendar days after the day on which the constitution or bylaws are
+537 adopted or amended.
+538 (2) Each state political party, each new political party seeking registration, and each
+539 unregistered political party seeking registration shall ensure that the party's constitution
+540 or bylaws contain:
+- 16 -
+
+12-09 11:05 H.B. 68
+541 (a) provisions establishing party organization, structure, membership, and governance
+542 that include:
+543 (i) a description of the position, selection process, qualifications, duties, and terms of
+544 each party officer and committees defined by constitution and bylaws;
+545 (ii) a provision requiring a designated party officer to serve as liaison with:
+546 (A) the lieutenant governor on all matters relating to the political party's
+547 relationship with the state; and
+548 (B) each county legislative body on matters relating to the political party's
+549 relationship with a county;
+550 (iii) a description of the requirements for participation in party processes;
+551 (iv) the dates, times, and quorum of any regularly scheduled party meetings,
+552 conventions, or other conclaves; and
+553 (v) a mechanism for making the names of delegates, candidates, and elected party
+554 officers available to the public shortly after they are selected;
+555 (b) a procedure for selecting party officers that allows active participation by party
+556 members;
+557 (c) a procedure for selecting party candidates at the federal, state, and county levels that
+558 allows active participation by party members;
+559 (d)(i) a procedure for selecting electors who are pledged to cast their votes in the
+560 electoral college for the party's candidates for president and vice president of the
+561 United States; and
+562 (ii) a procedure for filling vacancies in the office of presidential elector because of
+563 death, refusal to act, failure to attend, ineligibility, or any other cause;
+564 (e) a procedure for filling vacancies in the office of representative or senator or a county
+565 office, as described in Section 20A-1-508, because of death, resignation, or
+566 ineligibility;
+567 (f) a provision requiring the governor and lieutenant governor to run as a joint ticket;
+568 (g) a procedure for replacing party candidates who die, acquire a disability that prevents
+569 the candidate from continuing the candidacy, or are disqualified before a primary or
+570 regular general election;
+571 (h) provisions governing the deposit and expenditure of party funds, and governing the
+572 accounting for, reporting, and audit of party financial transactions;
+573 (i) provisions governing access to party records;
+574 (j) a procedure for amending the constitution or bylaws that allows active participation
+- 17 -
+
+H.B. 68 12-09 11:05
+575 by party members or their representatives;
+576 (k) a process for resolving grievances against the political party; and
+577 (l) if desired by the political party, a process for consulting with, and obtaining the
+578 opinion of, the political party's Utah Senate and Utah House of Representatives
+579 members about:
+580 (i) the performance of the two United States Senators from Utah, including
+581 specifically:
+582 (A) their views and actions regarding the defense of state's rights and federalism;
+583 and
+584 (B) their performance in representing Utah's interests;
+585 (ii) the members' opinion about, or rating of, and support or opposition to the policy
+586 positions of any candidates for United States Senate from Utah, including
+587 incumbents, including specifically:
+588 (A) their views and actions regarding the defense of state's rights and federalism;
+589 and
+590 (B) their performance in representing Utah's interests; and
+591 (iii) the members' collective or individual endorsement or rating of a particular
+592 candidate for United States Senate from Utah.
+593 (3) If, in accordance with a political party's constitution or bylaws, a person files a
+594 declaration or otherwise notifies the party of the person's candidacy as a legislative
+595 office candidate or state office candidate, as defined in Section 20A-11-101, or to be
+596 appointed [and] to fill a midterm vacancy in the office of representative or senator in the
+597 Legislature, as described in Section 20A-1-503, or [in a state office] the office of
+598 attorney general, state treasurer, or state auditor, as described in Section 20A-1-504, the
+599 party shall forward a copy of that declaration or notification to the lieutenant governor
+600 before 5 p.m. no later than the day following the day on which the party receives the
+601 declaration or notification.
+602 Section 6. Section 20A-9-201 is amended to read:
+603 20A-9-201 . Declarations of candidacy -- Candidacy for more than one office or
+604 of more than one political party prohibited with exceptions -- General filing and form
+605 requirements -- Affidavit of impecuniosity.
+606 (1) Before filing a declaration of candidacy for election to any office, an individual shall:
+607 (a) be a United States citizen;
+608 (b) meet the legal requirements of that office; and
+- 18 -
+
+12-09 11:05 H.B. 68
+609 (c) if seeking a registered political party's nomination as a candidate for elective office,
+610 state:
+611 (i) the registered political party of which the individual is a member; or
+612 (ii) that the individual is not a member of a registered political party.
+613 (2)(a) Except as provided in Subsection (2)(b), an individual may not:
+614 (i) file a declaration of candidacy for, or be a candidate for, more than one office in
+615 Utah during any election year;
+616 (ii) appear on the ballot as the candidate of more than one political party; or
+617 (iii) file a declaration of candidacy for a registered political party of which the
+618 individual is not a member, except to the extent that the registered political party
+619 permits otherwise in the registered political party's bylaws.
+620 (b)(i) An individual may file a declaration of candidacy for, or be a candidate for,
+621 president or vice president of the United States and another office, if the
+622 individual resigns the individual's candidacy for the other office after the
+623 individual is officially nominated for president or vice president of the United
+624 States.
+625 (ii) An individual may file a declaration of candidacy for, or be a candidate for, more
+626 than one justice court judge office.
+627 (iii) An individual may file a declaration of candidacy for lieutenant governor even if
+628 the individual filed a declaration of candidacy for another office in the same
+629 election year if the individual withdraws as a candidate for the other office in
+630 accordance with Subsection 20A-9-202(6) before filing the declaration of
+631 candidacy for lieutenant governor.
+632 (iv) For the 2026 election year only, an individual who files a declaration of
+633 candidacy to seek the nomination of a qualified political party for constitutional
+634 office, multicounty office, or county office:
+635 (A) may also be a candidate for United States representative;
+636 (B) may, if the individual desires to use the signature-gathering process to qualify
+637 for the primary election ballot for the office of United States representative, file
+638 a notice of intent to gather signatures for, and gather signatures for, that office;
+639 and
+640 (C) shall, before filing a declaration of candidacy for the office of United States
+641 representative, withdraw as a candidate for the constitutional office,
+642 multicounty office, or county office for which the individual filed a declaration
+- 19 -
+
+H.B. 68 12-09 11:05
+643 of candidacy.
+644 (3)(a) Except for a candidate for president or vice president of the United States, before
+645 the filing officer may accept any declaration of candidacy, the filing officer shall:
+646 (i) read to the individual the constitutional and statutory qualification requirements
+647 for the office that the individual is seeking;
+648 (ii) require the individual to state whether the individual meets the requirements
+649 described in Subsection (3)(a)(i);
+650 (iii) if the declaration of candidacy is for a county office, inform the individual that
+651 an individual who holds a county elected office may not, at the same time, hold a
+652 municipal elected office; and
+653 (iv) if the declaration of candidacy is for a legislative office, inform the individual
+654 that Utah Constitution, Article VI, Section 6, prohibits a person who holds a
+655 public office of profit or trust, under authority of the United States or Utah, from
+656 being a member of the Legislature.
+657 (b)(i) Before accepting a declaration of candidacy for the office of county attorney,
+658 the county clerk shall ensure that the individual filing that declaration of
+659 candidacy is:
+660 (A) a United States citizen;
+661 (B) an attorney licensed to practice law in the state who is an active member in
+662 good standing of the Utah State Bar;
+663 (C) a registered voter in the county in which the individual is seeking office; and
+664 (D) a current resident of the county in which the individual is seeking office and
+665 either has been a resident of that county for at least one year before the date of
+666 the election or was appointed and is currently serving as county attorney and
+667 became a resident of the county within 30 calendar days after appointment to
+668 the office.
+669 (ii) An individual filing a declaration of candidacy for the office of county attorney
+670 shall submit with the individual's declaration:
+671 (A) a letter from the Utah Supreme Court, affirming that the individual is an
+672 attorney in good standing;
+673 (B) proof of the individual's application with the Utah State Bar, with an affidavit
+674 describing the status of the individual's application; or
+675 (C) an affidavit describing how the individual intends to comply with the
+676 requirements for office of county attorney described in Subsection (3)(b)(i),
+- 20 -
+
+12-09 11:05 H.B. 68
+677 before taking office.
+678 (iii) In addition to the requirements described in Subsection (3)(b)(ii), an individual
+679 shall also provide the filing officer with the individual's license number with:
+680 (A) the Utah State Bar, if the individual is a member; or
+681 (B) any other state bar association, if the individual is a member.
+682 (c)(i) Before accepting a declaration of candidacy for the office of district attorney,
+683 the county clerk shall ensure that, as of the date of the election, the individual
+684 filing that declaration of candidacy is:
+685 (A) a United States citizen;
+686 (B) an attorney licensed to practice law in the state who is an active member in
+687 good standing of the Utah State Bar;
+688 (C) a registered voter in the prosecution district in which the individual is seeking
+689 office; and
+690 (D) a current resident of the prosecution district in which the individual is seeking
+691 office and either will have been a resident of that prosecution district for at
+692 least one year before the date of the election or was appointed and is currently
+693 serving as district attorney or county attorney and became a resident of the
+694 prosecution district within 30 calendar days after receiving appointment to the
+695 office.
+696 (ii) An individual filing a declaration of candidacy for the office of district attorney
+697 shall submit with the individual's declaration:
+698 (A) a letter from the Utah Supreme Court, affirming that the individual is an
+699 attorney in good standing;
+700 (B) proof of the individual's application with the Utah State Bar, with an affidavit
+701 describing the status of the individual's application; or
+702 (C) an affidavit describing how the individual intends to comply with the
+703 requirements for office of district attorney described in Subsection (3)(c)(i),
+704 before taking office.
+705 (iii) In addition to the requirements described in Subsection (3)(c)(ii), an individual
+706 shall also provide the filing officer with the individual's license number with:
+707 (A) the Utah State Bar, if the individual is a member; or
+708 (B) any other state bar association, if the individual is a member.
+709 (d) Before accepting a declaration of candidacy for the office of county sheriff, the
+710 county clerk shall ensure that the individual filing the declaration:
+- 21 -
+
+H.B. 68 12-09 11:05
+711 (i) is a United States citizen;
+712 (ii) is a registered voter in the county in which the individual seeks office;
+713 (iii)(A) has successfully met the standards and training requirements established
+714 for law enforcement officers under Title 53, Chapter 6, Part 2, Peace Officer
+715 Training and Certification Act; or
+716 (B) has met the waiver requirements in Section 53-6-206;
+717 (iv) is qualified to be certified as a law enforcement officer, as defined in Section
+718 53-13-103; and
+719 (v) before the date of the election, will have been a resident of the county in which
+720 the individual seeks office for at least one year.
+721 (e)(i) An individual filing a declaration of candidacy for the office of attorney general
+722 shall submit with the individual's declaration:
+723 (A) a letter from the Utah Supreme Court, affirming that the individual is an
+724 attorney in good standing;
+725 (B) proof of the individual's application with the Utah State Bar, with an affidavit
+726 describing the status of the individual's application; or
+727 (C) an affidavit describing how the individual intends to comply with the
+728 requirements for office of attorney general, described in [Article VII, Sec. 3, ]
+729 Utah Constitution, Article VII, Section 3, before taking office.
+730 (ii) In addition to the requirements described in Subsection (3)(e)(i), an individual
+731 shall also provide the filing officer with the individual's license number with:
+732 (A) the Utah State Bar, if the individual is a member; or
+733 (B) any other state bar association, if the individual is a member.
+734 (iii) An individual filing the declaration of candidacy for the office of attorney
+735 general shall also make the conflict of interest disclosure described in Section
+736 20A-11-1603.
+737 (f) Before accepting a declaration of candidacy for the office of governor, lieutenant
+738 governor, state auditor, state treasurer, state legislator, or State Board of Education
+739 member, the filing officer shall ensure that the individual filing the declaration of
+740 candidacy also makes the conflict of interest disclosure described in Section
+741 20A-11-1603.
+742 (4) If an individual who files a declaration of candidacy does not meet the qualification
+743 requirements for the office the individual is seeking, the filing officer may not accept the
+744 individual's declaration of candidacy.
+- 22 -
+
+12-09 11:05 H.B. 68
+745 (5) If an individual who files a declaration of candidacy meets the requirements described
+746 in Subsection (3), the filing officer shall:
+747 (a) inform the individual that:
+748 (i) subject to Section 20A-6-109, the individual's name will appear on the ballot as
+749 the individual's name is written on the individual's declaration of candidacy;
+750 (ii) the individual may be required to comply with state or local campaign finance
+751 disclosure laws; and
+752 (iii) the individual is required to file a financial statement before the individual's
+753 political convention under:
+754 (A) Section 20A-11-204 for a candidate for statewide constitutional office;
+755 (B) Section 20A-11-303 for a candidate for the Legislature; or
+756 (C) local campaign finance disclosure laws, if applicable;
+757 (b) except for a presidential candidate, provide the individual with a copy of the current
+758 campaign financial disclosure laws for the office the individual is seeking and inform
+759 the individual that failure to comply will result in disqualification as a candidate and
+760 removal of the individual's name from the ballot;
+761 (c)(i) provide the individual with a copy of Section 20A-7-801 regarding the
+762 Statewide Electronic Voter Information Website Program and inform the
+763 individual of the submission deadline under Subsection 20A-7-801(4)(a);
+764 (ii) inform the individual that the individual must provide the filing officer with an
+765 email address that the individual actively monitors:
+766 (A) to receive a communication from a filing officer or an election officer; and
+767 (B) if the individual wishes to display a candidate profile on the Statewide
+768 Electronic Voter Information Website, to submit to the website the
+769 biographical and other information described in Subsection 20A-7-801(4)(a)(ii);
+770 (iii) inform the individual that the email address described in Subsection (5)(c)(ii) is
+771 not a record under Title 63G, Chapter 2, Government Records Access and
+772 Management Act; and
+773 (iv) obtain from the individual the email address described in Subsection (5)(c)(ii);
+774 (d) provide the candidate with a copy of the pledge of fair campaign practices described
+775 under Section 20A-9-206 and inform the candidate that:
+776 (i) signing the pledge is voluntary; and
+777 (ii) signed pledges shall be filed with the filing officer;
+778 (e) accept the individual's declaration of candidacy; and
+- 23 -
+
+H.B. 68 12-09 11:05
+779 (f) if the individual has filed for a partisan office, provide a certified copy of the
+780 declaration of candidacy to the chair of the county or state political party of which the
+781 individual is a member.
+782 (6) If the candidate elects to sign the pledge of fair campaign practices, the filing officer
+783 shall:
+784 (a) accept the candidate's pledge; and
+785 (b) if the candidate has filed for a partisan office, provide a certified copy of the
+786 candidate's pledge to the chair of the county or state political party of which the
+787 candidate is a member.
+788 (7)(a) [Except] Subject to Subsection (7)(b), and except for a candidate for president or
+789 vice president of the United States, the form of the declaration of candidacy shall:
+790 (i) be substantially as follows:
+791 "State of Utah, County of ____
+792 I, ______________, declare my candidacy for the office of ____, seeking the
+793 nomination of the ____ party. I do solemnly swear, under penalty of perjury, that: I will meet
+794 the qualifications to hold the office, both legally and constitutionally, if selected; I reside at
+795 _____________ in the City or Town of ____, Utah, Zip Code ____ Phone No. ____; I will not
+796 knowingly violate any law governing campaigns and elections; if filing via a designated agent,
+797 I will be out of the state of Utah during the entire candidate filing period; I will file all
+798 campaign financial disclosure reports as required by law; and I understand that failure to do so
+799 will result in my disqualification as a candidate for this office and removal of my name from
+800 the ballot. The mailing address that I designate for receiving official election notices is
+801 ___________________________.
+802 ____________________________________________________________________
+803 Subscribed and sworn before me this __________(month\day\year).
+804
+Notary Public (or other officer qualified to administer oath)
+[.]"; and
+805 (ii) require the candidate to state, in the sworn statement described in Subsection
+806 (7)(a)(i):
+807 (A) the registered political party of which the candidate is a member; or
+808 (B) that the candidate is not a member of a registered political party.
+809 (b) The sworn statement described in Subsection (7)(a)(i) may not:
+810 (i) require a candidate for an office on the State Board of Education or a local school
+- 24 -
+
+12-09 11:05 H.B. 68
+811 board to state that the candidate is seeking the nomination of a political party for
+812 that office; or
+813 (ii) include the requirement described in Subsection (7)(a)(ii).
+814 [(b)] (c) An agent designated under Subsection 20A-9-202(1)(b) to file a declaration of
+815 candidacy may not sign the form described in Subsection (7)(a) or Section
+816 20A-9-408.5.
+817 (8)(a) Except for a candidate for president or vice president of the United States, the fee
+818 for filing a declaration of candidacy is:
+819 (i) $50 for [candidates for the local school district board] a candidate for a local
+820 school board; and
+821 (ii) $50 plus 1/8 of 1% of the total salary for the full term of office legally paid to the
+822 person holding the office for all other federal, state, and county offices.
+823 (b) Except for [presidential candidates] a presidential candidate, the filing officer shall
+824 refund the filing fee to [any] a candidate:
+825 (i) who is disqualified; or
+826 (ii) who the filing officer determines has filed improperly.
+827 (c)(i) The county clerk shall immediately pay to the county treasurer all fees received
+828 from candidates.
+829 (ii) The lieutenant governor shall:
+830 (A) apportion to and pay to the county treasurers of the various counties all fees
+831 received for filing of nomination certificates or acceptances; and
+832 (B) ensure that each county receives that proportion of the total amount paid to the
+833 lieutenant governor from the congressional district that the total vote of that
+834 county for all candidates for representative in Congress bears to the total vote
+835 of all counties within the congressional district for all candidates for
+836 representative in Congress.
+837 (d)(i) A person who is unable to pay the filing fee may file a declaration of candidacy
+838 without payment of the filing fee upon a prima facie showing of impecuniosity as
+839 evidenced by an affidavit of impecuniosity filed with the filing officer and, if
+840 requested by the filing officer, a financial statement filed at the time the affidavit
+841 is submitted.
+842 (ii) A person who is able to pay the filing fee may not claim impecuniosity.
+843 (iii)(A) False statements made on an affidavit of impecuniosity or a financial
+844 statement filed under this section shall be subject to the criminal penalties
+- 25 -
+
+H.B. 68 12-09 11:05
+845 provided under Sections 76-8-503 and 76-8-504 and any other applicable
+846 criminal provision.
+847 (B) Conviction of a criminal offense under Subsection (8)(d)(iii)(A) shall be
+848 considered an offense under this title for the purposes of assessing the penalties
+849 provided in Subsection 20A-1-609(2).
+850 (iv) The filing officer shall ensure that the affidavit of impecuniosity is printed in substantially
+851 the following form:
+852 "Affidavit of Impecuniosity
+853 Individual Name
+854 ____________________________Address_____________________________
+855 Phone Number _________________
+856 I,__________________________(name), do solemnly [swear] [affirm], under penalty of
+857 law for false statements, that, owing to my poverty, I am unable to pay the filing fee required
+858 by law.
+859 Date ______________
+860 Signature________________________________________________ Affiant
+861 Subscribed and sworn to before me on ___________ (month\day\year)
+862
+______________________
+863
+(signature)
+864 Name and Title of Officer Authorized to Administer Oath ______________________
+."[.]
+865 (v) The filing officer shall provide to a person who requests an affidavit of impecuniosity a
+866 statement printed in substantially the following form, which may be included on the affidavit
+867 of impecuniosity:
+868 "Filing a false statement is a criminal offense. In accordance with Section 20A-1-609, a
+869 candidate who is found guilty of filing a false statement, in addition to being subject to
+870 criminal penalties, will be removed from the ballot."
+871 (vi) The filing officer may request that a person who makes a claim of impecuniosity
+872 under this Subsection (8)(d) file a financial statement on a form prepared by the
+873 election official.
+874 (9) An individual who fails to file a declaration of candidacy or certificate of nomination
+875 within the time provided in this chapter is ineligible for nomination to office.
+- 26 -
+
+12-09 11:05 H.B. 68
+876 (10) A declaration of candidacy filed under this section may not be amended or modified
+877 after the final date established for filing a declaration of candidacy.
+878 Section 7. Section 20A-9-202 is amended to read:
+879 20A-9-202 . Declarations of candidacy for regular general elections.
+880 (1)(a) An individual seeking to become a candidate for an elective office that is to be
+881 filled at the next regular general election shall:
+882 (i) except as otherwise provided in Subsection (1)(b), Part 5, Candidates Not
+883 Affiliated with a Party, or Part 6, Write-in Candidates, file a declaration of
+884 candidacy in person with the filing officer on or after January 1 of the regular
+885 general election year, and, if applicable, before the individual circulates
+886 nomination petitions under Section 20A-9-405; and
+887 (ii) pay the filing fee.
+888 (b) Subject to Subsection [20A-9-201(7)(b)] 20A-9-201(7)(c), an individual may
+889 designate an agent to file a declaration of candidacy with the filing officer if:
+890 (i) the individual is located outside of the state during the entire filing period;
+891 (ii) the designated agent appears in person before the filing officer;
+892 (iii) the individual communicates with the filing officer using an electronic device
+893 that allows the individual and filing officer to see and hear each other; and
+894 (iv) the individual provides the filing officer with an email address to which the filing
+895 officer may send the individual the copies described in Subsection 20A-9-201(5).
+896 (c) Each county clerk who receives a declaration of candidacy from a candidate for
+897 multicounty office shall transmit the filing fee and a copy of the candidate's
+898 declaration of candidacy to the lieutenant governor within one business day after the
+899 candidate files the declaration of candidacy.
+900 (d) Each business day during the filing period, each county clerk shall notify the
+901 lieutenant governor electronically or by telephone of candidates who have filed a
+902 declaration of candidacy with the county clerk.
+903 (e) Each individual seeking the office of lieutenant governor, the office of district
+904 attorney, or the office of president or vice president of the United States shall comply
+905 with the specific declaration of candidacy requirements established by this section.
+906 (2)(a) Each individual intending to become a candidate for the office of district attorney
+907 within a multicounty prosecution district that is to be filled at the next regular general
+908 election shall:
+909 (i) file a declaration of candidacy with the clerk designated in the interlocal
+- 27 -
+
+H.B. 68 12-09 11:05
+910 agreement creating the prosecution district on or after January 1 of the regular
+911 general election year, and before the individual circulates nomination petitions
+912 under Section 20A-9-405; and
+913 (ii) pay the filing fee.
+914 (b) The designated clerk shall provide to the county clerk of each county in the
+915 prosecution district a certified copy of each declaration of candidacy filed for the
+916 office of district attorney.
+917 (3)(a) Before 5 p.m. on the first Monday after the fourth Saturday in April, each
+918 lieutenant governor candidate shall:
+919 (i) file a declaration of candidacy with the lieutenant governor;
+920 (ii) pay the filing fee; and
+921 (iii) submit a letter from a candidate for governor who has received certification for
+922 the primary-election ballot under Section 20A-9-403 that names the lieutenant
+923 governor candidate as a joint-ticket running mate.
+924 (b)(i) A candidate for lieutenant governor who fails to timely file is disqualified.
+925 (ii) If a candidate for lieutenant governor is disqualified, another candidate may file
+926 to replace the disqualified candidate.
+927 (4) Before 5 p.m. no later than the last business day in August, each registered political
+928 party shall:
+929 (a) certify the names of the political party's candidates for president and vice president of
+930 the United States to the lieutenant governor; or
+931 (b) provide written authorization for the lieutenant governor to accept the certification of
+932 candidates for president and vice president of the United States from the national
+933 office of the registered political party.
+934 (5)(a) A declaration of candidacy filed under this section is valid unless a written
+935 objection is filed with the clerk or lieutenant governor no later than 5 p.m. on the last
+936 business day that is at least 10 calendar days before the deadline described in
+937 Subsection 20A-9-409(4)(c).
+938 (b) If an objection is made, the clerk or lieutenant governor shall:
+939 (i) mail or personally deliver notice of the objection to the affected candidate
+940 immediately; and
+941 (ii) decide the objection within three business days after the day on which the
+942 objection is filed.
+943 (c) If the clerk or lieutenant governor sustains the objection, the candidate may cure the
+- 28 -
+
+12-09 11:05 H.B. 68
+944 problem by:
+945 (i) amending the declaration or petition no later than 5 p.m. on the first business day
+946 that is at least three calendar days after the day on which the objection is
+947 sustained; or
+948 (ii) filing a new declaration no later than 5 p.m. on the first business day that is at
+949 least three calendar days after the day on which the objection is sustained.
+950 (d)(i) The clerk's or lieutenant governor's decision upon objections to form is final.
+951 (ii) The clerk's or lieutenant governor's decision upon substantive matters is
+952 reviewable by a district court if prompt application is made to the court.
+953 (iii) The decision of the district court is final unless the Utah Supreme Court, in the
+954 exercise of its discretion, agrees to review the lower court decision.
+955 (6) Any person who filed a declaration of candidacy may withdraw as a candidate by filing
+956 a written affidavit with the clerk.
+957 (7)(a) Except for a candidate who is certified by a registered political party under
+958 Subsection (4), and except as provided in Section 20A-9-504, before 5 p.m. no later
+959 than the last business day in August of a general election year, each individual
+960 running as a candidate for vice president of the United States shall:
+961 (i) file a declaration of candidacy, in person or via a designated agent, on a form
+962 developed by the lieutenant governor, that:
+963 (A) contains the individual's name, address, and telephone number;
+964 (B) states that the individual meets the qualifications for the office of vice
+965 president of the United States;
+966 (C) names the presidential candidate, who has qualified for the general election
+967 ballot, with which the individual is running as a joint-ticket running mate;
+968 (D) states that the individual agrees to be the running mate of the presidential
+969 candidate described in Subsection (7)(a)(i)(C); and
+970 (E) contains any other necessary information identified by the lieutenant governor;
+971 (ii) pay the filing fee; and
+972 (iii) submit a letter from the presidential candidate described in Subsection
+973 (7)(a)(i)(C) that names the individual as a joint-ticket running mate as a vice
+974 presidential candidate.
+975 (b) A designated agent described in Subsection (7)(a)(i) may not sign the declaration of
+976 candidacy.
+977 (c) A vice presidential candidate who fails to meet the requirements described in this
+- 29 -
+
+H.B. 68 12-09 11:05
+978 Subsection (7) may not appear on the general election ballot.
+979 (8) An individual filing a declaration of candidacy for president or vice president of the
+980 United States shall pay a filing fee of $500.
+981 Section 8. Section 20A-9-403 is amended to read:
+982 20A-9-403 . Regular primary elections.
+983 (1)(a) Candidates for elective office that are to be filled at the next regular general
+984 election shall be nominated in a regular primary election by direct vote of the people
+985 in the manner prescribed in this section. The regular primary election is held on the
+986 date specified in Section 20A-1-201.5. Nothing in this section shall affect a
+987 candidate's ability to qualify for a regular general election's ballot as an unaffiliated
+988 candidate under Section 20A-9-501 or to participate in a regular general election as a
+989 write-in candidate under Section 20A-9-601.
+990 (b) Each registered political party that chooses to have the names of the registered
+991 political party's candidates for elective office featured with party affiliation on the
+992 ballot at a regular general election shall comply with the requirements of this section
+993 and shall nominate the registered political party's candidates for elective office in the
+994 manner described in this section.
+995 (c) A filing officer may not permit an official ballot at a regular general election to be
+996 produced or used if the ballot denotes affiliation between a registered political party
+997 or any other political group and a candidate for elective office who is not nominated
+998 in the manner prescribed in this section or in Subsection 20A-9-202(4).
+999 (d) Unless noted otherwise, the dates in this section refer to those that occur in each
+1000 even-numbered year in which a regular general election will be held.
+1001 (2)(a) Each registered political party, in a statement filed with the lieutenant governor,
+1002 shall:
+1003 (i) either declare the registered political party's intent to participate in the next regular
+1004 primary election or declare that the registered political party chooses not to have
+1005 the names of the registered political party's candidates for elective office featured
+1006 on the ballot at the next regular general election; and
+1007 (ii) if the registered political party participates in the upcoming regular primary
+1008 election, identify one or more registered political parties whose members may
+1009 vote for the registered political party's candidates and whether individuals
+1010 identified as unaffiliated with a political party may vote for the registered political
+1011 party's candidates.
+- 30 -
+
+12-09 11:05 H.B. 68
+1012 (b)(i) A registered political party that is a continuing political party shall file the
+1013 statement described in Subsection (2)(a) with the lieutenant governor no later than
+1014 5 p.m. on November 30 of each odd-numbered year.
+1015 (ii) An organization that is seeking to become a registered political party under
+1016 Section 20A-8-103 shall file the statement described in Subsection (2)(a) at the
+1017 time that the registered political party files the petition described in Section
+1018 20A-8-103.
+1019 (3)(a) Except as provided in Subsection (3)(d), an individual who submits a declaration
+1020 of candidacy under Section 20A-9-202 shall appear as a candidate for elective office
+1021 on the regular primary ballot of the registered political party listed on the declaration
+1022 of candidacy only if the individual is certified by the appropriate filing officer as
+1023 having submitted a nomination petition that was:
+1024 (i) circulated and completed in accordance with Section 20A-9-405; and
+1025 (ii) signed by at least 2% of the registered political party's members who reside in the
+1026 political division of the office that the individual seeks.
+1027 (b)(i) A candidate for elective office shall, in accordance with Section 20A-9-408.3,
+1028 submit signatures for a nomination petition to the appropriate filing officer for
+1029 verification and certification no later than 5 p.m. on March 31.
+1030 (ii) A candidate may supplement the candidate's submissions at any time on or before
+1031 the filing deadline.
+1032 (c) The filing officer shall:
+1033 (i) except as otherwise provided in Section 20A-21-201, and in accordance with
+1034 Section 20A-9-408.3, verify signatures on nomination petitions in a transparent
+1035 and orderly manner, no later than 14 calendar days after the day on which a
+1036 candidate submits the signatures to the filing officer;
+1037 (ii) for all qualifying candidates for elective office who submit nomination petitions
+1038 to the filing officer, issue certifications referenced in Subsection (3)(a) no later
+1039 than the deadline described in Subsection 20A-9-201.5(2);
+1040 (iii) consider active and inactive voters eligible to sign nomination petitions;
+1041 (iv) consider an individual who signs a nomination petition a member of a registered
+1042 political party for purposes of Subsection (3)(a)(ii) if the individual has designated
+1043 that registered political party as the individual's party membership on the
+1044 individual's voter registration form; and
+1045 (v) except as otherwise provided in Section 20A-21-201 and with the assistance of
+- 31 -
+
+H.B. 68 12-09 11:05
+1046 the county clerk as applicable, use the procedures described in Section 20A-1-1002
+1047 to verify submitted nomination petition signatures, or use statistical sampling
+1048 procedures to verify submitted nomination petition signatures in accordance with
+1049 rules made under Subsection (3)(e).
+1050 (d) Notwithstanding any other provision in this Subsection (3), a candidate for lieutenant
+1051 governor may appear on the regular primary ballot of a registered political party
+1052 without submitting nomination petitions if the candidate files a declaration of
+1053 candidacy and complies with Subsection 20A-9-202(3).
+1054 (e) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+1055 director of elections, within the Office of the Lieutenant Governor, may make rules
+1056 that:
+1057 (i) provide for the use of statistical sampling procedures that:
+1058 (A) filing officers are required to use to verify signatures under Subsection (3)(c);
+1059 and
+1060 (B) reflect a bona fide effort to determine the validity of a candidate's entire
+1061 submission, using widely recognized statistical sampling techniques; and
+1062 (ii) provide for the transparent, orderly, and timely submission, verification, and
+1063 certification of nomination petition signatures.
+1064 (f) The county clerk shall:
+1065 (i) review the declarations of candidacy filed by candidates for [local boards of
+1066 education] the State Board of Education and local school boards to determine if
+1067 more than two candidates have filed for the same seat; and
+1068 (ii) if more than two candidates file for one seat, include the names of the candidates
+1069 on:
+1070 (A) for a State Board of Education seat, the list described in Section 20A-5a-205;
+1071 or
+1072 (B) for a local school board seat, the list described in Section 20A-5a-206.
+1073 (4)(a) A candidate who, at the regular primary election, receives the highest number of
+1074 votes cast for the office sought by the candidate is:
+1075 (i) nominated for that office by the candidate's registered political party; or
+1076 (ii) for a nonpartisan State Board of Education or local school board position,
+1077 nominated for that office.
+1078 (b) If two or more candidates of a registered political party are to be elected to the office
+1079 at the regular general election, those party candidates equal in number to positions to
+- 32 -
+
+12-09 11:05 H.B. 68
+1080 be filled who receive the highest number of votes at the regular primary election are
+1081 the nominees of the candidates' party for those positions.
+1082 (c)(i) As used in this Subsection (4)(c), a candidate is "unopposed" if:
+1083 (A) no individual other than the candidate receives a certification under
+1084 Subsection (3) for the regular primary election ballot of the candidate's
+1085 registered political party for a particular elective office; [or]
+1086 (B) for an office where more than one individual is to be elected or nominated, the
+1087 number of candidates who receive certification under Subsection (3) for the
+1088 regular primary election of the candidate's registered political party does not
+1089 exceed the total number of candidates to be elected or nominated for that office[.] ;
+1090 or
+1091 (C) for a nonpartisan State Board of Education or a local school board office, no
+1092 individual other than the candidate files a declaration of candidacy for the same
+1093 office.
+1094 (ii) A candidate who is unopposed for an elective office in the regular primary
+1095 election of a registered political party is nominated by the party for that office
+1096 without appearing on the primary election ballot.
+1097 (iii) A candidate who is unopposed for an office on the State Board of Education or a
+1098 local school board is nominated for that office without appearing on the primary
+1099 election ballot.
+1100 (5) The expense of providing all ballots, blanks, or other supplies to be used at any primary
+1101 election provided for by this section, and all expenses necessarily incurred in the
+1102 preparation for or the conduct of that primary election shall be paid out of the treasury of
+1103 the county or state, in the same manner as for the regular general elections.
+1104 (6) An individual may not file a declaration of candidacy for a registered political party of
+1105 which the individual is not a member, except to the extent that the registered political
+1106 party permits otherwise under the registered political party's bylaws.
+1107 Section 9. Section 20A-9-406 is amended to read:
+1108 20A-9-406 . Qualified political party -- Requirements and exemptions.
+1109 The following provisions apply to a qualified political party:
+1110 (1) the qualified political party shall, no later than 5 p.m. on the first Monday of October of
+1111 each odd-numbered year, certify to the lieutenant governor the identity of one or more
+1112 registered political parties whose members may vote for the qualified political party's
+1113 candidates and whether unaffiliated voters may vote for the qualified political party's
+- 33 -
+
+H.B. 68 12-09 11:05
+1114 candidates;
+1115 (2) the following provisions do not apply to a nomination for the qualified political party:
+1116 (a) Subsections 20A-9-403(1) through [(4)(a)] 20A-9-403(4)(a);
+1117 (b) Subsection 20A-9-403(4)(c); and
+1118 (c) Section 20A-9-405;
+1119 (3) an individual may only seek the nomination of the qualified political party by using a
+1120 method described in Section 20A-9-407, Section 20A-9-408, or both;
+1121 (4) the qualified political party shall comply with the provisions of Sections 20A-9-407,
+1122 20A-9-408, and 20A-9-409;
+1123 (5) notwithstanding Subsection 20A-6-301(1)(a), (1)(e), or (2)(a), each election officer shall
+1124 ensure that a ballot described in Section 20A-6-301 includes each individual nominated
+1125 by a qualified political party:
+1126 (a) under the qualified political party's name, if any; or
+1127 (b) under the title of the qualified registered political party as designated by the qualified
+1128 political party in the certification described in Subsection (1), or, if none is
+1129 designated, then under some suitable title;
+1130 (6) notwithstanding Subsection 20A-6-302(1)(a), each election officer shall ensure, for
+1131 ballots in regular general elections, that each candidate who is nominated by the
+1132 qualified political party is listed by party;
+1133 (7) notwithstanding Subsection 20A-6-304(1)(e), each election officer shall ensure that the
+1134 party designation of each candidate who is nominated by the qualified political party is
+1135 displayed adjacent to the candidate's name on a mechanical ballot;
+1136 (8) "candidates for elective office," defined in Subsection 20A-9-101(1)(a), also includes an
+1137 individual who files a declaration of candidacy under Section 20A-9-407 or 20A-9-408
+1138 to run in a regular general election for a federal office, statewide constitutional office,
+1139 multicounty office, or county office;
+1140 (9) an individual who is nominated by, or seeking the nomination of, the qualified political
+1141 party is not required to comply with Subsection 20A-9-201(1)(c);
+1142 (10) notwithstanding Subsection 20A-9-403(3), the qualified political party is entitled to
+1143 have each of the qualified political party's candidates for elective office appear on the
+1144 primary ballot of the qualified political party with an indication that each candidate is a
+1145 candidate for the qualified political party;
+1146 (11)(a) the lieutenant governor shall include on the list provided by the lieutenant
+1147 governor to the county clerks under Section 20A-5a-205, the names of all candidates
+- 34 -
+
+12-09 11:05 H.B. 68
+1148 of the qualified political party for the offices described in Subsection
+1149 20A-5a-205(2)(a); and
+1150 (b) a county clerk shall include on the list provided by the county clerk under Section
+1151 20A-5a-206, the names of all candidates of the qualified political party for the offices
+1152 described in Subsection 20A-5a-206(2);
+1153 (12) a county clerk shall:
+1154 (a) except as provided in Subsection (12)(b), include on the regular primary election
+1155 ballot the candidates of a qualified political party that have qualified for placement on
+1156 the ballot; and
+1157 (b) exclude from the regular primary election ballot the candidates who are unopposed
+1158 candidates;
+1159 (13) notwithstanding Subsection 20A-9-403(4)(c), a candidate who is unopposed for an
+1160 elective office in the regular primary election of the qualified political party is
+1161 nominated by the party for that office without appearing on the primary ballot; and
+1162 (14) notwithstanding the provisions of Subsections 20A-9-403(1) and (2) and Section
+1163 20A-9-405, the qualified political party is entitled to have the names of its candidates for
+1164 elective office featured with party affiliation on the ballot at a regular general election.
+1165 Section 10. Section 20A-9-408 is amended to read:
+1166 20A-9-408 . Signature-gathering process to seek the nomination of a qualified
+1167 political party -- Removal of signature.
+1168 (1) This section describes the requirements for a member of a qualified political party who
+1169 is seeking the nomination of the qualified political party for an elective office through
+1170 the signature-gathering process described in this section.
+1171 (2) Notwithstanding Subsection 20A-9-201(7)(a), the form of the declaration of candidacy
+1172 for a member of a qualified political party who is nominated by, or who is seeking the
+1173 nomination of, the qualified political party under this section shall be substantially as
+1174 described in Section 20A-9-408.5.
+1175 (3) Notwithstanding Subsection 20A-9-202(1)(a), and except as provided in Subsection
+1176 20A-9-202(4), a member of a qualified political party who, under this section, is seeking
+1177 the nomination of the qualified political party for an elective office that is to be filled at
+1178 the next general election shall:
+1179 (a) except to the extent otherwise provided in Subsection (13)(a), during the applicable
+1180 declaration of candidacy filing period described in Section 20A-9-201.5, and before
+1181 gathering signatures under this section, file with the filing officer on a form approved
+- 35 -
+
+H.B. 68 12-09 11:05
+1182 by the lieutenant governor a notice of intent to gather signatures for candidacy that
+1183 includes:
+1184 (i) the name of the member who will attempt to become a candidate for a registered
+1185 political party under this section;
+1186 (ii) the name of the registered political party for which the member is seeking
+1187 nomination;
+1188 (iii) the office for which the member is seeking to become a candidate;
+1189 (iv) the address and telephone number of the member; and
+1190 (v) other information required by the lieutenant governor;
+1191 (b) except as provided in Subsection 20A-9-202(1)(b), file a declaration of candidacy, in
+1192 person, with the filing officer during the applicable declaration of candidacy filing
+1193 period described in Section 20A-9-201.5; and
+1194 (c) pay the filing fee.
+1195 (4) Notwithstanding Subsection 20A-9-202(2)(a), a member of a qualified political party
+1196 who, under this section, is seeking the nomination of the qualified political party for the
+1197 office of district attorney within a multicounty prosecution district that is to be filled at
+1198 the next general election shall:
+1199 (a) during the applicable declaration of candidacy filing period described in Section
+1200 20A-9-201.5, and before gathering signatures under this section, file with the filing
+1201 officer on a form approved by the lieutenant governor a notice of intent to gather
+1202 signatures for candidacy that includes:
+1203 (i) the name of the member who will attempt to become a candidate for a registered
+1204 political party under this section;
+1205 (ii) the name of the registered political party for which the member is seeking
+1206 nomination;
+1207 (iii) the office for which the member is seeking to become a candidate;
+1208 (iv) the address and telephone number of the member; and
+1209 (v) other information required by the lieutenant governor;
+1210 (b) except as provided in Subsection 20A-9-202(1)(b), file a declaration of candidacy, in
+1211 person, with the filing officer during the applicable declaration of candidacy filing
+1212 period described in Section 20A-9-201.5; and
+1213 (c) pay the filing fee.
+1214 (5) Notwithstanding Subsection 20A-9-202(3)(a)(iii), a lieutenant governor candidate who
+1215 files as the joint-ticket running mate of an individual who is nominated by a qualified
+- 36 -
+
+12-09 11:05 H.B. 68
+1216 political party, under this section, for the office of governor shall, during the applicable
+1217 declaration of candidacy filing period described in Section 20A-9-201.5, file a
+1218 declaration of candidacy and submit a letter from the candidate for governor that names
+1219 the lieutenant governor candidate as a joint-ticket running mate.
+1220 (6)(a) The lieutenant governor shall ensure that the information that the lieutenant
+1221 governor sends to a county clerk under Section 20A-5a-209 also includes the name of
+1222 each candidate nominated by a qualified political party under this section.
+1223 (b) A county clerk shall ensure that the information published by the county clerk under
+1224 Section 20A-5a-210 also includes the name of each candidate nominated by a
+1225 qualified political party under this section.
+1226 (7) Notwithstanding Subsection 20A-5a-209(3), the ballot shall, for each candidate who is
+1227 nominated by a qualified political party under this section, designate the qualified
+1228 political party that nominated the candidate.
+1229 (8) A member of a qualified political party may seek the nomination of the qualified
+1230 political party for an elective office by:
+1231 (a) complying with the requirements described in this section; and
+1232 (b) collecting signatures, on a form approved by the lieutenant governor that complies
+1233 with Subsection 20A-9-405(3), during the period beginning on the day on which the
+1234 member files a notice of intent to gather signatures and ending at the applicable
+1235 deadline described in Subsection (12), in the following amounts:
+1236 (i) for a statewide race, 28,000 signatures of registered voters in the state who are
+1237 permitted by the qualified political party to vote for the qualified political party's
+1238 candidates in a primary election;
+1239 (ii) except as provided in Subsection (13)(b), for a congressional district race, 7,000
+1240 signatures of registered voters who are residents of the congressional district and
+1241 are permitted by the qualified political party to vote for the qualified political
+1242 party's candidates in a primary election;
+1243 (iii) for a state Senate district race, 2,000 signatures of registered voters who are
+1244 residents of the state Senate district and are permitted by the qualified political
+1245 party to vote for the qualified political party's candidates in a primary election;
+1246 (iv) for a state House district race, 1,000 signatures of registered voters who are
+1247 residents of the state House district and are permitted by the qualified political
+1248 party to vote for the qualified political party's candidates in a primary election; or
+1249 [(v) for a State Board of Education race, the lesser of:]
+- 37 -
+
+H.B. 68 12-09 11:05
+1250 [(A) 2,000 signatures of registered voters who are residents of the State Board of
+1251 Education district and are permitted by the qualified political party to vote for
+1252 the qualified political party's candidates in a primary election; or]
+1253 [(B) 3% of the registered voters of the qualified political party who are residents
+1254 of the applicable State Board of Education district; and]
+1255 [(vi)] (v) for a county office race, signatures of 3% of the registered voters who are
+1256 residents of the area permitted to vote for the county office and are permitted by
+1257 the qualified political party to vote for the qualified political party's candidates in
+1258 a primary election.
+1259 (9)(a) This Subsection (9) applies only to the manual candidate qualification process.
+1260 (b) In order for a member of the qualified political party to qualify as a candidate for the
+1261 qualified political party's nomination for an elective office under this section, using
+1262 the manual candidate qualification process, the member shall:
+1263 (i) collect the signatures on a form approved by the lieutenant governor that complies
+1264 with Subsection 20A-9-405(3), using the same circulation and verification
+1265 requirements described in Sections 20A-7-105 and 20A-7-204; and
+1266 (ii) in accordance with Section 20A-9-408.3, submit the signatures to the election
+1267 officer before the applicable deadline described in Subsection (12).
+1268 (c) Upon timely receipt of the signatures described in Subsections (8) and (9)(b), and in
+1269 accordance with Section 20A-9-408.3, the election officer shall, no later than the
+1270 earlier of 14 calendar days after the day on which the election officer receives the
+1271 signatures, or one day before the day on which the qualified political party holds the
+1272 convention to select a nominee for the elective office to which the signature packets
+1273 relate:
+1274 (i) check the name of each individual who completes the verification for a signature
+1275 packet to determine whether each individual is at least 18 years old;
+1276 (ii) submit the name of each individual described in Subsection (9)(c)(i) who is not at
+1277 least 18 years old to the attorney general and the county attorney;
+1278 (iii) with the assistance of the county clerk as applicable, determine whether each
+1279 signer is a registered voter who is qualified to sign the petition, using the same
+1280 method, described in Section 20A-1-1002, used to verify a signature on a petition;
+1281 and
+1282 (iv) certify whether each name is that of a registered voter who is qualified to sign the
+1283 signature packet.
+- 38 -
+
+12-09 11:05 H.B. 68
+1284 (d)(i) A registered voter who physically signs a form under Subsections (8) and (9)(b)
+1285 may have the voter's signature removed from the form by, no later than 5 p.m.
+1286 three business days after the day on which the member submits the signature form
+1287 to the election officer, submitting to the election officer a statement requesting
+1288 that the voter's signature be removed.
+1289 (ii) A statement described in Subsection (9)(d)(i) shall comply with the requirements
+1290 described in Subsection 20A-1-1003(2).
+1291 (iii) With the assistance of the county clerk as applicable, the election officer shall
+1292 use the procedures described in Subsection 20A-1-1003(3) to determine whether
+1293 to remove an individual's signature after receiving a timely, valid statement
+1294 requesting removal of the signature.
+1295 (e)(i) An election officer shall, in accordance with this Subsection (9)(e) and rules
+1296 made under Section 20A-3a-106, conduct regular audits of signature comparisons
+1297 made between signatures gathered under this section and voter signatures
+1298 maintained by the election officer.
+1299 (ii) An individual who conducts an audit of signature comparisons under this section
+1300 may not audit the individual's own work.
+1301 (iii) The election officer shall:
+1302 (A) audit 1% of all signature comparisons described in Subsection (9)(e)(i) to
+1303 determine the accuracy of the comparisons made;
+1304 (B) record the individuals who conducted the audit;
+1305 (C) record the audit results;
+1306 (D) provide additional training or staff reassignments, as needed, based on the
+1307 results of an audit described in Subsection (9)(e)(i); and
+1308 (E) record any remedial action taken.
+1309 (iv) The audit results described in Subsection (9)(e)(iii)(C) are a public record.
+1310 (f) An election officer who certifies signatures under Subsection (9)(c) or
+1311 20A-9-403(3)(c) shall, after certifying enough signatures to establish that a candidate
+1312 has reached the applicable signature threshold described in Subsection (8) or
+1313 20A-9-403(3)(a), as applicable, continue to certify signatures submitted for the
+1314 candidate in excess of the number of signatures required, until the election officer
+1315 either:
+1316 (i) certifies signatures equal to 110% of the applicable signature threshold; or
+1317 (ii) has reviewed all signatures submitted for the candidate before reaching an
+- 39 -
+
+H.B. 68 12-09 11:05
+1318 amount equal to 110% of the applicable signature threshold.
+1319 (10)(a) This Subsection (10) applies only to the electronic candidate qualification
+1320 process.
+1321 (b) In order for a member of the qualified political party to qualify as a candidate for the
+1322 qualified political party's nomination for an elective office under this section, the
+1323 member shall, before the deadline described in Subsection (12), collect signatures
+1324 electronically:
+1325 (i) in accordance with Section 20A-21-201; and
+1326 (ii) using progressive screens, in a format approved by the lieutenant governor, that
+1327 complies with Subsection 20A-9-405(4).
+1328 (c) Upon timely receipt of the signatures described in Subsections (8) and (9)(b), the
+1329 election officer shall, no later than the earlier of 14 calendar days after the day on
+1330 which the election officer receives the signatures, or one day before the day on which
+1331 the qualified political party holds the convention to select a nominee for the elective
+1332 office to which the signature packets relate:
+1333 (i) check the name of each individual who completes the verification for a signature
+1334 to determine whether each individual is at least 18 years old; and
+1335 (ii) submit the name of each individual described in Subsection (10)(c)(i) who is not
+1336 at least 18 years old to the attorney general and the county attorney.
+1337 (11)(a) An individual may not gather signatures under this section until after the
+1338 individual files a notice of intent to gather signatures for candidacy described in this
+1339 section.
+1340 (b) An individual who files a notice of intent to gather signatures for candidacy,
+1341 described in Subsection (3)(a) or (4)(a), is, beginning on the day on which the
+1342 individual files the notice of intent to gather signatures for candidacy:
+1343 (i) required to comply with the reporting requirements that a candidate for office is
+1344 required to comply with; and
+1345 (ii) subject to the same enforcement provisions, and civil and criminal penalties, that
+1346 apply to a candidate for office in relation to the reporting requirements described
+1347 in Subsection (11)(b)(i).
+1348 (c) Upon timely receipt of the signatures described in Subsections (8) and (9)(b), or
+1349 Subsections (8) and (10)(b), the election officer shall, no later than the day before the
+1350 day on which the qualified political party holds the convention to select a nominee
+1351 for the elective office to which the signature packets relate, notify the qualified
+- 40 -
+
+12-09 11:05 H.B. 68
+1352 political party and the lieutenant governor of the name of each member of the
+1353 qualified political party who qualifies as a nominee of the qualified political party,
+1354 under this section, for the elective office to which the convention relates.
+1355 (d) Upon receipt of a notice of intent to gather signatures for candidacy described in this
+1356 section, the lieutenant governor shall post the notice of intent to gather signatures for
+1357 candidacy on the lieutenant governor's website in the same location that the
+1358 lieutenant governor posts a declaration of candidacy.
+1359 (12) The deadline before which a member of a qualified political party must collect and
+1360 submit signatures to the election officer under this section is 5 p.m. on the last business
+1361 day that is at least 14 calendar days before the day on which the qualified political
+1362 party's convention for the office begins.
+1363 (13) For the 2026 election year only, an individual who desires to gather signatures to seek
+1364 the nomination of a qualified political party for the office of United States representative
+1365 shall:
+1366 (a) in accordance with Subsection (3)(a), file a notice of intent to gather signatures
+1367 during the period beginning at 8 a.m. on the first business day of January and ending
+1368 at 5 p.m. on March 13, 2026; and
+1369 (b) during the period beginning on the day on which the individual files the notice of
+1370 intent to gather signatures and ending at the applicable deadline described in
+1371 Subsection (12), on a form approved by the lieutenant governor that complies with
+1372 Subsection 20A-9-405(3), collect 7,000 signatures of registered voters who are
+1373 residents of the state and are permitted by the qualified political party to vote for the
+1374 qualified political party's candidates in a primary election.
+1375 Section 11. Section 20A-11-1301 is amended to read:
+1376 20A-11-1301 . School board office -- Campaign finance requirements --
+1377 Candidate as a political action committee officer -- No personal use -- Contribution
+1378 reporting deadline -- Report other accounts -- Anonymous contributions.
+1379 (1)(a)(i) Each school board office candidate shall deposit each contribution received
+1380 in one or more separate accounts in a financial institution that are dedicated only
+1381 to that purpose.
+1382 (ii) A school board office candidate may:
+1383 (A) receive a contribution from a political action committee registered under
+1384 Section 20A-11-601; and
+1385 (B) be designated by a political action committee as an officer who has primary
+- 41 -
+
+H.B. 68 12-09 11:05
+1386 decision-making authority as described in Section 20A-11-601.
+1387 (b) A school board office candidate may not use money deposited in an account
+1388 described in Subsection (1)(a)(i) for:
+1389 (i) a personal use expenditure; or
+1390 (ii) an expenditure prohibited by law.
+1391 (c)(i) Each school board officeholder shall deposit each contribution and public
+1392 service assistance received in one or more separate accounts in a financial
+1393 institution that are dedicated only to that purpose.
+1394 (ii) A school board officeholder may:
+1395 (A) receive a contribution or public service assistance from a political action
+1396 committee registered under Section 20A-11-601; and
+1397 (B) be designated by a political action committee as an officer who has primary
+1398 decision-making authority as described in Section 20A-11-601.
+1399 (d) A school board officeholder may not use money deposited in an account described in
+1400 Subsection (1)(a)(i) or (1)(c)(i) for:
+1401 (i) a personal use expenditure; or
+1402 (ii) an expenditure prohibited by law.
+1403 (2)(a) A school board office candidate may not deposit or mingle any contributions
+1404 received into a personal or business account.
+1405 (b) A school board officeholder may not deposit or mingle any contributions or public
+1406 service assistance received into a personal or business account.
+1407 (3) A school board office candidate or school board officeholder may not make any
+1408 political expenditures prohibited by law.
+1409 (4) If a person who is no longer a school board office candidate chooses not to expend the
+1410 money remaining in a campaign account, the person shall continue to file the year-end
+1411 summary report required by Section 20A-11-1302 until the statement of dissolution and
+1412 final summary report required by Section 20A-11-1304 are filed with the lieutenant
+1413 governor.
+1414 (5)(a) Except as provided in Subsection (5)(b) and Section 20A-11-402, a person who is
+1415 no longer a school board office candidate may not expend or transfer the money in a
+1416 campaign account in a manner that would cause the former school board office
+1417 candidate to recognize the money as taxable income under federal tax law.
+1418 (b) A person who is no longer a school board office candidate may transfer the money in
+1419 a campaign account in a manner that would cause the former school board office
+- 42 -
+
+12-09 11:05 H.B. 68
+1420 candidate to recognize the money as taxable income under federal tax law if the
+1421 transfer is made to a campaign account for federal office.
+1422 (6)(a) As used in this Subsection (6), "received" means the same as that term is defined
+1423 in Subsection 20A-11-1303(1)(a).
+1424 (b) Except as provided in Subsection (6)(d), each school board office candidate shall
+1425 report to the chief election officer each contribution received by the school board
+1426 office candidate:
+1427 (i) except as provided in Subsection (6)(b)(ii), within 31 calendar days after the day
+1428 on which the contribution is received; or
+1429 (ii) within seven business days after the day on which the contribution is received, if:
+1430 [(A) the school board office candidate is contested in a convention and the
+1431 contribution is received within 30 calendar days before the day on which the
+1432 convention is held;]
+1433 [(B)] (A) the school board office candidate is contested in a primary election and
+1434 the contribution is received within 30 calendar days before the day on which
+1435 the primary election is held; or
+1436 [(C)] (B) the school board office candidate is contested in a general election and
+1437 the contribution is received within 30 calendar days before the day on which
+1438 the general election is held.
+1439 (c) For each contribution that a school board office candidate fails to report within the
+1440 time period described in Subsection (6)(b), the chief election officer shall impose a
+1441 fine against the school board office candidate in an amount equal to:
+1442 (i) 10% of the amount of the contribution, if the school board office candidate reports
+1443 the contribution within 60 calendar days after the day on which the time period
+1444 described in Subsection (6)(b) ends; or
+1445 (ii) 20% of the amount of the contribution, if the school board office candidate fails
+1446 to report the contribution within 60 calendar days after the day on which the time
+1447 period described in Subsection (6)(b) ends.
+1448 (d) The lieutenant governor may waive the fine described in Subsection (6)(c) and issue
+1449 a warning to the school board office candidate if:
+1450 (i) the contribution that the school board office candidate fails to report is paid by the
+1451 school board office candidate from the school board office candidate's personal
+1452 funds;
+1453 (ii) the school board office candidate has not previously violated Subsection (6)(c) in
+- 43 -
+
+H.B. 68 12-09 11:05
+1454 relation to a contribution paid by the school board office candidate from the
+1455 school board office candidate's personal funds; and
+1456 (iii) the lieutenant governor determines that the failure to timely report the
+1457 contribution is due to the school board office candidate not understanding that the
+1458 reporting requirement includes a contribution paid by a school board office
+1459 candidate from the school board office candidate's personal funds.
+1460 (e) The chief election officer shall:
+1461 (i) deposit money received under Subsection (6)(c) into the General Fund; and
+1462 (ii) report on the chief election officer's website, in the location where reports relating
+1463 to each school board office candidate are available for public access:
+1464 (A) each fine imposed by the chief election officer against the school board office
+1465 candidate;
+1466 (B) the amount of the fine;
+1467 (C) the amount of the contribution to which the fine relates; and
+1468 (D) the date of the contribution.
+1469 (7) Within 31 calendar days after the day on which a school board office candidate receives
+1470 a contribution that is cash or a negotiable instrument, exceeds $50, and is from an
+1471 unknown source, the school board office candidate shall disburse the contribution to an
+1472 organization that is exempt from federal income taxation under Section 501(c)(3) or
+1473 (19), Internal Revenue Code.
+1474 (8)(a) As used in this Subsection (8), "account" means an account in a financial
+1475 institution:
+1476 (i) that is not described in Subsection (1)(a)(i); and
+1477 (ii) into which or from which a person who, as a candidate for an office, other than a
+1478 school board office for which the person files a declaration of candidacy or federal
+1479 office, or as a holder of an office, other than a school board office for which the
+1480 person files a declaration of candidacy or federal office, deposits a contribution or
+1481 makes an expenditure.
+1482 (b) A school board office candidate shall include on any financial statement filed in
+1483 accordance with this part:
+1484 (i) a contribution deposited in an account:
+1485 (A) since the last campaign finance statement was filed; or
+1486 (B) that has not been reported under a statute or ordinance that governs the
+1487 account; or
+- 44 -
+
+12-09 11:05 H.B. 68
+1488 (ii) an expenditure made from an account:
+1489 (A) since the last campaign finance statement was filed; or
+1490 (B) that has not been reported under a statute or ordinance that governs the
+1491 account.
+1492 Section 12. Section 20A-11-1303 is amended to read:
+1493 20A-11-1303 . School board office candidate and school board officeholder --
+1494 Financial reporting requirements -- Interim reports.
+1495 (1)(a) As used in this section, "received" means:
+1496 (i) for a cash contribution, that the cash is given to a school board office candidate or
+1497 a member of the school board office candidate's personal campaign committee;
+1498 (ii) for a contribution that is a check or other negotiable instrument, that the check or
+1499 other negotiable instrument is negotiated;
+1500 (iii) for a direct deposit made into a campaign account by a person not associated
+1501 with the campaign, the earlier of:
+1502 (A) the day on which the school board office candidate or a member of the school
+1503 board office candidate's personal campaign committee becomes aware of the
+1504 deposit and the source of the deposit;
+1505 (B) the day on which the school board office candidate or a member of the school
+1506 board office candidate's personal campaign committee receives notice of the
+1507 deposit and the source of the deposit by mail, email, text, or similar means; or
+1508 (C) 31 calendar days after the day on which the direct deposit occurs; or
+1509 (iv) for any other type of contribution, that any portion of the contribution's benefit
+1510 inures to the school board office candidate.
+1511 (b) As used in this Subsection (1), "campaign account" means a separate campaign
+1512 account required under Subsection 20A-11-1301(1)(a)(i) or (c)(i).
+1513 (c) Except as provided in Subsection (2), each school board office candidate shall file an
+1514 interim report at the following times in any year in which the candidate has filed a
+1515 declaration of candidacy for a public office:
+1516 (i) May 15;
+1517 (ii) seven calendar days before the regular primary election date;
+1518 (iii) September 30; and
+1519 (iv) seven calendar days before the regular general election date.
+1520 (2) If a school board office candidate is a school board office candidate seeking
+1521 appointment for a midterm vacancy, the school board office candidate:
+- 45 -
+
+H.B. 68 12-09 11:05
+1522 [(a) shall file an interim report:]
+1523 [(i) for a vacancy described in Subsection 20A-1-504(1)(b)(ii)(A) or (B), no later
+1524 than three business days before the day on which the Senate meets to consider the
+1525 school board office candidate's nomination; or]
+1526 [(ii) for a vacancy described in Subsection 20A-1-504(1)(b)(ii)(C):]
+1527 [(A) no later than three business days before the day on which the political party
+1528 of the party for which the school board office candidate seeks nomination
+1529 meets to declare a nominee for the governor to appoint; or]
+1530 [(B) if the school board office candidate decides to seek the appointment with less
+1531 than three business days before the day on which the political party meets, or
+1532 the political party schedules the meeting to declare a nominee less than three
+1533 business days before the day of the meeting, no later than 5 p.m. on the last day
+1534 of business before the day on which the political party meets; and]
+1535 [(b)] (a) shall file an interim report no later than three business days before the day on
+1536 which the Senate meets to consider the school board office candidate's nomination;
+1537 and
+1538 (b) is not required to file an interim report at the times described in Subsection (1)(c).
+1539 (3) Each interim report shall include the following information:
+1540 (a) the net balance of the last summary report, if any;
+1541 (b) a single figure equal to the total amount of receipts reported on all prior interim
+1542 reports, if any, during the calendar year in which the interim report is due;
+1543 (c) a single figure equal to the total amount of expenditures reported on all prior interim
+1544 reports, if any, filed during the calendar year in which the interim report is due;
+1545 (d) a detailed listing of:
+1546 (i) for a school board office candidate, each contribution received since the last
+1547 summary report that has not been reported in detail on a prior interim report; or
+1548 (ii) for a school board officeholder, each contribution and public service assistance
+1549 received since the last summary report that has not been reported in detail on a
+1550 prior interim report;
+1551 (e) for each nonmonetary contribution:
+1552 (i) the fair market value of the contribution with that information provided by the
+1553 contributor; and
+1554 (ii) a specific description of the contribution;
+1555 (f) a detailed listing of each expenditure made since the last summary report that has not
+- 46 -
+
+12-09 11:05 H.B. 68
+1556 been reported in detail on a prior interim report;
+1557 (g) for each nonmonetary expenditure, the fair market value of the expenditure;
+1558 (h) a net balance for the year consisting of the net balance from the last summary report,
+1559 if any, plus all receipts since the last summary report minus all expenditures since the
+1560 last summary report;
+1561 (i) a summary page in the form required by the lieutenant governor that identifies:
+1562 (i) beginning balance;
+1563 (ii) total contributions during the period since the last statement;
+1564 (iii) total contributions to date;
+1565 (iv) total expenditures during the period since the last statement; and
+1566 (v) total expenditures to date; and
+1567 (j) the name of a political action committee for which the school board office candidate
+1568 or school board officeholder is designated as an officer who has primary
+1569 decision-making authority under Section 20A-11-601.
+1570 (4)(a) In preparing each interim report, all receipts and expenditures shall be reported as
+1571 of five calendar days before the required filing date of the report.
+1572 (b) Any negotiable instrument or check received by a school board office candidate or
+1573 school board officeholder more than five calendar days before the required filing date
+1574 of a report required by this section shall be included in the interim report.
+1575 Section 13. Section 20A-11-1305 is amended to read:
+1576 20A-11-1305 . School board office candidate -- Failure to file statement --
+1577 Penalties.
+1578 (1) A school board office candidate who fails to file a financial statement by the deadline is
+1579 subject to a fine imposed in accordance with Section 20A-11-1005.
+1580 (2) If a school board office candidate fails to file an interim report described in Subsections
+1581 20A-11-1303(1)(c)(i) through (iv), the lieutenant governor may send an electronic notice
+1582 to the school board office candidate [and the political party of which the school board
+1583 office candidate is a member, if any, that states] stating that:
+1584 (a) [that ]the school board office candidate failed to timely file the report; and
+1585 (b) [that, if the school board office candidate fails to file the report within 24 hours after
+1586 the deadline for filing the report, the school board office candidate will be
+1587 disqualified and the political party will not be permitted to replace the candidate] if
+1588 the school board office candidate fails to file the report within 24 hours after the
+1589 deadline for filing the report:
+- 47 -
+
+H.B. 68 12-09 11:05
+1590 (i) the school board office candidate will be disqualified; and
+1591 (ii) the county clerk will not be permitted to replace the candidate under Section
+1592 20A-1-510.1.
+1593 (3)[(a)] The lieutenant governor shall disqualify a school board office candidate and
+1594 inform the county clerk and other appropriate election officials that the school board
+1595 office candidate is disqualified if the school board office candidate fails to file an
+1596 interim report described in Subsections 20A-11-1303(1)(c)(i) through (iv) within 24
+1597 hours after the deadline for filing the report.
+1598 [(b) The political party of a school board office candidate who is disqualified under
+1599 Subsection (3)(a) may not replace the school board office candidate.]
+1600 (4) If a school board office candidate is disqualified under Subsection [(3)(a),] (3):
+1601 (a) the county clerk may not replace the school board office candidate under Section
+1602 20A-1-510.1; and
+1603 (b) the election officer shall:
+1604 [(a)] (i) notify every opposing candidate for the school board office that the school
+1605 board office candidate is disqualified;
+1606 [(b)] (ii) send an email notification to each voter who is eligible to vote in the school
+1607 board office race for whom the election officer has an email address informing the
+1608 voter that the school board office candidate is disqualified and that votes cast for
+1609 the school board office candidate will not be counted;
+1610 [(c)] (iii) post notice of the disqualification on the election officer's website; and
+1611 [(d)] (iv) if practicable, remove the school board office candidate's name from the
+1612 ballot.
+1613 (5) An election officer may fulfill the requirement described in Subsection (4) in relation to
+1614 a mailed ballot, including a military or overseas ballot, by including with the ballot a
+1615 written notice directing the voter to the election officer's website to inform the voter
+1616 whether a candidate on the ballot is disqualified.
+1617 (6) A school board office candidate is not disqualified if:
+1618 (a) the school board office candidate files the reports described in Subsections
+1619 20A-11-1303(1)(c)(i) through (iv) no later than 24 hours after the applicable
+1620 deadlines for filing the reports;
+1621 (b) the reports are completed, detailing accurately and completely the information
+1622 required by this part except for inadvertent omissions or insignificant errors or
+1623 inaccuracies; and
+- 48 -
+
+12-09 11:05 H.B. 68
+1624 (c) the omissions, errors, or inaccuracies described in Subsection (6)(b) are corrected in
+1625 an amended report or the next scheduled report.
+1626 (7)(a) Within 60 calendar days after a deadline for the filing of a summary report, the
+1627 lieutenant governor shall review each filed summary report to ensure that:
+1628 (i) each school board office candidate who is required to file a summary report has
+1629 filed the report; and
+1630 (ii) each summary report contains the information required by this part.
+1631 (b) If it appears that a school board office candidate has failed to file the summary report
+1632 required by law, if it appears that a filed summary report does not conform to the law,
+1633 or if the lieutenant governor has received a written complaint alleging a violation of
+1634 the law or the falsity of any summary report, the lieutenant governor shall, the first
+1635 business day that is at least five calendar days after the day on which the lieutenant
+1636 governor discovers the violation or receives the written complaint, notify the school
+1637 board office candidate of the violation or written complaint and direct the school
+1638 board office candidate to file a summary report correcting the problem.
+1639 (c)(i) It is unlawful for a school board office candidate to fail to file or amend a
+1640 summary report within seven calendar days after receiving the notice described in
+1641 Subsection (7)(b) from the lieutenant governor.
+1642 (ii) Each school board office candidate who violates Subsection (7)(c)(i) is guilty of
+1643 a class B misdemeanor.
+1644 (iii) The lieutenant governor shall report all violations of Subsection (7)(c)(i) to the
+1645 attorney general.
+1646 (iv) In addition to the criminal penalty described in Subsection (7)(c)(ii), the
+1647 lieutenant governor shall impose a civil fine of $100 against a school board office
+1648 candidate who violates Subsection (7)(c)(i).
+1649 Section 14. Section 20A-14-104.1 is amended to read:
+1650 20A-14-104.1 . State Board of Education -- Candidacy.
+1651 (1) A person interested in becoming a candidate for the office of State Board of Education
+1652 member shall:
+1653 (a) file a declaration of candidacy in accordance with Sections 20A-9-201 and
+1654 20A-9-202; or
+1655 [(b) file a certificate of nomination in accordance with Sections 20A-9-501, 20A-9-502,
+1656 and 20A-9-503; or]
+1657 [(c)] (b) seek placement on the ballot as a write-in candidate in accordance with [Sections
+- 49 -
+
+H.B. 68 12-09 11:05
+1658 20A-9-601 and 20A-9-602] Section 20A-9-601.
+1659 (2) The office of State Board of Education member [may be filled by an individual running
+1660 as a member of a political party, as unaffiliated, or as a write-in candidate] is a
+1661 nonpartisan office.
+1662 Section 15. Section 20A-14-202 is amended to read:
+1663 20A-14-202 . Local boards of education -- Membership -- When elected --
+1664 Qualifications -- Avoiding conflicts of interest.
+1665 (1)(a) The board of education of a school district with a student population of less than
+1666 10,000 students comprises five members.
+1667 (b) The board of education of a school district with a student population of 10,000 or
+1668 more students but fewer than 50,000 students comprises seven members.
+1669 (c) Before January 1, 2023, the board of education of a school district with a student
+1670 population of 50,000 or more students comprises seven members.
+1671 (d) Beginning on January 1, 2023:
+1672 (i) the board of education of a school district with a student population of 50,000 or
+1673 more students but fewer than 100,000 students:
+1674 (A) except as provided in Subsection (1)(d)(i)(B), comprises seven members; or
+1675 (B) comprises nine members if the board of education of the school district, by
+1676 majority vote, increases the board to nine members; and
+1677 (ii) the board of education of a school district with a student population of 100,000 or
+1678 more students comprises nine members.
+1679 (e) Student population is based on the October 1 student count submitted by districts to
+1680 the State Board of Education.
+1681 (f) If the number of members of a local school board changes under Subsection (1)(b),
+1682 (c), or (d), the county or municipality, as applicable, shall redistrict and hold elections
+1683 as provided in Sections 20A-14-201 and 20A-14-203.
+1684 (g) Notwithstanding Subsections (1)(a) through (d), a school district with a
+1685 seven-member or nine-member board does not decrease in size, regardless of
+1686 subsequent changes in student population.
+1687 (h)(i) Members of a local [board of education] school board shall be elected at each
+1688 regular general election.
+1689 (ii) Except as provided in Subsection (1)(h)(iii), in a regular general election year:
+1690 (A) no more than three members of a local [board of education] school board may
+1691 be elected to a five-member board;
+- 50 -
+
+12-09 11:05 H.B. 68
+1692 (B) no more than four members of a local [board of education] school board may
+1693 be elected to a seven-member board; and
+1694 (C) no more than five members of a local [board of education] school board may
+1695 be elected to a nine-member board.
+1696 (iii) A number of members, in excess of the maximums described in Subsection
+1697 (1)(h)(ii), may be elected only when required due to redistricting, to fill a vacancy,
+1698 or to implement Subsections (1)(b) through (d).
+1699 (i) One member of the local board of education shall be elected from each local school
+1700 board district.
+1701 (2)(a) An individual seeking election to a local school board shall have been a resident
+1702 of the local school board district in which the person is seeking election for at least
+1703 one year immediately preceding the day of the general election at which the board
+1704 position will be filled.
+1705 (b) A person who has resided within the local school board district, as the boundaries of
+1706 the district exist on the date of the general election, for one year immediately
+1707 preceding the date of the election shall be considered to have met the requirements of
+1708 this Subsection (2).
+1709 (3) A member of a local school board shall:
+1710 (a) be and remain a registered voter in the local school board district from which the
+1711 member is elected or appointed; and
+1712 (b) maintain the member's primary residence within the local school board district from
+1713 which the member is elected or appointed during the member's term of office.
+1714 (4) A member of a local school board may not, during the member's term in office, also
+1715 serve as an employee of that board.
+1716 Section 16. Section 20A-14-203 is amended to read:
+1717 20A-14-203 . Becoming a member of a local board of education -- Declaration of
+1718 candidacy -- Election.
+1719 (1) An individual may become a candidate for a local school board by:
+1720 (a) filing a declaration of candidacy with the county clerk during the applicable
+1721 declaration of candidacy filing period described in Section 20A-9-201.5; and
+1722 (b) paying the fee described in Section 20A-9-202.
+1723 (2)(a) The term of office for an individual elected to a local board of education is four
+1724 years, beginning on the first Monday in January after the election.
+1725 (b) A member of a local [board of education] school board shall serve until a successor is:
+- 51 -
+
+H.B. 68 12-09 11:05
+1726 (i) elected; or
+1727 (ii) appointed and takes or signs the constitutional oath of office.
+1728 Section 17. Effective Date.
+1729 This bill takes effect on January 1, 2028.
+- 52 -

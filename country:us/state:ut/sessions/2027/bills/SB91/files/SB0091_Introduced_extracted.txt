@@ -1,0 +1,165 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-22 11:58 S.B. 91
+1 Sentencing for Child Sexual Abuse Offenses
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Todd Weiler
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses sentencing for certain child sexual abuse offenses.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ modifies the terms of imprisonment that a court may impose for certain attempted sexual
+9 offenses against a child and aggravated sexual abuse of a child; and
+1 0 ▸ makes technical and conforming changes.
+11 Money Appropriated in this Bill:
+12 None
+13 Other Special Clauses:
+14 None
+15 Utah Code Sections Affected:
+16 AMENDS:
+17 76-4-102, as last amended by Laws of Utah 2026, Chapter 445
+18 76-5-404.3, as last amended by Laws of Utah 2025, Chapter 277
+19
+20 Be it enacted by the Legislature of the state of Utah:
+21 Section 1. Section 76-4-102 is amended to read:
+22 76-4-102 . Attempt -- Classification of offenses.
+23 (1) A violation of Section 76-4-101 where the actor attempts to commit:
+24 (a)(i) a capital felony, or a felony punishable by imprisonment for life without parole,
+25 is a first degree felony; or
+26 (ii) except as provided in Subsection (2), aggravated murder under Section 76-5-202,
+27 which results in serious bodily injury, is punishable by imprisonment for an
+28 indeterminate term of not fewer than 15 years and which may be for life;
+29 (b) except as provided in Subsection (1)(c), (d), or (e), a first degree felony is a second
+30 degree felony;
+S.B.
+91
+
+S.B. 91 12-22 11:58
+31 (c) murder under Subsection 76-5-203(2)(a) is a first degree felony punishable by
+32 imprisonment for an indeterminate term of not fewer than five years and which may
+33 be for life;
+34 (d) one of the following offenses is a first degree felony that is punishable by
+35 imprisonment for an indeterminate term of not fewer than three years and which may
+36 be for life:
+37 (i) child kidnapping under Section 76-5-301.1; or
+38 (ii) except as provided in Subsection (1)(e), a felony described in Title 76, Chapter 5,
+39 Part 4, Sexual Offenses, that is a first degree felony;
+40 (e) except as provided in Subsection (3), one of the following offenses is a first degree
+41 felony that is punishable by imprisonment for an indeterminate term of not fewer
+42 than 15 years and which may be for life:
+43 (i) rape of a child under Section 76-5-402.1;
+44 (ii) object rape of a child under Section 76-5-402.3; or
+45 (iii) sodomy on a child under Section 76-5-403.1;
+46 (f) a second degree felony is a third degree felony;
+47 (g) a third degree felony is a class A misdemeanor;
+48 (h) a class A misdemeanor is a class B misdemeanor;
+49 (i) a class B misdemeanor is a class C misdemeanor; and
+50 (j) a class C misdemeanor is punishable by a penalty not exceeding one half the penalty
+51 for a class C misdemeanor.
+52 (2) If, when imposing a sentence under Subsection (1)(a)(ii), a court finds that a lesser term
+53 than the term described in Subsection (1)(a)(ii) is in the interests of justice and the court
+54 states the reasons for this finding on the record, the court may impose a term of
+55 imprisonment of not less than:
+56 (a) 10 years and which may be for life; or
+57 (b) six years and which may be for life.
+58 (3) If, when imposing a sentence under Subsection (1)(e), a court finds that a lesser term
+59 than the term described in Subsection (1)(e) is in the interests of justice and states the
+60 reasons for this finding on the record, the court may impose a term of imprisonment of
+61 not less than:
+62 (a) [10] 12 years and which may be for life;
+63 (b) [six] eight years and which may be for life; or
+64 (c) [three] six years and which may be for life[.] if:
+- 2 -
+
+12-22 11:58 S.B. 91
+65 (i) the defendant has not previously been convicted of committing or attempting to
+66 commit:
+67 (A) rape of a child under Section 76-5-402.1;
+68 (B) object rape of a child under Section 76-5-402.3; or
+69 (C) sodomy on a child under Section 76-5-403.1;
+70 (ii) the defendant was younger than 21 years old at the time of the offense; and
+71 (iii) the court's analysis of the interests of justice takes into account the age of the
+72 victim.
+73 Section 2. Section 76-5-404.3 is amended to read:
+74 76-5-404.3 . Aggravated sexual abuse of a child -- Penalties.
+75 (1)(a) As used in this section:
+76 (i) "Adult" means the same as that term is defined in Section 76-5-404.1.
+77 (ii) "Child" means the same as that term is defined in Section 76-5-404.1.
+78 (iii) "Position of special trust" means the same as that term is defined in Section
+79 76-5-404.1.
+80 (b) Terms defined in Section 76-1-101.5 apply to this section.
+81 (2) An actor commits aggravated sexual abuse of a child if, in conjunction with the offense
+82 described in Subsection 76-5-404.1(2)(a), any of the following circumstances have been
+83 charged and admitted or found true in the action for the offense:
+84 (a) the actor committed the offense:
+85 (i) by the use of a dangerous weapon;
+86 (ii) by force, duress, violence, intimidation, coercion, menace, or threat of harm; or
+87 (iii) during the course of a kidnapping;
+88 (b) the actor caused bodily injury or severe psychological injury to the child during or as
+89 a result of the offense;
+90 (c) the actor was a stranger to the child or made friends with the child for the purpose of
+91 committing the offense;
+92 (d) the actor used, showed, or displayed pornography or caused the child to be
+93 photographed in a lewd condition during the course of the offense;
+94 (e) the actor, prior to sentencing for this offense, was previously convicted of any sexual
+95 offense;
+96 (f) the actor committed the same or similar sexual act upon two or more individuals at
+97 the same time or during the same course of conduct;
+98 (g) the actor committed, in Utah or elsewhere, more than five separate acts, which if
+- 3 -
+
+S.B. 91 12-22 11:58
+99 committed in Utah would constitute an offense described in this chapter, and were
+100 committed at the same time, or during the same course of conduct, or before or after
+101 the instant offense;
+102 (h) the actor occupied a position of special trust in relation to the child; or
+103 (i) the actor encouraged, aided, allowed, or benefited from acts of prostitution or sexual
+104 acts by the child with any other individual, sexual performance by the child before
+105 any other individual, human trafficking, or human smuggling.
+106 (3) Except as provided in Subsection (6), a violation of Subsection (2) is a first degree
+107 felony punishable by a term of imprisonment of:
+108 (a) except as provided in Subsection (3)(b), (3)(c), or (4), not less than 15 years and
+109 which may be for life;
+110 (b) except as provided in Subsection (3)(c) or (4), life without parole, if the trier of fact
+111 finds that during the course of the commission of the aggravated sexual abuse of a
+112 child the defendant caused serious bodily injury to another; or
+113 (c) life without parole, if the trier of fact finds that at the time of the commission of the
+114 aggravated sexual abuse of a child, the defendant was previously convicted of a
+115 grievous sexual offense.
+116 (4) If, when imposing a sentence under Subsection (3)(a) or (b), a court finds that a lesser
+117 term than the term described in Subsection (3)(a) or (b) is in the interests of justice and
+118 states the reasons for this finding on the record, the court may impose a term of
+119 imprisonment of not less than:
+120 (a) for purposes of Subsection (3)(b), 15 years and which may be for life; or
+121 (b) for purposes of Subsection (3)(a) or (b):
+122 (i) [10] 12 years and which may be for life;[ or]
+123 (ii) eight years and which may be for life; or
+124 [(ii)] (iii) six years and which may be for life[.] if:
+125 (A) the defendant has not previously been convicted of an offense under this
+126 section;
+127 (B) the defendant was younger than 21 years old at the time of the offense; and
+128 (C) the court's analysis of the interests of justice takes into account the age of the
+129 victim.
+130 (5) The provisions of Subsection (4) do not apply if a defendant is sentenced under
+131 Subsection (3)(c).
+132 (6) Subsection (3)(b) or (3)(c) does not apply if the defendant was younger than 18 years
+- 4 -
+
+12-22 11:58 S.B. 91
+133 old at the time of the offense.
+134 (7) Imprisonment under this section is mandatory in accordance with Section 76-3-406.
+135 Section 3. Effective Date.
+136 This bill takes effect on May 5, 2027.
+- 5 -

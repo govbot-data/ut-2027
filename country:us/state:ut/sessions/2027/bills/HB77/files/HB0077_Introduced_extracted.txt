@@ -1,0 +1,72 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-10 13:21 H.B. 77
+1 Student Record Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Angela Romero
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions relating to the transfer of a student's records between schools.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ defines terms;
+9 ▸ limits the records that a school is required to forward within five school days when a
+10 student transfers to general academic and discipline records; and
+1 1 ▸ excludes a special education record and other specialized records from the records a
+12 school is required to forward within five school days.
+13 Money Appropriated in this Bill:
+14 None
+15 Other Special Clauses:
+16 This bill provides a special effective date.
+17 Utah Code Sections Affected:
+18 AMENDS:
+19 53G-6-604, as last amended by Laws of Utah 2026, Chapter 226
+20
+21 Be it enacted by the Legislature of the state of Utah:
+22 Section 1. Section 53G-6-604 is amended to read:
+23 53G-6-604 . Requirement of school record for transfer of student -- Procedures.
+24 (1) As used in this section, "specialized record" means a student record that is subject to
+25 additional privacy, consent, or procedural protections under state or federal law,
+26 including:
+27 (a) a special education record, including an individualized education program under the
+28 Individuals with Disabilities Education Act, 20 U.S.C. Sec. 1400 et seq.;
+29 (b) a record relating to services or accommodations provided under Section 504 of the
+30 Rehabilitation Act of 1973, 29 U.S.C. Sec. 794; or
+H.B.
+77
+
+H.B. 77 12-10 13:21
+31 (c) a health record protected under the Health Insurance Portability and Accountability
+32 Act, 42 U.S.C. Sec. 1320d et seq.
+33 [(1)] (2) Except as provided in Section 53E-3-905, a school shall request a certified copy of
+34 a transfer student's record, directly from the transfer student's previous school.
+35 [(2)] (3)(a)(i) Except as provided in Subsection [(2)(b)] (3)(b) and Section 53E-3-905,
+36 a school requested to forward a certified copy of a transferring student's record to
+37 the new school shall comply within five school days of the request.
+38 (ii) [The student record shall include the student's discipline file including any
+39 safe-school violation, reintegration, or threat assessment.] The record described in
+40 Subsection (3)(a)(i):
+41 (A) is limited to the student's general academic record and discipline record,
+42 including any safe-school violation, reintegration, or threat assessment; and
+43 (B) all other records, including a special education record or other specialized
+44 record, shall be transferred within 30 days.
+45 (b) If the record has been flagged in accordance with Section 53G-6-602, a school may
+46 not forward the record to the new school and the requested school shall notify the
+47 division of the request.
+48 (c) A school may not enroll a student unless the student record from the previous school
+49 is received or the school administrator or designee reviews the data gateway for any
+50 safe-school violation, reintegration, or threat assessment.
+51 Section 2. Effective Date.
+52 This bill takes effect on July 1, 2027.
+- 2 -

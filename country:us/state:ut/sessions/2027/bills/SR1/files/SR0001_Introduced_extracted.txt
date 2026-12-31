@@ -1,0 +1,249 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-08 11:14 S.R. 1
+1 Senate Rules Resolution - Amendments to Senate Rules
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Lincoln Fillmore
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Legislative Process Committee recommended this bill.
+6 Legislative Vote: 7 voting for 0 voting against 1 absent
+7 General Description:
+8 This rules resolution amends Senate Rules.
+9 Highlighted Provisions:
+10 This resolution:
+1 1 ▸ clarifies the process for a senator to cosponsor legislation;
+1 2 ▸ modifies the list of items prohibited in Senate committee meetings;
+1 3 ▸ modifies the procedures for legislation on the Senate concurrence calendar;
+1 4 ▸ clarifies that a vote is final once the presiding officer announces the results of the vote;
+1 5 ▸ provides that a call of the Senate is in order during a vote; and
+1 6 ▸ makes technical and conforming changes.
+17 Money Appropriated in this Bill:
+18 None
+19 Other Special Clauses:
+20 None
+21 Legislative Rules Affected:
+22 AMENDS:
+23 SR2-5-101
+24 SR3-4-102
+25 SR4-4-501
+26 SR4-6-109
+27 SR4-7-201
+28 SR4-7-202
+29 SR4-8-102
+30 SR4-8-103
+31 SR4-8-105
+S.R.
+1
+
+S.R. 1 12-08 11:14
+32
+33 Be it resolved by the Senate of the state of Utah:
+34 Section 1. SR2-5-101 is amended to read:
+35 SR2-5-101 . Senators may request and sponsor legislation -- Substituting a
+36 sponsor -- Withdrawing as a cosponsor.
+37 (1) A senator may request and sponsor legislation as provided in Joint Rules Title 4, Bills
+38 and Resolutions.
+39 (2)(a) After legislation has been introduced, the chief Senate sponsor of the legislation
+40 may withdraw from sponsoring the legislation by:
+41 (i) finding another senator to act as chief sponsor of the legislation; and
+42 (ii) filing a substitution of sponsorship form with the secretary of the Senate before
+43 final passage of the legislation in the Senate.
+44 (b) A senator seeking to withdraw as the chief sponsor need not obtain permission from
+45 the Senate to withdraw.
+46 (3)(a) A senator seeking to cosponsor [Senate ]legislation shall obtain permission from
+47 the legislation's chief sponsor.
+48 (b) During a general session, before final passage of legislation[ in the Senate], a senator
+49 cosponsor of the legislation may withdraw as a cosponsor.
+50 (c) A senator seeking to withdraw as a cosponsor need not:
+51 (i) obtain permission [from the Senate ]to withdraw; or
+52 (ii) provide a substitute cosponsor for the legislation.
+53 Section 2. SR3-4-102 is amended to read:
+54 SR3-4-102 . Prohibited items and activities in Senate committee meetings.
+55 (1) A member of the public attending a meeting of a Senate committee may not:
+56 (a) bring into the meeting room, or possess while in the meeting room, any of the
+57 following:
+58 (i) a sign, poster, banner, or placard;
+59 (ii) glitter or confetti;
+60 (iii) a laser pointer;
+61 (iv) paint;
+62 (v) an open flame;
+63 (vi) an incendiary device;
+64 (vii) a noise maker;
+65 (viii) flammable liquid; or
+- 2 -
+
+12-08 11:14 S.R. 1
+66 (ix) any harmful or hazardous substance; or
+67 (b) engage in any of the following while in the meeting room:
+68 (i) commercial solicitation;
+69 (ii) leafletting;
+70 (iii) throwing an item; or
+71 (iv) adhering any item to a furnishing, wall, or other state property.
+72 (2) Notwithstanding Subsection (1)(a)(i), a member of the public may, while in a committee
+73 meeting room, wear a sticker that is no larger than three by five inches.
+74 [(2)] (3) A member of the public participating in a Senate committee meeting via video
+75 conference may not:
+76 (a) use a virtual background other than one that is simple and free from distracting
+77 visuals; or
+78 (b) engage in any behavior that if performed in the meeting room would violate
+79 Subsection (1).
+80 Section 3. SR4-4-501 is amended to read:
+81 SR4-4-501 . Concurrence calendar.
+82 (1) After the secretary of the Senate or the secretary's designee reads the transmittal letter
+83 from the House informing the Senate that the House has amended or substituted Senate
+84 legislation, the presiding officer shall place the legislation on the concurrence calendar.
+85 (2)(a) During the first 42 days of the annual general session, the legislation shall remain
+86 on the concurrence calendar over at least one night before the Senate may consider
+87 the question of concurrence.
+88 (b) During the last three days of the annual general session and during any special
+89 session, the Senate may consider legislation for concurrence after the Senate has been
+90 given a reasonable time to review the House changes.
+91 (3)(a) When presenting legislation to the Senate for concurrence, the presiding officer
+92 shall ask the sponsor of the legislation for a motion.
+93 (b) The sponsor of the legislation may move to either:
+94 (i) concur with the House amendments; or
+95 (ii) refuse to concur with the House amendments and ask the House to recede from [
+96 their] its amendments.
+97 [(c)] (4)(a) If a motion to concur with the House amendments passes by majority vote,
+98 the presiding officer shall:
+99 (i) pose the question: "This bill (resolution) has been read three times. The question
+- 3 -
+
+S.R. 1 12-08 11:14
+100 is: Shall this bill (resolution) pass?"; and
+101 (ii) take the final roll call vote on the legislation.
+102 (b) If a motion to concur with the House amendments passes by a majority vote but the
+103 legislation fails to pass the final vote, the secretary shall file the legislation.
+104 (c)(i) If a motion to concur with the House amendments fails, a motion to refuse to
+105 concur with the House amendments and ask the House to recede from its
+106 amendments is in order.
+107 (ii) If the motion to refuse to concur with the House amendments and ask the House
+108 to recede from its amendments under Subsection (4)(c)(i) fails, the secretary shall
+109 file the legislation.
+110 [(d)] (5)(a) If a motion to refuse to concur with the House amendments and ask the
+111 House to recede from [their] its amendments passes by a majority vote[, ] :
+112 (i) the secretary of the Senate shall return the legislation to the House for its further
+113 action[.] ; and
+114 [(e)] (ii) [If] if the House refuses to recede, the Senate and House shall follow the
+115 procedures and requirements of JR3-2-901 relating to the appointment of a
+116 conference committee.
+117 (b) If a motion to refuse to concur with the House amendments and ask the House to
+118 recede from its amendments fails, a motion to concur with the House amendments is
+119 in order.
+120 Section 4. SR4-6-109 is amended to read:
+121 SR4-6-109 . Motions in order during debate.
+122 (1)(a) When a motion or question is being debated, the presiding officer may not accept
+123 any other motion except a motion:
+124 (i) to adjourn, which is nondebatable;
+125 (ii) to determine the time to adjourn, which is debatable;
+126 (iii) to recess, with the senator having the floor retaining the floor when the Senate
+127 reassembles, which is nondebatable;
+128 (iv) to call the Senate;
+129 (v) to refer to a committee, which is debatable;
+130 (vi) to table, which is debatable;
+131 (vii) to lift from the table, which is debatable;
+132 (viii) to circle, which is debatable;
+133 (ix) to postpone to a time certain, which is debatable;
+- 4 -
+
+12-08 11:14 S.R. 1
+134 (x) to strike the enacting clause, which is debatable;
+135 (xi) to adopt a substitute, which is debatable; or
+136 (xii) to amend, which is debatable.
+137 (b) Points of order and appeals of the decision of the presiding officer are not motions
+138 and are always in order.
+139 (c) The presiding officer shall grant priority to the motions listed in Subsection (1)(a)
+140 according to the order in which they are listed in that rule.
+141 (2) A senator may not make, and the presiding officer may not accept, a motion for the
+142 previous question, which is a call for an end to debate and a vote on the matter under
+143 discussion.
+144 (3) If a motion to postpone legislation to a time certain or a motion to refer legislation to a
+145 committee is defeated, a senator may not make the same motion on the same legislation
+146 during the same reading of the legislation.
+147 (4) When a motion to refer to committee, to postpone indefinitely, to postpone to a time
+148 certain, or to table is made, the presiding officer may not allow consideration of
+149 amendments or debate on the main question.
+150 (5) During a vote, no motion or other business is in order until the result of the vote is
+151 announced, except for a call of the Senate.
+152 Section 5. SR4-7-201 is amended to read:
+153 SR4-7-201 . Means of voting -- Requirements.
+154 (1) The presiding officer shall ensure that the vote on final passage of [a piece of ]
+155 legislation is taken by roll call vote.
+156 (2) The presiding officer shall conduct a roll call vote on other questions if requested by a
+157 senator.
+158 (3) During a roll call vote, the presiding officer may not accept a motion or other business[,
+159 except for a request from a senator to disclose a conflict of interest or to explain the
+160 senator's vote, until after the presiding officer announces the result of the vote] until after
+161 the presiding officer announces the results of the vote, except for:
+162 (a) a request from a senator to disclose a conflict of interest or to explain the senator's
+163 vote; or
+164 (b) a call of the Senate.
+165 (4) A vote is final once the presiding officer announces the result of the vote.
+166 Section 6. SR4-7-202 is amended to read:
+167 SR4-7-202 . Placing the question -- Voice vote -- Division.
+- 5 -
+
+S.R. 1 12-08 11:14
+168 (1) The presiding officer shall place all questions other than those identified in SR4-7-201
+169 by voice vote.
+170 (2) After taking a voice vote, if the presiding officer is in doubt about which side prevailed,
+171 or if a senator calls for division, the presiding officer [may require the Senate to vote by
+172 roll call vote.]
+173 [(3) If the presiding officer questions the result of the count, or if a senator calls for
+174 division, the presiding officer ]shall require that those voting aye stand and be counted
+175 first, followed by those voting nay standing and being counted.
+176 Section 7. SR4-8-102 is amended to read:
+177 SR4-8-102 . Initiating a call of the Senate.
+178 (1) Subject to the requirements of this rule, a senator may demand a call of the Senate by
+179 standing and verbally stating "call of the Senate."
+180 (2) After a senator demands a call of the Senate, the presiding officer shall say: "It requires
+181 at least five senators to require a call of the Senate. Will those in favor of the call please
+182 stand?"
+183 (3) If the presiding officer determines that five or more senators demand a call of the
+184 Senate, the presiding officer shall order the call.
+185 (4) A senator may demand a call of the Senate during a roll call vote.
+186 Section 8. SR4-8-103 is amended to read:
+187 SR4-8-103 . Effect of call of the Senate.
+188 (1) [Except for receiving and acting on the report of the sergeant-at-arms under SR4-8-105,
+189 the ] The Senate may not transact any business during a call of the Senate except for:
+190 (a) receiving and acting on the report of the sergeant-at-arms under SR4-8-105; or
+191 (b) if the call of the Senate was made during a roll call vote, continuing to count votes.
+192 (2)(a) During a call of the Senate, the presiding officer shall declare out of order each
+193 motion except:
+194 (i) a motion to adjourn; or
+195 (ii) a motion to lift the call of the Senate.
+196 (b) The motions identified in Subsection (2)(a) must receive a majority vote from the
+197 senators present to pass.
+198 Section 9. SR4-8-105 is amended to read:
+199 SR4-8-105 . Lifting the call of the Senate.
+200 (1) The sergeant-at-arms may make a report on the call at any time.
+201 (2)(a) If, based upon the sergeant-at-arms' report, the presiding officer determines that
+- 6 -
+
+12-08 11:14 S.R. 1
+202 all senators are present or accounted for and have voted, the presiding officer may:
+203 (i) order the call to be lifted without motion; or
+204 (ii) recognize a senator for a motion to lift the call of the Senate.
+205 (b) If the motion is approved by a majority of those present, the call of the Senate is
+206 lifted.
+207 (c) If the motion is not approved, the sergeant-at-arms and the sergeant's designees shall
+208 continue searching for the absent senators.
+209 (3) After the call is lifted:
+210 (a) the sergeant-at-arms and the sergeant's designees shall open the doors of the Senate
+211 chamber; and
+212 (b) the Senate shall proceed with the order of business that was pending when the call
+213 was ordered.
+214 Section 10. Effective Date.
+215 This resolution takes effect upon a successful vote for final passage.
+- 7 -

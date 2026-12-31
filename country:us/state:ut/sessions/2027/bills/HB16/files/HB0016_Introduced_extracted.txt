@@ -1,0 +1,907 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-03 13:57 H.B. 16
+1 Wastewater Treatment Security Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Colin W. Jack
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Public Utilities, Energy, and Technology Interim Committee recommended this bill.
+6 Legislative Vote: 13 voting for 0 voting against 5 absent
+7 General Description:
+8 This bill addresses security at major publicly owned wastewater treatment works.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ defines terms;
+1 2 ▸ requires an operator of a major publicly owned treatment works to:
+13 ● complete an emergency response plan;
+14 ● report a cybersecurity breach to the Utah Cyber Center within two hours of
+15 discovering the breach; and
+16 ● make an emergency response plan available to the director of the Division of Water
+17 Quality;
+1 8 ▸ authorizes the Water Quality Board to make rules related to emergency response plans;
+1 9 ▸ classifies an emergency response plan as a protected record; and
+2 0 ▸ makes technical and conforming changes.
+21 Money Appropriated in this Bill:
+22 None
+23 Other Special Clauses:
+24 None
+25 Utah Code Sections Affected:
+26 AMENDS:
+27 19-5-104 (Effective 05/05/27) (Repealed 07/01/29), as last amended by Laws of Utah
+28 2025, Chapter 107
+29 19-5-106 (Effective 05/05/27) (Repealed 07/01/29), as last amended by Laws of Utah
+30 2025, Chapter 107
+H.B.
+16
+
+H.B. 16 12-03 13:57
+31 63G-2-305 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 370
+32 ENACTS:
+33 19-5-127 (Effective 05/05/27), Utah Code Annotated 1953
+34
+35 Be it enacted by the Legislature of the state of Utah:
+36 Section 1. Section 19-5-104 is amended to read:
+37 19-5-104 (Effective 05/05/27) (Repealed 07/01/29). Powers and duties of board.
+38 (1) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+39 board may make rules that:
+40 (a) taking into account Subsection (6):
+41 (i) implement the awarding of construction loans to political subdivisions and
+42 municipal authorities under Section 11-8-2, including:
+43 (A) requirements pertaining to applications for a loan;
+44 (B) requirements for determination of an eligible project;
+45 (C) requirements for determination of the costs upon which a loan is based, which
+46 costs may include engineering, financial, legal, and administrative expenses
+47 necessary for the construction, reconstruction, and improvement of a sewage
+48 treatment plant, including a major interceptor, collection system, or other
+49 facility appurtenant to the plant;
+50 (D) a priority schedule for awarding loans, in which the board may consider, in
+51 addition to water pollution control needs, any financial needs relevant,
+52 including per capita cost, in making a determination of priority; and
+53 (E) requirements for determination of the amount of the loan;
+54 (ii) implement the awarding of loans for nonpoint source projects [pursuant to] under
+55 Section 73-10c-4.5;
+56 (iii) set effluent limitations and standards subject to Section 19-5-116;
+57 (iv) implement or effectuate the powers and duties of the board; and
+58 (v) protect the public health for the design, construction, operation, and maintenance
+59 of underground wastewater disposal systems, liquid scavenger operations, and
+60 vault and earthen pit privies;
+61 (b) govern inspection, monitoring, recordkeeping, and reporting requirements for
+62 underground injections and require permits for underground injections, to protect
+63 drinking water sources, except for wells, pits, and ponds covered by Section 40-6-5
+64 regarding gas and oil, recognizing that underground injection endangers drinking
+- 2 -
+
+12-03 13:57 H.B. 16
+65 water sources if:
+66 (i) injection may result in the presence of a contaminant in underground water that
+67 supplies or can reasonably be expected to supply a public water system, as defined
+68 in Section 19-4-102; and
+69 (ii) the presence of the contaminant may:
+70 (A) result in the public water system not complying with any national primary
+71 drinking water standards; or
+72 (B) otherwise adversely affect the health of persons;
+73 (c) govern sewage sludge management, including permitting, inspecting, monitoring,
+74 recordkeeping, and reporting requirements;[ and]
+75 (d) govern the implementation of an emergency response plan described in Section
+76 19-5-127; and
+77 [(d)] (e) notwithstanding Section 19-4-112, govern design and construction of irrigation
+78 systems that:
+79 (i) convey sewage treatment facility effluent of human origin in pipelines under
+80 pressure, unless contained in surface pipes wholly on private property and for
+81 agricultural purposes; and
+82 (ii) are constructed after May 4, 1998.
+83 (2)(a) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act,
+84 the board shall [adopt] make and enforce rules and establish fees to cover the costs of:
+85 (i) managing the certification and testing program; and
+86 (ii) testing for certification of operators of treatment works and sewerage systems
+87 operated by political subdivisions.
+88 (b) In establishing certification rules under Subsection (2)(a), the board shall:
+89 (i) base the requirements for certification on the size, treatment process type, and
+90 complexity of the treatment works and sewerage systems operated by political
+91 subdivisions;
+92 (ii) allow operators until three years after the date of adoption of the rules to obtain
+93 initial certification;
+94 (iii) allow a new operator one year from the date the operator is hired by a treatment
+95 plant or sewerage system or three years after the date of adoption of the rules,
+96 whichever occurs later, to obtain certification;
+97 (iv) issue certification upon application and without testing, at a grade level
+98 comparable to the grade of current certification to operators who are currently
+- 3 -
+
+H.B. 16 12-03 13:57
+99 certified under the voluntary certification plan for wastewater works operators as
+100 recognized by the board; and
+101 (v) issue a certification upon application and without testing that is valid only at the
+102 treatment works or sewerage system where that operator is currently employed if
+103 the operator:
+104 (A) is in charge of and responsible for the treatment works or sewerage system on
+105 March 16, 1991;
+106 (B) has been employed at least 10 years in the operation of that treatment works or
+107 sewerage system before March 16, 1991; and
+108 (C) demonstrates to the board the operator's capability to operate the treatment
+109 works or sewerage system at which the operator is currently employed by
+110 providing employment history and references as required by the board.
+111 (3) The board shall:
+112 (a) develop programs for the prevention, control, and abatement of new or existing
+113 pollution of the waters of the state;
+114 (b) adopt, modify, or repeal standards of quality of the waters of the state and classify
+115 those waters according to their reasonable uses in the interest of the public under
+116 conditions the board may prescribe for the prevention, control, and abatement of
+117 pollution;
+118 (c) give reasonable consideration in the exercise of its powers and duties to the
+119 economic impact of water pollution control on industry and agriculture;
+120 (d) meet the requirements of federal law related to water pollution;
+121 (e) establish and conduct a continuing planning process for control of water pollution,
+122 including the specification and implementation of maximum daily loads of pollutants;
+123 (f)(i) review total daily maximum load reports and recommendations for water
+124 quality end points and implementation strategies developed by the division before
+125 submission of the report, recommendation, or implementation strategy to the EPA;
+126 (ii) disapprove, approve, or approve with conditions the staff total daily maximum
+127 load recommendations; and
+128 (iii) provide suggestions for further consideration to the Division of Water Quality in
+129 the event a total daily maximum load strategy is rejected;
+130 (g) to ensure compliance with applicable statutes and regulations:
+131 (i) review a settlement negotiated by the director under Subsection 19-5-106(2)(k)
+132 that requires a civil penalty of $25,000 or more; and
+- 4 -
+
+12-03 13:57 H.B. 16
+133 (ii) approve or disapprove the settlement described in Subsection (3)(g)(i); and
+134 (h) to ensure a prompt and fair settlement under Subsection 19-5-106(2)(k):
+135 (i) review an ongoing penalty negotiation between the director and a publicly-owned
+136 alleged violator of a provision under this chapter if:
+137 (A) the director's proposed penalty exceeds $25,000;
+138 (B) the alleged violator requests in writing that the board review the penalty
+139 negotiation;
+140 (C) the director and the alleged violator do not dispute the violations alleged by
+141 the director; and
+142 (D) the director and the alleged violator are unable to agree on a penalty amount;
+143 and
+144 (ii) upon receiving a written request for board review that meets the requirements
+145 described in Subsection (3)(h)(i):
+146 (A) assign no more than four board members to conduct a mediated settlement
+147 conference with the director and the alleged violator;
+148 (B) schedule a settlement conference for no sooner than 45 days and no later than
+149 90 days after the day on which the written request is received;
+150 (C) recommend a reasonable penalty amount no later than 30 days after the
+151 settlement conference; and
+152 (D) inform the alleged violator that the director may commence a civil proceeding
+153 to assess penalties if necessary to prevent the running of a statute of limitation
+154 described in Sections 19-1-305 and 78B-2-307.5.
+155 (4) The board may:
+156 (a) order the director to issue, modify, or revoke an order:
+157 (i) prohibiting or abating discharges;
+158 (ii)(A) requiring the construction of new treatment works or any parts of the new
+159 treatment works;
+160 (B) requiring the modification, extension, or alteration of existing treatment works
+161 as specified by board rule or any parts of existing treatment works; or
+162 (C) the adoption of other remedial measures to prevent, control, or abate pollution;
+163 (iii) setting standards of water quality, classifying waters or evidencing any other
+164 determination by the board under this chapter; or
+165 (iv) requiring compliance with this chapter and with rules made under this chapter;
+166 (b) advise, consult, and cooperate with another agency of the state, the federal
+- 5 -
+
+H.B. 16 12-03 13:57
+167 government, another state, an interstate agency, an affected group, an affected
+168 political subdivision, or affected industry to further the purposes of this chapter; or
+169 (c) delegate the authority to issue an operating permit to a local health department.
+170 (5) In performing the duties listed in Subsections (1) through (4), the board shall give
+171 priority to pollution that results in a hazard to the public health.
+172 (6) The board shall take into consideration the availability of federal grants:
+173 (a) in determining eligible project costs; and
+174 (b) in establishing priorities [pursuant to] under Subsection (1)(a)(i).
+175 (7) The board may not issue, amend, renew, modify, revoke, or terminate any of the
+176 following that are subject to the authority granted to the director under Section 19-5-106:
+177 (a) a permit;
+178 (b) a license;
+179 (c) a registration;
+180 (d) a certification; or
+181 (e) another administrative authorization made by the director.
+182 (8) A board member may not speak or act for the board unless the board member is
+183 authorized by a majority of a quorum of the board in a vote taken at a meeting of the
+184 board.
+185 Section 2. Section 19-5-106 is amended to read:
+186 19-5-106 (Effective 05/05/27) (Repealed 07/01/29). Director -- Appointment --
+187 Duties.
+188 (1) The executive director shall appoint the director. The director shall serve under the
+189 administrative direction of the executive director.
+190 (2) The director shall:
+191 (a) develop programs for the prevention, control, and abatement of new or existing
+192 pollution of the waters of the state;
+193 (b) advise, consult, and cooperate with other agencies of the state, the federal
+194 government, other states and interstate agencies, and with affected groups, political
+195 subdivisions, and industries in furtherance of the purposes of this chapter;
+196 (c) develop programs for the management of sewage sludge;
+197 (d) subject to the provisions of this chapter, enforce rules made by the board through the
+198 issuance of orders, which orders may include:
+199 (i) prohibiting or abating discharges of wastes into the waters of the state;
+200 (ii) requiring the construction of new control facilities or any parts of them or the
+- 6 -
+
+12-03 13:57 H.B. 16
+201 modification, extension, or alteration of existing control facilities or any parts of
+202 them, or the adoption of other remedial measures to prevent, control, or abate
+203 water pollution; or
+204 (iii) prohibiting any other violation of this chapter or rules made under this chapter;
+205 (e) review plans, specifications, or other data relative to pollution control systems or any
+206 part of the systems provided for in this chapter;
+207 (f) issue construction or operating permits for the installation or modification of
+208 treatment works or any parts of the treatment works;
+209 (g) ensure that the operator of major publicly owned treatment works, as that term is
+210 defined in Section 19-5-127, has an emergency response plan that meets the
+211 requirements described in Section 19-5-127;
+212 [(g)] (h) after public notice and opportunity for public hearing, issue, continue in effect,
+213 renew, revoke, modify, or deny discharge permits under reasonable conditions the
+214 board may prescribe to:
+215 (i) control the management of sewage sludge; or
+216 (ii) prevent or control the discharge of pollutants, including effluent limitations for
+217 the discharge of wastes into the waters of the state;
+218 [(h)] (i) meet the requirements of federal law related to water pollution;
+219 [(i)] (j) under the direction of the executive director, represent the state in all matters
+220 pertaining to water pollution, including interstate compacts and other similar
+221 agreements;
+222 [(j)] (k) collect and disseminate information relating to water pollution and the
+223 prevention, control, and abatement of water pollution;
+224 [(k)] (l) subject to Subsections 19-5-104(3)(g) and (h), settle or compromise any civil
+225 action initiated by the division to compel compliance with this chapter or the rules
+226 made under this chapter; and
+227 [(l)] (m)(i) approve, approve in part, approve with conditions, or deny, in writing, an
+228 application for water reuse under Title 73, Chapter 3c, Wastewater Reuse Act; and
+229 (ii) issue an operating permit for water reuse under Title 73, Chapter 3c, Wastewater
+230 Reuse Act.
+231 (3) The director may:
+232 (a) employ full-time employees as necessary to carry out the provisions of this chapter;
+233 (b) subject to the provisions of this chapter, authorize any employee or representative of
+234 the department to enter, at reasonable times and upon reasonable notice, in or upon
+- 7 -
+
+H.B. 16 12-03 13:57
+235 public or private property for the purposes of inspecting and investigating conditions
+236 and plant records concerning possible water pollution;
+237 (c) encourage, participate in, or conduct studies, investigations, research, and
+238 demonstrations relating to water pollution and causes of water pollution as necessary
+239 for the discharge of duties assigned under this chapter, including the establishment of
+240 inventories of pollution sources;
+241 (d) collect and disseminate information relating to water pollution and the prevention,
+242 control, and abatement of water pollution;
+243 (e) subject to the provisions of this chapter, exercise all incidental powers necessary to
+244 carry out the purposes of this chapter, including certification to any state or federal
+245 authorities for tax purposes only if the construction, installation, or acquisition of any
+246 facility, land, building, machinery, equipment, or any part of them conforms with this
+247 chapter;
+248 (f) cooperate with any person in studies and research regarding water pollution and its
+249 control, abatement, and prevention;
+250 (g) encourage, participate in, or conduct studies, investigations, research, and
+251 demonstrations relating to water pollution and causes of water pollution; or
+252 (h) as authorized by the board and subject to the provisions of this chapter, act as
+253 executive secretary of the board under the direction of the chairman of the board.
+254 Section 3. Section 19-5-127 is enacted to read:
+255 19-5-127 (Effective 05/05/27). Emergency response plan required for major
+256 publicly owned treatment works -- Requirements -- Reporting breach.
+257 (1) As used in this section:
+258 (a) "Authorized employee" means an employee of a major publicly owned treatment
+259 works who is authorized to access:
+260 (i) an operational technology;
+261 (ii) a control system; or
+262 (iii) a secure area.
+263 (b)(i) "Control system" means a physical or electronic system that implements or
+264 monitors a procedure or process for wastewater treatment or discharge at a major
+265 publicly owned treatment works.
+266 (ii) "Control system" includes:
+267 (A) a computer system that controls or monitors wastewater treatment or the
+268 discharge of treated or untreated wastewater in real time, including a
+- 8 -
+
+12-03 13:57 H.B. 16
+269 supervisory control and data acquisition system;
+270 (B) an electronic communication device, including a mobile phone, laptop or
+271 desktop computer, electronic tablet, or other device capable of broadcasting or
+272 transmitting data, video, or audio, used by an authorized employee;
+273 (C) a computer device that performs calculations or processes data related to
+274 wastewater treatment or the discharge of treated or untreated wastewater; and
+275 (D) a network device or server that allows an authorized employee to remotely
+276 access a computer system or computer device that monitors or controls
+277 wastewater treatment or the discharge of treated or untreated wastewater.
+278 (c)(i) "Cybersecurity breach" means an incident that threatens the security of an
+279 operational technology or control system at a major publicly owned treatment
+280 works with the potential to impact the treatment or discharge of wastewater.
+281 (ii) "Cybersecurity breach" includes an unauthorized attempt to access, alter, copy,
+282 amend, program or reprogram, remove, delete, disable, override, or destroy data,
+283 an application, an electronic device, or a computer network.
+284 (d) "Emergency response plan" means a plan that meets the requirements described in
+285 Subsection (2).
+286 (e) "Major publicly owned treatment works" means a publicly owned treatment works
+287 designed to treat at least one million gallons of wastewater per day.
+288 (f) "Operational technology" means a hardware, software, or firmware component of a
+289 control system.
+290 (g) "Secure area" means an area at a major publicly owned treatment works that is not
+291 normally accessible by the public.
+292 (2)(a) By no later than July 1, 2028, and annually thereafter, an operator of a major
+293 publicly owned treatment works shall complete an emergency response plan.
+294 (b) An operator of a major publicly owned treatment works shall report to the division
+295 on or before July 1 of each year whether the operator has completed an emergency
+296 response plan.
+297 (c) An emergency response plan shall include a requirement to:
+298 (i) support and regularly update software used in a control system;
+299 (ii) deploy and maintain network protection for a control system, as needed;
+300 (iii) adopt best practices for secure authentication;
+301 (iv) provide annual cybersecurity training to an employee who has regular access to
+302 an operational technology or control system;
+- 9 -
+
+H.B. 16 12-03 13:57
+303 (v) complete an internal assessment of security vulnerabilities and implement
+304 corrective controls to address a security vulnerability;
+305 (vi) promptly remove access to all operational technology and control systems from
+306 an employee whose employment is terminated;
+307 (vii) prohibit an unauthorized copying of software and data;
+308 (viii) ensure that an automated operational technology or control system can be
+309 operated manually, as needed;
+310 (ix) report a cybersecurity breach in accordance with Subsection (3);
+311 (x) adopt other security and records management requirements in conformity with
+312 state and federal requirements; and
+313 (xi) comply with a security directive by the director.
+314 (d) An operator of a major publicly owned treatment works shall make available for
+315 review to the director or the director's authorized representative, upon request:
+316 (i) an emergency response plan;
+317 (ii) an incident or security breach report; and
+318 (iii) any information related to an emergency response plan as requested by the
+319 director.
+320 (3)(a) An operator of a major publicly owned treatment works shall report a
+321 cybersecurity breach no later than two hours after the operator discovers the
+322 cybersecurity breach to the Utah Cyber Center created in Section 63A-16-1102.
+323 (b) The Utah Cyber Center shall notify the division of a reported cybersecurity breach
+324 described in Subsection (3)(a) as soon as possible, but not later than 24 hours after
+325 receiving the cybersecurity breach report.
+326 (4) The director shall coordinate with the Utah Cyber Center, created in Section
+327 63A-16-1102, to provide information and technical resources to a major publicly owned
+328 treatment works completing an emergency response plan described in Subsection (2).
+329 Section 4. Section 63G-2-305 is amended to read:
+330 63G-2-305 (Effective 05/05/27). Protected records.
+331 The following records are protected if properly classified by a governmental entity:
+332 (1) trade secrets as defined in Section 13-24-2 if the person submitting the trade secret
+333 provides the governmental entity with the information specified in Section 63G-2-309;
+334 (2)(a) commercial information or nonindividual financial information obtained from a
+335 person if:
+336 (i) disclosure of the information could reasonably be expected to result in unfair
+- 10 -
+
+12-03 13:57 H.B. 16
+337 competitive injury to the person submitting the information or would impair the
+338 ability of the governmental entity to obtain necessary information in the future;
+339 (ii) the person submitting the information has a greater interest in prohibiting access
+340 than the public in obtaining access; and
+341 (iii) the person submitting the information provides the governmental entity with the
+342 information specified in Section 63G-2-309; or
+343 (b) confidential economic development information:
+344 (i)(A) if the information is related to an economic development opportunity;
+345 (B) that a person provides to a governmental entity involved with recruiting or
+346 negotiating with the person to expand the person's existing business within the
+347 state or bring a new business to the state; and
+348 (C) if the person submitting the information provides the governmental entity with
+349 the information specified in Section 63G-2-309; or
+350 (ii) that takes the form of a nondisclosure agreement between a person and a
+351 governmental entity exploring an economic development opportunity;
+352 (3) commercial or financial information acquired or prepared by a governmental entity to
+353 the extent that disclosure would lead to financial speculations in currencies, securities, or
+354 commodities that will interfere with a planned transaction by the governmental entity or
+355 cause substantial financial injury to the governmental entity or state economy;
+356 (4) records, the disclosure of which could cause commercial injury to, or confer a
+357 competitive advantage upon a potential or actual competitor of, a commercial project
+358 entity as defined in Subsection 11-13-103(4);
+359 (5) test questions and answers to be used in future license, certification, registration,
+360 employment, or academic examinations;
+361 (6) records, the disclosure of which would impair governmental procurement proceedings
+362 or give an unfair advantage to any person proposing to enter into a contract or agreement
+363 with a governmental entity, except, subject to Subsections (1) and (2), that this
+364 Subsection (6) does not restrict the right of a person to have access to, after the contract
+365 or grant has been awarded and signed by all parties:
+366 (a) a bid, proposal, application, or other information submitted to or by a governmental
+367 entity in response to:
+368 (i) an invitation for bids;
+369 (ii) a request for proposals;
+370 (iii) a request for quotes;
+- 11 -
+
+H.B. 16 12-03 13:57
+371 (iv) a grant; or
+372 (v) other similar document; or
+373 (b) an unsolicited proposal, as defined in Section 63G-6a-712;
+374 (7) information submitted to or by a governmental entity in response to a request for
+375 information, except, subject to Subsections (1) and (2), that this Subsection (7) does not
+376 restrict the right of a person to have access to the information, after:
+377 (a) a contract directly relating to the subject of the request for information has been
+378 awarded and signed by all parties; or
+379 (b)(i) a final determination is made not to enter into a contract that relates to the
+380 subject of the request for information; and
+381 (ii) at least two years have passed after the day on which the request for information
+382 is issued;
+383 (8) records that would identify real property or the appraisal or estimated value of real or
+384 personal property, including intellectual property, under consideration for public
+385 acquisition before any rights to the property are acquired unless:
+386 (a) public interest in obtaining access to the information is greater than or equal to the
+387 governmental entity's need to acquire the property on the best terms possible;
+388 (b) the information has already been disclosed to persons not employed by or under a
+389 duty of confidentiality to the entity;
+390 (c) in the case of records that would identify property, potential sellers of the described
+391 property have already learned of the governmental entity's plans to acquire the
+392 property;
+393 (d) in the case of records that would identify the appraisal or estimated value of
+394 property, the potential sellers have already learned of the governmental entity's
+395 estimated value of the property; or
+396 (e) the property under consideration for public acquisition is a single family residence
+397 and the governmental entity seeking to acquire the property has initiated negotiations
+398 to acquire the property as required under Section 78B-6-505;
+399 (9) records prepared in contemplation of sale, exchange, lease, rental, or other compensated
+400 transaction of real or personal property including intellectual property, which, if
+401 disclosed before completion of the transaction, would reveal the appraisal or estimated
+402 value of the subject property, unless:
+403 (a) the public interest in access is greater than or equal to the interests in restricting
+404 access, including the governmental entity's interest in maximizing the financial
+- 12 -
+
+12-03 13:57 H.B. 16
+405 benefit of the transaction; or
+406 (b) when prepared by or on behalf of a governmental entity, appraisals or estimates of
+407 the value of the subject property have already been disclosed to persons not
+408 employed by or under a duty of confidentiality to the entity;
+409 (10) records created or maintained for civil, criminal, or administrative enforcement
+410 purposes or audit purposes, or for discipline, licensing, certification, or registration
+411 purposes, if release of the records:
+412 (a) reasonably could be expected to interfere with investigations undertaken for
+413 enforcement, discipline, licensing, certification, or registration purposes;
+414 (b) reasonably could be expected to interfere with audits, disciplinary, or enforcement
+415 proceedings;
+416 (c) would create a danger of depriving a person of a right to a fair trial or impartial
+417 hearing;
+418 (d) reasonably could be expected to disclose the identity of a source who is not generally
+419 known outside of government and, in the case of a record compiled in the course of
+420 an investigation, disclose information furnished by a source not generally known
+421 outside of government if disclosure would compromise the source; or
+422 (e) reasonably could be expected to disclose investigative or audit techniques,
+423 procedures, policies, or orders not generally known outside of government if
+424 disclosure would interfere with enforcement or audit efforts;
+425 (11) records the disclosure of which would jeopardize the life or safety of an individual;
+426 (12) records the disclosure of which would jeopardize the security of governmental
+427 property, governmental programs, or governmental recordkeeping systems from
+428 damage, theft, or other appropriation or use contrary to law or public policy;
+429 (13) records that, if disclosed, would jeopardize the security or safety of a correctional
+430 facility, or records relating to incarceration, treatment, probation, or parole, that would
+431 interfere with the control and supervision of an offender's incarceration, treatment,
+432 probation, or parole;
+433 (14) records that, if disclosed, would reveal recommendations made to the Board of
+434 Pardons and Parole by an employee of or contractor for the Department of Corrections,
+435 the Board of Pardons and Parole, or the Department of Health and Human Services that
+436 are based on the employee's or contractor's supervision, diagnosis, or treatment of any
+437 person within the board's jurisdiction;
+438 (15) records and audit workpapers that identify audit, collection, and operational procedures
+- 13 -
+
+H.B. 16 12-03 13:57
+439 and methods used by the State Tax Commission, if disclosure would interfere with
+440 audits or collections;
+441 (16) records of a governmental audit agency relating to an ongoing or planned audit until
+442 the final audit is released;
+443 (17) records that are subject to the attorney client privilege;
+444 (18) records prepared for or by an attorney, consultant, surety, indemnitor, insurer,
+445 employee, or agent of a governmental entity for, or in anticipation of, litigation or a
+446 judicial, quasi-judicial, or administrative proceeding;
+447 (19)(a)(i) personal files of a state legislator, including personal correspondence to or
+448 from a member of the Legislature; and
+449 (ii) notwithstanding Subsection (19)(a)(i), correspondence that gives notice of
+450 legislative action or policy may not be classified as protected under this section;
+451 and
+452 (b)(i) an internal communication that is part of the deliberative process in connection
+453 with the preparation of legislation between:
+454 (A) members of a legislative body;
+455 (B) a member of a legislative body and a member of the legislative body's staff; or
+456 (C) members of a legislative body's staff; and
+457 (ii) notwithstanding Subsection (19)(b)(i), a communication that gives notice of
+458 legislative action or policy may not be classified as protected under this section;
+459 (20)(a) records in the custody or control of the Office of Legislative Research and
+460 General Counsel, that, if disclosed, would reveal a particular legislator's
+461 contemplated legislation or contemplated course of action before the legislator has
+462 elected to support the legislation or course of action, or made the legislation or course
+463 of action public; and
+464 (b) notwithstanding Subsection (20)(a), the form to request legislation submitted to the
+465 Office of Legislative Research and General Counsel is a public document unless a
+466 legislator asks that the records requesting the legislation be maintained as protected
+467 records until such time as the legislator elects to make the legislation or course of
+468 action public;
+469 (21) a research request from a legislator to a legislative staff member and research findings
+470 prepared in response to the request;
+471 (22) drafts, unless otherwise classified as public;
+472 (23) records concerning a governmental entity's strategy about:
+- 14 -
+
+12-03 13:57 H.B. 16
+473 (a) collective bargaining; or
+474 (b) imminent or pending litigation;
+475 (24) records of investigations of loss occurrences and analyses of loss occurrences that may
+476 be covered by the Risk Management Fund, the Employers' Reinsurance Fund, the
+477 Uninsured Employers' Fund, or similar divisions in other governmental entities;
+478 (25) records, other than personnel evaluations, that contain a personal recommendation
+479 concerning an individual if disclosure would constitute a clearly unwarranted invasion
+480 of personal privacy, or disclosure is not in the public interest;
+481 (26) records that reveal the location of historic, prehistoric, paleontological, or biological
+482 resources that if known would jeopardize the security of those resources or of valuable
+483 historic, scientific, educational, or cultural information;
+484 (27) records of independent state agencies if the disclosure of the records would conflict
+485 with the fiduciary obligations of the agency;
+486 (28) records of an institution of higher education defined in Section 53H-1-101 regarding
+487 tenure evaluations, appointments, applications for admissions, retention decisions, and
+488 promotions, which could be properly discussed in a meeting closed in accordance with
+489 Title 52, Chapter 4, Open and Public Meetings Act, provided that records of the final
+490 decisions about tenure, appointments, retention, promotions, or those students admitted,
+491 may not be classified as protected under this section;
+492 (29) records of the governor's office, including budget recommendations, legislative
+493 proposals, and policy statements, that if disclosed would reveal the governor's
+494 contemplated policies or contemplated courses of action before the governor has
+495 implemented or rejected those policies or courses of action or made them public;
+496 (30) records of the Office of the Legislative Fiscal Analyst relating to budget analysis,
+497 revenue estimates, and fiscal notes of proposed legislation before issuance of the final
+498 recommendations in these areas;
+499 (31) records provided by the United States or by a government entity outside the state that
+500 are given to the governmental entity with a requirement that they be managed as
+501 protected records if the providing entity certifies that the record would not be subject to
+502 public disclosure if retained by it;
+503 (32) transcripts, minutes, recordings, or reports of the closed portion of a meeting of a
+504 public body except as provided in Section 52-4-206;
+505 (33) records that would reveal the contents of settlement negotiations but not including final
+506 settlements or empirical data to the extent that they are not otherwise exempt from
+- 15 -
+
+H.B. 16 12-03 13:57
+507 disclosure;
+508 (34) memoranda prepared by staff and used in the decision-making process by an
+509 administrative law judge, a member of the Board of Pardons and Parole, or a member of
+510 any other body charged by law with performing a quasi-judicial function;
+511 (35) records that would reveal negotiations regarding assistance or incentives offered by or
+512 requested from a governmental entity for the purpose of encouraging a person to expand
+513 or locate a business in Utah, but only if disclosure would result in actual economic harm
+514 to the person or place the governmental entity at a competitive disadvantage, but this
+515 section may not be used to restrict access to a record evidencing a final contract;
+516 (36) materials to which access must be limited for purposes of securing or maintaining the
+517 governmental entity's proprietary protection of intellectual property rights including
+518 patents, copyrights, and trade secrets;
+519 (37) the name of a donor or a prospective donor to a governmental entity, including an
+520 institution of higher education defined in Section 53H-1-101, and other information
+521 concerning the donation that could reasonably be expected to reveal the identity of the
+522 donor, provided that:
+523 (a) the donor requests anonymity in writing;
+524 (b) any terms, conditions, restrictions, or privileges relating to the donation may not be
+525 classified protected by the governmental entity under this Subsection (37); and
+526 (c) except for an institution of higher education defined in Section 53H-1-101, the
+527 governmental unit to which the donation is made is primarily engaged in educational,
+528 charitable, or artistic endeavors, and has no regulatory or legislative authority over
+529 the donor, a member of the donor's immediate family, or any entity owned or
+530 controlled by the donor or the donor's immediate family;
+531 (38) accident reports, except as provided in Sections 41-6a-404, 41-12a-202, and 73-18-13;
+532 (39) a notification of workers' compensation insurance coverage described in Section
+533 34A-2-205;
+534 (40) subject to Subsections (40)(g) and (h), the following records of an institution of higher
+535 education defined in Section 53H-1-101, which have been developed, discovered,
+536 disclosed to, or received by or on behalf of faculty, staff, employees, or students of the
+537 institution:
+538 (a) unpublished lecture notes;
+539 (b) unpublished notes, data, and information:
+540 (i) relating to research; and
+- 16 -
+
+12-03 13:57 H.B. 16
+541 (ii) of:
+542 (A) the institution of higher education defined in Section 53H-1-101; or
+543 (B) a sponsor of sponsored research;
+544 (c) unpublished manuscripts;
+545 (d) creative works in process;
+546 (e) scholarly correspondence;
+547 (f) confidential information contained in research proposals;
+548 (g) this Subsection (40) may not be construed to prohibit disclosure of public
+549 information required in accordance with Subsection 53H-14-202(2)(a) or (b); and
+550 (h) this Subsection (40) may not be construed to affect the ownership of a record;
+551 (41)(a) records in the custody or control of the Office of the Legislative Auditor General
+552 that would reveal the name of a particular legislator who requests a legislative audit
+553 before the date that audit is completed and made public; and
+554 (b) notwithstanding Subsection (41)(a), a request for a legislative audit submitted to the
+555 Office of the Legislative Auditor General is a public document unless the legislator
+556 asks that the records in the custody or control of the Office of the Legislative Auditor
+557 General that would reveal the name of a particular legislator who requests a
+558 legislative audit be maintained as protected records until the audit is completed and
+559 made public;
+560 (42) records that provide detail as to the location of an explosive, including a map or other
+561 document that indicates the location of:
+562 (a) a production facility; or
+563 (b) a magazine;
+564 (43) information contained in the statewide database of the Division of Aging and Adult
+565 Services created by Section 26B-6-210;
+566 (44) information contained in the Licensing Information System described in Title 80,
+567 Chapter 2, Child Welfare Services;
+568 (45) information regarding National Guard operations or activities in support of the
+569 National Guard's federal mission;
+570 (46) records provided by any pawn or secondhand business to a law enforcement agency or
+571 to the central database in compliance with Title 13, Chapter 32a, Pawnshop, Secondhand
+572 Merchandise, and Catalytic Converter Transaction Information Act;
+573 (47) information regarding food security, risk, and vulnerability assessments performed by
+574 the Department of Agriculture and Food;
+- 17 -
+
+H.B. 16 12-03 13:57
+575 (48) except to the extent that the record is exempt from this chapter in accordance with
+576 Section 63G-2-106, records related to an emergency plan or program, a copy of which is
+577 provided to or prepared or maintained by the Division of Emergency Management, and
+578 the disclosure of which would jeopardize:
+579 (a) the safety of the general public; or
+580 (b) the security of:
+581 (i) governmental property;
+582 (ii) governmental programs; or
+583 (iii) the property of a private person who provides the Division of Emergency
+584 Management information;
+585 (49) records of the Department of Agriculture and Food that provides for the identification,
+586 tracing, or control of livestock diseases, including any program established under Title
+587 4, Chapter 24, Utah Livestock Brand and Anti-Theft Act, or Title 4, Chapter 31, Control
+588 of Animal Disease;
+589 (50) as provided in Section 26B-2-709:
+590 (a) information or records held by the Department of Health and Human Services related
+591 to a complaint regarding a provider, program, or facility which the department is
+592 unable to substantiate; and
+593 (b) information or records related to a complaint received by the Department of Health
+594 and Human Services from an anonymous complainant regarding a provider, program,
+595 or facility;
+596 (51) unless otherwise classified as public under Section 63G-2-301 and except as provided
+597 under Section 41-1a-116, an individual's home address, home telephone number, or
+598 personal mobile phone number, if:
+599 (a) the individual is required to provide the information in order to comply with a law,
+600 ordinance, rule, or order of a government entity; and
+601 (b) the subject of the record has a reasonable expectation that this information will be
+602 kept confidential due to:
+603 (i) the nature of the law, ordinance, rule, or order; and
+604 (ii) the individual complying with the law, ordinance, rule, or order;
+605 (52) the portion of the following documents that contains a candidate's residential or
+606 mailing address, if the candidate provides to the filing officer another address or phone
+607 number where the candidate may be contacted:
+608 (a) a declaration of candidacy, a nomination petition, or a certificate of nomination,
+- 18 -
+
+12-03 13:57 H.B. 16
+609 described in Section 20A-9-201, 20A-9-202, 20A-9-203, 20A-9-404, 20A-9-405,
+610 20A-9-408, 20A-9-408.5, 20A-9-502, or 20A-9-601;
+611 (b) an affidavit of impecuniosity, described in Section 20A-9-201; or
+612 (c) a notice of intent to gather signatures for candidacy, described in Section 20A-9-408;
+613 (53) the name, home address, work addresses, and telephone numbers of an individual that
+614 is engaged in, or that provides goods or services for, medical or scientific research that is:
+615 (a) conducted within the state system of higher education, as described in Section
+616 53H-1-102; and
+617 (b) conducted using animals;
+618 (54) in accordance with Section 78A-12-203, any record of the Judicial Performance
+619 Evaluation Commission concerning an individual commissioner's vote, in relation to
+620 whether a judge meets or exceeds minimum performance standards under Subsection
+621 78A-12-203(4), and information disclosed under Subsection 78A-12-203(5)(e);
+622 (55) information collected and a report prepared by the Judicial Performance Evaluation
+623 Commission concerning a judge, unless Section 20A-7-702 or Title 78A, Chapter 12,
+624 Judicial Performance Evaluation Commission, requires disclosure of, or makes public,
+625 the information or report;
+626 (56) records provided or received by the Public Lands Policy Coordinating Office in
+627 furtherance of any contract or other agreement made in accordance with Section
+628 63L-11-202;
+629 (57) information requested by and provided to the 911 Division under Section 63H-7a-302;
+630 (58) in accordance with Section 73-10-33:
+631 (a) a management plan for a water conveyance facility in the possession of the Division
+632 of Water Resources or the Board of Water Resources; or
+633 (b) an outline of an emergency response plan in possession of the state or a county or
+634 municipality;
+635 (59) the following records in the custody or control of the Office of Inspector General of
+636 Medicaid Services, created in Section 63A-13-201:
+637 (a) records that would disclose information relating to allegations of personal
+638 misconduct, gross mismanagement, or illegal activity of a person if the information
+639 or allegation cannot be corroborated by the Office of Inspector General of Medicaid
+640 Services through other documents or evidence, and the records relating to the
+641 allegation are not relied upon by the Office of Inspector General of Medicaid
+642 Services in preparing a final investigation report or final audit report;
+- 19 -
+
+H.B. 16 12-03 13:57
+643 (b) records and audit workpapers to the extent they would disclose the identity of a
+644 person who, during the course of an investigation or audit, communicated the
+645 existence of any Medicaid fraud, waste, or abuse, or a violation or suspected
+646 violation of a law, rule, or regulation adopted under the laws of this state, a political
+647 subdivision of the state, or any recognized entity of the United States, if the
+648 information was disclosed on the condition that the identity of the person be
+649 protected;
+650 (c) before the time that an investigation or audit is completed and the final investigation
+651 or final audit report is released, records or drafts circulated to a person who is not an
+652 employee or head of a governmental entity for the person's response or information;
+653 (d) records that would disclose an outline or part of any investigation, audit survey plan,
+654 or audit program; or
+655 (e) requests for an investigation or audit, if disclosure would risk circumvention of an
+656 investigation or audit;
+657 (60) records that reveal methods used by the Office of Inspector General of Medicaid
+658 Services, the fraud unit, or the Department of Health and Human Services, to discover
+659 Medicaid fraud, waste, or abuse;
+660 (61) information provided to the Department of Health and Human Services or the Division
+661 of Professional Licensing under Subsections 58-67-304(3) and (4) and Subsections
+662 58-68-304(3) and (4);
+663 (62) a record described in Section 63G-12-210;
+664 (63) captured plate data that is obtained through an automatic license plate reader system
+665 used by a governmental entity as authorized in Section 41-6a-2003;
+666 (64) an audio or video recording created by a body-worn camera, as that term is defined in
+667 Section 77-7a-103, that records sound or images inside a hospital or health care facility
+668 as those terms are defined in Section 78B-3-403, inside a clinic of a health care provider,
+669 as that term is defined in Section 78B-3-403, or inside a human services program as that
+670 term is defined in Section 26B-2-101, except for recordings that:
+671 (a) depict the commission of an alleged crime;
+672 (b) record any encounter between a law enforcement officer and a person that results in
+673 death or bodily injury, or includes an instance when an officer fires a weapon;
+674 (c) record any encounter that is the subject of a complaint or a legal proceeding against a
+675 law enforcement officer or law enforcement agency;
+676 (d) contain an officer-involved critical incident as defined in Subsection 76-2-408(1)(f);
+- 20 -
+
+12-03 13:57 H.B. 16
+677 or
+678 (e) have been requested for reclassification as a public record by a subject or authorized
+679 agent of a subject featured in the recording;
+680 (65) a record pertaining to the search process for a president of an institution of higher
+681 education described in Section 53H-3-302;
+682 (66) an audio recording that is:
+683 (a) produced by an audio recording device that is used in conjunction with a device or
+684 piece of equipment designed or intended for resuscitating an individual or for treating
+685 an individual with a life-threatening condition;
+686 (b) produced during an emergency event when an individual employed to provide law
+687 enforcement, fire protection, paramedic, emergency medical, or other first responder
+688 service:
+689 (i) is responding to an individual needing resuscitation or with a life-threatening
+690 condition; and
+691 (ii) uses a device or piece of equipment designed or intended for resuscitating an
+692 individual or for treating an individual with a life-threatening condition; and
+693 (c) intended and used for purposes of training emergency responders how to improve
+694 their response to an emergency situation;
+695 (67) records submitted by or prepared in relation to an applicant seeking a recommendation
+696 by the Research and General Counsel Subcommittee, the Budget Subcommittee, or the
+697 Legislative Audit Subcommittee, established under Section 36-12-8, for an employment
+698 position with the Legislature;
+699 (68) work papers as defined in Section 31A-2-204;
+700 (69) a record made available to Adult Protective Services or a law enforcement agency
+701 under Section 61-1-206;
+702 (70) a record submitted to the Insurance Department in accordance with Section
+703 31A-37-201;
+704 (71) a record described in Section 31A-37-503;
+705 (72) any record created by the Division of Professional Licensing as a result of Subsection
+706 58-37f-304(5) or 58-37f-702(2)(a)(ii);
+707 (73) a record described in Section 72-16-306 that relates to the reporting of an injury
+708 involving an amusement ride;
+709 (74) except as provided in Subsection 63G-2-305.5(1), the signature of an individual on a
+710 political petition, or on a request to withdraw a signature from a political petition,
+- 21 -
+
+H.B. 16 12-03 13:57
+711 including a petition or request described in the following titles:
+712 (a) Title 10, Utah Municipal Code;
+713 (b) Title 17, Counties;
+714 (c) Title 17B, Limited Purpose Local Government Entities - Special Districts;
+715 (d) Title 17D, Limited Purpose Local Government Entities - Other Entities; and
+716 (e) Title 20A, Election Code;
+717 (75) except as provided in Subsection 63G-2-305.5(2), the signature of an individual in a
+718 voter registration record;
+719 (76) except as provided in Subsection 63G-2-305.5(3), any signature, other than a signature
+720 described in Subsection (74) or (75), in the custody of the lieutenant governor or a local
+721 political subdivision collected or held under, or in relation to, Title 20A, Election Code;
+722 (77) a Form I-918 Supplement B certification as described in Title 77, Chapter 38, Part 5,
+723 Victims Guidelines for Prosecutors Act;
+724 (78) a record submitted to the Insurance Department under Section 31A-48-103;
+725 (79) personal information, as defined in Section 63G-26-102, to the extent disclosure is
+726 prohibited under Section 63G-26-103;
+727 (80) an image taken of an individual during the process of booking the individual into jail,
+728 unless:
+729 (a) the individual is convicted of a criminal offense based upon the conduct for which
+730 the individual was incarcerated at the time the image was taken;
+731 (b) a law enforcement agency releases or disseminates the image:
+732 (i) after determining that the individual is a fugitive or an imminent threat to an
+733 individual or to public safety and releasing or disseminating the image will assist
+734 in apprehending the individual or reducing or eliminating the threat; or
+735 (ii) to a potential witness or other individual with direct knowledge of events relevant
+736 to a criminal investigation or criminal proceeding for the purpose of identifying or
+737 locating an individual in connection with the criminal investigation or criminal
+738 proceeding;
+739 (c) a judge orders the release or dissemination of the image based on a finding that the
+740 release or dissemination is in furtherance of a legitimate law enforcement interest; or
+741 (d) the image is displayed to a person who is permitted to view the image under Section
+742 17-72-802;
+743 (81) a record:
+744 (a) concerning an interstate claim to the use of waters in the Colorado River system;
+- 22 -
+
+12-03 13:57 H.B. 16
+745 (b) relating to a judicial proceeding, administrative proceeding, or negotiation with a
+746 representative from another state or the federal government as provided in Section
+747 73-35-205; and
+748 (c) the disclosure of which would:
+749 (i) reveal a legal strategy relating to the state's claim to the use of the water in the
+750 Colorado River system;
+751 (ii) harm the ability of the Colorado River Authority of Utah or river commissioner to
+752 negotiate the best terms and conditions regarding the use of water in the Colorado
+753 River system; or
+754 (iii) give an advantage to another state or to the federal government in negotiations
+755 regarding the use of water in the Colorado River system;
+756 (82) any part of an application described in Section 63N-16-201 that the Governor's Office
+757 of Economic Development determines is nonpublic, confidential information that if
+758 disclosed would result in actual economic harm to the applicant, but this Subsection (82)
+759 may not be used to restrict access to a record evidencing a final contract or approval
+760 decision;
+761 (83) the following records of a drinking water or wastewater facility:
+762 (a) an engineering or architectural drawing of the drinking water or wastewater facility;
+763 (b) except as provided in Section 63G-2-106, a record detailing tools or processes the
+764 drinking water or wastewater facility uses to secure, or prohibit access to, the records
+765 described in Subsection (83)(a); and
+766 (c) any record related to an emergency response plan or incident report described in
+767 Section 19-4-117 or 19-5-127;
+768 (84) a statement that an employee of a governmental entity provides to the governmental
+769 entity as part of the governmental entity's personnel or administrative investigation into
+770 potential misconduct involving the employee if the governmental entity:
+771 (a) requires the statement under threat of employment disciplinary action, including
+772 possible termination of employment, for the employee's refusal to provide the
+773 statement; and
+774 (b) provides the employee assurance that the statement cannot be used against the
+775 employee in any criminal proceeding;
+776 (85) any part of an application for a Utah Fits All Scholarship account described in Section
+777 53F-6-402 or other information identifying a scholarship student as defined in Section
+778 53F-6-401;
+- 23 -
+
+H.B. 16 12-03 13:57
+779 (86) a record:
+780 (a) concerning a claim to the use of waters in the Great Salt Lake;
+781 (b) relating to a judicial proceeding, administrative proceeding, or negotiation with a
+782 person concerning the claim, including a representative from another state or the
+783 federal government; and
+784 (c) the disclosure of which would:
+785 (i) reveal a legal strategy relating to the state's claim to the use of the water in the
+786 Great Salt Lake;
+787 (ii) harm the ability of the Great Salt Lake commissioner to negotiate the best terms
+788 and conditions regarding the use of water in the Great Salt Lake; or
+789 (iii) give an advantage to another person including another state or to the federal
+790 government in negotiations regarding the use of water in the Great Salt Lake;
+791 (87) a consumer complaint described in Section 13-2-112, unless the consumer complaint is
+792 reclassified as public as described in Subsection 13-2-112(3);
+793 (88) a record of the Utah water agent, appointed under Section 73-10g-702:
+794 (a) concerning a claim to the use of waters;
+795 (b) relating to a judicial proceeding, administrative proceeding, or negotiation with a
+796 representative from another state, a tribe, the federal government, or other
+797 government entity as provided in Title 73, Chapter 10g, Part 7, Utah Water Agent;
+798 and
+799 (c) the disclosure of which would:
+800 (i) reveal a legal strategy relating to the state's claim to the use of the water;
+801 (ii) harm the ability of the Utah water agent to negotiate the best terms and conditions
+802 regarding the use of water; or
+803 (iii) give an advantage to another state, a tribe, the federal government, or other
+804 government entity in negotiations regarding the use of water;
+805 (89) a record created or maintained for an investigation of the Prosecutor Conduct
+806 Commission, created in Section 75E-8-102, that contains any personal identifying
+807 information of a prosecuting attorney, including:
+808 (a) a complaint, or a document that is submitted or created for a complaint, received by
+809 the Prosecutor Conduct Commission; or
+810 (b) a finding by the Prosecutor Conduct Commission;
+811 (90) the identity of an agency title insurance producer that makes a report to the Insurance
+812 Commissioner in accordance with Subsection 31A-23a-204(11)(a);
+- 24 -
+
+12-03 13:57 H.B. 16
+813 (91) a record created, submitted, or maintained for an investigation by the Judicial Conduct
+814 Commission, created in Section 78A-11-101; and
+815 (92) a report that a participating plan provider submits to the state treasurer's office in
+816 accordance with Subsection 67-4-23(5).
+817 Section 5. Effective Date.
+818 This bill takes effect on May 5, 2027.
+- 25 -

@@ -1,0 +1,89 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-11 10:42 S.B. 66
+1 Chiropractic Radiology Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Heidi Balderree
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill provides an exemption to the licensing requirements for the practice of radiologic
+6 technology.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ provides an exemption from radiologic technology licensure for an individual who
+10 performs services under the supervision of a licensed chiropractic physician and
+11 completes an approved radiology course; and
+1 2 ▸ makes technical and conforming changes.
+13 Money Appropriated in this Bill:
+14 None
+15 Other Special Clauses:
+16 None
+17 Utah Code Sections Affected:
+18 AMENDS:
+19 58-54-301, as renumbered and amended by Laws of Utah 2011, Chapter 61
+20 58-54-306, as renumbered and amended by Laws of Utah 2011, Chapter 61
+21
+22 Be it enacted by the Legislature of the state of Utah:
+23 Section 1. Section 58-54-301 is amended to read:
+24 58-54-301 . License required.
+25 (1) An individual may not engage in the practice of radiologic technology or the practice of
+26 a radiologist assistant unless licensed or exempted from licensure under this chapter.
+27 (2) The division shall issue [to persons qualified under this chapter a license] a license to an
+28 individual who qualifies under this chapter in the classification of radiologic
+29 technologist, radiologist assistant, or radiology practical technician.
+30 (3)(a) A license shall be issued without regard to any area of practice specialty as a
+S.B.
+66
+
+S.B. 66 12-11 10:42
+31 radiologic technologist.
+32 (b) A license for a radiology practical technician may be issued certifying the practical
+33 technician for a specialty type or limited practice.
+34 Section 2. Section 58-54-306 is amended to read:
+35 58-54-306 . Exemption from licensure.
+36 [A person] An individual may engage in the practice of radiologic technology without
+37 being licensed under this chapter if:
+38 (1)(a) the [person] individual is filling a new or existing position as an employee
+39 performing the duties of a radiology practical technician when a licensed radiology
+40 practical technician is not available to begin in the new position or continue filling
+41 the existing position;
+42 (b) the total period in which the position is filled by the unlicensed [person] individual is
+43 not more than 90 days;
+44 (c) the unlicensed [person] individual at all times performs services as a radiology
+45 practical technician under the direct on-premises supervision of a radiology
+46 practitioner; and
+47 (d) the employee position filled by an unlicensed [person] individual under this section is
+48 an existing position and was filled by [a person] an individual licensed under this
+49 chapter immediately prior to employment of the unlicensed [person] individual;
+50 (2) the [person] individual:
+51 (a) performs services in a dental facility under the supervision of a dentist licensed to
+52 practice in this state; and
+53 (b) has completed a radiology course approved by the Dentists and Dental Hygienists
+54 Board created [under] in Section 58-69-201;[ or]
+55 (3) the [person] individual:
+56 (a) performs services in a medical facility under the supervision of a podiatric physician
+57 licensed to practice in this state; and
+58 (b) has completed a radiology course approved by the Podiatric Physician Board created [
+59 under] in Section 58-5a-201[.] ; or
+60 (4) the individual:
+61 (a) performs services in a chiropractic facility under the supervision of a chiropractic
+62 physician licensed to practice in this state; and
+63 (b) has completed a radiology course approved by the Chiropractic Physician Licensing
+64 Board created in Section 58-73-201.
+- 2 -
+
+12-11 10:42 S.B. 66
+65 Section 3. Effective Date.
+66 This bill takes effect on May 5, 2027.
+- 3 -

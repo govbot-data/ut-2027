@@ -1,0 +1,506 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-08 11:33 H.B. 55
+1 Flag Display Modifications
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Andrew Stoddard
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill reduces the scope of a restriction on the display of flags on government property to
+6 a restriction on the display of flags on school property.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ reduces the scope of a restriction on the display of flags on government property to a
+10 restriction on the display of flags on school property;
+1 1 ▸ repeals provisions of the flag display restriction that do not apply to school property,
+12 including duties of the state auditor regarding government entity compliance; and
+1 3 ▸ makes technical and conforming changes.
+14 Money Appropriated in this Bill:
+15 None
+16 Other Special Clauses:
+17 None
+18 Utah Code Sections Affected:
+19 AMENDS:
+20 67-3-1, as last amended by Laws of Utah 2026, Chapter 379
+21 RENUMBERS AND AMENDS:
+22 53G-7-211.5, (Renumbered from 63G-1-704, as last amended by Laws of Utah 2025,
+23 First Special Session, Chapter 17)
+24
+25 Be it enacted by the Legislature of the state of Utah:
+26 Section 1. Section 53G-7-211.5, which is renumbered from Section 63G-1-704 is renumbered
+27 and amended to read:
+28 [63G-1-704] 53G-7-211.5 . Display of flags on government property --
+29 Indemnification -- Severability.
+30 (1) As used in this section:
+H.B.
+55
+
+H.B. 55 12-08 11:33
+31 (a) "Display" means, in regards to a flag, to place a flag in a prominent location on [
+32 government] school property where the flag is easily visible.
+33 (b) "Flag" means a usually rectangular piece of fabric with a specific design that
+34 symbolizes a location, government entity, or cause.
+35 [(c) "Government entity" means:]
+36 [(i) any local government entity, as defined in Section 63A-5b-901, including a
+37 school within the public education system; or]
+38 [(ii) any state agency, as defined in Section 63A-5b-901.]
+39 [(d) "Government property" means any property under the ownership or control of a
+40 government entity.]
+41 [(e)] (c) "LEA governing board" means the same as that term is defined in Section
+42 53E-1-102.
+43 (d) "School property" means any property under the ownership or control of a school or
+44 school district.
+45 (2) Except as provided in Subsection (3), a [government entity] school district or school
+46 within the public education system, or an employee of a school district or school within
+47 the public education system acting within the employee's official duties, may not:
+48 (a) display a flag in or on the grounds of [government] school property; or
+49 (b) display an exempt flag described in Subsection (3) with alterations in color, symbols,
+50 or appearance.
+51 (3) The prohibition described in Subsection (2) does not apply to the following flags:
+52 (a) the official flag of the United States described in Title 4 U.S.C., Ch. 1, The Flag, and
+53 Executive Order 1959-10834, and in accordance with Section 53G-7-211;
+54 (b) an official Utah state flag as described in Title 63G, Chapter 1, Part 5, State Flags;
+55 (c) the current and official flag of another country, state, or political subdivision of
+56 another country or state;
+57 (d) a flag that represents a city, municipality, county, or political subdivision of the state,
+58 as those terms are defined in Sections 10-1-104, 10-2-301, 17-60-101, and 17B-1-102;
+59 (e) a flag that represents a branch, unit, or division of the United States military;
+60 (f) the National League of Families POW/MIA flag as described in 36 U.S.C. Sec. 902;
+61 (g) a flag that represents an Indian tribe as defined in federal law;
+62 (h) an officially licensed flag of a college or university depicting only the colors, logos,
+63 and marks consistent with official college or university branding;
+64 (i) a historic version of a flag described in Subsections (3)(a) and (b);
+- 2 -
+
+12-08 11:33 H.B. 55
+65 (j) an official public school flag;
+66 (k) an official flag of the United States Olympic Committee, United States Paralympic
+67 Committee, International Olympic Committee, or International Paralympic
+68 Committee;
+69 (l) an official flag of an olympiad or paralympiad that occurred or will occur within the
+70 state; or
+71 (m) a flag of an organization authorized to use a public school facility at the location and
+72 during the time in which the organization is authorized to use the public school
+73 facility.
+74 [(4)(a) The state auditor shall:]
+75 [(i) establish a process to receive and investigate alleged violations of this section;]
+76 [(ii) provide notice to the relevant government entity of:]
+77 [(A) each alleged violation of this section involving the government entity;]
+78 [(B) each violation that the state auditor determines to be substantiated, including
+79 an opportunity to cure the violation not to exceed 30 calendar days;]
+80 [(iii) if a government entity, other than a school district or a school within the public
+81 education system, fails to cure a violation in accordance with Subsection
+82 (4)(a)(ii)(B), impose a fine of $500 per violation per day; and]
+83 [(iv) deposit fines described in Subsection (4)(a)(iii) into the General Fund.]
+84 [(b) A government entity may seek judicial review of a fine the state auditor imposes
+85 under this section to determine whether the imposition of the fine is clearly erroneous.]
+86 [(5)] (4) Nothing in this section, for a local education agency, as defined in Section
+87 53E-1-102:
+88 (a) limits the authority of the agency related to student expression under applicable
+89 federal or state law; or
+90 (b) removes the agency's obligation to protect all students from discrimination.
+91 [(6)] (5) [Regarding a school district or a school within the public education system, the] The
+92 attorney general shall defend and the state shall indemnify and hold harmless a person
+93 acting under color of state law to enforce this section for any claims or damages,
+94 including court costs and attorney fees, that:
+95 (a) arise as a result of this section; and
+96 (b) are not covered by the person's insurance policies or by any coverage agreement the
+97 State Risk Management Fund issues.
+98 [(7)] (6) If any provision of this section or the application of any provision of this section to
+- 3 -
+
+H.B. 55 12-08 11:33
+99 any person or circumstance is held invalid by a final decision of a court, the remainder
+100 of this section shall be given effect without the invalidated provision or application.
+101 Section 2. Section 67-3-1 is amended to read:
+102 67-3-1 . Functions and duties.
+103 (1)(a) The state auditor is the auditor of public accounts and is independent of any
+104 executive or administrative officers of the state.
+105 (b) The state auditor:
+106 (i) is not limited in the selection of personnel; and
+107 (ii) may determine the reasonable and necessary expenses of the state auditor's office
+108 in accordance with Title 63J, Chapter 1, Budgetary Procedures Act, and subject to
+109 Title 63G, Chapter 9, Part 3, Review of Claims.
+110 (2) The state auditor shall examine and certify annually in respect to each fiscal year,
+111 financial statements showing:
+112 (a) the condition of the state's finances;
+113 (b) the revenues received or accrued;
+114 (c) expenditures paid or accrued;
+115 (d) the amount of unexpended or unencumbered balances of the appropriations to the
+116 agencies, departments, divisions, commissions, and institutions; and
+117 (e) the cash balances of the funds in the custody of the state treasurer.
+118 (3)(a) The state auditor shall:
+119 (i) audit each permanent fund, each special fund, the General Fund, and the accounts
+120 of any department of state government or any independent agency or public
+121 corporation as the law requires, as the auditor determines is necessary, or upon
+122 request of the governor or the Legislature;
+123 (ii) perform the audits in accordance with generally accepted auditing standards and
+124 other auditing procedures as promulgated by recognized authoritative bodies; and
+125 (iii) as the auditor determines is necessary, conduct the audits to determine:
+126 (A) honesty and integrity in fiscal affairs;
+127 (B) accuracy and reliability of financial statements;
+128 (C) effectiveness and adequacy of financial controls; and
+129 (D) whether the entity responsible for the audited fund or account has engaged in
+130 financial practices, used public funds, or managed public property in a manner
+131 that complies with the applicable legal requirements identified in connection
+132 with the audit.
+- 4 -
+
+12-08 11:33 H.B. 55
+133 (b) If any state entity receives federal funding, the state auditor shall ensure that the
+134 audit is performed in accordance with federal audit requirements.
+135 (c)(i) The costs of the federal compliance portion of the audit may be paid from an
+136 appropriation to the state auditor from the General Fund.
+137 (ii) If an appropriation is not provided, or if the federal government does not
+138 specifically provide for payment of audit costs, the costs of the federal compliance
+139 portions of the audit shall be allocated on the basis of the percentage that each
+140 state entity's federal funding bears to the total federal funds received by the state.
+141 (iii) The allocation shall be adjusted to reflect any reduced audit time required to
+142 audit funds passed through the state to local governments and to reflect any
+143 reduction in audit time obtained through the use of internal auditors working
+144 under the direction of the state auditor.
+145 (4)(a) Except as provided in Subsection (4)(b), the state auditor shall, in addition to
+146 financial audits, and as the auditor determines is necessary, conduct performance and
+147 special purpose audits, examinations, and reviews of any entity that receives public
+148 funds, including a determination of any or all of the following:
+149 (i) the honesty and integrity of all the entity's fiscal affairs;
+150 (ii) whether the entity's administrators have faithfully complied with legislative intent;
+151 (iii) whether the entity's operations have been conducted in an efficient, effective, and
+152 cost-efficient manner;
+153 (iv) whether the entity's programs have been effective in accomplishing the intended
+154 objectives; and
+155 (v) whether the entity's management, control, and information systems are adequate,
+156 effective, and secure.
+157 (b) The auditor may not conduct performance and special purpose audits, examinations,
+158 and reviews of any entity that receives public funds if the entity:
+159 (i) has an elected auditor; and
+160 (ii) has, within the entity's last budget year, had the entity's financial statements or
+161 performance formally reviewed by another outside auditor.
+162 (5) The state auditor:
+163 (a) shall administer any oath or affirmation necessary to the performance of the duties of
+164 the auditor's office; and
+165 (b) may:
+166 (i) subpoena witnesses and documents, whether electronic or otherwise; and
+- 5 -
+
+H.B. 55 12-08 11:33
+167 (ii) examine into any matter that the auditor considers necessary.
+168 (6) The state auditor may require all persons who have had the disposition or management
+169 of any property of this state or its political subdivisions to submit statements regarding
+170 the property at the time and in the form that the auditor requires.
+171 (7) The state auditor shall:
+172 (a) except where otherwise provided by law, institute suits in Salt Lake County in
+173 relation to the assessment, collection, and payment of revenues against:
+174 (i) persons who by any means have become entrusted with public money or property
+175 and have failed to pay over or deliver the money or property; and
+176 (ii) all debtors of the state;
+177 (b) collect and pay into the state treasury all fees received by the state auditor;
+178 (c) perform the duties of a member of all boards of which the state auditor is a member
+179 by the constitution or laws of the state, and any other duties that are prescribed by the
+180 constitution and by law;
+181 (d) stop the payment of the salary of any state official or state employee who:
+182 (i) refuses to settle accounts or provide required statements about the custody and
+183 disposition of public funds or other state property;
+184 (ii) refuses, neglects, or ignores the instruction of the state auditor or any controlling
+185 board or department head with respect to the manner of keeping prescribed
+186 accounts or funds; or
+187 (iii) fails to correct any delinquencies, improper procedures, and errors brought to the
+188 official's or employee's attention;
+189 (e) establish accounting systems, methods, and forms for public accounts in all taxing or
+190 fee-assessing units of the state in the interest of uniformity, efficiency, and economy;
+191 (f) superintend the contractual auditing of all state accounts;
+192 (g) subject to Subsection (8)(a), withhold state allocated funds or the disbursement of
+193 property taxes from a state or local taxing or fee-assessing unit, if necessary, to
+194 ensure that officials and employees in those taxing units comply with state laws and
+195 procedures in the budgeting, expenditures, and financial reporting of public funds;
+196 (h) subject to Subsection (9), withhold the disbursement of tax money from any county,
+197 if necessary, to ensure that officials and employees in the county comply with
+198 Section 59-2-303.1; and
+199 (i) withhold state allocated funds or the disbursement of property taxes from a local
+200 government entity or a limited purpose entity, as those terms are defined in Section
+- 6 -
+
+12-08 11:33 H.B. 55
+201 67-1a-15 if the state auditor finds the withholding necessary to ensure that the entity
+202 registers and maintains the entity's registration with the lieutenant governor, in
+203 accordance with Section 67-1a-15.
+204 (8)(a) Except as otherwise provided by law, the state auditor may not withhold funds
+205 under Subsection (7)(g) until a state or local taxing or fee-assessing unit has received
+206 formal written notice of noncompliance from the auditor and has been given 60 days
+207 to make the specified corrections.
+208 (b) If, after receiving notice under Subsection (8)(a), a state or independent local
+209 fee-assessing unit that exclusively assesses fees has not made corrections to comply
+210 with state laws and procedures in the budgeting, expenditures, and financial reporting
+211 of public funds, the state auditor:
+212 (i) shall provide a recommended timeline for corrective actions;
+213 (ii) may prohibit the state or local fee-assessing unit from accessing money held by
+214 the state; and
+215 (iii) may prohibit a state or local fee-assessing unit from accessing money held in an
+216 account of a financial institution by filing an action in a court with jurisdiction
+217 under Title 78A, Judiciary and Judicial Administration, requesting an order of the
+218 court to prohibit a financial institution from providing the fee-assessing unit
+219 access to an account.
+220 (c) The state auditor shall remove a limitation on accessing funds under Subsection (8)(b)
+221 upon compliance with state laws and procedures in the budgeting, expenditures, and
+222 financial reporting of public funds.
+223 (d) If a local taxing or fee-assessing unit has not adopted a budget in compliance with
+224 state law, the state auditor:
+225 (i) shall provide notice to the taxing or fee-assessing unit of the unit's failure to
+226 comply;
+227 (ii) may prohibit the taxing or fee-assessing unit from accessing money held by the
+228 state; and
+229 (iii) may prohibit a taxing or fee-assessing unit from accessing money held in an
+230 account of a financial institution by:
+231 (A) contacting the taxing or fee-assessing unit's financial institution and
+232 requesting that the institution prohibit access to the account; or
+233 (B) filing an action in a court with jurisdiction under Title 78A, Judiciary and
+234 Judicial Administration, requesting an order of the court to prohibit a financial
+- 7 -
+
+H.B. 55 12-08 11:33
+235 institution from providing the taxing or fee-assessing unit access to an account.
+236 (e) If the local taxing or fee-assessing unit adopts a budget in compliance with state law,
+237 the state auditor shall eliminate a limitation on accessing funds described in
+238 Subsection (8)(d).
+239 (9) The state auditor may not withhold funds under Subsection (7)(h) until a county has
+240 received formal written notice of noncompliance from the auditor and has been given 60
+241 days to make the specified corrections.
+242 (10)(a) The state auditor may not withhold funds under Subsection (7)(i) until the state
+243 auditor receives a notice of non-registration, as that term is defined in Section
+244 67-1a-15.
+245 (b) If the state auditor receives a notice of non-registration, the state auditor may
+246 prohibit the local government entity or limited purpose entity, as those terms are
+247 defined in Section 67-1a-15, from accessing:
+248 (i) money held by the state; and
+249 (ii) money held in an account of a financial institution by:
+250 (A) contacting the entity's financial institution and requesting that the institution
+251 prohibit access to the account; or
+252 (B) filing an action in a court with jurisdiction under Title 78A, Judiciary and
+253 Judicial Administration, requesting an order of the court to prohibit a financial
+254 institution from providing the entity access to an account.
+255 (c) The state auditor shall remove the prohibition on accessing funds described in
+256 Subsection (10)(b) if the state auditor received a notice of registration, as that term is
+257 defined in Section 67-1a-15, from the lieutenant governor.
+258 (11) Notwithstanding Subsection (7)(g), (7)(h), (7)(i), (8)(b), (8)(d), or (10)(b), the state
+259 auditor:
+260 (a) shall authorize a disbursement by a local government entity or limited purpose entity,
+261 as those terms are defined in Section 67-1a-15, or a state or local taxing or
+262 fee-assessing unit if the disbursement is necessary to:
+263 (i) avoid a major disruption in the operations of the local government entity, limited
+264 purpose entity, or state or local taxing or fee-assessing unit; or
+265 (ii) meet debt service obligations; and
+266 (b) may authorize a disbursement by a local government entity, limited purpose entity,
+267 or state or local taxing or fee-assessing unit as the state auditor determines is
+268 appropriate.
+- 8 -
+
+12-08 11:33 H.B. 55
+269 (12)(a) The state auditor may seek relief under the Utah Rules of Civil Procedure to take
+270 temporary custody of public funds if an action is necessary to protect public funds
+271 from being improperly diverted from their intended public purpose.
+272 (b) If the state auditor seeks relief under Subsection (12)(a):
+273 (i) the state auditor is not required to exhaust the procedures in Subsection (7) or (8);
+274 and
+275 (ii) the state treasurer may hold the public funds in accordance with Section 67-4-1 if
+276 a court orders the public funds to be protected from improper diversion from their
+277 public purpose.
+278 (13) The state auditor shall:
+279 (a) establish audit guidelines and procedures for audits of local mental health and
+280 substance abuse authorities and their contract providers, conducted in accordance
+281 with Title 17, Chapter 77, Local Health and Human Service, Title 26B, Chapter 5,
+282 Health Care - Substance Use and Mental Health, and Title 51, Chapter 2a,
+283 Accounting Reports from Political Subdivisions, Interlocal Organizations, and Other
+284 Local Entities Act; and
+285 (b) ensure that those guidelines and procedures provide assurances to the state that:
+286 (i) state and federal funds appropriated to local mental health authorities are used for
+287 mental health purposes;
+288 (ii) a private provider under an annual or otherwise ongoing contract to provide
+289 comprehensive mental health programs or services for a local mental health
+290 authority is in compliance with state and local contract requirements and state and
+291 federal law;
+292 (iii) state and federal funds appropriated to local substance abuse authorities are used
+293 for substance abuse programs and services; and
+294 (iv) a private provider under an annual or otherwise ongoing contract to provide
+295 comprehensive substance abuse programs or services for a local substance abuse
+296 authority is in compliance with state and local contract requirements, and state and
+297 federal law.
+298 (14)(a) The state auditor may, in accordance with the auditor's responsibilities for
+299 political subdivisions of the state as provided in Title 51, Chapter 2a, Accounting
+300 Reports from Political Subdivisions, Interlocal Organizations, and Other Local
+301 Entities Act, initiate audits or investigations of any political subdivision that are
+302 necessary to determine honesty and integrity in fiscal affairs, accuracy and reliability
+- 9 -
+
+H.B. 55 12-08 11:33
+303 of financial statements, effectiveness, and adequacy of financial controls and
+304 compliance with the law.
+305 (b) If the state auditor receives notice under Subsection 11-41-104(7) from the
+306 Governor's Office of Economic Development on or after July 1, 2024, the state
+307 auditor may initiate an audit or investigation of the public entity subject to the notice
+308 to determine compliance with Section 11-41-103.
+309 (15)(a) The state auditor may not audit work that the state auditor performed before
+310 becoming state auditor.
+311 (b) If the state auditor has previously been a responsible official in state government
+312 whose work has not yet been audited, the Legislature shall:
+313 (i) designate how that work shall be audited; and
+314 (ii) provide additional funding for those audits, if necessary.
+315 (16) The state auditor shall:
+316 (a) with the assistance, advice, and recommendations of an advisory committee
+317 appointed by the state auditor from among special district boards of trustees, officers,
+318 and employees and special service district boards, officers, and employees:
+319 (i) prepare a Uniform Accounting Manual for Special Districts that:
+320 (A) prescribes a uniform system of accounting and uniform budgeting and
+321 reporting procedures for special districts under Title 17B, Limited Purpose
+322 Local Government Entities - Special Districts, and special service districts
+323 under Title 17D, Chapter 1, Special Service District Act;
+324 (B) conforms with generally accepted accounting principles; and
+325 (C) prescribes reasonable exceptions and modifications for smaller districts to the
+326 uniform system of accounting, budgeting, and reporting;
+327 (ii) maintain the manual under this Subsection (16)(a) so that the manual continues to
+328 reflect generally accepted accounting principles;
+329 (iii) conduct a continuing review and modification of procedures in order to improve
+330 them;
+331 (iv) prepare and supply each district with suitable budget and reporting forms; and
+332 (v)(A) prepare instructional materials, conduct training programs, and render other
+333 services considered necessary to assist special districts and special service
+334 districts in implementing the uniform accounting, budgeting, and reporting
+335 procedures; and
+336 (B) ensure that any training described in Subsection (16)(a)(v)(A) complies with
+- 10 -
+
+12-08 11:33 H.B. 55
+337 Title 63G, Chapter 22, State Training and Certification Requirements; and
+338 (b) continually analyze and evaluate the accounting, budgeting, and reporting practices
+339 and experiences of specific special districts and special service districts selected by
+340 the state auditor and make the information available to all districts.
+341 (17)(a) The following records in the custody or control of the state auditor are protected
+342 records under Title 63G, Chapter 2, Government Records Access and Management
+343 Act:
+344 (i) records that would disclose information relating to allegations of personal
+345 misconduct, gross mismanagement, or illegal activity of a past or present
+346 governmental employee if the information or allegation cannot be corroborated by
+347 the state auditor through other documents or evidence, and the records relating to
+348 the allegation are not relied upon by the state auditor in preparing a final audit
+349 report;
+350 (ii) records and audit workpapers to the extent the workpapers would disclose the
+351 identity of an individual who during the course of an audit, communicated the
+352 existence of any waste of public funds, property, or manpower, or a violation or
+353 suspected violation of a law, rule, or regulation adopted under the laws of this
+354 state, a political subdivision of the state, or any recognized entity of the United
+355 States, if the information was disclosed on the condition that the identity of the
+356 individual be protected;
+357 (iii) before an audit is completed and the final audit report is released, records or
+358 drafts circulated to an individual who is not an employee or head of a
+359 governmental entity for the individual's response or information;
+360 (iv) records that would disclose an outline or part of any audit survey plans or audit
+361 program; and
+362 (v) requests for audits, if disclosure would risk circumvention of an audit.
+363 (b) The provisions of Subsections (17)(a)(i), (ii), and (iii) do not prohibit the disclosure
+364 of records or information that relate to a violation of the law by a governmental entity
+365 or employee to a government prosecutor or peace officer.
+366 (c) The provisions of this Subsection (17) do not limit the authority otherwise given to
+367 the state auditor to classify a document as public, private, controlled, or protected
+368 under Title 63G, Chapter 2, Government Records Access and Management Act.
+369 (d)(i) As used in this Subsection (17)(d), "record dispute" means a dispute between
+370 the state auditor and the subject of an audit performed by the state auditor as to
+- 11 -
+
+H.B. 55 12-08 11:33
+371 whether the state auditor may release a record, as defined in Section 63G-2-103,
+372 to the public that the state auditor gained access to in the course of the state
+373 auditor's audit but which the subject of the audit claims is not subject to disclosure
+374 under Title 63G, Chapter 2, Government Records Access and Management Act.
+375 (ii) The state auditor may submit a record dispute to the director of the Government
+376 Records Office, created in Section 63A-12-202, for a determination of whether the
+377 state auditor may, in conjunction with the state auditor's release of an audit report,
+378 release to the public the record that is the subject of the record dispute.
+379 (iii) The state auditor or the subject of the audit may seek judicial review of the
+380 director's determination, described in Subsection (17)(d)(ii), as provided in
+381 Section 63G-2-404.
+382 (18) If the state auditor conducts an audit of an entity that the state auditor has previously
+383 audited and finds that the entity has not implemented a recommendation made by the
+384 state auditor in a previous audit, the state auditor shall notify the Legislative
+385 Management Committee through the Legislative Management Committee's Audit
+386 Subcommittee that the entity has not implemented that recommendation.
+387 (19) Except as provided in Subsection (20), the state auditor shall report, or ensure that
+388 another government entity reports, on the financial, operational, and performance
+389 metrics for the state system of higher education and the state system of public education,
+390 including metrics in relation to students, programs, and schools within those systems.
+391 (20)(a) Notwithstanding Subsection (19), the state auditor shall conduct regular audits of:
+392 (i) the scholarship granting organization for the Carson Smith Opportunity
+393 Scholarship Program, created in Section 53E-7-402;
+394 (ii) the State Board of Education for the Carson Smith Scholarship Program, created
+395 in Section 53F-4-302; and
+396 (iii) the scholarship program manager for the Utah Fits All Scholarship Program,
+397 created in Section 53F-6-402, including an analysis of the cost effectiveness of the
+398 program, taking into consideration the amount of the scholarship and the amount
+399 of state and local funds dedicated on a per-student basis within the traditional
+400 public education system.
+401 (b) Nothing in this subsection limits or impairs the authority of the State Board of
+402 Education to administer the programs described in Subsection (20)(a).
+403 (21) The state auditor shall, based on the information posted by the Office of Legislative
+404 Research and General Counsel under Subsection 36-12-12.1(2), for each policy, track
+- 12 -
+
+12-08 11:33 H.B. 55
+405 and post the following information on the state auditor's website:
+406 (a) the information posted under Subsections 36-12-12.1(2)(a) through (e);
+407 (b) an indication regarding whether the policy is timely adopted, adopted late, or not
+408 adopted;
+409 (c) an indication regarding whether the policy complies with the requirements
+410 established by law for the policy; and
+411 (d) a link to the policy.
+412 (22)(a) A legislator may request that the state auditor conduct an inquiry to determine
+413 whether a government entity, government official, or government employee has
+414 complied with a legal obligation directly imposed, by statute, on the government
+415 entity, government official, or government employee.
+416 (b) The state auditor may, upon receiving a request under Subsection (22)(a), conduct
+417 the inquiry requested.
+418 (c) If the state auditor conducts the inquiry described in Subsection (22)(b), the state
+419 auditor shall post the results of the inquiry on the state auditor's website.
+420 (d) The state auditor may limit the inquiry described in this Subsection (22) to a simple
+421 determination, without conducting an audit, regarding whether the obligation was
+422 fulfilled.
+423 (23) The state auditor shall:
+424 (a) ensure compliance with Title 63G, Chapter 31, Distinctions on the Basis of Sex, in
+425 accordance with Section 63G-31-401; and
+426 (b) report to the Legislative Management Committee, upon request, regarding the state
+427 auditor's actions under this Subsection (23).
+428 (24) The state auditor shall report compliance with Sections 67-27-107, 67-27-108, and
+429 67-27-109 by:
+430 (a) establishing a process to receive and audit each alleged violation; and
+431 (b) reporting to the Legislative Management Committee, upon request, regarding the
+432 state auditor's findings and recommendations under this Subsection (24).
+433 [(25) The state auditor shall ensure compliance with Section 63G-1-704 regarding the
+434 display of flags in or on government property.]
+435 [(26)] (25)(a) On or before January 31 each year, the state auditor shall prepare a report
+436 that states, for each entity that holds public funds as defined in Section 51-7-3, the
+437 entity's total balance, as of the last day of the immediately preceding fiscal year, of
+438 cash, cash equivalents, and investments, as those terms are defined under the
+- 13 -
+
+H.B. 55 12-08 11:33
+439 standards established by the Governmental Accounting Standards Board.
+440 (b) The state auditor shall make the report described in Subsection [(26)(a)] (25)(a)
+441 publicly available on a website that the state auditor maintains.
+442 [(27)] (26) The state auditor shall:
+443 (a) maintain a list of carbon credit transaction information reported to the state auditor
+444 under Subsection 79-6-1302(1); and
+445 (b) report carbon credit transaction information to the Natural Resources, Agriculture,
+446 and Environmental Quality Appropriations Subcommittee in accordance with
+447 Subsection 79-6-1302(2).
+448 [(28)] (27) The state auditor may audit the privacy practices of governmental entities.
+449 Section 3. Effective Date.
+450 This bill takes effect on May 5, 2027.
+- 14 -

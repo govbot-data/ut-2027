@@ -1,0 +1,205 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-08 10:41 H.B. 52
+1 Health Insurance Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: David Shallenberger
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Business and Labor Interim Committee recommended this bill.
+6 Legislative Vote: 9 voting for 6 voting against 5 absent
+7 General Description:
+8 This bill amends provisions related to health insurance networks.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ modifies requirements related to provider selection and contracting by health insurers;
+1 2 ▸ establishes network adequacy requirements for managed care organizations;
+1 3 ▸ requires managed care organizations to develop and maintain network access plans;
+1 4 ▸ establishes requirements related to access to participating and nonparticipating providers;
+1 5 ▸ grants the insurance commissioner rulemaking and enforcement authority related to
+16 network adequacy; and
+1 7 ▸ makes technical and conforming changes.
+18 Money Appropriated in this Bill:
+19 None
+20 Other Special Clauses:
+21 This bill provides a special effective date.
+22 Utah Code Sections Affected:
+23 AMENDS:
+24 31A-22-618, as last amended by Laws of Utah 2019, Chapter 136
+25 ENACTS:
+26 31A-45-502, Utah Code Annotated 1953
+27
+28 Be it enacted by the Legislature of the state of Utah:
+29 Section 1. Section 31A-22-618 is amended to read:
+30 31A-22-618 . Nondiscrimination among health care professionals.
+H.B.
+52
+
+H.B. 52 12-08 10:41
+31 (1)(a) Except as provided under Section 31A-45-303 and Subsection (2), and except as
+32 to insurers licensed under Chapter 8, Health Maintenance Organizations and Limited
+33 Health Plans, no insurer may unfairly discriminate against any licensed class of
+34 health care providers by structuring contract exclusions which exclude payment of
+35 benefits for the treatment of any illness, injury, or condition by any licensed class of
+36 health care providers when the treatment is within the scope of the licensee's practice
+37 and the illness, injury, or condition falls within the coverage of the contract.
+38 (b) Upon the written request of an insured alleging an insurer has violated this section,
+39 the commissioner shall hold a hearing to determine if the violation exists.
+40 (c) The commissioner may consolidate two or more related alleged violations into a
+41 single hearing.
+42 (2)(a) Coverage for licensed providers for behavioral analysis may be limited by an
+43 insurer in accordance with Section 58-61-714.
+44 (b) Nothing in this section prohibits an insurer from electing to provide coverage for
+45 other licensed professionals whose scope of practice includes behavior analysis.
+46 (3)(a) As used in this Subsection (3), "high-risk population" means a group of
+47 individuals who, based on health status, medical condition, health care needs, or
+48 expected utilization of health care services, are reasonably expected to use health care
+49 services or incur health care costs at a greater rate than the general population.
+50 (b) An insurer may not establish provider selection or contract renewal standards or
+51 procedures that are designed to discourage, or have the effect of discouraging, a
+52 high-risk population from enrolling in a health benefit plan.
+53 Section 2. Section 31A-45-502 is enacted to read:
+54 31A-45-502 . Network requirements.
+55 (1) As used in this section:
+56 (a) "Nonparticipating provider" means a health care provider that does not have a
+57 contract with a managed care organization to provide covered services to an enrollee.
+58 (b) "Participating provider" means a health care provider that has a contract with a
+59 managed care organization to provide covered services to an enrollee.
+60 (2) For each health benefit plan offered by a managed care organization, the managed care
+61 organization shall maintain a network of health care providers that is sufficient in
+62 number and type to ensure that an enrollee has access to all covered services without
+63 unreasonable delay.
+64 (3) A managed care organization shall ensure that an enrollee has access to emergency
+- 2 -
+
+12-08 10:41 H.B. 52
+65 services 24 hours per day, seven days per week.
+66 (4)(a) The commissioner shall determine whether a managed care organization's network
+67 is sufficient in accordance with this section.
+68 (b) To determine sufficiency, the commissioner may consider:
+69 (i) the ratio of health care providers to enrollees, by specialty;
+70 (ii) the ratio of primary care providers to enrollees;
+71 (iii) geographic accessibility;
+72 (iv) reasonable distance requirements for access to pharmacies and other covered
+73 services;
+74 (v) the amount of time an enrollee must wait for an appointment with a participating
+75 provider;
+76 (vi) the hours during which participating providers are available;
+77 (vii) the availability of technological and specialty services necessary to serve an
+78 enrollee who requires technologically advanced or specialty care; and
+79 (viii) other factors the commissioner determines relevant.
+80 (5)(a) If a managed care organization does not have a sufficient number or type of
+81 participating providers to provide a covered benefit, the managed care organization
+82 shall:
+83 (i) ensure that the enrollee may obtain the covered benefit from a nonparticipating
+84 provider at no greater cost to the enrollee than if the covered benefit were obtained
+85 from a participating provider; or
+86 (ii) make other arrangements acceptable to the commissioner.
+87 (b) The managed care organization shall treat the health care services the enrollee
+88 receives from a nonparticipating provider under Subsection (5)(a)(i) as if the services
+89 were provided by a participating provider, including:
+90 (i) applying the same cost-sharing requirements that would apply if the services were
+91 provided by a participating provider; and
+92 (ii) counting the enrollee's cost sharing for the services toward the maximum
+93 out-of-pocket limit applicable to services obtained from participating providers
+94 under the health benefit plan.
+95 (6)(a) A managed care organization shall establish and maintain adequate arrangements
+96 to ensure that a participating provider is located within a reasonable proximity to an
+97 enrollee's residence or place of employment.
+98 (b) In determining whether a managed care organization complies with Subsection (6)(a),
+- 3 -
+
+H.B. 52 12-08 10:41
+99 the commissioner shall consider the availability of health care providers within the
+100 managed care organization's service area, including the availability of health care
+101 providers in rural areas.
+102 (7) A managed care organization shall regularly monitor each participating provider's:
+103 (a) ability to provide a covered benefit;
+104 (b) capacity to provide a covered benefit; and
+105 (c) legal authority to provide a covered benefit.
+106 (8)(a) For each health benefit plan that a managed care organization offers in the state,
+107 the managed care organization shall file with the commissioner, in a form and
+108 manner established by department rule, an access plan that complies with this section.
+109 (b)(i) A managed care organization may request that the commissioner designate
+110 information contained in an access plan as protected if disclosure of the
+111 information would provide a competitor with valuable business information.
+112 (ii) Information designated as protected under Subsection (8)(b)(i) may not be
+113 disclosed to the public.
+114 (c) Upon request, a managed care organization shall provide an interested person with a
+115 copy of the access plan, excluding information designated as protected under
+116 Subsection (8)(b).
+117 (d) A managed care organization shall:
+118 (i) prepare an access plan before offering a new health benefit plan; and
+119 (ii) update an existing access plan upon a change to the health benefit plan that the
+120 commissioner identifies by rule as requiring an update to the access plan.
+121 (e) An access plan described in this Subsection (8) shall describe:
+122 (i) the managed care organization's network;
+123 (ii) the managed care organization's procedures for referring an enrollee to a provider
+124 within or outside the managed care organization's network;
+125 (iii) the managed care organization's process for regularly monitoring and ensuring
+126 the sufficiency of the network to meet the health care needs of enrollees;
+127 (iv) the managed care organization's methods for assessing:
+128 (A) the health care needs of enrollees; and
+129 (B) enrollee satisfaction with services;
+130 (v) the managed care organization's method for informing an enrollee of the health
+131 benefit plan's services and features, including:
+132 (A) grievance procedures;
+- 4 -
+
+12-08 10:41 H.B. 52
+133 (B) the process for selecting and changing providers; and
+134 (C) procedures for providing and approving emergency and specialty care;
+135 (vi) the managed care organization's system for ensuring coordination and continuity
+136 of care for:
+137 (A) an enrollee referred to a specialty provider;
+138 (B) an enrollee using ancillary services, including social services or other
+139 community resources; and
+140 (C) appropriate discharge planning;
+141 (vii) the managed care organization's process for allowing an enrollee to change the
+142 enrollee's primary care provider;
+143 (viii) the managed care organization's plan for providing continuity of care if:
+144 (A) a contract between the managed care organization and a participating provider
+145 terminates;
+146 (B) the managed care organization reduces the managed care organization's
+147 service area; or
+148 (C) the managed care organization becomes insolvent or is otherwise unable to
+149 continue operations;
+150 (ix) for an event described in Subsection (8)(e)(viii), the managed care organization's
+151 procedures for:
+152 (A) notifying an affected enrollee; and
+153 (B) timely transferring an affected enrollee's care to another health care provider;
+154 and
+155 (x) other information the commissioner requires by rule to determine whether the
+156 managed care organization complies with this section.
+157 (9)(a) The commissioner shall make rules to:
+158 (i) establish reasonable network adequacy standards in accordance with this section;
+159 and
+160 (ii) require a managed care organization to submit information necessary for the
+161 commissioner to evaluate the sufficiency and accessibility of the managed care
+162 organization's network.
+163 (b) If a managed care organization violates a provision of this section or a rule issued
+164 under this section, the commissioner may:
+165 (i) require the managed care organization to modify the managed care organization's
+166 access plan;
+- 5 -
+
+H.B. 52 12-08 10:41
+167 (ii) require the managed care organization to implement a corrective action plan; or
+168 (iii) exercise any other enforcement authority available to the commissioner under
+169 this title.
+170 (10) All rules made under this section shall be made in accordance with Title 63G, Chapter
+171 3, Utah Administrative Rulemaking Act.
+172 Section 3. Effective Date.
+173 This bill takes effect on January 1, 2028.
+- 6 -

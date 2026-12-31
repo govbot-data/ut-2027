@@ -1,0 +1,183 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-11 11:22 S.B. 67
+1 County Criminal Justice Requirements
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Brady Brammer
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill deals with strategic plans for county criminal justice systems.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ requires a county sheriff to develop and adopt policies, in coordination with the county's
+9 criminal justice coordinating council, governing the county jail;
+1 0 ▸ beginning January 1, 2028, requires a county criminal justice coordinating council to
+11 develop a recommendation and subsequent plan for alternatives-to-incarceration;
+1 2 ▸ requires a criminal justice coordinating council to develop performance metrics to
+13 evaluate the effectiveness of a strategic plan;
+1 4 ▸ requires the Department of Criminal Justice to make an annual report to the Law
+15 Enforcement and Criminal Justice Interim Committee; and
+1 6 ▸ makes technical and conforming changes.
+17 Money Appropriated in this Bill:
+18 None
+19 Other Special Clauses:
+20 None
+21 Utah Code Sections Affected:
+22 AMENDS:
+23 17-72-401, as renumbered and amended by Laws of Utah 2025, First Special Session,
+24 Chapter 13
+25 17E-2-201, as last amended by Laws of Utah 2026, Chapter 291
+26 ENACTS:
+27 17E-2-202, Utah Code Annotated 1953
+28
+29 Be it enacted by the Legislature of the state of Utah:
+30 Section 1. Section 17-72-401 is amended to read:
+S.B.
+67
+
+S.B. 67 12-11 11:22
+31 17-72-401 . County jails -- Sheriff as keeper -- Contracting with private
+32 contractor -- Policies governing county jail.
+33 (1) The county jail shall be kept by the sheriff and shall be used for:
+34 (a) the detention of an individual committed to jail to secure the individual's attendance
+35 as a witness in a criminal case;
+36 (b) the detention of prisoners charged with crime and committed for trial;
+37 (c) the confinement of prisoners committed for contempt, or upon civil process, or by
+38 other authority of law; and
+39 (d) the confinement of inmates sentenced to imprisonment upon conviction of crime.
+40 (2) If the county executive contracts with a private contractor to manage, maintain, operate,
+41 or construct county jail facilities, the sheriff shall perform whatever obligations are
+42 imposed upon the sheriff by that contract.
+43 (3) The county sheriff shall:
+44 (a) develop and adopt policies, in consultation with the county's criminal justice
+45 coordinating council described in Section 17E-2-201, to govern the county jail; and
+46 (b) ensure the county jail complies with any policy adopted under Subsection (3)(a),
+47 whether the county jail is operated by county personnel or a private contractor.
+48 (4) The policies described in Subsection (3) shall include a component that addresses
+49 county jail capacity in accordance with the county's criminal justice coordinating
+50 council's recommendation or plan to implement a model for
+51 alternatives-to-incarceration, as described in Section 17E-2-202:
+52 (a) for a county of the first class, as classified under Section 17-60-14, by no later than
+53 July 1, 2028;
+54 (b) for a county of the second class, by no later than July 1, 2029; and
+55 (c) for a county of the third through sixth classes, by no later than July 1, 2030.
+56 Section 2. Section 17E-2-201 is amended to read:
+57 17E-2-201 . Criminal justice coordinating councils -- Creation -- Strategic plan --
+58 Performance metrics -- Reporting requirements.
+59 (1)(a) Beginning January 1, 2023, a county shall:
+60 (i) create a criminal justice coordinating council; or
+61 (ii) jointly with another county or counties, create a criminal justice coordinating
+62 council.
+63 (b) The purpose of a council is to coordinate and improve components of the criminal
+64 justice system in the county or counties.
+- 2 -
+
+12-11 11:22 S.B. 67
+65 (2)(a) A council shall include:
+66 (i) one county commissioner or county council member;
+67 (ii) the county sheriff or the sheriff's designee;
+68 (iii) one chief of police of a municipality within the county or the chief's designee;
+69 (iv) the county attorney or the attorney's designee;
+70 (v) one public defender or attorney who provides public defense within the county;
+71 (vi) one district court judge;
+72 (vii) one justice court judge;
+73 (viii) one representative from the Division of Adult Probation and Parole created in
+74 Section 64-14-202;
+75 (ix) one representative from the local mental health authority within the county; and
+76 (x) one individual who is:
+77 (A) a crime victim; or
+78 (B) a victim advocate, as defined in Section 77-38-403.
+79 (b) A council may include:
+80 (i) an individual representing:
+81 (A) local government;
+82 (B) human services programs;
+83 (C) higher education;
+84 (D) peer support services;
+85 (E) workforce services;
+86 (F) local housing services;
+87 (G) mental health or substance use disorder providers;
+88 (H) a health care organization within the county;
+89 (I) a local homeless council;
+90 (J) family counseling and support groups; or
+91 (K) organizations that work with families of incarcerated individuals; or
+92 (ii) an individual with lived experiences in the criminal justice system.
+93 (3)(a) A member who is an elected county official shall serve as chair of the council.
+94 (b) The council shall elect the member to serve as chair under Subsection (3)(a).
+95 (4)[(a)] A council shall develop and implement a strategic plan for the county's or
+96 counties' criminal justice system that includes:
+97 [(i)] (a) mapping of all systems, resources, assets, and services within the county's or
+98 counties' criminal justice system;
+- 3 -
+
+S.B. 67 12-11 11:22
+99 [(ii)] (b) a plan for data sharing across the county's or counties' criminal justice system;
+100 [(iii)] (c) recidivism reduction objectives;[ and]
+101 [(iv)] (d) community reintegration goals, including identifying strategies for connecting
+102 county residents who are on probation, parole, or leaving jail or prison, including
+103 those under the custody of the Division of Juvenile Justice and Youth Services, with
+104 county-based housing, employment, mental health services, substance use treatment,
+105 and related resources[.] ;
+106 (e) in 2028, a recommendation for a county to implement a model for
+107 alternatives-to-incarceration, as described in Section 17E-2-202; and
+108 (f) beginning January 1, 2029, a plan to implement a model for
+109 alternatives-to-incarceration, as described in Section 17E-2-202.
+110 [(b) The department may assist a council in the development of a strategic plan.]
+111 (5) As part of the council's duties described in Subsection [(4)(a)(i)] (4)(a), the council shall
+112 prepare a list of private probation providers for a court to provide to defendants as
+113 described in Section 77-18-105.
+114 (6)(a) By no later than July 1, 2027, each council shall develop performance metrics to
+115 evaluate the effectiveness of a strategic plan developed and implemented under
+116 Subsection (4).
+117 (b) The performance metrics described in Subsection (6)(a) shall, at minimum, seek to
+118 evaluate the effectiveness of a county's recidivism-reducing programs.
+119 [(6)] (7) The department may assist a council in the development of a strategic plan
+120 described in Subsection (4) or performance metrics described in Subsection (6).
+121 (8) Before November 30 of each year, a council shall provide a written report to the
+122 department regarding:
+123 (a) the implementation of a strategic plan described in Subsection (4); and
+124 (b) any data on the impact of the council on the criminal justice system in the county or
+125 counties.
+126 (9) Beginning January 1, 2028, the written report described in Subsection (8) shall include:
+127 (a) an application of the performance metrics developed in accordance with Subsection
+128 (6); and
+129 (b) a conclusion regarding the effectiveness of the strategic plan based on the application
+130 described in Subsection (9)(a).
+131 (10) Before June 30 of each year, the department shall provide an annual report to the Law
+132 Enforcement and Criminal Justice Interim Committee:
+- 4 -
+
+12-11 11:22 S.B. 67
+133 (a) summarizing the written reports the department received from councils in the
+134 preceding calendar year; and
+135 (b) making recommendations, if any, on the effectiveness of the criminal justice
+136 coordinating council program described in this section.
+137 Section 3. Section 17E-2-202 is enacted to read:
+138 17E-2-202 . Model for alternatives-to-incarceration.
+139 (1)(a) Beginning no later than July 1, 2027, each council shall evaluate the county or
+140 counties' current implementation of, or ability to implement, a model for
+141 alternatives-to-incarceration as described in Subsection (2).
+142 (b) By no later than January 1, 2028, each council shall develop a recommendation for a
+143 county to implement a model for alternatives-to-incarceration as described in
+144 Subsection (2).
+145 (2) A model for alternatives-to-incarceration shall, at minimum, address:
+146 (a) traditional alternatives to incarceration programs, including housing, employment
+147 services, mental health services, and diversion programs; and
+148 (b) support structures to ensure the viability of incarceration as an option, including jail
+149 capacity, prosecution resources, and legal defense resources.
+150 (3) In developing the recommendation described in Subsection (1)(b), a council shall
+151 identify any practical or financial impediments that could prevent a county from
+152 implementing a model for alternatives-to-incarceration as described in this section.
+153 Section 4. Effective Date.
+154 This bill takes effect on May 5, 2027.
+- 5 -

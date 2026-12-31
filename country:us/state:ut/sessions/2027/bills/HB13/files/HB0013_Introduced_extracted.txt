@@ -1,0 +1,80 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-03 12:26 H.B. 13
+1 Energy Procurement Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Colin W. Jack
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Public Utilities, Energy, and Technology Interim Committee recommended this bill.
+6 Legislative Vote: 15 voting for 0 voting against 3 absent
+7 General Description:
+8 This bill repeals renewable energy portfolio requirements for electrical corporations and
+9 municipal electric utilities.
+10 Highlighted Provisions:
+11 This bill:
+1 2 ▸ repeals Title 54, Chapter 17, Part 6, Carbon Emission Reductions for Electrical
+13 Corporations, including the target amount of qualifying electricity, renewable energy
+14 certificate issuance, plan and reporting requirements, and cost recovery provisions for
+15 electrical corporations; and
+1 6 ▸ repeals Title 10, Chapter 19, Municipal Electric Utility Carbon Emission Reduction Act,
+17 in its entirety, including the corresponding target amount of qualifying electricity,
+18 renewable energy certificate, and plan and reporting provisions for municipal electric
+19 utilities.
+20 Money Appropriated in this Bill:
+21 None
+22 Other Special Clauses:
+23 None
+24 Utah Code Sections Affected:
+25 REPEALS:
+26 10-19-101, as enacted by Laws of Utah 2008, Chapter 374
+27 10-19-102, as last amended by Laws of Utah 2024, Chapter 53
+28 10-19-201, as last amended by Laws of Utah 2024, Chapter 53
+29 10-19-202, as last amended by Laws of Utah 2024, Chapter 53
+30 10-19-301, as last amended by Laws of Utah 2024, Chapter 53
+H.B.
+13
+
+H.B. 13 12-03 12:26
+31 10-19-302, as enacted by Laws of Utah 2008, Chapter 374
+32 54-17-601, as last amended by Laws of Utah 2024, Chapter 53
+33 54-17-602, as last amended by Laws of Utah 2024, Chapter 53
+34 54-17-603, as last amended by Laws of Utah 2009, Chapter 140
+35 54-17-604, as last amended by Laws of Utah 2024, Chapter 53
+36 54-17-605, as last amended by Laws of Utah 2024, Chapter 53
+37 54-17-606, as enacted by Laws of Utah 2008, Chapter 374
+38 54-17-607, as enacted by Laws of Utah 2008, Chapter 374
+39
+40 Be it enacted by the Legislature of the state of Utah:
+41 Section 1. Repealer.
+42 This bill repeals:
+43 Section 10-19-101, Title.
+44 Section 10-19-102, Definitions.
+45 Section 10-19-201, Target amount of qualifying electricity -- Renewable energy
+46 certificate -- Cost-effectiveness.
+47 Section 10-19-202, Renewable energy certificate -- Use to satisfy other requirements.
+48 Section 10-19-301, Plans and reports.
+49 Section 10-19-302, Municipal authority -- Commission authority.
+50 Section 54-17-601, Definitions.
+51 Section 54-17-602, Target amount of qualifying electricity -- Renewable energy
+52 certificate -- Cost-effectiveness -- Cooperatives.
+53 Section 54-17-603, Renewable energy certificate -- Issuance -- Use to satisfy other
+54 requirements.
+55 Section 54-17-604, Plans and reports.
+56 Section 54-17-605, Recovery of costs for clean energy activities.
+57 Section 54-17-606, Commission rules.
+58 Section 54-17-607, Procedure and appeals under this chapter.
+59 Section 2. Effective Date.
+60 This bill takes effect on May 5, 2027.
+- 2 -

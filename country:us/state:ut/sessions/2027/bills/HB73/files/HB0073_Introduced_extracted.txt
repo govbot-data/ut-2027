@@ -1,0 +1,189 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-09 12:01 H.B. 73
+1 Statutes of Limitations Removal for Sex Crimes Against Minors
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Ariel Defay
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses statutes of limitations for certain prosecutions.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ adds the following seven offenses to the list of offenses for which a prosecution can be
+9 brought at any time:
+10 ● a felony violation of unlawful sexual activity with a minor;
+11 ● a felony violation of unlawful sexual conduct with a 16- or 17-year-old;
+12 ● a violation of forcible sexual abuse if the victim is younger than 18 years old at the
+13 time of the violation;
+14 ● a violation of custodial sexual relations if the victim is younger than 18 years old at the
+15 time of the violation;
+16 ● a violation of custodial sexual relations with youth receiving state services if the
+17 victim is younger than 18 years old at the time of the violation;
+18 ● a violation of custodial sexual misconduct with a youth receiving state services if the
+19 victim is younger than 18 years old at the time of the violation; and
+20 ● a felony violation of enticing a minor to engage in sexual activity;
+2 1 ▸ reorganizes the list of offenses for which a prosecution can be brought at any time to
+22 place the sections in numerical order; and
+2 3 ▸ makes technical and conforming changes.
+24 Money Appropriated in this Bill:
+25 None
+26 Other Special Clauses:
+27 None
+28 Utah Code Sections Affected:
+29 AMENDS:
+30 53-10-115, as last amended by Laws of Utah 2026, Chapter 330
+H.B.
+73
+
+H.B. 73 12-09 12:01
+31 76-1-301, as last amended by Laws of Utah 2026, Chapter 462
+32 76-1-302, as last amended by Laws of Utah 2026, Chapter 451
+33 REPEALS:
+34 76-1-301.1, as enacted by Laws of Utah 2020, Chapter 194
+35
+36 Be it enacted by the Legislature of the state of Utah:
+37 Section 1. Section 53-10-115 is amended to read:
+38 53-10-115 . Cold case database.
+39 (1) As used in this section, "cold case" means an investigation into [any] a crime listed in [
+40 Subsections 76-1-301(2)(a) through (h),] Subsection 76-1-301(2)(a), (b), (c), (e), (f), (g),
+41 (h), or (i), or regarding a missing [person] individual, that remains unsolved at least three
+42 years after the crime occurred or the individual went missing.
+43 (2) The division shall develop a secure database within the Utah Criminal Justice
+44 Information System that contains information related to each cold case that is open in
+45 any jurisdiction in the state.
+46 (3) The division shall adopt rules in accordance with Title 63G, Chapter 3, Utah
+47 Administrative Rulemaking Act, to specify:
+48 (a) the information to be collected and maintained in the database; and
+49 (b) what information may be accessed by the public.
+50 (4) Each law enforcement agency in the state shall provide the information required by the
+51 division for inclusion in the database for each open investigation. The law enforcement
+52 agency shall maintain the physical evidence and investigation file for each case unless
+53 otherwise agreed to by the law enforcement agency and the division.
+54 (5) The division shall maintain the information on a cold case indefinitely.
+55 Section 2. Section 76-1-301 is amended to read:
+56 76-1-301 . Offenses for which prosecution may be commenced at any time.
+57 (1) As used in this section:
+58 (a) "Aggravating offense" means any offense incident to which a homicide was
+59 committed as described in Subsection 76-5-202(2)(a)(iv) or (v) or Subsection
+60 76-5-202(2)(b).
+61 (b) "Predicate offense" means an offense described in Subsection 76-5-203(1)(a) if [a
+62 person] an individual other than a party as defined in Section 76-2-202 was killed in
+63 the course of the commission, attempted commission, or immediate flight from the
+64 commission or attempted commission of the offense.
+- 2 -
+
+12-09 12:01 H.B. 73
+65 (2) Notwithstanding any other provisions of this code, prosecution for the following
+66 offenses may be commenced at any time:
+67 (a) an offense classified as a capital felony under Section 76-3-103;
+68 (b) aggravated murder under Section 76-5-202;
+69 (c) murder under Section 76-5-203;
+70 (d) any predicate offense to a murder or an aggravating offense to an aggravated murder;
+71 [(d)] (e) manslaughter under Section 76-5-205;
+72 [(e)] (f) child abuse homicide under Section 76-5-208;
+73 [(f)] (g) aiding or encouraging suicide under Section 76-5-211;
+74 (h) child kidnapping under Section 76-5-301.1;
+75 [(g)] (i) aggravated kidnapping under Section 76-5-302;
+76 [(h) child kidnapping under Section 76-5-301.1;]
+77 (j) human trafficking of a child for labor under Section 76-5-308.5;
+78 (k) human trafficking of a child for commercial sexual exploitation under Section
+79 76-5-308.6;
+80 (l) aggravated human trafficking for labor under Section 76-5-310;
+81 (m) aggravated human trafficking for commercial sexual exploitation under Section
+82 76-5-310.2;
+83 (n) aggravated human smuggling under Section 76-5-317;
+84 (o) a felony violation of unlawful sexual activity with a minor under Section 76-5-401;
+85 (p) a felony violation of unlawful sexual conduct with a 16- or 17-year-old under
+86 Section 76-5-401.2;
+87 [(i)] (q) rape under Section 76-5-402;
+88 [(j)] (r) rape of a child under Section 76-5-402.1;
+89 [(k)] (s) object rape under Section 76-5-402.2;
+90 [(l)] (t) object rape of a child under Section 76-5-402.3;
+91 [(m)] (u) forcible sodomy under Section 76-5-403;
+92 [(n)] (v) sodomy on a child under Section 76-5-403.1;
+93 (w) forcible sexual abuse under Section 76-5-404 if the victim is younger than 18 years
+94 old at the time of the violation;
+95 [(o)] (x) sexual abuse of a child under Section 76-5-404.1;
+96 [(p)] (y) aggravated sexual abuse of a child under Section 76-5-404.3;
+97 [(q)] (z) aggravated sexual assault under Section 76-5-405;
+98 (aa) custodial sexual relations under Section 76-5-412 if the victim is younger than 18
+- 3 -
+
+H.B. 73 12-09 12:01
+99 years old at the time of the violation;
+100 (bb) custodial sexual relations with youth receiving state services under Section 76-5-413
+101 if the victim is younger than 18 years old at the time of the violation;
+102 (cc) custodial sexual misconduct with a youth receiving state services under Section
+103 76-5-413.2 if the victim is younger than 18 years old at the time of the violation;
+104 (dd) a felony violation of enticing a minor to engage in sexual activity under Section
+105 76-5-417;
+106 [(r) any predicate offense to a murder or aggravating offense to an aggravated murder;]
+107 [(s) aggravated human trafficking under Section 76-5-310 or 76-5-310.2;]
+108 [(t) human trafficking of a child for labor under Section 76-5-308.5;]
+109 [(u)] (ee) female genital mutilation under Section 76-5-702; or
+110 [(v) human trafficking of a child for commercial sexual exploitation under Section
+111 76-5-308.6;]
+112 [(w) aggravated human smuggling under Section 76-5-317; or]
+113 [(x)] (ff) aggravated exploitation of prostitution involving a child under Section
+114 76-5d-208.
+115 Section 3. Section 76-1-302 is amended to read:
+116 76-1-302 . Time limitations for prosecution of offenses -- Specific exceptions --
+117 Provisions if DNA evidence would identify the defendant -- Commencement of
+118 prosecution.
+119 (1) Except as otherwise provided by Subsection (2) or another provision of the Utah Code,
+120 a prosecution for:
+121 (a) a felony or negligent homicide shall be commenced within four years after it is
+122 committed;
+123 (b) a misdemeanor other than negligent homicide shall be commenced within two years
+124 after it is committed; and
+125 (c) any infraction shall be commenced within one year after it is committed.
+126 (2)(a) A prosecution for:
+127 (i) an offense listed in Subsections 76-3-203.5(1)(c)(i)(A) through (CC) may be
+128 commenced at any time if the identity of the person who committed the crime is
+129 unknown but DNA evidence is collected that would identify the person at a later
+130 date;
+131 (ii) except as provided in Subsection 76-1-301(2)(w), an offense of forcible sexual
+132 abuse, as described in Section 76-5-404, shall be commenced within eight years
+- 4 -
+
+12-09 12:01 H.B. 73
+133 after the offense is committed, if within four years after the offense's commission,
+134 the offense is reported to a law enforcement agency;
+135 (iii) an offense of incest, as described in Section 76-7-102, shall be commenced
+136 within eight years after the offense is committed, if within four years after the
+137 offense's commission, the offense is reported to a law enforcement agency;
+138 (iv) an offense of unlawfully marrying a minor, as described in Section 76-7-105,
+139 shall be commenced within 15 years after the day on which a minor to the
+140 marriage turns 18 years old;
+141 (v) an offense of transporting a minor out of state for an illegal marriage, as described
+142 in Section 76-7-109, shall be commenced within 15 years after the day on which a
+143 minor to the marriage turns 18 years old; and
+144 (vi) an offense of traveling out of state to marry a minor, as described in Section
+145 76-7-110, shall be commenced within 15 years after the day on which a minor to
+146 the marriage turns 18 years old.
+147 (b) Subsection (2)(a)(i) does not apply if the statute of limitations on the offense has run
+148 as of May 5, 2003, and no charges have been filed.
+149 (3) If the statute of limitations would have run but for the provisions of Subsection (2)(a)(i)
+150 and identification of a perpetrator is made through DNA, a prosecution shall be
+151 commenced within four years of confirmation of the identity of the perpetrator.
+152 (4) A prosecution is commenced upon:
+153 (a) the finding and filing of an indictment by a grand jury;
+154 (b) the filing of a complaint or information; or
+155 (c) the issuance of a citation.
+156 Section 4. Repealer.
+157 This bill repeals:
+158 Section 76-1-301.1, Statute of limitations for unlawful sexual activity with a minor.
+159 Section 5. Effective Date.
+160 This bill takes effect on May 5, 2027.
+- 5 -

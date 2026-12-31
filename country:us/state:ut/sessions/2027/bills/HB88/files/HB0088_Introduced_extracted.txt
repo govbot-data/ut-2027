@@ -1,0 +1,81 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-10 16:28 H.B. 88
+1 Domestic Violence in the Presence of a Child
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Verona Mauga
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends the criminal offense of commission of domestic violence in the presence
+6 of a child.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ adds committing, or attempting to commit, certain sexual offenses against a cohabitant to
+10 the conduct that elevates the criminal offense of commission of domestic violence in the
+11 presence of a child from a class B misdemeanor to a third degree felony; and
+1 2 ▸ makes technical and conforming changes.
+13 Money Appropriated in this Bill:
+14 None
+15 Other Special Clauses:
+16 None
+17 Utah Code Sections Affected:
+18 AMENDS:
+19 76-5-114, as last amended by Laws of Utah 2025, Chapter 243
+20
+21 Be it enacted by the Legislature of the state of Utah:
+22 Section 1. Section 76-5-114 is amended to read:
+23 76-5-114 . Commission of domestic violence in the presence of a child.
+24 (1)(a) As used in this section:
+25 (i) "Cohabitant" means the same as that term is defined in Section 78B-7-102.
+26 (ii) "Criminal homicide offense" means an offense listed in Subsection 76-5-201(2).
+27 (iii) "Domestic violence" means the same as that term is defined in Section 77-36-1.
+28 (iv) "In the presence of a child" means:
+29 (A) in the physical presence of a child; or
+30 (B) having knowledge that a child is present and may see or hear an act of
+H.B.
+88
+
+H.B. 88 12-10 16:28
+31 domestic violence.
+32 (v) "Serious sexual offense" means:
+33 (A) rape as described in Section 76-5-402;
+34 (B) object rape as described in Section 76-5-402.2;
+35 (C) forcible sodomy as described in Section 76-5-403;
+36 (D) forcible sexual abuse as described in Section 76-5-404; or
+37 (E) aggravated sexual assault as described in Section 76-5-405.
+38 (b) Terms defined in Section 76-1-101.5 apply to this section.
+39 (2) An actor commits domestic violence in the presence of a child if the actor:
+40 (a) in the presence of a child, commits, or attempts to commit:
+41 (i) [ ]a criminal homicide offense against a cohabitant[ in the presence of a child]; or
+42 (ii) a serious sexual offense against a cohabitant;
+43 (b) intentionally causes serious bodily injury to a cohabitant or uses a dangerous weapon
+44 or other means or force likely to produce death or serious bodily injury against a
+45 cohabitant, in the presence of a child;
+46 (c) intentionally or knowingly impedes the breathing or the circulation of blood of
+47 another individual by the actor's use of unlawful force or violence by applying
+48 pressure to the neck or throat of an individual or obstructing the nose, mouth, or
+49 airway of an individual, in the presence of a child; or
+50 (d) under circumstances not amounting to a violation of Subsection (2)(a), (2)(b), or
+51 (2)(c), commits an act of domestic violence in the presence of a child.
+52 (3)(a) A violation of Subsection (2)(a), (2)(b), or (2)(c) is a third degree felony.
+53 (b) A violation of Subsection (2)(d) is a class B misdemeanor.
+54 (4)(a) A charge under this section is separate and distinct from, and is in addition to, a
+55 charge of domestic violence in which the victim is the cohabitant.
+56 (b) Either or both charges may be filed by the prosecutor.
+57 (5) An actor who commits a violation of this section when more than one child is present is
+58 guilty of one offense of domestic violence in the presence of a child regarding each child
+59 present when the violation occurred.
+60 Section 2. Effective Date.
+61 This bill takes effect on May 5, 2027.
+- 2 -

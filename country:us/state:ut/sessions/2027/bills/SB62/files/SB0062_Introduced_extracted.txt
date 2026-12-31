@@ -1,0 +1,1886 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-11 09:33 S.B. 62
+1 Eyewear Sales Tax Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Heidi Balderree
+House Sponsor: A. Cory Maloy
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions related to the sales and use tax on corrective eyeglasses and
+6 contact lenses.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ amends definitions to include corrective eyeglasses and contact lenses in the definition of
+10 "prosthetic device," which has the effect of exempting these items from sales and use tax.
+11 Money Appropriated in this Bill:
+12 None
+13 Other Special Clauses:
+14 This bill provides a special effective date.
+15 Utah Code Sections Affected:
+16 AMENDS:
+17 59-12-102, as last amended by Laws of Utah 2026, Chapter 299
+18
+19 Be it enacted by the Legislature of the state of Utah:
+20 Section 1. Section 59-12-102 is amended to read:
+21 59-12-102 . Definitions.
+22 As used in this chapter:
+23 (1) "800 service" means a telecommunications service that:
+24 (a) allows a caller to dial a toll-free number without incurring a charge for the call; and
+25 (b) is typically marketed:
+26 (i) under the name 800 toll-free calling;
+27 (ii) under the name 855 toll-free calling;
+28 (iii) under the name 866 toll-free calling;
+29 (iv) under the name 877 toll-free calling;
+30 (v) under the name 888 toll-free calling; or
+S.B.
+62
+
+S.B. 62 12-11 09:33
+31 (vi) under a name similar to Subsections (1)(b)(i) through (v) as designated by the
+32 Federal Communications Commission.
+33 (2)(a) "900 service" means an inbound toll telecommunications service that:
+34 (i) a subscriber purchases;
+35 (ii) allows a customer of the subscriber described in Subsection (2)(a)(i) to call in to
+36 the subscriber's:
+37 (A) prerecorded announcement; or
+38 (B) live service; and
+39 (iii) is typically marketed:
+40 (A) under the name 900 service; or
+41 (B) under a name similar to Subsection (2)(a)(iii)(A) as designated by the Federal
+42 Communications Commission.
+43 (b) "900 service" does not include a charge for:
+44 (i) a collection service a seller of a telecommunications service provides to a
+45 subscriber; or
+46 (ii) the following a subscriber sells to the subscriber's customer:
+47 (A) a product; or
+48 (B) a service.
+49 (3)(a) "Adaptive driving equipment" means mobility enhancing equipment:
+50 (i) to be installed in a motor vehicle; and
+51 (ii) regardless of who provides the equipment or parts.
+52 (b) "Adaptive driving equipment" includes:
+53 (i) a wheelchair or scooter lift;
+54 (ii) equipment to secure a wheelchair;
+55 (iii) a swivel seat;
+56 (iv) a hand or foot control; and
+57 (v) a steering aid.
+58 (4)(a) "Admission or user fees" includes season passes.
+59 (b) "Admission or user fees" does not include:
+60 (i) annual membership dues to private organizations; or
+61 (ii) a lesson, including a lesson that involves as part of the lesson equipment or a
+62 facility listed in Subsection 59-12-103(1)(f).
+63 (5) "Affiliate" or "affiliated person" means a person that, with respect to another person:
+64 (a) has an ownership interest of more than 5%, whether direct or indirect, in that other
+- 2 -
+
+12-11 09:33 S.B. 62
+65 person; or
+66 (b) is related to the other person because a third person, or a group of third persons who
+67 are affiliated persons with respect to each other, holds an ownership interest of more
+68 than 5%, whether direct or indirect, in the related persons.
+69 (6) "Agreement" means the Streamlined Sales and Use Tax Agreement adopted on
+70 November 12, 2002, including amendments made to the Streamlined Sales and Use Tax
+71 Agreement after November 12, 2002.
+72 (7) "Agreement combined tax rate" means the sum of the tax rates:
+73 (a) listed under Subsection (8); and
+74 (b) that are imposed within a local taxing jurisdiction.
+75 (8) "Agreement sales and use tax" means a tax imposed under:
+76 (a) Subsection 59-12-103(2)(a)(i)(A);
+77 (b) Subsection 59-12-103(2)(a)(i)(B);
+78 (c) Subsection 59-12-103(2)(b)(i);
+79 (d) Subsection 59-12-103(2)(c)(i);
+80 (e) Subsection 59-12-103(2)(d);
+81 (f) Subsection 59-12-103(2)(e)(i)(A);
+82 (g) Section 59-12-204;
+83 (h) Section 59-12-401;
+84 (i) Section 59-12-402;
+85 (j) Section 59-12-402.1;
+86 (k) Section 59-12-703;
+87 (l) Section 59-12-802;
+88 (m) Section 59-12-804;
+89 (n) Section 59-12-1102;
+90 (o) Section 59-12-1302;
+91 (p) Section 59-12-1402;
+92 (q) Section 59-12-1802;
+93 (r) Section 59-12-2003;
+94 (s) Section 59-12-2103;
+95 (t) Section 59-12-2213;
+96 (u) Section 59-12-2214;
+97 (v) Section 59-12-2215;
+98 (w) Section 59-12-2216;
+- 3 -
+
+S.B. 62 12-11 09:33
+99 (x) Section 59-12-2217;
+100 (y) Section 59-12-2218;
+101 (z) Section 59-12-2219;
+102 (aa) Section 59-12-2220; or
+103 (bb) Section 59-12-2402.
+104 (9) "Aircraft" means the same as that term is defined in Section 72-10-102.
+105 (10) "Aircraft maintenance, repair, and overhaul provider" means a business entity:
+106 (a) except for:
+107 (i) an airline as defined in Section 59-2-102; or
+108 (ii) an affiliated group, as defined in Section 59-7-101, except that "affiliated group"
+109 includes a corporation that is qualified to do business but is not otherwise doing
+110 business in the state, of an airline; and
+111 (b) that has the workers, expertise, and facilities to perform the following, regardless of
+112 whether the business entity performs the following in this state:
+113 (i) check, diagnose, overhaul, and repair:
+114 (A) an onboard system of a fixed wing turbine powered aircraft; and
+115 (B) the parts that comprise an onboard system of a fixed wing turbine powered
+116 aircraft;
+117 (ii) assemble, change, dismantle, inspect, and test a fixed wing turbine powered
+118 aircraft engine;
+119 (iii) perform at least the following maintenance on a fixed wing turbine powered
+120 aircraft:
+121 (A) an inspection;
+122 (B) a repair, including a structural repair or modification;
+123 (C) changing landing gear; and
+124 (D) addressing issues related to an aging fixed wing turbine powered aircraft;
+125 (iv) completely remove the existing paint of a fixed wing turbine powered aircraft
+126 and completely apply new paint to the fixed wing turbine powered aircraft; and
+127 (v) refurbish the interior of a fixed wing turbine powered aircraft in a manner that
+128 results in a change in the fixed wing turbine powered aircraft's certification
+129 requirements by the authority that certifies the fixed wing turbine powered aircraft.
+130 (11) "Alcoholic beverage" means a beverage that:
+131 (a) is suitable for human consumption; and
+132 (b) contains .5% or more alcohol by volume.
+- 4 -
+
+12-11 09:33 S.B. 62
+133 (12) "Alternative energy" means:
+134 (a) biomass energy;
+135 (b) geothermal energy;
+136 (c) hydroelectric energy;
+137 (d) solar energy;
+138 (e) wind energy; or
+139 (f) energy that is derived from:
+140 (i) coal-to-liquids;
+141 (ii) nuclear fuel;
+142 (iii) oil-impregnated diatomaceous earth;
+143 (iv) oil sands;
+144 (v) oil shale;
+145 (vi) petroleum coke; or
+146 (vii) waste heat from:
+147 (A) an industrial facility; or
+148 (B) a power station in which an electric generator is driven through a process in
+149 which water is heated, turns into steam, and spins a steam turbine.
+150 (13)(a) Subject to Subsection (13)(b), "alternative energy electricity production facility"
+151 means a facility that:
+152 (i) uses alternative energy to produce electricity; and
+153 (ii) has a production capacity of two megawatts or greater.
+154 (b) A facility is an alternative energy electricity production facility regardless of whether
+155 the facility is:
+156 (i) connected to an electric grid; or
+157 (ii) located on the premises of an electricity consumer.
+158 (14)(a) "Ancillary service" means a service associated with, or incidental to, the
+159 provision of telecommunications service.
+160 (b) "Ancillary service" includes:
+161 (i) a conference bridging service;
+162 (ii) a detailed communications billing service;
+163 (iii) directory assistance;
+164 (iv) a vertical service; or
+165 (v) a voice mail service.
+166 (15) "Area agency on aging" means the same as that term is defined in Section 26B-6-101.
+- 5 -
+
+S.B. 62 12-11 09:33
+167 (16) "Assisted amusement device" means an amusement device, skill device, or ride device
+168 that is started and stopped by an individual:
+169 (a) who is not the purchaser or renter of the right to use or operate the amusement
+170 device, skill device, or ride device; and
+171 (b) at the direction of the seller of the right to use the amusement device, skill device, or
+172 ride device.
+173 (17) "Assisted cleaning or washing of tangible personal property" means cleaning or
+174 washing of tangible personal property if the cleaning or washing labor is primarily
+175 performed by an individual:
+176 (a) who is not the purchaser of the cleaning or washing of the tangible personal property;
+177 and
+178 (b) at the direction of the seller of the cleaning or washing of the tangible personal
+179 property.
+180 (18) "Authorized carrier" means:
+181 (a) in the case of vehicles operated over public highways, the holder of credentials
+182 indicating that the vehicle is or will be operated in accordance with both the
+183 International Registration Plan and the International Fuel Tax Agreement;
+184 (b) in the case of aircraft, the holder of a Federal Aviation Administration operating
+185 certificate or air carrier's operating certificate; or
+186 (c) in the case of locomotives, freight cars, railroad work equipment, or other rolling
+187 stock, a person who uses locomotives, freight cars, railroad work equipment, or other
+188 rolling stock in more than one state.
+189 (19)(a) "Biomass energy" means any of the following that is used as the primary source
+190 of energy to produce fuel or electricity:
+191 (i) material from a plant or tree; or
+192 (ii) other organic matter that is available on a renewable basis, including:
+193 (A) slash and brush from forests and woodlands;
+194 (B) animal waste;
+195 (C) waste vegetable oil;
+196 (D) methane or synthetic gas produced at a landfill, as a byproduct of the
+197 treatment of wastewater residuals, or through the conversion of a waste
+198 material through a nonincineration, thermal conversion process;
+199 (E) aquatic plants; and
+200 (F) agricultural products.
+- 6 -
+
+12-11 09:33 S.B. 62
+201 (b) "Biomass energy" does not include:
+202 (i) black liquor; or
+203 (ii) treated woods.
+204 (20)(a) "Bundled transaction" means the sale of two or more items of tangible personal
+205 property, products, or services if the tangible personal property, products, or services
+206 are:
+207 (i) distinct and identifiable; and
+208 (ii) sold for one nonitemized price.
+209 (b) "Bundled transaction" does not include:
+210 (i) the sale of tangible personal property if the sales price varies, or is negotiable, on
+211 the basis of the selection by the purchaser of the items of tangible personal
+212 property included in the transaction;
+213 (ii) the sale of real property;
+214 (iii) the sale of services to real property;
+215 (iv) the retail sale of tangible personal property and a service if:
+216 (A) the tangible personal property:
+217 (I) is essential to the use of the service; and
+218 (II) is provided exclusively in connection with the service; and
+219 (B) the service is the true object of the transaction;
+220 (v) the retail sale of two services if:
+221 (A) one service is provided that is essential to the use or receipt of a second
+222 service;
+223 (B) the first service is provided exclusively in connection with the second service;
+224 and
+225 (C) the second service is the true object of the transaction;
+226 (vi) a transaction that includes tangible personal property or a product subject to
+227 taxation under this chapter and tangible personal property or a product that is not
+228 subject to taxation under this chapter if the:
+229 (A) seller's purchase price of the tangible personal property or product subject to
+230 taxation under this chapter is de minimis; or
+231 (B) seller's sales price of the tangible personal property or product subject to
+232 taxation under this chapter is de minimis; and
+233 (vii) the retail sale of tangible personal property that is not subject to taxation under
+234 this chapter and tangible personal property that is subject to taxation under this
+- 7 -
+
+S.B. 62 12-11 09:33
+235 chapter if:
+236 (A) that retail sale includes:
+237 (I) food and food ingredients;
+238 (II) a drug;
+239 (III) durable medical equipment;
+240 (IV) mobility enhancing equipment;
+241 (V) an over-the-counter drug;
+242 (VI) a prosthetic device; or
+243 (VII) a medical supply; and
+244 (B) subject to Subsection (20)(f):
+245 (I) the seller's purchase price of the tangible personal property subject to
+246 taxation under this chapter is 50% or less of the seller's total purchase price
+247 of that retail sale; or
+248 (II) the seller's sales price of the tangible personal property subject to taxation
+249 under this chapter is 50% or less of the seller's total sales price of that retail
+250 sale.
+251 (c)(i) For purposes of Subsection (20)(a)(i), tangible personal property, a product, or
+252 a service that is distinct and identifiable does not include:
+253 (A) packaging that:
+254 (I) accompanies the sale of the tangible personal property, product, or service;
+255 and
+256 (II) is incidental or immaterial to the sale of the tangible personal property,
+257 product, or service;
+258 (B) tangible personal property, a product, or a service provided free of charge with
+259 the purchase of another item of tangible personal property, a product, or a
+260 service; or
+261 (C) an item of tangible personal property, a product, or a service included in the
+262 definition of "purchase price."
+263 (ii) For purposes of Subsection (20)(c)(i)(B), an item of tangible personal property, a
+264 product, or a service is provided free of charge with the purchase of another item
+265 of tangible personal property, a product, or a service if the sales price of the
+266 purchased item of tangible personal property, product, or service does not vary
+267 depending on the inclusion of the tangible personal property, product, or service
+268 provided free of charge.
+- 8 -
+
+12-11 09:33 S.B. 62
+269 (d)(i) For purposes of Subsection (20)(a)(ii), property sold for one nonitemized price
+270 does not include a price that is separately identified by tangible personal property,
+271 product, or service on the following, regardless of whether the following is in
+272 paper format or electronic format:
+273 (A) a binding sales document; or
+274 (B) another supporting sales-related document that is available to a purchaser.
+275 (ii) For purposes of Subsection (20)(d)(i), a binding sales document or another
+276 supporting sales-related document that is available to a purchaser includes:
+277 (A) a bill of sale;
+278 (B) a contract;
+279 (C) an invoice;
+280 (D) a lease agreement;
+281 (E) a periodic notice of rates and services;
+282 (F) a price list;
+283 (G) a rate card;
+284 (H) a receipt; or
+285 (I) a service agreement.
+286 (e)(i) For purposes of Subsection (20)(b)(vi), the sales price of tangible personal
+287 property or a product subject to taxation under this chapter is de minimis if:
+288 (A) the seller's purchase price of the tangible personal property or product is 10%
+289 or less of the seller's total purchase price of the bundled transaction; or
+290 (B) the seller's sales price of the tangible personal property or product is 10% or
+291 less of the seller's total sales price of the bundled transaction.
+292 (ii) For purposes of Subsection (20)(b)(vi), a seller:
+293 (A) shall use the seller's purchase price or the seller's sales price to determine if
+294 the purchase price or sales price of the tangible personal property or product
+295 subject to taxation under this chapter is de minimis; and
+296 (B) may not use a combination of the seller's purchase price and the seller's sales
+297 price to determine if the purchase price or sales price of the tangible personal
+298 property or product subject to taxation under this chapter is de minimis.
+299 (iii) For purposes of Subsection (20)(b)(vi), a seller shall use the full term of a service
+300 contract to determine if the sales price of tangible personal property or a product is
+301 de minimis.
+302 (f) For purposes of Subsection (20)(b)(vii)(B), a seller may not use a combination of the
+- 9 -
+
+S.B. 62 12-11 09:33
+303 seller's purchase price and the seller's sales price to determine if tangible personal
+304 property subject to taxation under this chapter is 50% or less of the seller's total
+305 purchase price or sales price of that retail sale.
+306 (21) "Car sharing" means the same as that term is defined in Section 13-48a-101.
+307 (22) "Car-sharing program" means the same as that term is defined in Section 13-48a-101.
+308 (23) "Certified automated system" means software certified by the governing board of the
+309 agreement that:
+310 (a) calculates the agreement sales and use tax imposed within a local taxing jurisdiction:
+311 (i) on a transaction; and
+312 (ii) in the states that are members of the agreement;
+313 (b) determines the amount of agreement sales and use tax to remit to a state that is a
+314 member of the agreement; and
+315 (c) maintains a record of the transaction described in Subsection (23)(a)(i).
+316 (24) "Certified service provider" means an agent certified:
+317 (a) by the governing board of the agreement; and
+318 (b) to perform a seller's sales and use tax functions for an agreement sales and use tax, as
+319 outlined in the contract between the governing board of the agreement and the
+320 certified service provider, other than the seller's obligation under Section 59-12-124
+321 to remit a tax on the seller's own purchases.
+322 (25)(a) Subject to Subsection (25)(b), "clothing" means all human wearing apparel
+323 suitable for general use.
+324 (b) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+325 commission shall make rules:
+326 (i) listing the items that constitute "clothing"; and
+327 (ii) that are consistent with the list of items that constitute "clothing" under the
+328 agreement.
+329 (26) "Coal-to-liquid" means the process of converting coal into a liquid synthetic fuel.
+330 (27) "Commercial use" means the use of gas, electricity, heat, coal, fuel oil, or other fuels
+331 that does not constitute industrial use under Subsection (62) or residential use under
+332 Subsection (118).
+333 (28)(a) "Common carrier" means a person engaged in or transacting the business of
+334 transporting passengers, freight, merchandise, or other property for hire within this
+335 state.
+336 (b)(i) "Common carrier" does not include a person that, at the time the person is
+- 10 -
+
+12-11 09:33 S.B. 62
+337 traveling to or from that person's place of employment, transports a passenger to
+338 or from the passenger's place of employment.
+339 (ii) For purposes of Subsection (28)(b)(i), in accordance with Title 63G, Chapter 3,
+340 Utah Administrative Rulemaking Act, the commission may make rules defining
+341 what constitutes a person's place of employment.
+342 (c) "Common carrier" does not include a person that provides transportation network
+343 services, as defined in Section 13-51-102.
+344 (29) "Component part" includes:
+345 (a) poultry, dairy, and other livestock feed, and their components;
+346 (b) baling ties and twine used in the baling of hay and straw;
+347 (c) fuel used for providing temperature control of orchards and commercial greenhouses
+348 doing a majority of their business in wholesale sales, and for providing power for
+349 off-highway type farm machinery; and
+350 (d) feed, seeds, and seedlings.
+351 (30) "Computer" means an electronic device that accepts information:
+352 (a)(i) in digital form; or
+353 (ii) in a form similar to digital form; and
+354 (b) manipulates that information for a result based on a sequence of instructions.
+355 (31) "Computer software" means a set of coded instructions designed to cause:
+356 (a) a computer to perform a task; or
+357 (b) automatic data processing equipment to perform a task.
+358 (32) "Computer software maintenance contract" means a contract that obligates a seller of
+359 computer software to provide a customer with:
+360 (a) future updates or upgrades to computer software;
+361 (b) support services with respect to computer software; or
+362 (c) a combination of Subsections (32)(a) and (b).
+363 (33)(a) "Conference bridging service" means an ancillary service that links two or more
+364 participants of an audio conference call or video conference call.
+365 (b) "Conference bridging service" may include providing a telephone number as part of
+366 the ancillary service described in Subsection (33)(a).
+367 (c) "Conference bridging service" does not include a telecommunications service used to
+368 reach the ancillary service described in Subsection (33)(a).
+369 (34) "Construction materials" means any tangible personal property that will be converted
+370 into real property.
+- 11 -
+
+S.B. 62 12-11 09:33
+371 (35) "Delivered electronically" means delivered to a purchaser by means other than tangible
+372 storage media.
+373 (36)(a) "Delivery charge" means a charge:
+374 (i) by a seller of:
+375 (A) tangible personal property;
+376 (B) a product transferred electronically; or
+377 (C) a service; and
+378 (ii) for preparation and delivery of the tangible personal property, product transferred
+379 electronically, or services described in Subsection (36)(a)(i) to a location
+380 designated by the purchaser.
+381 (b) "Delivery charge" includes a charge for the following:
+382 (i) transportation;
+383 (ii) shipping;
+384 (iii) postage;
+385 (iv) handling;
+386 (v) crating; or
+387 (vi) packing.
+388 (37) "Detailed telecommunications billing service" means an ancillary service of separately
+389 stating information pertaining to individual calls on a customer's billing statement.
+390 (38) "Dietary supplement" means a product, other than tobacco, that:
+391 (a) is intended to supplement the diet;
+392 (b) contains one or more of the following dietary ingredients:
+393 (i) a vitamin;
+394 (ii) a mineral;
+395 (iii) an herb or other botanical;
+396 (iv) an amino acid;
+397 (v) a dietary substance for use by humans to supplement the diet by increasing the
+398 total dietary intake; or
+399 (vi) a concentrate, metabolite, constituent, extract, or combination of any ingredient
+400 described in Subsections (38)(b)(i) through (v);
+401 (c)(i) except as provided in Subsection (38)(c)(ii), is intended for ingestion in:
+402 (A) tablet form;
+403 (B) capsule form;
+404 (C) powder form;
+- 12 -
+
+12-11 09:33 S.B. 62
+405 (D) softgel form;
+406 (E) gelcap form; or
+407 (F) liquid form; or
+408 (ii) if the product is not intended for ingestion in a form described in Subsections
+409 (38)(c)(i)(A) through (F), is not represented:
+410 (A) as conventional food; and
+411 (B) for use as a sole item of:
+412 (I) a meal; or
+413 (II) the diet; and
+414 (d) is required to be labeled as a dietary supplement:
+415 (i) identifiable by the "Supplemental Facts" box found on the label; and
+416 (ii) as required by 21 C.F.R. Sec. 101.36.
+417 (39)(a) "Digital audio work" means a work that results from the fixation of a series of
+418 musical, spoken, or other sounds.
+419 (b) "Digital audio work" includes a ringtone.
+420 (40) "Digital audio-visual work" means a series of related images which, when shown in
+421 succession, imparts an impression of motion, together with accompanying sounds, if any.
+422 (41) "Digital book" means a work that is generally recognized in the ordinary and usual
+423 sense as a book.
+424 (42)(a) "Direct mail" means printed material delivered or distributed by United States
+425 mail or other delivery service:
+426 (i) to:
+427 (A) a mass audience; or
+428 (B) addressees on a mailing list provided:
+429 (I) by a purchaser of the mailing list; or
+430 (II) at the discretion of the purchaser of the mailing list; and
+431 (ii) if the cost of the printed material is not billed directly to the recipients.
+432 (b) "Direct mail" includes tangible personal property supplied directly or indirectly by a
+433 purchaser to a seller of direct mail for inclusion in a package containing the printed
+434 material.
+435 (c) "Direct mail" does not include multiple items of printed material delivered to a single
+436 address.
+437 (43) "Directory assistance" means an ancillary service of providing:
+438 (a) address information; or
+- 13 -
+
+S.B. 62 12-11 09:33
+439 (b) telephone number information.
+440 (44)(a) "Disposable home medical equipment or supplies" means medical equipment or
+441 supplies that:
+442 (i) cannot withstand repeated use; and
+443 (ii) are purchased by, for, or on behalf of a person other than:
+444 (A) a health care facility as defined in Section 26B-2-201;
+445 (B) a health care provider as defined in Section 78B-3-403;
+446 (C) an office of a health care provider described in Subsection (44)(a)(ii)(B); or
+447 (D) a person similar to a person described in Subsections (44)(a)(ii)(A) through
+448 (C).
+449 (b) "Disposable home medical equipment or supplies" does not include:
+450 (i) a drug;
+451 (ii) durable medical equipment;
+452 (iii) a hearing aid;
+453 (iv) a hearing aid accessory;
+454 (v) mobility enhancing equipment; or
+455 (vi) tangible personal property used to correct impaired vision, including:
+456 (A) eyeglasses; or
+457 (B) contact lenses.
+458 (c) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+459 commission may by rule define what constitutes medical equipment or supplies.
+460 (45) "Drilling equipment manufacturer" means a facility:
+461 (a) located in the state;
+462 (b) with respect to which 51% or more of the manufacturing activities of the facility
+463 consist of manufacturing component parts of drilling equipment;
+464 (c) that uses pressure of 800,000 or more pounds per square inch as part of the
+465 manufacturing process; and
+466 (d) that uses a temperature of 2,000 or more degrees Fahrenheit as part of the
+467 manufacturing process.
+468 (46)(a) "Drug" means a compound, substance, or preparation, or a component of a
+469 compound, substance, or preparation that is:
+470 (i) recognized in:
+471 (A) the official United States Pharmacopoeia;
+472 (B) the official Homeopathic Pharmacopoeia of the United States;
+- 14 -
+
+12-11 09:33 S.B. 62
+473 (C) the official National Formulary; or
+474 (D) a supplement to a publication listed in Subsections (46)(a)(i)(A) through (C);
+475 (ii) intended for use in the:
+476 (A) diagnosis of disease;
+477 (B) cure of disease;
+478 (C) mitigation of disease;
+479 (D) treatment of disease; or
+480 (E) prevention of disease; or
+481 (iii) intended to affect:
+482 (A) the structure of the body; or
+483 (B) any function of the body.
+484 (b) "Drug" does not include:
+485 (i) food and food ingredients;
+486 (ii) a dietary supplement;
+487 (iii) an alcoholic beverage; or
+488 (iv) a prosthetic device.
+489 (47)(a) "Durable medical equipment" means equipment that:
+490 (i) can withstand repeated use;
+491 (ii) is primarily and customarily used to serve a medical purpose;
+492 (iii) generally is not useful to a person in the absence of illness or injury; and
+493 (iv) is not worn in or on the body.
+494 (b) "Durable medical equipment" includes parts used in the repair or replacement of the
+495 equipment described in Subsection (47)(a).
+496 (c) "Durable medical equipment" does not include mobility enhancing equipment.
+497 (48) "Electronic" means:
+498 (a) relating to technology; and
+499 (b) having:
+500 (i) electrical capabilities;
+501 (ii) digital capabilities;
+502 (iii) magnetic capabilities;
+503 (iv) wireless capabilities;
+504 (v) optical capabilities;
+505 (vi) electromagnetic capabilities; or
+506 (vii) capabilities similar to Subsections (48)(b)(i) through (vi).
+- 15 -
+
+S.B. 62 12-11 09:33
+507 (49) "Electronic financial payment service" means an establishment:
+508 (a) within NAICS Code 522320, Financial Transactions Processing, Reserve, and
+509 Clearinghouse Activities, of the 2012 North American Industry Classification System
+510 of the federal Executive Office of the President, Office of Management and Budget;
+511 and
+512 (b) that performs electronic financial payment services.
+513 (50) "Employee" means the same as that term is defined in Section 59-10-401.
+514 (51) "Fixed guideway" means a public transit facility that uses and occupies:
+515 (a) rail for the use of public transit; or
+516 (b) a separate right-of-way for the use of public transit.
+517 (52) "Fixed wing turbine powered aircraft" means an aircraft that:
+518 (a) is powered by turbine engines;
+519 (b) operates on jet fuel; and
+520 (c) has wings that are permanently attached to the fuselage of the aircraft.
+521 (53) "Fixed wireless service" means a telecommunications service that provides radio
+522 communication between fixed points.
+523 (54)(a) "Food and food ingredients" means substances:
+524 (i) regardless of whether the substances are in:
+525 (A) liquid form;
+526 (B) concentrated form;
+527 (C) solid form;
+528 (D) frozen form;
+529 (E) dried form; or
+530 (F) dehydrated form; and
+531 (ii) that are:
+532 (A) sold for:
+533 (I) ingestion by humans; or
+534 (II) chewing by humans; and
+535 (B) consumed for the substance's:
+536 (I) taste; or
+537 (II) nutritional value.
+538 (b) "Food and food ingredients" includes an item described in Subsection (101)(b)(iii).
+539 (c) "Food and food ingredients" does not include:
+540 (i) an alcoholic beverage;
+- 16 -
+
+12-11 09:33 S.B. 62
+541 (ii) tobacco; or
+542 (iii) prepared food.
+543 (55)(a) "Fundraising sales" means sales:
+544 (i)(A) made by a school; or
+545 (B) made by a school student;
+546 (ii) that are for the purpose of raising funds for the school to purchase equipment,
+547 materials, or provide transportation; and
+548 (iii) that are part of an officially sanctioned school activity.
+549 (b) For purposes of Subsection (55)(a)(iii), "officially sanctioned school activity" means
+550 a school activity:
+551 (i) that is conducted in accordance with a formal policy adopted by the school or
+552 school district governing the authorization and supervision of fundraising
+553 activities;
+554 (ii) that does not directly or indirectly compensate an individual teacher or other
+555 educational personnel by direct payment, commissions, or payment in kind; and
+556 (iii) the net or gross revenue from which is deposited in a dedicated account
+557 controlled by the school or school district.
+558 (56) "Geothermal energy" means energy contained in heat that continuously flows outward
+559 from the earth that is used as the sole source of energy to produce electricity.
+560 (57) "Governing board of the agreement" means the governing board of the agreement that
+561 is:
+562 (a) authorized to administer the agreement; and
+563 (b) established in accordance with the agreement.
+564 (58)(a) For purposes of Subsection 59-12-104(41), "governmental entity" means:
+565 (i) the executive branch of the state, including all departments, institutions, boards,
+566 divisions, bureaus, offices, commissions, and committees;
+567 (ii) the judicial branch of the state, including the courts, the Judicial Council, the
+568 Administrative Office of the Courts, and similar administrative units in the
+569 judicial branch;
+570 (iii) the legislative branch of the state, including the House of Representatives, the
+571 Senate, the Office of Legislative Services, the Office of Legislative Research and
+572 General Counsel, the Office of the Legislative Auditor General, and the Office of
+573 the Legislative Fiscal Analyst;
+574 (iv) the National Guard;
+- 17 -
+
+S.B. 62 12-11 09:33
+575 (v) an independent entity as defined in Section 63E-1-102; or
+576 (vi) a political subdivision as defined in Section 17B-1-102.
+577 (b) "Governmental entity" does not include the state systems of public and higher
+578 education, including:
+579 (i) a school;
+580 (ii) the State Board of Education;
+581 (iii) the Utah Board of Higher Education; or
+582 (iv) an institution of higher education listed in Section 53H-1-102.
+583 (59) "Home cook" means an individual who prepares food and food ingredients or prepared
+584 food exclusively in a private, noncommercial home kitchen.
+585 (60) "Hydroelectric energy" means water used as the sole source of energy to produce
+586 electricity.
+587 (61) "Individual-owned shared vehicle" means the same as that term is defined in Section
+588 13-48a-101.
+589 (62) "Industrial use" means the use of natural gas, electricity, heat, coal, fuel oil, or other
+590 fuels:
+591 (a) in mining or extraction of minerals;
+592 (b) in agricultural operations to produce an agricultural product up to the time of harvest
+593 or placing the agricultural product into a storage facility, including:
+594 (i) commercial greenhouses;
+595 (ii) irrigation pumps;
+596 (iii) farm machinery;
+597 (iv) implements of husbandry as defined in Section 41-1a-102 that are not registered
+598 under Title 41, Chapter 1a, Part 2, Registration; and
+599 (v) other farming activities;
+600 (c) in manufacturing tangible personal property at an establishment described in:
+601 (i) SIC Codes 2000 to 3999 of the 1987 Standard Industrial Classification Manual of
+602 the federal Executive Office of the President, Office of Management and Budget;
+603 or
+604 (ii) a NAICS code within NAICS Sector 31-33, Manufacturing, of the 2017 North
+605 American Industry Classification System of the federal Executive Office of the
+606 President, Office of Management and Budget;
+607 (d) by a scrap recycler if:
+608 (i) from a fixed location, the scrap recycler utilizes machinery or equipment to
+- 18 -
+
+12-11 09:33 S.B. 62
+609 process one or more of the following items into prepared grades of processed
+610 materials for use in new products:
+611 (A) iron;
+612 (B) steel;
+613 (C) nonferrous metal;
+614 (D) paper;
+615 (E) glass;
+616 (F) plastic;
+617 (G) textile; or
+618 (H) rubber; and
+619 (ii) the new products under Subsection (62)(d)(i) would otherwise be made with
+620 nonrecycled materials; or
+621 (e) in producing a form of energy or steam described in Subsection 54-2-1(3)(a) by a
+622 cogeneration facility as defined in Section 54-2-1.
+623 (63)(a) "Installation charge" means a charge for installing:
+624 (i) tangible personal property; or
+625 (ii) a product transferred electronically.
+626 (b) "Installation charge" does not include a charge for:
+627 (i) repairs or renovations of:
+628 (A) tangible personal property; or
+629 (B) a product transferred electronically; or
+630 (ii) attaching tangible personal property or a product transferred electronically:
+631 (A) to other tangible personal property; and
+632 (B) as part of a manufacturing or fabrication process.
+633 (64) "Institution of higher education" means an institution of higher education listed in
+634 Section 53H-1-102.
+635 (65)(a) "Lease" or "rental" means a transfer of possession or control of tangible personal
+636 property or a product transferred electronically for:
+637 (i)(A) a fixed term; or
+638 (B) an indeterminate term; and
+639 (ii) consideration.
+640 (b) "Lease" or "rental" includes:
+641 (i) an agreement covering a motor vehicle and trailer if the amount of consideration
+642 may be increased or decreased by reference to the amount realized upon sale or
+- 19 -
+
+S.B. 62 12-11 09:33
+643 disposition of the property as defined in Section 7701(h)(1), Internal Revenue
+644 Code; and
+645 (ii) car sharing.
+646 (c) "Lease" or "rental" does not include:
+647 (i) a transfer of possession or control of property under a security agreement or
+648 deferred payment plan that requires the transfer of title upon completion of the
+649 required payments;
+650 (ii) a transfer of possession or control of property under an agreement that requires
+651 the transfer of title:
+652 (A) upon completion of required payments; and
+653 (B) if the payment of an option price does not exceed the greater of:
+654 (I) $100; or
+655 (II) 1% of the total required payments; or
+656 (iii) providing tangible personal property along with an operator for a fixed period of
+657 time or an indeterminate period of time if the operator is necessary for equipment
+658 to perform as designed.
+659 (d) For purposes of Subsection (65)(c)(iii), an operator is necessary for equipment to
+660 perform as designed if the operator's duties exceed the:
+661 (i) set-up of tangible personal property;
+662 (ii) maintenance of tangible personal property; or
+663 (iii) inspection of tangible personal property.
+664 (66) "Lesson" means a fixed period of time for the duration of which a trained instructor:
+665 (a) is present with a student in person or by video; and
+666 (b) actively instructs the student, including by providing observation or feedback.
+667 (67) "Life science establishment" means an establishment in this state that is classified
+668 under the following NAICS codes of the 2007 North American Industry Classification
+669 System of the federal Executive Office of the President, Office of Management and
+670 Budget:
+671 (a) NAICS Code 33911, Medical Equipment and Supplies Manufacturing;
+672 (b) NAICS Code 334510, Electromedical and Electrotherapeutic Apparatus
+673 Manufacturing; or
+674 (c) NAICS Code 334517, Irradiation Apparatus Manufacturing.
+675 (68) "Life science research and development facility" means a facility owned, leased, or
+676 rented by a life science establishment if research and development is performed in 51%
+- 20 -
+
+12-11 09:33 S.B. 62
+677 or more of the total area of the facility.
+678 (69) "Load and leave" means delivery to a purchaser by use of a tangible storage media if
+679 the tangible storage media is not physically transferred to the purchaser.
+680 (70) "Local taxing jurisdiction" means a:
+681 (a) county that is authorized to impose an agreement sales and use tax;
+682 (b) city that is authorized to impose an agreement sales and use tax; or
+683 (c) town that is authorized to impose an agreement sales and use tax.
+684 (71) "Manufactured home" means the same as that term is defined in Section 15A-1-302.
+685 (72) "Manufacturing facility" means:
+686 (a) an establishment described in:
+687 (i) SIC Codes 2000 to 3999 of the 1987 Standard Industrial Classification Manual of
+688 the federal Executive Office of the President, Office of Management and Budget;
+689 or
+690 (ii) a NAICS code within NAICS Sector 31-33, Manufacturing, of the 2017 North
+691 American Industry Classification System of the federal Executive Office of the
+692 President, Office of Management and Budget;
+693 (b) a scrap recycler if:
+694 (i) from a fixed location, the scrap recycler utilizes machinery or equipment to
+695 process one or more of the following items into prepared grades of processed
+696 materials for use in new products:
+697 (A) iron;
+698 (B) steel;
+699 (C) nonferrous metal;
+700 (D) paper;
+701 (E) glass;
+702 (F) plastic;
+703 (G) textile; or
+704 (H) rubber; and
+705 (ii) the new products under Subsection (72)(b)(i) would otherwise be made with
+706 nonrecycled materials; or
+707 (c) a cogeneration facility as defined in Section 54-2-1 if the cogeneration facility is
+708 placed in service on or after May 1, 2006.
+709 (73)(a) "Marketplace" means a physical or electronic place, platform, or forum where
+710 tangible personal property, a product transferred electronically, or a service is offered
+- 21 -
+
+S.B. 62 12-11 09:33
+711 for sale.
+712 (b) "Marketplace" includes a store, a booth, an Internet website, a catalog, or a dedicated
+713 sales software application.
+714 (74)(a) "Marketplace facilitator" means a person, including an affiliate of the person,
+715 that enters into a contract, an agreement, or otherwise with sellers, for consideration,
+716 to facilitate the sale of a seller's product through a marketplace that the person owns,
+717 operates, or controls and that directly or indirectly:
+718 (i) does any of the following:
+719 (A) lists, makes available, or advertises tangible personal property, a product
+720 transferred electronically, or a service for sale by a marketplace seller on a
+721 marketplace that the person owns, operates, or controls;
+722 (B) facilitates the sale of a marketplace seller's tangible personal property, product
+723 transferred electronically, or service by transmitting or otherwise
+724 communicating an offer or acceptance of a retail sale between the marketplace
+725 seller and a purchaser using the marketplace;
+726 (C) owns, rents, licenses, makes available, or operates any electronic or physical
+727 infrastructure or any property, process, method, copyright, trademark, or patent
+728 that connects a marketplace seller to a purchaser for the purpose of making a
+729 retail sale of tangible personal property, a product transferred electronically, or
+730 a service;
+731 (D) provides a marketplace for making, or otherwise facilitates, a retail sale of
+732 tangible personal property, a product transferred electronically, or a service,
+733 regardless of ownership or control of the tangible personal property, the
+734 product transferred electronically, or the service that is the subject of the retail
+735 sale;
+736 (E) provides software development or research and development activities related
+737 to any activity described in this Subsection (74)(a)(i), if the software
+738 development or research and development activity is directly related to the
+739 person's marketplace;
+740 (F) provides or offers fulfillment or storage services for a marketplace seller;
+741 (G) sets prices for the sale of tangible personal property, a product transferred
+742 electronically, or a service by a marketplace seller;
+743 (H) provides or offers customer service to a marketplace seller or a marketplace
+744 seller's purchaser or accepts or assists with taking orders, returns, or exchanges
+- 22 -
+
+12-11 09:33 S.B. 62
+745 of tangible personal property, a product transferred electronically, or a service
+746 sold by a marketplace seller on the person's marketplace; or
+747 (I) brands or otherwise identifies sales as those of the person; and
+748 (ii) does any of the following:
+749 (A) collects the sales price or purchase price of a retail sale of tangible personal
+750 property, a product transferred electronically, or a service;
+751 (B) provides payment processing services for a retail sale of tangible personal
+752 property, a product transferred electronically, or a service;
+753 (C) charges, collects, or otherwise receives a selling fee, listing fee, referral fee,
+754 closing fee, a fee for inserting or making available tangible personal property, a
+755 product transferred electronically, or a service on the person's marketplace, or
+756 other consideration for the facilitation of a retail sale of tangible personal
+757 property, a product transferred electronically, or a service, regardless of
+758 ownership or control of the tangible personal property, the product transferred
+759 electronically, or the service that is the subject of the retail sale;
+760 (D) through terms and conditions, an agreement, or another arrangement with a
+761 third person, collects payment from a purchase for a retail sale of tangible
+762 personal property, a product transferred electronically, or a service and
+763 transmits that payment to the marketplace seller, regardless of whether the
+764 third person receives compensation or other consideration in exchange for the
+765 service; or
+766 (E) provides a virtual currency for a purchaser to use to purchase tangible personal
+767 property, a product transferred electronically, or service offered for sale.
+768 (b) "Marketplace facilitator" does not include:
+769 (i) a person that only provides payment processing services; or
+770 (ii) a person described in Subsection (74)(a) to the extent the person is facilitating a
+771 sale for a seller that is a restaurant as defined in Section 59-12-602.
+772 (75) "Marketplace seller" means a seller that makes one or more retail sales through a
+773 marketplace that a marketplace facilitator owns, operates, or controls, regardless of
+774 whether the seller is required to be registered to collect and remit the tax under this part.
+775 (76) "Member of the immediate family of the producer" means a person who is related to a
+776 producer described in Subsection 59-12-104(20)(a) as a:
+777 (a) child or stepchild, regardless of whether the child or stepchild is:
+778 (i) an adopted child or adopted stepchild; or
+- 23 -
+
+S.B. 62 12-11 09:33
+779 (ii) a foster child or foster stepchild;
+780 (b) grandchild or stepgrandchild;
+781 (c) grandparent or stepgrandparent;
+782 (d) nephew or stepnephew;
+783 (e) niece or stepniece;
+784 (f) parent or stepparent;
+785 (g) sibling or stepsibling;
+786 (h) spouse;
+787 (i) person who is the spouse of a person described in Subsections (76)(a) through (g); or
+788 (j) person similar to a person described in Subsections (76)(a) through (i) as determined
+789 by the commission by rule made in accordance with Title 63G, Chapter 3, Utah
+790 Administrative Rulemaking Act.
+791 (77) "Mobile home" means the same as that term is defined in Section 15A-1-302.
+792 (78) "Mobile telecommunications service" means the same as that term is defined in the
+793 Mobile Telecommunications Sourcing Act, 4 U.S.C. Sec. 124.
+794 (79)(a) "Mobile wireless service" means a telecommunications service, regardless of the
+795 technology used, if:
+796 (i) the origination point of the conveyance, routing, or transmission is not fixed;
+797 (ii) the termination point of the conveyance, routing, or transmission is not fixed; or
+798 (iii) the origination point described in Subsection (79)(a)(i) and the termination point
+799 described in Subsection (79)(a)(ii) are not fixed.
+800 (b) "Mobile wireless service" includes a telecommunications service that is provided by
+801 a commercial mobile radio service provider.
+802 (c) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+803 commission may by rule define "commercial mobile radio service provider."
+804 (80)(a) "Mobility enhancing equipment" means equipment that is:
+805 (i) primarily and customarily used to provide or increase the ability to move from one
+806 place to another;
+807 (ii) appropriate for use in a:
+808 (A) home; or
+809 (B) motor vehicle; and
+810 (iii) not generally used by persons with normal mobility.
+811 (b) "Mobility enhancing equipment" includes parts used in the repair or replacement of
+812 the equipment described in Subsection (80)(a).
+- 24 -
+
+12-11 09:33 S.B. 62
+813 (c) "Mobility enhancing equipment" does not include:
+814 (i) a motor vehicle;
+815 (ii) equipment on a motor vehicle if that equipment is normally provided by the
+816 motor vehicle manufacturer;
+817 (iii) durable medical equipment; or
+818 (iv) a prosthetic device.
+819 (81) "Model 1 seller" means a seller registered under the agreement that has selected a
+820 certified service provider as the seller's agent to perform the seller's sales and use tax
+821 functions for agreement sales and use taxes, as outlined in the contract between the
+822 governing board of the agreement and the certified service provider, other than the
+823 seller's obligation under Section 59-12-124 to remit a tax on the seller's own purchases.
+824 (82) "Model 2 seller" means a seller registered under the agreement that:
+825 (a) except as provided in Subsection (82)(b), has selected a certified automated system
+826 to perform the seller's sales tax functions for agreement sales and use taxes; and
+827 (b) retains responsibility for remitting all of the sales tax:
+828 (i) collected by the seller; and
+829 (ii) to the appropriate local taxing jurisdiction.
+830 (83)(a) Subject to Subsection (83)(b), "model 3 seller" means a seller registered under
+831 the agreement that has:
+832 (i) sales in at least five states that are members of the agreement;
+833 (ii) total annual sales revenue of at least $500,000,000;
+834 (iii) a proprietary system that calculates the amount of tax:
+835 (A) for an agreement sales and use tax; and
+836 (B) due to each local taxing jurisdiction; and
+837 (iv) entered into a performance agreement with the governing board of the agreement.
+838 (b) For purposes of Subsection (83)(a), "model 3 seller" includes an affiliated group of
+839 sellers using the same proprietary system.
+840 (84) "Model 4 seller" means a seller that is registered under the agreement and is not a
+841 model 1 seller, model 2 seller, or model 3 seller.
+842 (85) "Modular home" means a modular unit as defined in Section 15A-1-302.
+843 (86) "Motor vehicle" means the same as that term is defined in Section 41-1a-102.
+844 (87) "Oil sands" means impregnated bituminous sands that:
+845 (a) contain a heavy, thick form of petroleum that is released when heated, mixed with
+846 other hydrocarbons, or otherwise treated;
+- 25 -
+
+S.B. 62 12-11 09:33
+847 (b) yield mixtures of liquid hydrocarbon; and
+848 (c) require further processing other than mechanical blending before becoming finished
+849 petroleum products.
+850 (88) "Oil shale" means a group of fine black to dark brown shales containing kerogen
+851 material that yields petroleum upon heating and distillation.
+852 (89) "Optional computer software maintenance contract" means a computer software
+853 maintenance contract that a customer is not obligated to purchase as a condition to the
+854 retail sale of computer software.
+855 (90)(a) "Other fuels" means products that burn independently to produce heat or energy.
+856 (b) "Other fuels" includes oxygen when it is used in the manufacturing of tangible
+857 personal property.
+858 (91)(a) "Paging service" means a telecommunications service that provides transmission
+859 of a coded radio signal for the purpose of activating a specific pager.
+860 (b) For purposes of Subsection (91)(a), the transmission of a coded radio signal includes
+861 a transmission by message or sound.
+862 (92) "Pawn transaction" means the same as that term is defined in Section 13-32a-102.
+863 (93) "Pawnbroker" means the same as that term is defined in Section 13-32a-102.
+864 (94)(a) "Permanently attached to real property" means that for tangible personal property
+865 attached to real property:
+866 (i) the attachment of the tangible personal property to the real property:
+867 (A) is essential to the use of the tangible personal property; and
+868 (B) suggests that the tangible personal property will remain attached to the real
+869 property in the same place over the useful life of the tangible personal
+870 property; or
+871 (ii) if the tangible personal property is detached from the real property, the
+872 detachment would:
+873 (A) cause substantial damage to the tangible personal property; or
+874 (B) require substantial alteration or repair of the real property to which the
+875 tangible personal property is attached.
+876 (b) "Permanently attached to real property" includes:
+877 (i) the attachment of an accessory to the tangible personal property if the accessory is:
+878 (A) essential to the operation of the tangible personal property; and
+879 (B) attached only to facilitate the operation of the tangible personal property;
+880 (ii) a temporary detachment of tangible personal property from real property for a
+- 26 -
+
+12-11 09:33 S.B. 62
+881 repair or renovation if the repair or renovation is performed where the tangible
+882 personal property and real property are located; or
+883 (iii) property attached to oil, gas, or water pipelines, except for the property listed in
+884 Subsection (94)(c)(iii) or (iv).
+885 (c) "Permanently attached to real property" does not include:
+886 (i) the attachment of portable or movable tangible personal property to real property
+887 if that portable or movable tangible personal property is attached to real property
+888 only for:
+889 (A) convenience;
+890 (B) stability; or
+891 (C) for an obvious temporary purpose;
+892 (ii) the detachment of tangible personal property from real property except for the
+893 detachment described in Subsection (94)(b)(ii);
+894 (iii) an attachment of the following tangible personal property to real property if the
+895 attachment to real property is only through a line that supplies water, electricity,
+896 gas, telecommunications, cable, or supplies a similar item as determined by the
+897 commission by rule made in accordance with Title 63G, Chapter 3, Utah
+898 Administrative Rulemaking Act:
+899 (A) a computer;
+900 (B) a telephone;
+901 (C) a television; or
+902 (D) tangible personal property similar to Subsections (94)(c)(iii)(A) through (C)
+903 as determined by the commission by rule made in accordance with Title 63G,
+904 Chapter 3, Utah Administrative Rulemaking Act; or
+905 (iv) an item listed in Subsection (141)(c).
+906 (95) "Person" includes any individual, firm, partnership, joint venture, association,
+907 corporation, estate, trust, business trust, receiver, syndicate, this state, any county, city,
+908 municipality, district, or other local governmental entity of the state, or any group or
+909 combination acting as a unit.
+910 (96) "Place of primary use":
+911 (a) for telecommunications service other than mobile telecommunications service,
+912 means the street address representative of where the customer's use of the
+913 telecommunications service primarily occurs, which shall be:
+914 (i) the residential street address of the customer; or
+- 27 -
+
+S.B. 62 12-11 09:33
+915 (ii) the primary business street address of the customer; or
+916 (b) for mobile telecommunications service, means the same as that term is defined in the
+917 Mobile Telecommunications Sourcing Act, 4 U.S.C. Sec. 124.
+918 (97)(a) "Postpaid calling service" means a telecommunications service a person obtains
+919 by making a payment on a call-by-call basis:
+920 (i) through the use of a:
+921 (A) bank card;
+922 (B) credit card;
+923 (C) debit card; or
+924 (D) travel card; or
+925 (ii) by a charge made to a telephone number that is not associated with the origination
+926 or termination of the telecommunications service.
+927 (b) "Postpaid calling service" includes a service, except for a prepaid wireless calling
+928 service, that would be a prepaid wireless calling service if the service were
+929 exclusively a telecommunications service.
+930 (98) "Postproduction" means an activity related to the finishing or duplication of a medium
+931 described in Subsection 59-12-104(54)(a).
+932 (99) "Prepaid calling service" means a telecommunications service:
+933 (a) that allows a purchaser access to telecommunications service that is exclusively
+934 telecommunications service;
+935 (b) that:
+936 (i) is paid for in advance; and
+937 (ii) enables the origination of a call using an:
+938 (A) access number; or
+939 (B) authorization code;
+940 (c) that is dialed:
+941 (i) manually; or
+942 (ii) electronically; and
+943 (d) sold in predetermined units or dollars that decline:
+944 (i) by a known amount; and
+945 (ii) with use.
+946 (100) "Prepaid wireless calling service" means a telecommunications service:
+947 (a) that provides the right to utilize:
+948 (i) mobile wireless service; and
+- 28 -
+
+12-11 09:33 S.B. 62
+949 (ii) other service that is not a telecommunications service, including:
+950 (A) the download of a product transferred electronically;
+951 (B) a content service; or
+952 (C) an ancillary service;
+953 (b) that:
+954 (i) is paid for in advance; and
+955 (ii) enables the origination of a call using an:
+956 (A) access number; or
+957 (B) authorization code;
+958 (c) that is dialed:
+959 (i) manually; or
+960 (ii) electronically; and
+961 (d) sold in predetermined units or dollars that decline:
+962 (i) by a known amount; and
+963 (ii) with use.
+964 (101)(a) "Prepared food" means:
+965 (i) food:
+966 (A) sold in a heated state; or
+967 (B) heated by a seller;
+968 (ii) two or more food ingredients mixed or combined by the seller for sale as a single
+969 item; or
+970 (iii) except as provided in Subsection (101)(c), food sold with an eating utensil
+971 provided by the seller, including a:
+972 (A) plate;
+973 (B) knife;
+974 (C) fork;
+975 (D) spoon;
+976 (E) glass;
+977 (F) cup;
+978 (G) napkin; or
+979 (H) straw.
+980 (b) "Prepared food" does not include:
+981 (i) food that a seller only:
+982 (A) cuts;
+- 29 -
+
+S.B. 62 12-11 09:33
+983 (B) repackages; or
+984 (C) pasteurizes;
+985 (ii)(A) the following:
+986 (I) raw egg;
+987 (II) raw fish;
+988 (III) raw meat;
+989 (IV) raw poultry; or
+990 (V) a food containing an item described in Subsections (101)(b)(ii)(A)(I)
+991 through (IV); and
+992 (B) if the Food and Drug Administration recommends in Chapter 3, Part 401.11 of
+993 the Food and Drug Administration's Food Code that a consumer cook the items
+994 described in Subsection (101)(b)(ii)(A) to prevent food borne illness; or
+995 (iii) the following if sold without eating utensils provided by the seller:
+996 (A) food and food ingredients sold by a seller if the seller's proper primary
+997 classification under the 2002 North American Industry Classification System
+998 of the federal Executive Office of the President, Office of Management and
+999 Budget, is manufacturing in Sector 311, Food Manufacturing, except for
+1000 Subsector 3118, Bakeries and Tortilla Manufacturing;
+1001 (B) food and food ingredients sold in an unheated state:
+1002 (I) by weight or volume; and
+1003 (II) as a single item; or
+1004 (C) a bakery item, including:
+1005 (I) a bagel;
+1006 (II) a bar;
+1007 (III) a biscuit;
+1008 (IV) bread;
+1009 (V) a bun;
+1010 (VI) a cake;
+1011 (VII) a cookie;
+1012 (VIII) a croissant;
+1013 (IX) a danish;
+1014 (X) a donut;
+1015 (XI) a muffin;
+1016 (XII) a pastry;
+- 30 -
+
+12-11 09:33 S.B. 62
+1017 (XIII) a pie;
+1018 (XIV) a roll;
+1019 (XV) a tart;
+1020 (XVI) a torte; or
+1021 (XVII) a tortilla.
+1022 (c) An eating utensil provided by the seller does not include the following used to
+1023 transport the food:
+1024 (i) a container; or
+1025 (ii) packaging.
+1026 (102) "Prescription" means an order, formula, or recipe that is issued:
+1027 (a)(i) orally;
+1028 (ii) in writing;
+1029 (iii) electronically; or
+1030 (iv) by any other manner of transmission; and
+1031 (b) by a licensed practitioner authorized by the laws of a state.
+1032 (103)(a) "Prewritten computer software" means computer software that is not designed
+1033 and developed:
+1034 (i) by the author or other creator of the computer software; and
+1035 (ii) to the specifications of a specific purchaser.
+1036 (b) "Prewritten computer software" includes:
+1037 (i) a prewritten upgrade to computer software if the prewritten upgrade to the
+1038 computer software is not designed and developed:
+1039 (A) by the author or other creator of the computer software; and
+1040 (B) to the specifications of a specific purchaser;
+1041 (ii) computer software designed and developed by the author or other creator of the
+1042 computer software to the specifications of a specific purchaser if the computer
+1043 software is sold to a person other than the purchaser; or
+1044 (iii) except as provided in Subsection (103)(c), prewritten computer software or a
+1045 prewritten portion of prewritten computer software:
+1046 (A) that is modified or enhanced to any degree; and
+1047 (B) if the modification or enhancement described in Subsection (103)(b)(iii)(A) is
+1048 designed and developed to the specifications of a specific purchaser.
+1049 (c) "Prewritten computer software" does not include a modification or enhancement
+1050 described in Subsection (103)(b)(iii) if the charges for the modification or
+- 31 -
+
+S.B. 62 12-11 09:33
+1051 enhancement are:
+1052 (i) reasonable; and
+1053 (ii) subject to Subsections 59-12-103(2)(f)(ii) and (2)(g)(i), separately stated on the
+1054 invoice or other statement of price provided to the purchaser at the time of sale or
+1055 later, as demonstrated by:
+1056 (A) the books and records the seller keeps at the time of the transaction in the
+1057 regular course of business, including books and records the seller keeps at the
+1058 time of the transaction in the regular course of business for nontax purposes;
+1059 (B) a preponderance of the facts and circumstances at the time of the transaction;
+1060 and
+1061 (C) the understanding of all of the parties to the transaction.
+1062 (104)(a) "Private communications service" means a telecommunications service:
+1063 (i) that entitles a customer to exclusive or priority use of one or more
+1064 communications channels between or among termination points; and
+1065 (ii) regardless of the manner in which the one or more communications channels are
+1066 connected.
+1067 (b) "Private communications service" includes the following provided in connection
+1068 with the use of one or more communications channels:
+1069 (i) an extension line;
+1070 (ii) a station;
+1071 (iii) switching capacity; or
+1072 (iv) another associated service that is provided in connection with the use of one or
+1073 more communications channels as defined in Section 59-12-215.
+1074 (105)(a) "Product transferred electronically" means a product transferred electronically
+1075 that would be subject to a tax under this chapter if that product was transferred in a
+1076 manner other than electronically.
+1077 (b) "Product transferred electronically" does not include:
+1078 (i) an ancillary service;
+1079 (ii) computer software; or
+1080 (iii) a telecommunications service.
+1081 (106)(a) "Prosthetic device" means a device that is worn on or in the body to:
+1082 (i) artificially replace a missing portion of the body;
+1083 (ii) prevent or correct a physical deformity or physical malfunction; or
+1084 (iii) support a weak or deformed portion of the body.
+- 32 -
+
+12-11 09:33 S.B. 62
+1085 (b) "Prosthetic device" includes:
+1086 (i) parts used in the repairs or renovation of a prosthetic device;
+1087 (ii) replacement parts for a prosthetic device;
+1088 (iii) contact lenses;
+1089 (iv) corrective eyeglasses;
+1090 [(iii)] (v) a dental prosthesis; or
+1091 [(iv)] (vi) a hearing aid.
+1092 [(c) "Prosthetic device" does not include:]
+1093 [(i) corrective eyeglasses; or]
+1094 [(ii) contact lenses.]
+1095 (107)(a) "Protective equipment" means an item:
+1096 (i) for human wear; and
+1097 (ii) that is:
+1098 (A) designed as protection:
+1099 (I) to the wearer against injury or disease; or
+1100 (II) against damage or injury of other persons or property; and
+1101 (B) not suitable for general use.
+1102 (b) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+1103 commission shall make rules:
+1104 (i) listing the items that constitute "protective equipment"; and
+1105 (ii) that are consistent with the list of items that constitute "protective equipment"
+1106 under the agreement.
+1107 (108)(a) For purposes of Subsection 59-12-104(41), "publication" means any written or
+1108 printed matter, other than a photocopy:
+1109 (i) regardless of:
+1110 (A) characteristics;
+1111 (B) copyright;
+1112 (C) form;
+1113 (D) format;
+1114 (E) method of reproduction; or
+1115 (F) source; and
+1116 (ii) made available in printed or electronic format.
+1117 (b) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+1118 commission may by rule define the term "photocopy."
+- 33 -
+
+S.B. 62 12-11 09:33
+1119 (109)(a) "Purchase price" and "sales price" mean the total amount of consideration:
+1120 (i) valued in money; and
+1121 (ii) for which tangible personal property, a product transferred electronically, or
+1122 services are:
+1123 (A) sold;
+1124 (B) leased; or
+1125 (C) rented.
+1126 (b) "Purchase price" and "sales price" include:
+1127 (i) the seller's cost of the tangible personal property, a product transferred
+1128 electronically, or services sold;
+1129 (ii) expenses of the seller, including:
+1130 (A) the cost of materials used;
+1131 (B) a labor cost;
+1132 (C) a service cost;
+1133 (D) interest;
+1134 (E) a loss;
+1135 (F) the cost of transportation to the seller; or
+1136 (G) a tax imposed on the seller;
+1137 (iii) a charge by the seller for any service necessary to complete the sale; or
+1138 (iv) consideration a seller receives from a person other than the purchaser if:
+1139 (A)(I) the seller actually receives consideration from a person other than the
+1140 purchaser; and
+1141 (II) the consideration described in Subsection (109)(b)(iv)(A)(I) is directly
+1142 related to a price reduction or discount on the sale;
+1143 (B) the seller has an obligation to pass the price reduction or discount through to
+1144 the purchaser;
+1145 (C) the amount of the consideration attributable to the sale is fixed and
+1146 determinable by the seller at the time of the sale to the purchaser; and
+1147 (D)(I)(Aa) the purchaser presents a certificate, coupon, or other
+1148 documentation to the seller to claim a price reduction or discount; and
+1149 (Bb) a person other than the seller authorizes, distributes, or grants the
+1150 certificate, coupon, or other documentation with the understanding that
+1151 the person other than the seller will reimburse any seller to whom the
+1152 certificate, coupon, or other documentation is presented;
+- 34 -
+
+12-11 09:33 S.B. 62
+1153 (II) the purchaser identifies that purchaser to the seller as a member of a group
+1154 or organization allowed a price reduction or discount, except that a
+1155 preferred customer card that is available to any patron of a seller does not
+1156 constitute membership in a group or organization allowed a price reduction
+1157 or discount; or
+1158 (III) the price reduction or discount is identified as a third party price reduction
+1159 or discount on the:
+1160 (Aa) invoice the purchaser receives; or
+1161 (Bb) certificate, coupon, or other documentation the purchaser presents.
+1162 (c) "Purchase price" and "sales price" do not include:
+1163 (i) a discount:
+1164 (A) in a form including:
+1165 (I) cash;
+1166 (II) term; or
+1167 (III) coupon;
+1168 (B) that is allowed by a seller;
+1169 (C) taken by a purchaser on a sale; and
+1170 (D) that is not reimbursed by a third party; or
+1171 (ii) subject to Subsections 59-12-103(2)(f)(ii) and (2)(g)(i), the following if
+1172 separately stated on an invoice, bill of sale, or similar document provided to the
+1173 purchaser at the time of sale or later, as demonstrated by the books and records the
+1174 seller keeps at the time of the transaction in the regular course of business,
+1175 including books and records the seller keeps at the time of the transaction in the
+1176 regular course of business for nontax purposes, by a preponderance of the facts
+1177 and circumstances at the time of the transaction, and by the understanding of all of
+1178 the parties to the transaction:
+1179 (A) the following from credit extended on the sale of tangible personal property or
+1180 services:
+1181 (I) a carrying charge;
+1182 (II) a financing charge; or
+1183 (III) an interest charge;
+1184 (B) a delivery charge;
+1185 (C) an installation charge;
+1186 (D) a manufacturer rebate on a motor vehicle; or
+- 35 -
+
+S.B. 62 12-11 09:33
+1187 (E) a tax or fee legally imposed directly on the consumer.
+1188 (110) "Purchaser" means a person to whom:
+1189 (a) a sale of tangible personal property is made;
+1190 (b) a product is transferred electronically; or
+1191 (c) a service is furnished.
+1192 (111) "Qualifying data center" means a data center facility that:
+1193 (a) houses a group of networked server computers in one physical location in order to
+1194 disseminate, manage, and store data and information;
+1195 (b) is located in the state;
+1196 (c) is a new operation constructed on or after July 1, 2016;
+1197 (d) consists of one or more buildings that total 150,000 or more square feet;
+1198 (e) is owned or leased by:
+1199 (i) the operator of the data center facility; or
+1200 (ii) a person under common ownership, as defined in Section 59-7-101, of the
+1201 operator of the data center facility; and
+1202 (f) is located on one or more parcels of land that are owned or leased by:
+1203 (i) the operator of the data center facility; or
+1204 (ii) a person under common ownership, as defined in Section 59-7-101, of the
+1205 operator of the data center facility.
+1206 (112) "Qualifying energy storage manufacturing facility" means a facility that
+1207 manufactures, in the state, equipment or devices that store and discharge energy for the
+1208 purpose of providing electrical power.
+1209 (113) "Regularly rented" means:
+1210 (a) rented to a guest for value three or more times during a calendar year; or
+1211 (b) advertised or held out to the public as a place that is regularly rented to guests for
+1212 value.
+1213 (114) "Rental" means the same as that term is defined in Subsection (65).
+1214 (115)(a) "Repairs or renovations of tangible personal property" means:
+1215 (i) a repair or renovation of tangible personal property that is not permanently
+1216 attached to real property; or
+1217 (ii) attaching tangible personal property or a product transferred electronically to
+1218 other tangible personal property or detaching tangible personal property or a
+1219 product transferred electronically from other tangible personal property if:
+1220 (A) the other tangible personal property to which the tangible personal property or
+- 36 -
+
+12-11 09:33 S.B. 62
+1221 product transferred electronically is attached or from which the tangible
+1222 personal property or product transferred electronically is detached is not
+1223 permanently attached to real property; and
+1224 (B) the attachment of tangible personal property or a product transferred
+1225 electronically to other tangible personal property or detachment of tangible
+1226 personal property or a product transferred electronically from other tangible
+1227 personal property is made in conjunction with a repair or replacement of
+1228 tangible personal property or a product transferred electronically.
+1229 (b) "Repairs or renovations of tangible personal property" does not include:
+1230 (i) attaching prewritten computer software to other tangible personal property if the
+1231 other tangible personal property to which the prewritten computer software is
+1232 attached is not permanently attached to real property; or
+1233 (ii) detaching prewritten computer software from other tangible personal property if
+1234 the other tangible personal property from which the prewritten computer software
+1235 is detached is not permanently attached to real property.
+1236 (116) "Research and development" means the process of inquiry or experimentation aimed
+1237 at the discovery of facts, devices, technologies, or applications and the process of
+1238 preparing those devices, technologies, or applications for marketing.
+1239 (117)(a) "Residential telecommunications services" means a telecommunications service
+1240 or an ancillary service that is provided to an individual for personal use:
+1241 (i) at a residential address; or
+1242 (ii) at an institution, including a nursing home or a school, if the telecommunications
+1243 service or ancillary service is provided to and paid for by the individual residing at
+1244 the institution rather than the institution.
+1245 (b) For purposes of Subsection (117)(a)(i), a residential address includes an:
+1246 (i) apartment; or
+1247 (ii) other individual dwelling unit.
+1248 (118) "Residential use" means the use in or around a home, apartment building, sleeping
+1249 quarters, and similar facilities or accommodations.
+1250 (119) "Retail sale" or "sale at retail" means a sale, lease, or rental for a purpose other than:
+1251 (a) resale;
+1252 (b) sublease; or
+1253 (c) subrent.
+1254 (120)(a) "Retailer" means any person, unless prohibited by the Constitution of the
+- 37 -
+
+S.B. 62 12-11 09:33
+1255 United States or federal law, that is engaged in a regularly organized business in
+1256 tangible personal property or any other taxable transaction under Subsection
+1257 59-12-103(1), and who is selling to the user or consumer and not for resale.
+1258 (b) "Retailer" includes commission merchants, auctioneers, and any person regularly
+1259 engaged in the business of selling to users or consumers within the state.
+1260 (121)(a) "Sale" means any transfer of title, exchange, or barter, conditional or otherwise,
+1261 in any manner, of tangible personal property or any other taxable transaction under
+1262 Subsection 59-12-103(1), for consideration.
+1263 (b) "Sale" includes:
+1264 (i) installment and credit sales;
+1265 (ii) any closed transaction constituting a sale;
+1266 (iii) any sale of electrical energy, gas, services, or entertainment taxable under this
+1267 chapter;
+1268 (iv) any transaction if the possession of property is transferred but the seller retains
+1269 the title as security for the payment of the price; and
+1270 (v) any transaction under which right to possession, operation, or use of any article of
+1271 tangible personal property is granted under a lease or contract and the transfer of
+1272 possession would be taxable if an outright sale were made.
+1273 (122) "Sale at retail" means the same as that term is defined in Subsection (119).
+1274 (123) "Sale-leaseback transaction" means a transaction by which title to tangible personal
+1275 property or a product transferred electronically that is subject to a tax under this chapter
+1276 is transferred:
+1277 (a) by a purchaser-lessee;
+1278 (b) to a lessor;
+1279 (c) for consideration; and
+1280 (d) if:
+1281 (i) the purchaser-lessee paid sales and use tax on the purchaser-lessee's initial
+1282 purchase of the tangible personal property or product transferred electronically;
+1283 (ii) the sale of the tangible personal property or product transferred electronically to
+1284 the lessor is intended as a form of financing:
+1285 (A) for the tangible personal property or product transferred electronically; and
+1286 (B) to the purchaser-lessee; and
+1287 (iii) in accordance with generally accepted accounting principles, the
+1288 purchaser-lessee is required to:
+- 38 -
+
+12-11 09:33 S.B. 62
+1289 (A) capitalize the tangible personal property or product transferred electronically
+1290 for financial reporting purposes; and
+1291 (B) account for the lease payments as payments made under a financing
+1292 arrangement.
+1293 (124) "Sales price" means the same as that term is defined in Subsection (109).
+1294 (125)(a) "Sales relating to schools" means the following sales by, amounts paid to, or
+1295 amounts charged by a school:
+1296 (i) sales that are directly related to the school's educational functions or activities
+1297 including:
+1298 (A) the sale of:
+1299 (I) textbooks;
+1300 (II) textbook fees;
+1301 (III) laboratory fees;
+1302 (IV) laboratory supplies; or
+1303 (V) safety equipment;
+1304 (B) the sale of a uniform, protective equipment, or sports or recreational
+1305 equipment that:
+1306 (I) a student is specifically required to wear as a condition of participation in a
+1307 school-related event or school-related activity; and
+1308 (II) is not readily adaptable to general or continued usage to the extent that it
+1309 takes the place of ordinary clothing;
+1310 (C) sales of the following if the net or gross revenue generated by the sales is
+1311 deposited into a school district fund or school fund dedicated to school meals:
+1312 (I) food and food ingredients; or
+1313 (II) prepared food; or
+1314 (D) transportation charges for official school activities; or
+1315 (ii) amounts paid to or amounts charged by a school for admission to a school-related
+1316 event or school-related activity.
+1317 (b) "Sales relating to schools" does not include:
+1318 (i) bookstore sales of items that are not educational materials or supplies;
+1319 (ii) except as provided in Subsection (125)(a)(i)(B):
+1320 (A) clothing;
+1321 (B) clothing accessories or equipment;
+1322 (C) protective equipment; or
+- 39 -
+
+S.B. 62 12-11 09:33
+1323 (D) sports or recreational equipment; or
+1324 (iii) amounts paid to or amounts charged by a school for admission to a
+1325 school-related event or school-related activity if the amounts paid or charged are
+1326 passed through to a person:
+1327 (A) other than a:
+1328 (I) school;
+1329 (II) nonprofit organization authorized by a school board or a governing body of
+1330 a private school to organize and direct a competitive secondary school
+1331 activity; or
+1332 (III) nonprofit association authorized by a school board or a governing body of
+1333 a private school to organize and direct a competitive secondary school
+1334 activity; and
+1335 (B) that is required to collect sales and use taxes under this chapter.
+1336 (c) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+1337 commission may make rules defining the term "passed through."
+1338 (126) For purposes of this section and Section 59-12-104, "school" means:
+1339 (a) an elementary school or a secondary school that:
+1340 (i) is a:
+1341 (A) public school; or
+1342 (B) private school; and
+1343 (ii) provides instruction for one or more grades kindergarten through 12; or
+1344 (b) a public school district.
+1345 (127)(a) "Seller" means a person that makes a sale, lease, or rental of:
+1346 (i) tangible personal property;
+1347 (ii) a product transferred electronically; or
+1348 (iii) a service.
+1349 (b) "Seller" includes a marketplace facilitator.
+1350 (128) "Seller-hosted prewritten computer software" means prewritten computer software
+1351 that is accessed through the internet or a seller-hosted server, regardless of whether:
+1352 (a) the access is permanent; or
+1353 (b) any downloading occurs.
+1354 (129)(a) "Semiconductor fabricating, processing, research, or development materials"
+1355 means tangible personal property or a product transferred electronically if the
+1356 tangible personal property or product transferred electronically is:
+- 40 -
+
+12-11 09:33 S.B. 62
+1357 (i) used primarily in the process of:
+1358 (A)(I) manufacturing a semiconductor;
+1359 (II) fabricating a semiconductor; or
+1360 (III) research or development of a:
+1361 (Aa) semiconductor; or
+1362 (Bb) semiconductor manufacturing process; or
+1363 (B) maintaining an environment suitable for a semiconductor; or
+1364 (ii) consumed primarily in the process of:
+1365 (A)(I) manufacturing a semiconductor;
+1366 (II) fabricating a semiconductor; or
+1367 (III) research or development of a:
+1368 (Aa) semiconductor; or
+1369 (Bb) semiconductor manufacturing process; or
+1370 (B) maintaining an environment suitable for a semiconductor.
+1371 (b) "Semiconductor fabricating, processing, research, or development materials"
+1372 includes:
+1373 (i) parts used in the repairs or renovations of tangible personal property or a product
+1374 transferred electronically described in Subsection (129)(a); or
+1375 (ii) a chemical, catalyst, or other material used to:
+1376 (A) produce or induce in a semiconductor a:
+1377 (I) chemical change; or
+1378 (II) physical change;
+1379 (B) remove impurities from a semiconductor; or
+1380 (C) improve the marketable condition of a semiconductor.
+1381 (130) "Senior citizen center" means a facility having the primary purpose of providing
+1382 services to the aged as defined in Section 26B-6-101.
+1383 (131) "Shared vehicle" means the same as that term is defined in Section 13-48a-101.
+1384 (132) "Shared vehicle driver" means the same as that term is defined in Section 13-48a-101.
+1385 (133) "Shared vehicle owner" means the same as that term is defined in Section 13-48a-101.
+1386 (134)(a) Subject to Subsections (134)(b) and (c), "short-term lodging consumable"
+1387 means tangible personal property that:
+1388 (i) a business that provides accommodations and services described in Subsection
+1389 59-12-103(1)(i) purchases as part of a transaction to provide the accommodations
+1390 and services to a purchaser;
+- 41 -
+
+S.B. 62 12-11 09:33
+1391 (ii) is intended to be consumed by the purchaser; and
+1392 (iii) is:
+1393 (A) included in the purchase price of the accommodations and services; and
+1394 (B) not separately stated on an invoice, bill of sale, or other similar document
+1395 provided to the purchaser.
+1396 (b) "Short-term lodging consumable" includes:
+1397 (i) a beverage;
+1398 (ii) a brush or comb;
+1399 (iii) a cosmetic;
+1400 (iv) a hair care product;
+1401 (v) lotion;
+1402 (vi) a magazine;
+1403 (vii) makeup;
+1404 (viii) a meal;
+1405 (ix) mouthwash;
+1406 (x) nail polish remover;
+1407 (xi) a newspaper;
+1408 (xii) a notepad;
+1409 (xiii) a pen;
+1410 (xiv) a pencil;
+1411 (xv) a razor;
+1412 (xvi) saline solution;
+1413 (xvii) a sewing kit;
+1414 (xviii) shaving cream;
+1415 (xix) a shoe shine kit;
+1416 (xx) a shower cap;
+1417 (xxi) a snack item;
+1418 (xxii) soap;
+1419 (xxiii) toilet paper;
+1420 (xxiv) a toothbrush;
+1421 (xxv) toothpaste; or
+1422 (xxvi) an item similar to Subsections (134)(b)(i) through (xxv) as the commission
+1423 may provide by rule made in accordance with Title 63G, Chapter 3, Utah
+1424 Administrative Rulemaking Act.
+- 42 -
+
+12-11 09:33 S.B. 62
+1425 (c) "Short-term lodging consumable" does not include:
+1426 (i) tangible personal property that is cleaned or washed to allow the tangible personal
+1427 property to be reused; or
+1428 (ii) a product transferred electronically.
+1429 (135)(a) "Short-term rental" means a transfer of possession or control of real property,
+1430 tangible personal property, or a product transferred electronically for:
+1431 (i) consideration; and
+1432 (ii) less than 30 consecutive days.
+1433 (b) "Short-term rental" does not include car sharing.
+1434 (136) "Simplified electronic return" means the electronic return:
+1435 (a) described in Section 318(C) of the agreement; and
+1436 (b) approved by the governing board of the agreement.
+1437 (137) "Solar energy" means the sun used as the sole source of energy for producing
+1438 electricity.
+1439 (138)(a) "Sports or recreational equipment" means an item:
+1440 (i) designed for human use; and
+1441 (ii) that is:
+1442 (A) worn in conjunction with:
+1443 (I) an athletic activity; or
+1444 (II) a recreational activity; and
+1445 (B) not suitable for general use.
+1446 (b) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+1447 commission shall make rules:
+1448 (i) listing the items that constitute "sports or recreational equipment"; and
+1449 (ii) that are consistent with the list of items that constitute "sports or recreational
+1450 equipment" under the agreement.
+1451 (139) "State" means the state of Utah, its departments, and agencies.
+1452 (140) "Storage" means any keeping or retention of tangible personal property or any other
+1453 taxable transaction under Subsection 59-12-103(1), in this state for any purpose except
+1454 sale in the regular course of business.
+1455 (141)(a) "Tangible personal property" means personal property that:
+1456 (i) may be:
+1457 (A) seen;
+1458 (B) weighed;
+- 43 -
+
+S.B. 62 12-11 09:33
+1459 (C) measured;
+1460 (D) felt; or
+1461 (E) touched; or
+1462 (ii) is in any manner perceptible to the senses.
+1463 (b) "Tangible personal property" includes:
+1464 (i) electricity;
+1465 (ii) water;
+1466 (iii) gas;
+1467 (iv) steam; or
+1468 (v) prewritten computer software, regardless of the manner in which the prewritten
+1469 computer software is transferred.
+1470 (c) "Tangible personal property" includes the following regardless of whether the item is
+1471 attached to real property:
+1472 (i) a dishwasher;
+1473 (ii) a dryer;
+1474 (iii) a freezer;
+1475 (iv) a microwave;
+1476 (v) a refrigerator;
+1477 (vi) a stove;
+1478 (vii) a washer; or
+1479 (viii) an item similar to Subsections (141)(c)(i) through (vii) as determined by the
+1480 commission by rule made in accordance with Title 63G, Chapter 3, Utah
+1481 Administrative Rulemaking Act.
+1482 (d) "Tangible personal property" does not include a product that is transferred
+1483 electronically.
+1484 (e) "Tangible personal property" does not include the following if attached to real
+1485 property, regardless of whether the attachment to real property is only through a line
+1486 that supplies water, electricity, gas, telephone, cable, or supplies a similar item as
+1487 determined by the commission by rule made in accordance with Title 63G, Chapter 3,
+1488 Utah Administrative Rulemaking Act:
+1489 (i) a hot water heater;
+1490 (ii) a water filtration system; or
+1491 (iii) a water softener system.
+1492 (142)(a) "Telecommunications enabling or facilitating equipment, machinery, or
+- 44 -
+
+12-11 09:33 S.B. 62
+1493 software" means an item listed in Subsection (142)(b) if that item is purchased or
+1494 leased primarily to enable or facilitate one or more of the following to function:
+1495 (i) telecommunications switching or routing equipment, machinery, or software; or
+1496 (ii) telecommunications transmission equipment, machinery, or software.
+1497 (b) The following apply to Subsection (142)(a):
+1498 (i) a pole;
+1499 (ii) software;
+1500 (iii) a supplementary power supply;
+1501 (iv) temperature or environmental equipment or machinery;
+1502 (v) test equipment;
+1503 (vi) a tower; or
+1504 (vii) equipment, machinery, or software that functions similarly to an item listed in
+1505 Subsections (142)(b)(i) through (vi) as determined by the commission by rule
+1506 made in accordance with Subsection (142)(c).
+1507 (c) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+1508 commission may by rule define what constitutes equipment, machinery, or software
+1509 that functions similarly to an item listed in Subsections (142)(b)(i) through (vi).
+1510 (143) "Telecommunications equipment, machinery, or software required for 911 service"
+1511 means equipment, machinery, or software that is required to comply with 47 C.F.R. Sec.
+1512 20.18.
+1513 (144) "Telecommunications maintenance or repair equipment, machinery, or software"
+1514 means equipment, machinery, or software purchased or leased primarily to maintain or
+1515 repair one or more of the following, regardless of whether the equipment, machinery, or
+1516 software is purchased or leased as a spare part or as an upgrade or modification to one or
+1517 more of the following:
+1518 (a) telecommunications enabling or facilitating equipment, machinery, or software;
+1519 (b) telecommunications switching or routing equipment, machinery, or software; or
+1520 (c) telecommunications transmission equipment, machinery, or software.
+1521 (145)(a) "Telecommunications service" means the electronic conveyance, routing, or
+1522 transmission of audio, data, video, voice, or any other information or signal to a
+1523 point, or among or between points.
+1524 (b) "Telecommunications service" includes:
+1525 (i) an electronic conveyance, routing, or transmission with respect to which a
+1526 computer processing application is used to act:
+- 45 -
+
+S.B. 62 12-11 09:33
+1527 (A) on the code, form, or protocol of the content;
+1528 (B) for the purpose of electronic conveyance, routing, or transmission; and
+1529 (C) regardless of whether the service:
+1530 (I) is referred to as voice over internet protocol service; or
+1531 (II) is classified by the Federal Communications Commission as enhanced or
+1532 value added;
+1533 (ii) an 800 service;
+1534 (iii) a 900 service;
+1535 (iv) a fixed wireless service;
+1536 (v) a mobile wireless service;
+1537 (vi) a postpaid calling service;
+1538 (vii) a prepaid calling service;
+1539 (viii) a prepaid wireless calling service; or
+1540 (ix) a private communications service.
+1541 (c) "Telecommunications service" does not include:
+1542 (i) advertising, including directory advertising;
+1543 (ii) an ancillary service;
+1544 (iii) a billing and collection service provided to a third party;
+1545 (iv) a data processing and information service if:
+1546 (A) the data processing and information service allows data to be:
+1547 (I)(Aa) acquired;
+1548 (Bb) generated;
+1549 (Cc) processed;
+1550 (Dd) retrieved; or
+1551 (Ee) stored; and
+1552 (II) delivered by an electronic transmission to a purchaser; and
+1553 (B) the purchaser's primary purpose for the underlying transaction is the processed
+1554 data or information;
+1555 (v) installation or maintenance of the following on a customer's premises:
+1556 (A) equipment; or
+1557 (B) wiring;
+1558 (vi) internet access service;
+1559 (vii) a paging service;
+1560 (viii) a product transferred electronically, including:
+- 46 -
+
+12-11 09:33 S.B. 62
+1561 (A) music;
+1562 (B) reading material;
+1563 (C) a ring tone;
+1564 (D) software; or
+1565 (E) video;
+1566 (ix) a radio and television audio and video programming service:
+1567 (A) regardless of the medium; and
+1568 (B) including:
+1569 (I) furnishing conveyance, routing, or transmission of a television audio and
+1570 video programming service by a programming service provider;
+1571 (II) cable service as defined in 47 U.S.C. Sec. 522(6); or
+1572 (III) audio and video programming services delivered by a commercial mobile
+1573 radio service provider as defined in 47 C.F.R. Sec. 20.3;
+1574 (x) a value-added nonvoice data service; or
+1575 (xi) tangible personal property.
+1576 (146)(a) "Telecommunications service provider" means a person that:
+1577 (i) owns, controls, operates, or manages a telecommunications service; and
+1578 (ii) engages in an activity described in Subsection (146)(a)(i) for the shared use with
+1579 or resale to any person of the telecommunications service.
+1580 (b) A person described in Subsection (146)(a) is a telecommunications service provider
+1581 whether the Public Service Commission of Utah regulates:
+1582 (i) that person; or
+1583 (ii) the telecommunications service that the person owns, controls, operates, or
+1584 manages.
+1585 (147)(a) "Telecommunications switching or routing equipment, machinery, or software"
+1586 means an item listed in Subsection (147)(b) if that item is purchased or leased
+1587 primarily for switching or routing:
+1588 (i) an ancillary service;
+1589 (ii) data communications;
+1590 (iii) voice communications; or
+1591 (iv) telecommunications service.
+1592 (b) The following apply to Subsection (147)(a):
+1593 (i) a bridge;
+1594 (ii) a computer;
+- 47 -
+
+S.B. 62 12-11 09:33
+1595 (iii) a cross connect;
+1596 (iv) a modem;
+1597 (v) a multiplexer;
+1598 (vi) plug in circuitry;
+1599 (vii) a router;
+1600 (viii) software;
+1601 (ix) a switch; or
+1602 (x) equipment, machinery, or software that functions similarly to an item listed in
+1603 Subsections (147)(b)(i) through (ix) as determined by the commission by rule
+1604 made in accordance with Subsection (147)(c).
+1605 (c) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+1606 commission may by rule define what constitutes equipment, machinery, or software
+1607 that functions similarly to an item listed in Subsections (147)(b)(i) through (ix).
+1608 (148)(a) "Telecommunications transmission equipment, machinery, or software" means
+1609 an item listed in Subsection (148)(b) if that item is purchased or leased primarily for
+1610 sending, receiving, or transporting:
+1611 (i) an ancillary service;
+1612 (ii) data communications;
+1613 (iii) voice communications; or
+1614 (iv) telecommunications service.
+1615 (b) The following apply to Subsection (148)(a):
+1616 (i) an amplifier;
+1617 (ii) a cable;
+1618 (iii) a closure;
+1619 (iv) a conduit;
+1620 (v) a controller;
+1621 (vi) a duplexer;
+1622 (vii) a filter;
+1623 (viii) an input device;
+1624 (ix) an input/output device;
+1625 (x) an insulator;
+1626 (xi) microwave machinery or equipment;
+1627 (xii) an oscillator;
+1628 (xiii) an output device;
+- 48 -
+
+12-11 09:33 S.B. 62
+1629 (xiv) a pedestal;
+1630 (xv) a power converter;
+1631 (xvi) a power supply;
+1632 (xvii) a radio channel;
+1633 (xviii) a radio receiver;
+1634 (xix) a radio transmitter;
+1635 (xx) a repeater;
+1636 (xxi) software;
+1637 (xxii) a terminal;
+1638 (xxiii) a timing unit;
+1639 (xxiv) a transformer;
+1640 (xxv) a wire; or
+1641 (xxvi) equipment, machinery, or software that functions similarly to an item listed in
+1642 Subsections (148)(b)(i) through (xxv) as the commission determines by rule made
+1643 in accordance with Subsection (148)(c).
+1644 (c) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+1645 commission may by rule define what constitutes equipment, machinery, or software
+1646 that functions similarly to an item listed in Subsections (148)(b)(i) through (xxv).
+1647 (149)(a) "Textbook for a higher education course" means a textbook or other printed
+1648 material that is required for a course:
+1649 (i) offered by an institution of higher education; and
+1650 (ii) that the purchaser of the textbook or other printed material attends or will attend.
+1651 (b) "Textbook for a higher education course" includes a textbook in electronic format.
+1652 (150) "Tobacco" means:
+1653 (a) a cigarette;
+1654 (b) a cigar;
+1655 (c) chewing tobacco;
+1656 (d) pipe tobacco; or
+1657 (e) any other item that contains tobacco.
+1658 (151) "Unassisted amusement device" means an amusement device, skill device, or ride
+1659 device that is started and stopped by the purchaser or renter of the right to use or operate
+1660 the amusement device, skill device, or ride device.
+1661 (152)(a) "Use" means the exercise of any right or power over tangible personal property,
+1662 a product transferred electronically, or a service under Subsection 59-12-103(1),
+- 49 -
+
+S.B. 62 12-11 09:33
+1663 incident to the ownership or the leasing of that tangible personal property, product
+1664 transferred electronically, or service.
+1665 (b) "Use" does not include the sale, display, demonstration, or trial of tangible personal
+1666 property, a product transferred electronically, or a service in the regular course of
+1667 business and held for resale.
+1668 (153) "Value-added nonvoice data service" means a service:
+1669 (a) that otherwise meets the definition of a telecommunications service except that a
+1670 computer processing application is used to act primarily for a purpose other than
+1671 conveyance, routing, or transmission; and
+1672 (b) with respect to which a computer processing application is used to act on data or
+1673 information:
+1674 (i) code;
+1675 (ii) content;
+1676 (iii) form; or
+1677 (iv) protocol.
+1678 (154)(a) Subject to Subsection (154)(b), "vehicle" means the following that are required
+1679 to be titled, registered, or titled and registered:
+1680 (i) an aircraft as defined in Section 72-10-102;
+1681 (ii) a vehicle as defined in Section 41-1a-102;
+1682 (iii) an off-highway vehicle as defined in Section 41-22-2; or
+1683 (iv) a vessel as defined in Section 41-1a-102.
+1684 (b) For purposes of Subsection 59-12-104(33) only, "vehicle" includes:
+1685 (i) a vehicle described in Subsection (154)(a); or
+1686 (ii)(A) a locomotive;
+1687 (B) a freight car;
+1688 (C) railroad work equipment; or
+1689 (D) other railroad rolling stock.
+1690 (155) "Vehicle dealer" means a person engaged in the business of buying, selling, or
+1691 exchanging a vehicle as defined in Subsection (154).
+1692 (156)(a) "Vertical service" means an ancillary service that:
+1693 (i) is offered in connection with one or more telecommunications services; and
+1694 (ii) offers an advanced calling feature that allows a customer to:
+1695 (A) identify a caller; and
+1696 (B) manage multiple calls and call connections.
+- 50 -
+
+12-11 09:33 S.B. 62
+1697 (b) "Vertical service" includes an ancillary service that allows a customer to manage a
+1698 conference bridging service.
+1699 (157)(a) "Voice mail service" means an ancillary service that enables a customer to
+1700 receive, send, or store a recorded message.
+1701 (b) "Voice mail service" does not include a vertical service that a customer is required to
+1702 have in order to utilize a voice mail service.
+1703 (158)(a) "Waste energy facility" means a facility that generates electricity:
+1704 (i) using as the primary source of energy waste materials that would be placed in a
+1705 landfill or refuse pit if it were not used to generate electricity, including:
+1706 (A) tires;
+1707 (B) waste coal;
+1708 (C) oil shale; or
+1709 (D) municipal solid waste; and
+1710 (ii) in amounts greater than actually required for the operation of the facility.
+1711 (b) "Waste energy facility" does not include a facility that incinerates:
+1712 (i) hospital waste as defined in 40 C.F.R. 60.51c; or
+1713 (ii) medical/infectious waste as defined in 40 C.F.R. 60.51c.
+1714 (159) "Watercraft" means a vessel as defined in Section 73-18-2.
+1715 (160) "Wind energy" means wind used as the sole source of energy to produce electricity.
+1716 (161) "ZIP Code" means a Zoning Improvement Plan Code assigned to a geographic
+1717 location by the United States Postal Service.
+1718 Section 2. Effective Date.
+1719 This bill takes effect on July 1, 2027.
+- 51 -

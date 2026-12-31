@@ -1,0 +1,137 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-07 13:04 H.B. 38
+1 Water Rights Transparency Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: David Shallenberger
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Legislative Water Development Commission recommended this bill.
+6 Legislative Vote: 8 voting for 0 voting against 6 absent
+7 General Description:
+8 This bill addresses publications by the state engineer and Division of Water Rights.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ defines terms;
+1 2 ▸ requires publication of a water rights policy summary (policy page) for a water right area;
+1 3 ▸ outlines what may be included in a policy page;
+1 4 ▸ provides process for updating a policy page; and
+1 5 ▸ imposes notice requirements.
+16 Money Appropriated in this Bill:
+17 None
+18 Other Special Clauses:
+19 None
+20 Utah Code Sections Affected:
+21 ENACTS:
+22 73-2-31, Utah Code Annotated 1953
+23
+24 Be it enacted by the Legislature of the state of Utah:
+25 Section 1. Section 73-2-31 is enacted to read:
+26 73-2-31 . State engineer water rights policy pages.
+27 (1) As used in this section:
+28 (a) "Division" means the Division of Water Rights created in Section 73-2-1.1.
+29 (b) "Policy page" means a water rights policy summary for a water right area published
+30 on the division's public website under this section.
+H.B.
+38
+
+H.B. 38 12-07 13:04
+31 (c) "Water right area" means a geographic area of the state designated by a numbering
+32 system established by the state engineer for the administration, distribution, and
+33 management of water rights in designated geographic areas.
+34 (2)(a) The division shall publish on the division's public website a water rights policy
+35 summary for each water right area within the state.
+36 (b) A policy page for a water right area published by the division on the division's public
+37 website as of May 5, 2027, complies with this section and does not require notice or a
+38 comment period unless updated under Subsection (4).
+39 (c) A policy page is informational only and is not considered final agency action.
+40 (3) A policy page may include:
+41 (a) a management summary that outlines the water right area's:
+42 (i) geographic overview;
+43 (ii) general adjudication status; and
+44 (iii) applicable controlling documents such as compacts, agreements, or decrees;
+45 (b) a summary of water sources for the water right area that details:
+46 (i) availability;
+47 (ii) water rights appropriation status;
+48 (iii) requirements for surface water and groundwater;
+49 (iv) known resource limitations;
+50 (v) geographic restrictions; and
+51 (vi) location specific requirements;
+52 (c) an applicable groundwater management plan that details:
+53 (i) geographic boundaries of the groundwater management plan;
+54 (ii) groundwater management plan objectives and provisions; and
+55 (iii) monitoring requirements;
+56 (d) general information that details one or more:
+57 (i) water rights regional office contacts;
+58 (ii) water duties and consumptive use values, including valuation methods;
+59 (iii) measurement and reporting requirements; and
+60 (iv) related agency approvals;
+61 (e) a list of published resources that details one or more:
+62 (i) hydrologic studies;
+63 (ii) management documents;
+64 (iii) maps or datasets; and
+- 2 -
+
+12-07 13:04 H.B. 38
+65 (iv) historical resources;
+66 (f) modeling tools that detail one or more:
+67 (i) available groundwater flow models; and
+68 (ii) distribution or depletion accounting tools; and
+69 (g) any other provision included by the state engineer.
+70 (4)(a) The state engineer may review a policy page for needed updates every five years,
+71 or more frequently as necessary, and require the division to publish an update once
+72 finalized under this section.
+73 (b) An update to a policy page is considered finalized on the date notice is completed
+74 under Subsection (4)(c)(iii), or on a later date if specified in the policy page.
+75 (c) To update a policy page the state engineer shall:
+76 (i) at least 60 days before finalization of the update, publish notice in accordance with
+77 Subsection (5):
+78 (A) that an update to a policy page is proposed; and
+79 (B) specifying where a copy of the proposed update may be reviewed;
+80 (ii) receive and consider written comments concerning the proposed update from any
+81 person for a period determined by the state engineer of not less than 60 days after
+82 the day on which the notice required by Subsection (5)(c) is published; and
+83 (iii) provide notice in accordance with Subsection (5) of the finalization of the update
+84 of the policy page.
+85 (5) When the state engineer is required to give notice under Subsection (4), the state
+86 engineer shall:
+87 (a) publish the notice once a week for two successive weeks in a newspaper of general
+88 circulation in each county that encompasses the land area included within the water
+89 rights area;
+90 (b) publish the notice in accordance with Section 45-1-101 for two weeks;
+91 (c) publish the notice conspicuously on the division's public website; and
+92 (d) send the notice to each of the following that has within the boundaries a portion of
+93 the land area including within the water rights area:
+94 (i) the governing body of a city or town as defined in Section 10-1-104;
+95 (ii) the governing body of a county as defined in Section 17-66-101;
+96 (iii) a special district created under Title 17B, Chapter 1, Provisions Applicable to All
+97 Special Districts, to acquire or assess a groundwater right;
+98 (iv) a drainage district under Title 17B, Chapter 2a, Part 2, Drainage District Act;
+- 3 -
+
+H.B. 38 12-07 13:04
+99 (v) an improvement district under Title 17B, Chapter 2a, Part 4, Improvement
+100 District Act;
+101 (vi) an irrigation district under Title 17B, Chapter 2a, Part 5, Irrigation District Act;
+102 (vii) a metropolitan water district under Title 17B, Chapter 2a, Part 6, Metropolitan
+103 Water District Act;
+104 (viii) a service area under Title 17B, Chapter 2a, Part 9, Service Area Act;
+105 (ix) a water conservancy district under Title 17B, Chapter 2a, Part 10, Water
+106 Conservancy District Act;
+107 (x) a special service district under Title 17D, Chapter 1, Special Service District Act,
+108 that provides water, sewer, drainage, or flood control services; and
+109 (xi) a conservation district under Title 17D, Chapter 3, Conservation District Act.
+110 Section 2. Effective Date.
+111 This bill takes effect on May 5, 2027.
+- 4 -

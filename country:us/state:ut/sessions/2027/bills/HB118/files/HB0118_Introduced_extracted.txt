@@ -1,0 +1,248 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-14 13:55 H.B. 118
+1 Rental Insurance Product Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Andrew Stoddard
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses renter's insurance and renter liability waivers.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ defines terms;
+9 ▸ requires the Insurance Department to prescribe a standard renter liability waiver
+10 disclosure form;
+1 1 ▸ requires an owner to provide a renter or prospective renter with a renter liability waiver
+12 disclosure form before the renter agrees to or is charged for a renter liability waiver;
+1 3 ▸ requires an owner to provide a new disclosure form if the owner makes a material change
+14 to a renter liability waiver;
+1 5 ▸ requires an owner to obtain a renter's or prospective renter's acknowledgment of receipt of
+16 a required disclosure form;
+1 7 ▸ prohibits an owner from representing that a renter liability waiver or a fee for a renter
+18 liability waiver is insurance;
+1 9 ▸ provides a renter with a right of action and certain remedies for an owner's material
+20 violation of certain renter liability waiver requirements; and
+2 1 ▸ makes technical and conforming changes.
+22 Money Appropriated in this Bill:
+23 None
+24 Other Special Clauses:
+25 None
+26 Utah Code Sections Affected:
+27 AMENDS:
+28 57-22-2, as last amended by Laws of Utah 2017, Chapter 19
+29 57-22-4, as last amended by Laws of Utah 2021, Chapter 98
+30
+H.B.
+118
+
+H.B. 118 12-14 13:55
+31 Be it enacted by the Legislature of the state of Utah:
+32 Section 1. Section 57-22-2 is amended to read:
+33 57-22-2 . Definitions.
+34 As used in this chapter:
+35 (1)(a) "Owner" means the owner, lessor, or sublessor of a residential rental unit.
+36 (b) [ A managing agent, leasing agent, or resident manager is considered an owner for
+37 purposes of notice and other communication required or allowed under this chapter
+38 unless the agent or manager specifies otherwise in writing in the rental agreement]
+39 "Owner," for purposes of a notice or other communication required or allowed under
+40 this chapter, includes a managing agent, leasing agent, or resident manager unless the
+41 agent or manager specifies otherwise in writing in the rental agreement.
+42 (2) "Rental agreement" means [any agreement, written or oral, which establishes or
+43 modifies ] a written or oral agreement that establishes or modifies the terms, conditions,
+44 rules, or [any ]other provisions regarding the use and occupancy of a residential rental
+45 unit.
+46 (3) "Rental application" means an application [required by an owner as a prerequisite to the
+47 owner entering into a rental agreement for a residential rental unit] that an owner requires
+48 before entering into a rental agreement for a residential rental unit.
+49 (4) "Renter" means [any] a person entitled under a rental agreement to occupy a residential
+50 rental unit to the exclusion of others.
+51 (5) "Renter liability waiver" means an agreement or a provision of a rental agreement under
+52 which, in exchange for a fee or other consideration, an owner waives or limits a renter's
+53 liability for damage to the residential rental unit or the owner's property.
+54 (6) "Renter's insurance" means insurance under which the renter is an insured and that
+55 provides coverage for the renter's personal property.
+56 (7)(a) "Residential rental unit" means a renter's principal place of residence.
+57 (b) "Residential rental unit" includes:
+58 (i) the appurtenances, grounds, and facilities held out for the general use of
+59 residential renters; and
+60 (ii) other areas or facilities provided to the renter in the rental agreement.
+61 (c) "Residential rental unit" does not include:
+62 (i) a facility contained in a boarding house, rooming house, or similar facility;
+63 (ii) a mobile home lot; or
+64 (iii) recreational property rented on an occasional basis.
+- 2 -
+
+12-14 13:55 H.B. 118
+65 [(5) "Residential rental unit" means a renter's principal place of residence and includes the
+66 appurtenances, grounds, and facilities held out for the use of the residential renter
+67 generally, and any other area or facility provided to the renter in the rental agreement. It
+68 does not include facilities contained in a boarding or rooming house or similar facility,
+69 mobile home lot, or recreational property rented on an occasional basis.]
+70 Section 2. Section 57-22-4 is amended to read:
+71 57-22-4 . Owner's duties -- Renter liability waivers -- Right of action.
+72 (1) To protect the physical health and safety of the ordinary renter, an owner:
+73 (a) may not rent the premises unless they are safe, sanitary, and fit for human
+74 occupancy; and
+75 (b) shall:
+76 (i) maintain common areas of the residential rental unit in a sanitary and safe
+77 condition;
+78 (ii) maintain electrical systems, plumbing, heating, and hot and cold water;
+79 (iii) maintain any air conditioning system in an operable condition;
+80 (iv) maintain other appliances and facilities as specifically contracted in the rental
+81 agreement; and
+82 (v) for buildings containing more than two residential rental units, provide and
+83 maintain appropriate receptacles for garbage and other waste and arrange for its
+84 removal, except to the extent that the renter and owner otherwise agree.
+85 (2) Except as otherwise provided in the rental agreement, an owner shall provide the renter
+86 at least[ 24 hours prior notice of ] 24 hours' notice before the owner's entry into the
+87 renter's residential rental unit.
+88 (3)(a) Before an owner accepts an application fee or any other payment from a
+89 prospective renter, the owner shall disclose in writing to the prospective renter:
+90 (i) a good faith estimate of:
+91 (A) the rent amount; and
+92 (B) the amount of each fixed, non-rent expense that is part of the rental agreement;
+93 (ii) the type of each use-based, non-rent expense that is part of the rental agreement;
+94 (iii) the day on which the residential rental unit is scheduled to be available;
+95 (iv) the criteria that the owner will consider in determining the prospective renter's
+96 eligibility as a renter in the residential rental unit, including criteria related to the
+97 prospective renter's criminal history, credit, income, employment, or rental
+98 history; and
+- 3 -
+
+H.B. 118 12-14 13:55
+99 (v) the requirements and process for the prospective renter to recover money the
+100 prospective renter pays in relation to the residential rental unit, as described in
+101 Subsection [(4)] (11).
+102 (b) An owner may satisfy the written disclosure requirement described in Subsection
+103 (3)(a)(i) through a rental application, deposit agreement, or written summary.
+104 (4) Beginning July 1, 2027, an owner may not allow a renter or prospective renter to agree
+105 to or be charged for a renter liability waiver unless the owner:
+106 (a) provides the renter or prospective renter with the disclosure form described in
+107 Subsection (7), completed with the information applicable to the renter liability
+108 waiver; and
+109 (b) obtains the renter's or prospective renter's separate signature or initials
+110 acknowledging receipt of the disclosure form.
+111 (5) Beginning July 1, 2027, if an owner makes a material change to a renter liability waiver,
+112 the owner shall, before the material change takes effect:
+113 (a) provide the renter with a new disclosure form described in Subsection (7), completed
+114 with the information applicable to the modified renter liability waiver; and
+115 (b) obtain the renter's signed or initialed acknowledgment on the new disclosure form.
+116 (6) For purposes of Subsection (5), a material change includes a change to:
+117 (a) the amount or frequency of the fee charged for the renter liability waiver;
+118 (b) the property damage for which the renter's liability is waived or limited;
+119 (c) a dollar or other limitation on the renter liability waiver;
+120 (d) a category of property damage excluded from the renter liability waiver; or
+121 (e) the renter's liability for property damage that is not waived or limited by the renter
+122 liability waiver.
+123 (7) On or before June 1, 2027, the Insurance Department shall prescribe a disclosure form
+124 for purposes of Subsections (4) and (5) that:
+125 (a) is written in clear, plain language;
+126 (b) states that:
+127 (i) a renter liability waiver is not renter's insurance;
+128 (ii) a renter liability waiver does not provide insurance coverage for the renter's
+129 personal property;
+130 (iii) paying a fee for a renter liability waiver does not provide the renter with renter's
+131 insurance; and
+132 (iv) the renter may obtain separate renter's insurance to insure the renter's personal
+- 4 -
+
+12-14 13:55 H.B. 118
+133 property; and
+134 (c) provides a format for the owner to state:
+135 (i) the amount and frequency of the fee charged for the renter liability waiver;
+136 (ii) the property damage for which the renter's liability is waived or limited;
+137 (iii) each dollar or other limitation on the renter liability waiver;
+138 (iv) each category of property damage excluded from the renter liability waiver; and
+139 (v) the renter's liability for property damage that is not waived or limited by the renter
+140 liability waiver.
+141 (8) An owner may not represent that:
+142 (a) a renter liability waiver is renter's insurance; or
+143 (b) a fee charged for a renter liability waiver is an insurance premium or insurance fee.
+144 (9)(a) A renter has a right of action against an owner if the owner materially violates
+145 Subsection (4), (5), or (8).
+146 (b) In an action under this Subsection (9), the court may award the renter an amount not
+147 to exceed two times the monthly rent under the rental agreement, court costs, and
+148 reasonable attorney fees.
+149 (c) This Subsection (9) applies only to a right of action that accrues on or after May 5,
+150 2027.
+151 (10) For purposes of Subsections (4) through (6) and (8), an act or omission of a person
+152 acting on behalf of an owner is an act or omission of the owner, regardless of whether
+153 the rental agreement excludes the person from the definition of owner.
+154 [(4)] (11)(a) A prospective renter may make a written demand to the owner of a
+155 residential rental unit requesting the return of money the prospective renter paid in
+156 relation to the rental of the residential rental unit, if:
+157 (i)(A) an amount the owner provides in the good-faith estimate described in
+158 Subsection (3) is different than the amount in the rental agreement; or
+159 (B) the rental agreement includes a type of use-based, non-rent expense that was
+160 not disclosed under Subsection (3); and
+161 (ii) the prospective renter:
+162 (A) makes the written demand within five business days after the day on which
+163 the prospective renter receives the rental agreement; and
+164 (B) at the time the prospective renter makes the written demand, has not signed
+165 the rental agreement or taken possession of the residential rental unit.
+166 (b) If a prospective renter makes a written demand in accordance with Subsection [(4)(a)]
+- 5 -
+
+H.B. 118 12-14 13:55
+167 (11)(a), the owner shall return all money the prospective renter paid the owner within
+168 five business days after the day on which the owner receives the written demand.
+169 [(5)] (12) An owner may not charge a renter:
+170 (a) a late fee that exceeds the greater of:
+171 (i) 10% of the rent agreed to in the rental agreement; or
+172 (ii) $75; or
+173 (b) a fee, fine, assessment, interest, or other cost:
+174 (i) in an amount greater than the amount agreed to in the rental agreement; or
+175 (ii) that is not included in the rental agreement, unless:
+176 (A) the rental agreement is on a month-to-month basis; and
+177 (B) the owner provides the renter [a 15-day] 15 days' notice of the charge.
+178 [(6)] (13) Before an owner and a prospective renter enter into a rental agreement, the owner
+179 shall:
+180 (a) provide the prospective renter a written inventory of the condition of the residential
+181 rental unit, excluding ordinary wear and tear;
+182 (b) furnish the renter a form to document the condition of the residential rental unit and
+183 then allow the [resident] renter a reasonable time after the renter's occupancy of the
+184 residential rental unit to complete and return the form; or
+185 (c) provide the prospective renter an opportunity to conduct a walkthrough inspection of
+186 the residential rental unit.
+187 [(7)] (14) At or before the commencement of the rental term under a rental agreement, an
+188 owner shall:
+189 (a) disclose in writing to the renter:
+190 (i) the owner's name, address, and telephone number; or
+191 (ii)(A) the name, address, and telephone number of any person authorized to
+192 manage the residential rental unit; or
+193 (B) the name, address, and telephone number of any person authorized to act for
+194 and on behalf of the owner for purposes of receiving notice under this chapter
+195 or performing the owner's duties under this chapter or under the rental
+196 agreement, if the person authorized to manage the residential rental unit does
+197 not have authority to receive notice under this chapter; and
+198 (b) provide the renter:
+199 (i) an executed copy of the rental agreement, if the rental agreement is a written
+200 agreement; and
+- 6 -
+
+12-14 13:55 H.B. 118
+201 (ii) a copy of any rules and regulations applicable to the residential rental unit.
+202 [(8)] (15) [Nothing in this section prohibits any fee, fine, assessment, interest, or cost that is
+203 allowed by law or stated in the rental agreement] This section does not prohibit a fee,
+204 fine, assessment, interest, or cost that is allowed by law or stated in the rental agreement.
+205 [(9)] (16) A renter may not use an owner's failure to comply with a requirement of [
+206 Subsection (2), (3), (4), (5), (6), or (7)] Subsection (2), (3), (11), (12), (13), or (14) as a
+207 basis:
+208 (a) to excuse the renter's compliance with a rental agreement; or
+209 (b) to bring a cause of action against the owner.
+210 (17) Subsection 57-22-3(4) does not apply to a requirement or prohibition under
+211 Subsections (4) through (6) or (8).
+212 Section 3. Effective Date.
+213 This bill takes effect on May 5, 2027.
+- 7 -

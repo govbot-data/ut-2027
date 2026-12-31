@@ -1,0 +1,1074 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-07 12:13 S.B. 32
+1 Municipal Annexation Modifications
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Calvin R. Musselman
+House Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Political Subdivisions Interim Committee recommended this bill.
+6 Legislative Vote: 12 voting for 1 voting against 2 absent
+7 General Description:
+8 This bill modifies municipal annexation processes and requirements.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ defines terms;
+1 2 ▸ modifies the deadline for an individual to remove the individual's name from an
+13 annexation petition;
+1 4 ▸ modifies who may be appointed to a boundary commission;
+1 5 ▸ modifies a county clerk's duties when the county clerk receives a protest to an annexation
+16 petition;
+1 7 ▸ adds factors that a boundary commission shall consider when reviewing and making a
+18 recommendation on a protest to an annexation petition;
+1 9 ▸ modifies notice requirements to a municipality before a county approves urban
+20 development in the municipality's expansion area; and
+2 1 ▸ makes technical and conforming changes.
+22 Money Appropriated in this Bill:
+23 None
+24 Other Special Clauses:
+25 None
+26 Utah Code Sections Affected:
+27 AMENDS:
+28 10-2-801, as last amended by Laws of Utah 2026, Chapter 472
+29 10-2-803, as renumbered and amended by Laws of Utah 2025, Chapter 399
+30 10-2-805, as last amended by Laws of Utah 2025, First Special Session, Chapter 16
+S.B.
+32
+
+S.B. 32 12-07 12:13
+31 10-2-806, as last amended by Laws of Utah 2025, First Special Session, Chapter 16
+32 10-2-809, as renumbered and amended by Laws of Utah 2025, Chapter 399
+33 10-2-810, as renumbered and amended by Laws of Utah 2025, Chapter 399
+34 10-2-811, as renumbered and amended by Laws of Utah 2025, Chapter 399
+35 10-2-812, as renumbered and amended by Laws of Utah 2025, Chapter 399
+36 17-79-802, as renumbered and amended by Laws of Utah 2025, First Special Session,
+37 Chapter 14
+38
+39 Be it enacted by the Legislature of the state of Utah:
+40 Section 1. Section 10-2-801 is amended to read:
+41 10-2-801 . Definitions.
+42 As used in this part:
+43 (1) "Affected area" means an annexed area or area proposed for annexation.
+44 (2) "Affected entity" means:
+45 (a) a county of the first or second class in whose unincorporated area the area proposed
+46 for annexation is located;
+47 (b) a county of the third, fourth, fifth, or sixth class in whose unincorporated area the
+48 area proposed for annexation is located, if the area includes residents or commercial
+49 or industrial development;
+50 (c) a special district under Title 17B, Limited Purpose Local Government Entities -
+51 Special Districts, or special service district under Title 17D, Chapter 1, Special
+52 Service District Act, whose boundary includes any part of an area proposed for
+53 annexation;
+54 (d) a school district whose boundary includes any part of an area proposed for
+55 annexation, if the boundary is proposed to be adjusted as a result of the annexation;
+56 and
+57 (e) a municipality whose boundaries are within [1/2] one-half mile of an area proposed
+58 for annexation.
+59 (3) "Annexation action" means:
+60 (a) the enactment of an ordinance annexing an unincorporated area;
+61 (b) the enactment of an ordinance approving a boundary adjustment by each of the
+62 municipalities involved in the boundary adjustment; or
+63 (c) an automatic annexation that occurs on July 1, 2027, under Subsection 10-2-814(5).
+64 (4) "Annexation petition" means a petition under Section 10-2-806 proposing the
+- 2 -
+
+12-07 12:13 S.B. 32
+65 annexation to a municipality of a contiguous, unincorporated area that is contiguous to
+66 the municipality.
+67 (5) "Annexing municipality" means:
+68 (a) the municipality that annexes an unincorporated area; or
+69 (b) the municipality to which an unincorporated island is automatically annexed under
+70 Section 10-2-814.
+71 (6) "Applicable legislative body" means:
+72 (a) the legislative body of each municipality that enacts an ordinance under this part
+73 approving the annexation of an unincorporated area or the adjustment of a boundary;
+74 or
+75 (b) the legislative body of a municipality to which an unincorporated island is
+76 automatically annexed under Section 10-2-814.
+77 (7) "Expansion area" means the unincorporated area that is identified in an annexation
+78 policy plan under Section 10-2-803 as the area that the municipality anticipates annexing
+79 in the future.
+80 (8) "Feasibility consultant" means a person or firm with expertise in the processes and
+81 economics of local government.
+82 (9) "Mining protection area" means the same as that term is defined in Section 17-41-101.
+83 (10) "Municipal records officer" means a:
+84 (a) city recorder; or
+85 (b) town clerk.
+86 (11) "Municipal selection committee" means a committee in each county composed of the
+87 mayor of each municipality within that county.
+88 (12) "Municipal services" means the same as that term is defined in Section 10-2a-102.
+89 [(12)] (13) "Owner of real property" means:
+90 (a) the record title owner according to the records of the county recorder on the date of
+91 the filing of the petition or protest; or
+92 (b) the lessee of military land, as defined in Section 63H-1-102, if the area proposed for
+93 annexation includes military land that is within a project area described in a project
+94 area plan adopted by the military installation development authority under Title 63H,
+95 Chapter 1, Military Installation Development Authority Act.
+96 [(13)] (14) "Private," with respect to real property, means not owned by:
+97 (a) the United States or any agency of the federal government;
+98 (b) the state;
+- 3 -
+
+S.B. 32 12-07 12:13
+99 (c) a county;
+100 (d) a municipality;
+101 (e) a school district;
+102 (f) a special district under Title 17B, Limited Purpose Local Government Entities -
+103 Special Districts;
+104 (g) a special service district under Title 17D, Chapter 1, Special Service District Act; or
+105 (h) any other political subdivision or governmental entity of the state.
+106 [(14)] (15)(a) "Rural real property" means a group of contiguous tax parcels, or a single
+107 tax parcel, that:
+108 (i) are under common ownership;
+109 (ii) consist of no less than 1,000 total acres;
+110 (iii) are zoned for manufacturing or agricultural purposes; and
+111 (iv) do not have a residential unit density greater than one unit per acre.
+112 (b) "Rural real property" includes any portion of private real property, if the private real
+113 property:
+114 (i) qualifies as rural real property under [Subsection (14)(a)] Subsection (15)(a); and
+115 (ii) consists of more than 1,500 total acres.
+116 [(15)] (16) "Specified county" means a county of the second, third, fourth, fifth, or sixth
+117 class.
+118 [(16)] (17) "Unincorporated peninsula" means an unincorporated area:
+119 (a) that is part of a larger unincorporated area;
+120 (b) that extends from the rest of the unincorporated area of which it is a part;
+121 (c) that is surrounded by land that is within a municipality, except where the area
+122 connects to and extends from the rest of the unincorporated area of which it is a part;
+123 and
+124 (d) whose width, at any point where a straight line may be drawn from a place where it
+125 borders a municipality to another place where it borders a municipality, is no more
+126 than 25% of the boundary of the area where it borders a municipality.
+127 [(17)] (18) "Urban development" means:
+128 (a) a housing development with more than 15 residential units and an average density
+129 greater than one residential unit per acre; or
+130 (b) a commercial or industrial development for which cost projections exceed $750,000
+131 for all phases.
+132 Section 2. Section 10-2-803 is amended to read:
+- 4 -
+
+12-07 12:13 S.B. 32
+133 10-2-803 . Annexation policy plan.
+134 (1) Except as provided in Subsection (9), before a municipality may annex an
+135 unincorporated area:
+136 (a) the municipality's planning commission shall prepare and recommend to the
+137 legislative body an annexation policy plan, as described in Subsections (2) through
+138 (4); and
+139 (b) a municipal legislative body shall adopt a recommended annexation policy plan, as
+140 described in Subsection (6).
+141 (2)(a) Each proposed annexation policy plan shall include:
+142 (i) a map of the expansion area[ which may include territory located outside the
+143 county in which the municipality is located];
+144 (ii) a statement of the specific criteria that will guide the municipality's decision
+145 whether[ or not] to grant future annexation petitions, addressing matters relevant
+146 to those criteria including:
+147 (A) the character of the community;
+148 (B) the need for municipal services in developed and undeveloped unincorporated
+149 areas;
+150 (C) the municipality's plans for extension of municipal services;
+151 (D) how the services will be financed;
+152 (E) an estimate of the tax consequences to residents both currently within the
+153 municipal boundaries and in the expansion area; and
+154 (F) the interests of all affected entities; and
+155 (iii) justification for excluding from the expansion area any area containing urban
+156 development within [1/2] one-half mile of the municipality's boundary[; and] .
+157 (b) In addition to the requirements described in Subsection (2)(a), a recommended
+158 annexation policy plan shall also include a statement addressing any comments made
+159 by affected entities at or within 10 days after the public meeting described in [
+160 Subsection (4)(d)] Subsection (4)(b).
+161 (c) The expansion area described in Subsection (2)(a)(i) may include territory located
+162 outside the county in which the municipality is located.
+163 (3) In preparing a proposed annexation policy plan, the planning commission shall:
+164 (a) attempt to avoid gaps between or overlaps with the expansion areas of other
+165 municipalities;
+166 (b) consider population growth projections for the municipality and adjoining areas for
+- 5 -
+
+S.B. 32 12-07 12:13
+167 the next 20 years;
+168 (c) consider current and projected costs of infrastructure, urban services, and public
+169 facilities necessary:
+170 (i) to facilitate full development of the area within the municipality; and
+171 (ii) to expand the infrastructure, services, and facilities into the area being considered
+172 for inclusion in the expansion area;
+173 (d) consider, in conjunction with the municipality's general plan, the need over the next
+174 20 years for additional land suitable for residential, commercial, and industrial
+175 development;
+176 (e) consider the reasons for including agricultural lands, forests, recreational areas, and
+177 wildlife management areas in the municipality; and
+178 (f) be guided by the principles set forth in Subsection 10-2-806(5).
+179 (4) Before presenting a recommended annexation policy plan to a municipal legislative
+180 body, the planning commission shall:
+181 (a) prepare a proposed annexation policy plan, as described in Subsections (2)(a) and (3);
+182 (b) hold a public meeting to allow affected entities to examine the proposed annexation
+183 policy plan and to provide comments on the proposed annexation policy plan;
+184 (c) provide notice of the public meeting under Subsection (4)(b):
+185 (i) as a class A notice, as described in Section 63G-30-102; and
+186 (ii) to each affected entity at least 14 days before the day of the meeting;
+187 (d) accept and consider any additional written comments from affected entities for 10
+188 days following the public meeting under Subsection (4)(b);
+189 (e) if the planning commission receives comments from affected entities under
+190 Subsection (4)(b) or written comments under Subsection (4)(d):
+191 (i) if appropriate, make modifications to the proposed annexation policy plan; and
+192 (ii) modify the proposed annexation policy plan to include the statement required by
+193 Subsection (2)(b);
+194 (f) hold a public hearing on the proposed annexation policy plan, including any new
+195 modifications to the proposed annexation policy plan under Subsection (4)(e);
+196 (g) provide notice of the public hearing described in Subsection (4)(f):
+197 (i) as class A notice, as described in Section 63G-30-102; and
+198 (ii) to each affected entity at least 14 days before the day of the hearing;
+199 (h) make any final modifications to the proposed annexation policy plan, as appropriate,
+200 based on public input provided at the public hearing; and
+- 6 -
+
+12-07 12:13 S.B. 32
+201 (i) submit the planning commission's recommended annexation policy plan to the
+202 municipal legislative body.
+203 (5) A municipal legislative body may reject a recommended annexation policy plan or
+204 adopt a recommended annexation policy plan as described in Subsection (6).
+205 (6) To adopt a recommended annexation policy plan, a municipal legislative body shall:
+206 (a) hold a public hearing on the annexation policy plan recommended by the planning
+207 commission;
+208 (b) provide notice of the public hearing described in Subsection (6)(a):
+209 (i) as class A notice, as described in Section 63G-30-102; and
+210 (ii) to each affected entity at least 14 days before the day of the hearing;
+211 (c) after the public hearing, make modifications to the recommended annexation policy
+212 plan, as appropriate; and
+213 (d) adopt the recommended annexation policy plan, with or without modifications.
+214 (7) Within 30 days after adopting a recommended or modified annexation policy plan, the
+215 municipal legislative body shall submit a copy of the adopted annexation policy plan to
+216 the legislative body of each county in which any of the municipality's expansion area is
+217 located.
+218 (8) Nothing in this chapter may be construed to prohibit or restrict two or more
+219 municipalities from negotiating and cooperating with respect to defining each
+220 municipality's expansion area under an annexation policy plan.
+221 (9)(a) This section does not apply to a municipality engaged in an automatic annexation
+222 under Section 10-2-814.
+223 (b) A municipality is not required to comply with the provisions of this section for an
+224 annexation petition that is pending on May 7, 2025.
+225 Section 3. Section 10-2-805 is amended to read:
+226 10-2-805 . Cross-county annexation -- Requirements.
+227 (1) As used in this section:
+228 (a) "Affected county" means the county in which an area proposed for cross-county
+229 annexation is located.
+230 (b) "Affected municipality" means a municipality:
+231 (i) located in an affected county; and
+232 (ii) whose expansion area includes the area proposed for cross-county annexation.
+233 (c) "Applicant" means a person intending to file an annexation petition proposing a
+234 cross-county annexation.
+- 7 -
+
+S.B. 32 12-07 12:13
+235 (d) "Cross-county annexation" means the annexation of an area located in a county that
+236 is not the county in which the proposed annexing municipality is located.
+237 (e) "Specified public utility" means the same as that term is defined in Section 10-20-102.
+238 (2) An applicant may not file a petition under Section 10-2-806 that proposes a
+239 cross-county annexation unless:
+240 (a) the applicant sends a written notice of intent to file a petition proposing a
+241 cross-county annexation to the legislative body of each affected municipality
+242 describing:
+243 (i) the area proposed for cross-county annexation; and
+244 (ii) the proposed annexing municipality;
+245 (b) the proposed annexing municipality adopts or amends the municipality's annexation
+246 policy plan under Section 10-2-803 to include the area proposed for cross-county
+247 annexation within the proposed annexing municipality's expansion area;
+248 (c) the applicant files a request to approve the proposed cross-county annexation with
+249 the legislative body of the affected county:
+250 (i) no sooner than 90 days after the day on which the applicant sends the written
+251 notice described in Subsection (2)(a) to each affected municipality; and
+252 (ii) no later than 180 days after the day on which the applicant sends the written
+253 notice described in Subsection (2)(a) to each affected municipality;
+254 (d) a feasibility consultant conducts a feasibility study in accordance with Subsection (3),
+255 unless the feasibility study is waived under Subsection (3)(b); and
+256 (e) the legislative body of the affected county:
+257 (i) holds a public hearing in accordance with Subsection (4); and
+258 (ii) adopts the resolution described in Subsection (4)(a)(iii)(A).
+259 (3)(a) Within 60 days after the day on which a legislative body of an affected county
+260 receives the request described in Subsection (2)(c), or within a time period longer
+261 than 60 days if agreed to by the legislative body of the affected county and the
+262 applicant, the legislative body of the affected county and the applicant shall jointly
+263 select and engage a feasibility consultant to:
+264 (i) conduct a feasibility study on the proposed cross-county annexation; and
+265 (ii) submit written results of the feasibility study to the legislative body of the
+266 affected county and the applicant no later than 90 days after the day on which the
+267 feasibility consultant is engaged to conduct the feasibility study.
+268 (b) The legislative body of the affected county may waive the requirement for a
+- 8 -
+
+12-07 12:13 S.B. 32
+269 feasibility study under Subsection (3)(a).
+270 (c) The feasibility study under Subsection (3)(a) shall determine:
+271 (i) whether the proposed cross-county annexation eliminates, leaves, or creates an
+272 unincorporated island or unincorporated peninsula;
+273 (ii) the fiscal impact of the proposed cross-county annexation on:
+274 (A) the affected county;
+275 (B) affected municipalities;
+276 (C) specified public utilities that serve the area proposed for cross-county
+277 annexation; and
+278 (D) affected entities;
+279 (iii) the estimated cost that the proposed annexing municipality would incur to
+280 provide governmental services in the area proposed for cross-county annexation
+281 during the current fiscal year;
+282 (iv) the estimated revenue that the proposed annexing municipality would receive
+283 from the area proposed for cross-county annexation during the current fiscal year;
+284 and
+285 (v)(A) each entity that has provided [municipal-type] municipal services in the
+286 area proposed for cross-county annexation;
+287 (B) the methods under which each entity described in Subsection (3)(c)(v)(A) has
+288 provided [municipal-type] municipal services in the area proposed for
+289 cross-county annexation; and
+290 (C) the feasibility of the proposed annexing municipality providing [
+291 municipal-type] municipal services in the area proposed for cross-county
+292 annexation.
+293 (d) For purposes of Subsection (3)(c)(iv), the feasibility consultant shall assume that the
+294 ad valorem property tax rate on property within the area proposed for cross-county
+295 annexation is the same property tax rate that the proposed annexing municipality
+296 currently imposes on property within the municipality.
+297 (e) The applicant and the affected county shall share equally the feasibility [consultant]
+298 consultant's fees and expenses.
+299 (4)(a) A legislative body of an affected county shall hold, within 30 days after the day
+300 on which the legislative body receives the written results of the feasibility study
+301 under Subsection (3)(a) or waives the requirement for a feasibility study under
+302 Subsection (3)(b), a public hearing to:
+- 9 -
+
+S.B. 32 12-07 12:13
+303 (i) determine whether the requirements described in Subsections (2)(a) and (b) have
+304 been met;
+305 (ii) consider the results of the feasibility study under Subsection (3)(a), unless the
+306 feasibility study is waived under Subsection (3)(b); and
+307 (iii)(A) adopt a resolution approving the proposed cross-county annexation; or
+308 (B) adopt a resolution rejecting the proposed cross-county annexation.
+309 (b) The legislative body of the affected county shall send, at least 15 days before the day
+310 on which the public hearing described in Subsection (4)(a) occurs, written notice of
+311 the public hearing to:
+312 (i) the applicant;
+313 (ii) each residence located within, and to each owner of real property located within:
+314 (A) the area proposed for cross-county annexation; and
+315 (B) 300 feet of the area proposed for cross-county annexation;
+316 (iii) the legislative body of:
+317 (A) the proposed annexing municipality; and
+318 (B) the county in which the proposed annexing municipality is located;
+319 (iv) each specified public utility that serves the area proposed for cross-county
+320 annexation;
+321 (v) each affected municipality; and
+322 (vi) each affected entity.
+323 (c) At the public hearing described in Subsection (4)(a), the legislative body of the
+324 affected county shall allow the individuals present to speak to the proposed
+325 cross-county annexation.
+326 (d) A legislative body of an affected county may not adopt a resolution rejecting a
+327 proposed cross-county annexation under this section unless the legislative body
+328 determines that:
+329 (i) the requirements described in Subsections (2)(a) and (b) have not been met; or
+330 (ii) the results of the feasibility study under Subsection (3)(a) show that:
+331 (A) the proposed cross-county annexation would impose a substantial burden on
+332 the affected county;
+333 (B) the estimated revenue under Subsection (3)(c)(iv) exceeds the estimated cost
+334 to provide governmental services under Subsection (3)(c)(iii) by more than
+335 5%; or
+336 (C) it would not be feasible for the proposed annexing municipality to provide [
+- 10 -
+
+12-07 12:13 S.B. 32
+337 municipal-type] municipal services in the area proposed for cross-county
+338 annexation.
+339 (e) A legislative body of an affected county that adopts a resolution rejecting a proposed
+340 cross-county annexation under this section shall provide to the applicant a written
+341 explanation of the legislative body's decision.
+342 (f) A legislative body of an affected county may adopt a resolution approving a proposed
+343 cross-county annexation under this section regardless of the results of a feasibility
+344 study under Subsection (3)(a).
+345 (5)(a) A party adversely affected by a legislative body of an affected county's decision
+346 under Subsection (4)(a) may, within 30 days after the day on which the legislative
+347 body adopts a resolution approving or rejecting a cross-county annexation, file a
+348 petition for review of the decision in the district court with jurisdiction in the affected
+349 county.
+350 (b) The district court shall defer to the legislative body of the affected county's decision
+351 under Subsection (4)(a) unless the court determines that the decision is arbitrary,
+352 capricious, or unlawful.
+353 (6) Section 10-2-812, authorizing a municipality to annex an island or peninsula without an
+354 annexation petition, does not apply to a cross-county annexation unless [consented to by ]
+355 all affected counties consent to the cross-county annexation.
+356 Section 4. Section 10-2-806 is amended to read:
+357 10-2-806 . Annexation petition -- Requirements -- Notice required before filing.
+358 (1) Except as provided in Section 10-2-812 and except for an automatic annexation under
+359 Section 10-2-814, the process to annex an unincorporated area to a municipality is
+360 initiated by a petition as provided in this section.
+361 (2)(a)(i) Before filing a petition under Subsection (1), the person intending to file a
+362 petition shall:
+363 (A) file with the municipal records officer of the proposed annexing municipality
+364 a notice of intent to file a petition; and
+365 (B) send a copy of the notice of intent to file a petition to each affected entity.
+366 (ii) Each notice of intent under Subsection (2)(a)(i) shall include an accurate map of
+367 the area that is proposed to be annexed.
+368 (b)(i) Subject to Subsection (2)(b)(ii), the county in which the area proposed to be
+369 annexed is located shall:
+370 (A) mail the notice described in Subsection (2)(b)(iii) to:
+- 11 -
+
+S.B. 32 12-07 12:13
+371 (I) each owner of real property located within the area proposed to be annexed;
+372 and
+373 (II) each owner of real property located within 300 feet of the area proposed to
+374 be annexed; and
+375 (B) send to the proposed annexing municipality a copy of the notice and a
+376 certificate [indicating] stating that the notice has been mailed as required under
+377 Subsection (2)(b)(i)(A).
+378 (ii) The county shall mail the notice required under Subsection (2)(b)(i)(A) within 20
+379 days after receiving from the person who filed the notice of intent:
+380 (A) a written request to mail the required notice; and
+381 (B) payment of an amount equal to the county's expected actual cost of mailing
+382 the notice.
+383 (iii) Each notice required under Subsection (2)(b)(i)(A) shall:
+384 (A) be in writing;
+385 (B) state, in bold and conspicuous terms, substantially the following:
+386 "Attention: Your property may be affected by a proposed annexation.
+387 Records show that you own property within an area that is intended to be included in a
+388 proposed annexation to (state the name of the proposed annexing municipality) or that is
+389 within 300 feet of that area. If your property is within the area proposed for annexation, you
+390 may be asked to sign a petition supporting the annexation. You may choose whether to sign
+391 the petition. By signing the petition, you indicate your support of the proposed annexation. If
+392 you sign the petition but later change your mind about supporting the annexation, you may
+393 withdraw your signature by submitting a signed, written withdrawal with the recorder or clerk
+394 of (state the name of the proposed annexing municipality) [within 30 days after] at any time
+395 before the day on which (state the name of the proposed annexing municipality) [receives
+396 notice that the petition has been certified] takes final action to approve or reject the proposed
+397 annexation.
+398 There will be no public election on the proposed annexation because Utah law does not
+399 provide for an annexation to be approved by voters at a public election. Signing or not signing
+400 the annexation petition is the method under Utah law for the owners of property within the
+401 area proposed for annexation to demonstrate their support of or opposition to the proposed
+402 annexation.
+403 You may obtain more information on the proposed annexation by contacting (state the
+404 name, mailing address, telephone number, and email address of the official or employee of the
+- 12 -
+
+12-07 12:13 S.B. 32
+405 proposed annexing municipality designated to respond to questions about the proposed
+406 annexation), (state the name, mailing address, telephone number, and email address of the
+407 county official or employee designated to respond to questions about the proposed
+408 annexation), or (state the name, mailing address, telephone number, and email address of the
+409 person who filed the notice of intent under Subsection (2)(a)(i)(A), or, if more than one person
+410 filed the notice of intent, one of those persons). Once filed, the annexation petition will be
+411 available for inspection and copying at the office of (state the name of the proposed annexing
+412 municipality) located at (state the address of the municipal offices of the proposed annexing
+413 municipality)."; and
+414 (C) be accompanied by an accurate map identifying the area proposed for
+415 annexation.
+416 (iv) A county may not mail with the notice required under Subsection (2)(b)(i)(A)
+417 any other information or materials related or unrelated to the proposed annexation.
+418 (c)(i) After receiving the certificate from the county as provided in Subsection
+419 (2)(b)(i)(B), the proposed annexing municipality shall, upon request from the
+420 person who filed the notice of intent under Subsection (2)(a)(i)(A), provide an
+421 annexation petition for the annexation proposed in the notice of intent.
+422 (ii) An annexation petition provided by the proposed annexing municipality may be
+423 duplicated for circulation for signatures.
+424 (3) Each petition under Subsection (1) shall:
+425 (a) be filed with the municipal records officer of the proposed annexing municipality;
+426 (b) contain the signatures of[,] :
+427 (i) if all the real property within the area proposed for annexation is owned by a
+428 public entity other than the federal government, the owners of all the publicly
+429 owned real property[,] ; or
+430 (ii) the owners of private real property that:
+431 [(i)] (A) is located within the area proposed for annexation;
+432 [(ii)] (B)[(A) subject to Subsection (3)(b)(ii)(C),] covers a majority of the private
+433 land area within the area proposed for annexation;
+434 [(B)] (C) covers 100% of all of the rural real property within the area proposed for
+435 annexation; [and]
+436 [(C)] (D) covers 100% of all of the private land area within the area proposed for
+437 annexation if the area is within a migratory bird production area created under
+438 Title 23A, Chapter 13, Migratory Bird Production Area; and
+- 13 -
+
+S.B. 32 12-07 12:13
+439 [(iii)] (E) is equal in value to at least [1/3] one-third of the value of all private real
+440 property within the area proposed for annexation;
+441 (c) be accompanied by:
+442 (i) an accurate and recordable map, prepared by a licensed surveyor in accordance
+443 with Section 17-73-507, of the area proposed for annexation; and
+444 (ii) a copy of the notice sent to affected entities as required under Subsection
+445 (2)(a)(i)(B) and a list of the affected entities to which notice was sent;
+446 (d) contain on each signature page a notice in bold and conspicuous terms that states
+447 substantially the following:
+448 "Notice:
+449 • There will be no public election on the annexation proposed by this petition because
+450 Utah law does not provide for an annexation to be approved by voters at a public election.
+451 • If you sign this petition and later decide that you do not support the petition, you may
+452 withdraw your signature by submitting a signed, written withdrawal with the recorder or clerk
+453 of (state the name of the proposed annexing municipality). [If you choose to withdraw your
+454 signature, you shall do so no later than 30 days after] You may withdraw your signature at any
+455 time before the day on which (state the name of the proposed annexing municipality) [receives
+456 notice that the petition has been certified] takes final action to approve or reject the proposed
+457 annexation.";
+458 (e) if the petition proposes a cross-county annexation, as defined in Section 10-2-805, be
+459 accompanied by a copy of the resolution described in Subsection
+460 10-2-805(4)(a)(iii)(A); and
+461 (f) designate up to five of the signers of the petition as sponsors, one of whom shall be
+462 designated as the contact sponsor, and [indicate] state the mailing address of each
+463 sponsor.
+464 (4) A petition under Subsection (1) may not propose the annexation of all or part of an area
+465 proposed for annexation to a municipality in a previously filed petition that has not been
+466 denied, rejected, or granted.
+467 (5) If practicable and feasible, the boundaries of an area proposed for annexation shall be
+468 drawn:
+469 (a) along the boundaries of existing special districts and special service districts for
+470 sewer, water, and other services, along the boundaries of school districts whose
+471 boundaries follow city boundaries or school districts adjacent to school districts
+472 whose boundaries follow city boundaries, and along the boundaries of other taxing
+- 14 -
+
+12-07 12:13 S.B. 32
+473 entities;
+474 (b) to eliminate islands and peninsulas of territory that is not receiving [municipal-type]
+475 municipal services;
+476 (c) to facilitate the consolidation of overlapping functions of local government;
+477 (d) to promote the efficient delivery of services; and
+478 (e) to encourage the equitable distribution of community resources and obligations.
+479 (6) On the date of filing, the petition contact sponsor shall deliver or mail a copy of the
+480 petition to the county clerk of the county in which the area proposed for annexation is
+481 located.
+482 (7) A property owner who signs an annexation petition may withdraw the owner's signature
+483 by filing a written withdrawal, signed by the property owner, with the municipal records
+484 officer no later than [30 days after the municipal legislative body's receipt of the notice
+485 of certification under Subsection 10-2-807(2)(c)(i)] the day before the day on which the
+486 legislative body:
+487 (a) takes an annexation action approving the annexation; or
+488 (b) rejects the proposed annexation.
+489 Section 5. Section 10-2-809 is amended to read:
+490 10-2-809 . Boundary commission -- Creation -- Members -- Terms -- Chair --
+491 Boundary commission quorum -- Municipal selection committee.
+492 (1) The legislative body of each county:
+493 (a) may create a boundary commission on its own initiative at any time; and
+494 (b) shall create a boundary commission [within] no later than 30 days [of the filing of a
+495 protest] after the day on which a protest is filed under Section 10-2-810.
+496 (2) A boundary commission shall hear and decide, according to the provisions of this part,
+497 any protest filed under Section 10-2-810 with respect to an area that is located within the
+498 boundary commission's county.
+499 (3) Each boundary commission shall be composed of:
+500 (a) in a county [with two or more municipalities] of the first, second, or third class:
+501 (i) two members who are elected county officers, appointed by:
+502 (A) in a county operating under a form of government in which the executive and
+503 legislative functions are separated, the county executive with the advice and
+504 consent of the county legislative body; or
+505 (B) in a county operating under a form of government in which the executive and
+506 legislative functions of the governing body are not separated, the county
+- 15 -
+
+S.B. 32 12-07 12:13
+507 legislative body;
+508 (ii) two members who are elected municipal officers from separate municipalities
+509 within the county, appointed by the municipal selection committee described in
+510 Subsection (13); and
+511 (iii) three members who are residents of the county, none of whom is a county or
+512 municipal elected officer, appointed by the four other members of the boundary
+513 commission; and
+514 (b) in a county [with only one municipality] of the fourth, fifth, or sixth class:
+515 (i) two members who are county elected officers, appointed by the county legislative
+516 body;
+517 (ii) one member who is a municipal elected officer, appointed by the governing body
+518 of the annexing municipality; and
+519 (iii) two members who are residents of the county,[ neither of whom is a county or
+520 municipal elected officer,] appointed by the other three members of the boundary
+521 commission.
+522 (4) At the expiration of the term of each member appointed under this section, the body that
+523 appointed the member whose term is expiring shall appoint the member's successor[
+524 shall be appointed by the same body that appointed the member whose term is expiring],
+525 as provided in this section.
+526 (5)(a) Except as provided in Subsection (5)(b), the term of each member of a boundary
+527 commission:
+528 (i) is approximately four years; and
+529 (ii) begins and expires on the first Monday of January of the applicable year.
+530 (b) Notwithstanding Subsection (5)(a), the terms of the first members of a boundary
+531 commission shall be staggered by lot so that:
+532 (i) on a seven-member commission described in Subsection (3)(a), the term of one
+533 member is approximately one year, the term of two members is approximately
+534 two years, the term of two members is approximately three years, and the term of
+535 two members is approximately four years; and
+536 (ii) on a five-member commission described in Subsection (3)(b), the term of two
+537 members is approximately two years and the term of the other three members is
+538 approximately four years.
+539 (c) A vacancy on a boundary commission shall be filled for the remaining unexpired
+540 term in the same manner that the predecessor member was appointed, as described in
+- 16 -
+
+12-07 12:13 S.B. 32
+541 Subsection (3).
+542 (6)(a)(i) The members of a boundary commission shall elect a chair from the eligible
+543 membership of the boundary commission.
+544 (ii) A member of a boundary commission is eligible to serve as chair if the member
+545 has at least two years remaining in the member's term.
+546 (b) The term of a boundary commission chair is two years from the day on which the
+547 chair is elected.
+548 (7)(a) A majority of the members of the boundary commission constitutes a quorum.
+549 (b) Boundary commission action requires a majority vote of the members of the
+550 boundary commission.
+551 (8)(a) A member of the boundary commission is disqualified from hearing and deciding
+552 a protest if the boundary commission member owns any property within the area
+553 proposed for annexation that is the subject of the protest.
+554 (b) [In the event] If a member of the boundary commission is disqualified as described in
+555 Subsection (8)(a), the body that appointed the disqualified member of the boundary
+556 commission shall appoint an alternate member of the boundary commission to hear
+557 and decide the protest.
+558 (9) In considering a protest filed under Section 10-2-810, the boundary commission may:
+559 (a) adopt and enforce rules of procedure for the orderly and fair conduct of boundary
+560 commission proceedings;
+561 (b) authorize a member of the boundary commission to administer oaths, if necessary in
+562 the performance of the boundary commission's duties;
+563 (c) employ staff or retain professional or consulting services reasonably necessary to
+564 enable the commission to carry out the boundary commission's duties;
+565 (d) incur reasonable and necessary expenses[ in order] to carry out the boundary
+566 commission's duties; and
+567 (e) request any additional information from the sponsor of the protest that the boundary
+568 commission considers necessary to make a determination.
+569 (10) The legislative body of each county shall, with respect to the boundary commission in
+570 that county:
+571 (a) furnish the boundary commission with any necessary office space, equipment, and
+572 supplies;
+573 (b) pay necessary operating expenses incurred by the boundary commission; and
+574 (c) reimburse the reasonable and necessary expenses incurred by each member
+- 17 -
+
+S.B. 32 12-07 12:13
+575 appointed under [Subsection (2)] Subsection (3), unless otherwise provided by
+576 interlocal agreement.
+577 (11) Each county legislative body or municipal legislative body shall reimburse the
+578 reasonable and necessary expenses incurred by a boundary commission member who is
+579 a county or municipal elected officer, respectively.
+580 (12) The boundary commission may request, and a relevant county or municipality shall
+581 provide, records, information, or any other relevant material necessary to enable the
+582 boundary commission to hear and decide a protest.
+583 (13)(a) A municipal selection committee consists of the [municipal executive] mayor of
+584 each municipality in the county.
+585 (b)(i) In a county with an odd number of municipalities, a majority of the members of
+586 a municipal selection committee constitutes a quorum.
+587 (ii) In a county with an even number of municipalities, half of the members of the
+588 municipal selection committee constitutes a quorum.
+589 (c) A legislative body that creates a boundary commission described in Subsection (3)(a)
+590 shall, at the same time the legislative body creates the boundary commission as
+591 described in Subsection (1), notify the municipal selection committee of the
+592 obligation to select the members described in Subsection (3)(a)(ii).
+593 Section 6. Section 10-2-810 is amended to read:
+594 10-2-810 . Protest to annexation petition -- Petition requirements -- Disposition
+595 of petition if no protest filed -- Public hearing and notice.
+596 (1) A protest to an annexation petition under Section 10-2-806 may only be filed by:
+597 (a) the legislative body or governing board of an affected entity;
+598 (b) an owner of rural real property located within the area proposed for annexation; or
+599 (c) an owner of private real property located in a mining protection area.
+600 (2) Each protest under Subsection (1) shall:
+601 (a) be filed with the county clerk of the county in which the area proposed for
+602 annexation is located;
+603 (b) state each reason for the protest of the annexation petition and justification for the
+604 protest under the standards established in this part;
+605 (c) contain any information that the county boundary commission requires or the party
+606 filing the protest considers relevant to the protest; and
+607 (d) contain the name and address of a contact person who is to receive notices sent by
+608 the boundary commission with respect to the protest proceedings.
+- 18 -
+
+12-07 12:13 S.B. 32
+609 (3) The party filing a protest under this section shall[ on the same date] deliver or mail, on
+610 the same day as the party files a protest, a copy of the protest to the municipal records
+611 officer of the proposed annexing municipality.
+612 (4)(a) [Each] A county clerk who receives a protest under Subsection (2)(a) shall[:]
+613 determine whether the protest complies with the requirements described in
+614 Subsections (2) and (6)(a).
+615 (b) If the county clerk determines that the protest complies with the requirements
+616 described in Subsections (2) and (6)(a), the county clerk shall:
+617 (i) accept the protest;
+618 [(a)] (ii) immediately notify the county legislative body of the protest; and
+619 [(b)] (iii) deliver the protest to the boundary commission [within] no later than five
+620 days after the day on which:
+621 [(i)] (A) [receipt of] the county clerk receives the protest, if the boundary
+622 commission has previously been created; or
+623 [(ii)] (B) [creation of ]the boundary commission is created under Section 10-2-809,
+624 if the boundary commission has not previously been created.
+625 (c) If the county clerk determines that a protest does not comply with the requirements
+626 of Subsections (2) and (6)(a), the county clerk shall reject the protest by providing the
+627 party filing the protest a written notice that identifies each deficiency in the party's
+628 protest.
+629 (5)(a) If a [protest is filed under this section] county clerk accepts a protest under
+630 Subsection (4):
+631 (i) the municipal legislative body may, at the next regular municipal legislative
+632 meeting occurring within 30 days of the day of certification, as described in
+633 Subsection 10-2-807(3), deny the annexation petition; or
+634 (ii) if the municipal legislative body does not deny the annexation petition under
+635 Subsection (5)(a)(i), the municipal legislative body may not take further action on
+636 the annexation petition until after receipt of the boundary commission's notice of
+637 its decision on the protest under Section 10-2-811.
+638 (b) If a municipal legislative body denies an annexation petition under Subsection
+639 (5)(a)(i), the municipal legislative body shall, [within] no later than five days after the
+640 day on which the [denial] legislative body denies the annexation petition, send notice
+641 of the denial in writing to:
+642 (i) the contact sponsor of the annexation petition;
+- 19 -
+
+S.B. 32 12-07 12:13
+643 (ii) the boundary commission; and
+644 (iii) each entity that filed a protest.
+645 (6)(a) [A protest may not be filed] A party may not file, and a county clerk may not
+646 accept, a protest later than 30 days after the day of certification, as described in
+647 Subsection 10-2-807(3).
+648 (b) If no timely protest is filed under this section, the municipal legislative body may,
+649 subject to Subsection (7), approve the annexation petition.
+650 (7) Before approving an annexation petition under Subsection (6), the municipal legislative
+651 body shall:
+652 (a) hold a public hearing; and
+653 (b) provide notice of the public hearing by publishing the notice for the municipality and
+654 the area proposed for annexation, as a class B notice under Section 63G-30-102, for
+655 at least seven days before the date of the public hearing.
+656 Section 7. Section 10-2-811 is amended to read:
+657 10-2-811 . Public hearing of protest -- Notice -- Decision -- Municipal legislative
+658 action -- Judicial review.
+659 (1)(a) Except as provided in Subsection (1)(b), the boundary commission for each
+660 county shall hear and decide, according to the provisions of this part, each protest
+661 timely filed under Section 10-2-810.
+662 (b) If the municipal legislative body has already denied the petition for annexation that is
+663 the subject of the protest under Subsection 10-2-810(5)(a), the boundary commission
+664 shall take no further action on the protest.
+665 (2) In regard to a protest described in Subsection (1)(a), the boundary commission shall:
+666 (a) schedule a public hearing on the protest no later than 30 days [from] after the day on
+667 which the time for filing a protest [expired] expires; and
+668 (b) except as provided in Subsection (5), hold the public hearing on the protest.
+669 (3) At least 14 days before the day of a hearing described in Subsection (2), the boundary
+670 commission shall provide notice of the public hearing:
+671 (a)(i) by posting one notice, and at least one additional notice per 2,000 residents
+672 within the area proposed for annexation, in places reasonably likely to give notice
+673 of the public hearing; and
+674 (ii) by mailing notice to each resident within, and each owner of property located
+675 within, the area proposed for annexation;
+676 (b) by posting notice on the Utah Public Notice Website, created in Section 63A-16-601,
+- 20 -
+
+12-07 12:13 S.B. 32
+677 for 14 days before the day of the public hearing;
+678 (c) if the annexing municipality has a website, by providing notice to the municipal
+679 records officer to post on the municipality's website for 14 days before the day of the
+680 public hearing; and
+681 (d) by posting notice on the county's website for 14 days before the day of the public
+682 hearing.
+683 (4) Each notice described in Subsection (3) shall:
+684 (a) state the date, time, and place of the hearing;
+685 (b) briefly summarize the nature of the protest; and
+686 (c) state that a copy of the protest is on file at:
+687 (i) the boundary commission's office, if the boundary commission has a physical
+688 office; or
+689 (ii) the county recorder's office.
+690 (5) The boundary commission may postpone a scheduled public hearing, but no postponed
+691 hearing may be held later than 60 days after the original hearing date.
+692 (6) In considering a protest, the boundary commission shall consider whether[ the proposed
+693 annexation]:
+694 (a) the proposed annexation complies with the requirements of:
+695 (i) Section 10-2-804;
+696 (ii) Section 10-2-806; and
+697 (iii) the annexation policy plan of the proposed annexing municipality, as described
+698 in Section 10-2-803;
+699 (b) property owners that own property that covers a majority of the total private land
+700 area within the area proposed for annexation are in favor of the proposed annexation;
+701 (c) the boundaries of the annexing municipality that would be created by the proposed
+702 annexation are reasonable considering:
+703 (i) the boundaries of nearby municipalities;
+704 (ii) the location of existing public infrastructure; and
+705 (iii) the topography, landforms, and bodies of water in and near the area proposed for
+706 annexation;
+707 (d) there is existing public infrastructure that is expected to continue to serve the area
+708 proposed for annexation;
+709 (e) the proposed annexation will eliminate unincorporated islands or peninsulas;
+710 (f) the proposed annexation will avoid creating unincorporated islands or peninsulas;
+- 21 -
+
+S.B. 32 12-07 12:13
+711 (g) the annexing municipality provides, or demonstrates the ability to provide municipal
+712 services to the area proposed for annexation that are the same or substantially similar
+713 to the municipal services the annexing municipality provides within the annexing
+714 municipality's existing boundaries;
+715 [(b)] (h) the proposed annexation conflicts with the annexation policy plan of another
+716 municipality, unless the conflicting annexation policy plan of the other municipality
+717 was not based on the criteria described in Subsection 10-2-803(3); and
+718 [(c)] (i) if the proposed annexation includes urban development, the proposed annexation
+719 will have an adverse tax consequence on the remaining unincorporated area of the
+720 county.
+721 (7) After the public hearing required by this section, the boundary commission:
+722 (a) shall, within 30 days, issue a written decision on the protest filed under Section
+723 10-2-810;
+724 (b) shall send a copy of the written decision described in Subsection (7)(a) to:
+725 (i) the legislative body of the county in which the area proposed for annexation is
+726 located;
+727 (ii) the legislative body of the proposed annexing municipality;
+728 (iii) the sponsor of the annexation petition; and
+729 (iv) the contact person for the protest; and
+730 (c)(i) shall recommend approval of the proposed annexation, either with or without
+731 conditions, if property owners that own property that covers a majority of the total
+732 private land area within the area proposed for annexation are in favor of the
+733 proposed annexation; or
+734 (ii) may, if property owners that own property that covers a majority of the total
+735 private land area within the area proposed for annexation oppose the proposed
+736 annexation:
+737 [(i)] (A) recommend approval of the proposed annexation, either with or without
+738 conditions; or
+739 [(ii)] (B) recommend [denying] denial of the proposed annexation.
+740 (8)(a) The boundary commission shall record each public hearing under this section by
+741 electronic means.
+742 (b) The record of a boundary commission proceeding includes:
+743 (i) the transcription of the recording under Subsection (8)(a);
+744 (ii) the feasibility study, if applicable;
+- 22 -
+
+12-07 12:13 S.B. 32
+745 (iii) information received at the hearing; and
+746 (iv) the written decision of the boundary commission.
+747 (9)(a) [Except as provided in Subsection (12), upon receipt of the boundary
+748 commission's written decision under Subsection (7), the legislative body of the
+749 annexing municipality shall take action no] No earlier than 30 days after, but no later
+750 than 60 days after, [receipt of] the day on which a legislative body of an annexing
+751 municipality receives a boundary commission's written decision under Subsection (7),
+752 the legislative body:
+753 (i) may adopt, modify, or reject a boundary commission's recommendation; and
+754 (ii) shall take action to:
+755 [(a)] (A) deny the annexation petition; or
+756 [(b)] (B) subject to Subsection (10), approve the annexation petition, with or
+757 without any conditions recommended by the boundary commission.
+758 (b) Notwithstanding Subsection (9)(a), a legislative body of an annexing municipality
+759 may defer action on a boundary commission's written decision while a judicial action
+760 described in Subsection (11) is pending.
+761 (10) A municipal legislative body shall exclude from an annexation:
+762 (a) rural real property, unless the owner of the rural real property has signed the
+763 annexation petition or otherwise gives written consent to the inclusion of the owner's
+764 property [to the] in the area proposed for annexation; and
+765 (b) private real property located within a mining protection area, unless the owner of the
+766 private property located in the mining protection area has signed the annexation
+767 petition or otherwise gives written consent to the inclusion of the owner's property [to
+768 the] in the area proposed for annexation.
+769 (11)(a) As used in this [subsection] Subsection (11), "party" means:
+770 (i) an annexing municipality;
+771 (ii) the contact sponsor of an annexation petition; or
+772 (iii) the contact person for a protest.
+773 (b) A party may seek review of a boundary commission's written decision in the state
+774 district court with jurisdiction over the county in which the boundary commission is
+775 established by filing a petition for review of the written decision within 20 days of
+776 receiving the boundary commission's written decision.
+777 (c) A party that files a petition for review under Subsection (11)(b) shall provide notice
+778 of the filing to the legislative body of the annexing municipality, unless the annexing
+- 23 -
+
+S.B. 32 12-07 12:13
+779 municipality is the party that filed a petition for review.
+780 (d) The district court shall consider the record described in Subsection (8)(b) and affirm
+781 the boundary commission's written decision unless the court determines the boundary
+782 commission's written decision is arbitrary or capricious.
+783 [(12) The legislative body of an annexing municipality is excused from complying with the
+784 requirements of Subsection (9) until judicial review is concluded.]
+785 Section 8. Section 10-2-812 is amended to read:
+786 10-2-812 . Annexation of an island or peninsula without a petition -- Notice --
+787 Hearing.
+788 (1) Notwithstanding Subsection 10-2-804(4), a municipality may annex an unincorporated
+789 area under this section without an annexation petition if:
+790 (a) for an unincorporated area within the expansion area of more than one municipality,
+791 each municipality agrees to the annexation; and
+792 (b)(i)(A) the area to be annexed consists of one or more unincorporated islands
+793 within or unincorporated peninsulas contiguous to the municipality;
+794 (B) the majority of each island or peninsula consists of residential or commercial
+795 development;
+796 (C) the area proposed for annexation requires the delivery of [municipal-type]
+797 municipal services; and
+798 (D) the municipality has provided most or all of the [municipal-type] municipal
+799 services to the area for more than one year;
+800 (ii)(A) the area to be annexed consists of one or more unincorporated islands
+801 within or unincorporated peninsulas contiguous to the municipality, each of
+802 which has fewer than 800 residents; and
+803 (B) the municipality has provided one or more [municipal-type] municipal services
+804 to the area for at least one year;
+805 (iii) the area consists of:
+806 (A) an unincorporated island within or an unincorporated peninsula contiguous to
+807 the municipality; and
+808 (B) no more than 50 acres; or
+809 (iv)(A) the area to be annexed consists only of one or more unincorporated islands
+810 in a county of the second class;
+811 (B) the area to be annexed is located in the expansion area of a municipality; and
+812 (C) the county legislative body in which the municipality is located provides
+- 24 -
+
+12-07 12:13 S.B. 32
+813 notice to each property owner within the area to be annexed that the county
+814 legislative body will hold a public hearing, no less than 15 days after the day
+815 on which the county legislative body provides the notice, and may make a
+816 recommendation of annexation to the municipality whose expansion area
+817 includes the area to be annexed after the public hearing.
+818 (2) Notwithstanding Subsection 10-2-804(2)(c), a municipality may annex a portion of an
+819 unincorporated island or unincorporated peninsula under this section, leaving
+820 unincorporated the remainder of the unincorporated island or unincorporated peninsula,
+821 if:
+822 (a) in adopting the resolution under Subsection (3)(a) the municipal legislative body
+823 determines that not annexing the entire unincorporated island or unincorporated
+824 peninsula is in the municipality's best interest; and
+825 (b) for an annexation of one or more unincorporated islands under Subsection (1)(b), the
+826 entire island of unincorporated area, of which a portion is being annexed, complies
+827 with the requirement of Subsection (1)(b)(ii) relating to the number of residents.
+828 (3) The legislative body of each municipality intending to annex an area under this section
+829 shall:
+830 (a) adopt a resolution indicating the municipal legislative body's intent to annex the area,
+831 describing the area proposed to be annexed; and
+832 (b) hold a public hearing on the proposed annexation no earlier than 30 days after the
+833 adoption of the resolution described in Subsection (3)(a).
+834 (4) A legislative body described in Subsection (3) shall provide notice of a public hearing
+835 described in Subsection (3)(b):
+836 (a) for at least three weeks before the day of the public hearing, for the municipality and
+837 the area proposed for annexation, as a class B notice under Section 63G-30-102; and
+838 (b) by sending written notice to:
+839 (i) the board of each special district and special service district whose boundaries
+840 contain some or all of the area proposed for annexation; and
+841 (ii) the legislative body of the county in which the area proposed for annexation is
+842 located.
+843 (5) The legislative body of the annexing municipality shall ensure that:
+844 (a) each notice described in Subsection (4):
+845 (i) states that the municipal legislative body has adopted a resolution indicating the
+846 municipality's intent to annex the area proposed for annexation;
+- 25 -
+
+S.B. 32 12-07 12:13
+847 (ii) states the date, time, and place of the public hearing described in Subsection (3)(b);
+848 (iii) describes the area proposed for annexation; and
+849 (iv) except for an annexation that meets the requirements of Subsection (6)(b) or (c),
+850 states in conspicuous and plain terms that the municipal legislative body will
+851 annex the area unless, at or before the public hearing described in Subsection
+852 (3)(b), written protests to the annexation are filed by the owners of private real
+853 property that:
+854 (A) is located within the area proposed for annexation;
+855 (B) covers a majority of the total private land area within the entire area proposed
+856 for annexation; and
+857 (C) is equal in value to at least [1/2] one-half the value of all private real property
+858 within the entire area proposed for annexation; and
+859 (b) the first publication of the notice described in Subsection (4)(a) occurs within 14
+860 days after the day on which the municipal legislative body adopts a resolution under
+861 Subsection (3)(a).
+862 (6)(a) Except as provided in Subsections (6)(b)(i) and (6)(c)(i), upon conclusion of the
+863 public hearing described in Subsection (3)(b), the municipal legislative body may
+864 adopt an ordinance approving the annexation of the area proposed for annexation
+865 under this section unless, at or before the hearing, written protests to the annexation
+866 have been filed with the recorder or clerk of the municipality by the owners of private
+867 real property that:
+868 (i) is located within the area proposed for annexation;
+869 (ii) covers a majority of the total private land area within the entire area proposed for
+870 annexation; and
+871 (iii) is equal in value to at least [1/2] one-half the value of all private real property
+872 within the entire area proposed for annexation.
+873 (b)(i) Notwithstanding Subsection (6)(a), upon conclusion of the public hearing
+874 described in Subsection (3)(b), a municipality may adopt an ordinance approving
+875 the annexation of the area proposed for annexation under this section without
+876 allowing or considering protests under Subsection (6)(a) if the owners of at least
+877 75% of the total private land area within the entire area proposed for annexation,
+878 representing at least 75% of the value of the private real property within the entire
+879 area proposed for annexation, have consented in writing to the annexation.
+880 (ii) Upon the effective date under Section 10-2-813 of an annexation approved by an
+- 26 -
+
+12-07 12:13 S.B. 32
+881 ordinance adopted under Subsection (6)(b)(i), the area annexed is conclusively
+882 presumed to be validly annexed.
+883 (c)(i) Notwithstanding Subsection (6)(a), upon conclusion of the public hearing
+884 described in Subsection (3)(b), a municipality may adopt an ordinance approving
+885 the annexation of an area that the county legislative body proposes for annexation
+886 under this section without allowing or considering protests under Subsection (6)(a)
+887 if the county legislative body has formally recommended annexation to the
+888 annexing municipality and has made a formal finding that:
+889 (A) the area to be annexed can be more efficiently served by the municipality than
+890 by the county;
+891 (B) the area to be annexed is not likely to be naturally annexed by the
+892 municipality in the future as the result of urban development;
+893 (C) annexation of the area is likely to facilitate the consolidation of overlapping
+894 functions of local government; and
+895 (D) annexation of the area is likely to result in an equitable distribution of
+896 community resources and obligations.
+897 (ii) The county legislative body may base the finding required in Subsection
+898 (6)(c)(i)(B) on:
+899 (A) existing development in the area;
+900 (B) natural or other conditions that may limit the future development of the area;
+901 or
+902 (C) other factors that the county legislative body considers relevant.
+903 (iii) A county legislative body may make the recommendation for annexation
+904 required in Subsection (6)(c)(i) for only a portion of an unincorporated island if,
+905 as a result of information provided at the public hearing, the county legislative
+906 body makes a formal finding that it would be equitable to leave a portion of the
+907 island unincorporated.
+908 (iv) If a county legislative body has made a recommendation of annexation under
+909 Subsection (6)(c)(i):
+910 (A) the relevant municipality is not required to proceed with the recommended
+911 annexation; and
+912 (B) if the relevant municipality proceeds with annexation, the municipality shall
+913 annex the entire area that the county legislative body recommended for
+914 annexation.
+- 27 -
+
+S.B. 32 12-07 12:13
+915 (v) Upon the effective date under Section 10-2-813 of an annexation approved by an
+916 ordinance adopted under Subsection (6)(c)(i), the area annexed is conclusively
+917 presumed to be validly annexed.
+918 (7)(a) Except as provided in Subsections (6)(b)(i) and (6)(c)(i), if protests are timely
+919 filed under Subsection (6)(a), the municipal legislative body may not adopt an
+920 ordinance approving the annexation of the area proposed for annexation, and the
+921 annexation proceedings under this section shall be considered terminated.
+922 (b) Subsection (7)(a) does not prohibit the municipal legislative body from excluding
+923 from a proposed annexation under Subsection (1)(b) the property within an
+924 unincorporated island regarding which protests have been filed and proceeding under
+925 Subsection (2) to annex some or all of the remaining portion of the unincorporated
+926 island.
+927 (8) Nothing in this section prohibits a municipal legislative body from excluding from a
+928 proposed annexation any property that is the subject of a protest, or excluding from a
+929 proposed annexation any property for any other reason, and proceeding with the
+930 annexation of the non-excluded property if:
+931 (a) the non-excluded property complies with Subsection (1); and
+932 (b) the requirements of Subsection (2) are met.
+933 Section 9. Section 17-79-802 is amended to read:
+934 17-79-802 . Urban development in municipal expansion area -- Requirements.
+935 (1) [For purposes of] As used in this section[,] :
+936 (a) "Expansion area" means the same as that term is defined in Section 10-2-801.
+937 (b) "[urban] Urban development" means the same as that term is defined in Section
+938 10-2-801.
+939 (2) [A county legislative body may approve] Except as provided in Subsection (3), a county
+940 may not approve a land use application related to a proposed urban development within
+941 an adopted expansion area of a municipality[ if the county notifies the municipality of
+942 the proposed urban development, and:] .
+943 [(a) the municipality consents in writing to the proposed urban development; or]
+944 [(b) the municipality fails to respond to the county's notification of the proposed urban
+945 development within 90 days after the day on which the county provides the notice.]
+946 [(3) If a municipality responds to the county's notice under Subsection (2) within 90 days
+947 after the county's notification of the proposed urban development to object to the
+948 proposed urban development, the county may approve the urban development if the
+- 28 -
+
+12-07 12:13 S.B. 32
+949 county responds to the municipality's objection in writing.]
+950 (3) A county may approve a land use application described in Subsection (2) if:
+951 (a) the county provides the municipality with written notice of the proposed urban
+952 development; and
+953 (b)(i) within 30 days after the day on which the county provides the notice described
+954 in Subsection (3)(a), the municipality responds in writing that the municipality
+955 does not object to the proposed urban development;
+956 (ii)(A) within 30 days after the day on which the county provides the notice
+957 described in Subsection (3)(a), the municipality provides written notice to the
+958 county stating that the municipality objects to the proposed urban development
+959 and explaining the reasons for the objection; and
+960 (B) within 14 days after the day on which the county receives the municipality's
+961 notice, described in Subsection (3)(b)(ii)(A), the county provides written notice
+962 to the municipality that responds to the substance of the objections and states
+963 that the county intends to proceed with approving land use applications related
+964 to the urban development; or
+965 (iii) the municipality fails to respond in writing to the notice described in Subsection
+966 (3)(a) within 30 days after the day on which the county provides the notice.
+967 (4) A county is not required to resolve an objection included in a municipality's written
+968 notice described in Subsection (3)(b)(ii).
+969 (5) The county may review a land use application for a proposed urban development:
+970 (a) before providing the notice described in Subsection (3)(a); and
+971 (b) during the time periods described in Subsection (3).
+972 Section 10. Effective Date.
+973 This bill takes effect on May 5, 2027.
+- 29 -

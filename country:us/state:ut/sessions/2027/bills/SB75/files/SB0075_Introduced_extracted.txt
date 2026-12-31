@@ -1,0 +1,542 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-15 11:22 S.B. 75
+1 Landscape-Scale Lands Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Keven J. Stratton
+House Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Federalism Commission recommended this bill.
+6 Legislative Vote: 11 voting for 0 voting against 3 absent
+7 General Description:
+8 This bill addresses provisions related to the access, health, and productivity of
+9 landscape-scale lands.
+10 Highlighted Provisions:
+11 This bill:
+1 2 ▸ clarifies when state entities may presume that federally controlled lands are federal
+13 proprietary interest lands;
+1 4 ▸ modifies terms related to landscape-scale lands, including reducing the minimum acreage
+15 threshold;
+1 6 ▸ establishes a duty of care for owners and controllers of landscape-scale lands relating to:
+17 ● lawful access;
+18 ● wildfire protection;
+19 ● noxious weeds and invasive plants;
+20 ● cross-boundary harm;
+21 ● air and water quality; and
+22 ● public nuisance conditions;
+2 3 ▸ requires the Public Lands Policy Coordinating Office (PLPCO) to monitor
+24 landscape-scale lands for violations of the duty of care;
+2 5 ▸ authorizes PLPCO to determine whether landscape-scale lands are in a degraded
+26 condition;
+2 7 ▸ authorizes a county chief executive officer to petition the office for a determination of
+28 degraded conditions;
+2 9 ▸ requires determinations of degraded conditions and petitions for a determination to be
+30 submitted to the Federalism Commission for review;
+S.B.
+75
+
+S.B. 75 12-15 11:22
+3 1 ▸ establishes notice, response, and voluntary resolution procedures for a determination of
+32 degraded conditions;
+3 3 ▸ authorizes the state and political subdivisions to take abatement action under a final
+34 determination to correct or mitigate degraded conditions;
+3 5 ▸ authorizes the attorney general to seek injunctive relief, civil penalties, and attorney fees
+36 for certain violations;
+3 7 ▸ requires PLPCO and the School and Institutional Trust Lands Administration (SITLA) to
+38 identify trust lands with impaired access;
+3 9 ▸ requires SITLA to evaluate and seek access to trust lands affected by landscape-scale
+40 lands;
+4 1 ▸ requires PLPCO and SITLA to report to legislative committees regarding access-impaired
+42 trust lands and certain proceeds from federal public-land sales;
+4 3 ▸ requires PLPCO to maintain a record of public rights-of-way and access restrictions;
+4 4 ▸ establishes the evidentiary effect of recording public rights-of-way into a record
+45 maintained by PLPCO;
+4 6 ▸ requires annual reporting of certain costs associated with degraded conditions on
+47 landscape-scale lands;
+4 8 ▸ requires PLPCO to maintain records concerning federal acceptance of legislative
+49 jurisdiction over certain lands;
+5 0 ▸ requires certain state agencies to pursue cooperative agreements or programs with federal
+51 agencies concerning land restoration and noxious plant control;
+5 2 ▸ provides for the preservation of certain rights and the severability of certain provisions;
+53 and
+5 4 ▸ makes technical and conforming changes.
+55 Money Appropriated in this Bill:
+56 None
+57 Other Special Clauses:
+58 None
+59 Utah Code Sections Affected:
+60 AMENDS:
+61 63G-16-101, as last amended by Laws of Utah 2026, Chapter 381
+62 63L-11-501, as enacted by Laws of Utah 2026, Chapter 381
+63 ENACTS:
+64 63L-11-504, Utah Code Annotated 1953
+- 2 -
+
+12-15 11:22 S.B. 75
+65 63L-11-505, Utah Code Annotated 1953
+66 63L-11-506, Utah Code Annotated 1953
+67 63L-11-507, Utah Code Annotated 1953
+68 63L-11-508, Utah Code Annotated 1953
+69 63L-11-509, Utah Code Annotated 1953
+70 63L-11-510, Utah Code Annotated 1953
+71
+72 Be it enacted by the Legislature of the state of Utah:
+73 Section 1. Section 63G-16-101 is amended to read:
+74 63G-16-101 . Principles of state sovereignty -- Presumption of state subject
+75 matter jurisdiction -- Agencies to submit requests for cooperative authority -- Resolution
+76 of jurisdictional conflicts.
+77 (1) As used in this section:
+78 (a) "Commission" means the Federalism Commission created in Section 63C-4a-302.
+79 (b) "Federal proprietary interest lands" means federally controlled lands in which the
+80 federal government holds only a proprietary interest:
+81 (i) as an ordinary landowner with no governing or legislative jurisdiction; and
+82 (ii) as described in:
+83 (A) the Report [to] of the Interdepartmental Committee for the Study of
+84 Jurisdiction Over Federal Areas within the States, Parts 1 and 2, published in
+85 April 1956; and
+86 (B) the Inventory Report on Jurisdictional Status of Federal Areas within States,
+87 prepared by the General Services Administration in June 1962.
+88 (c) "Legislative jurisdiction" means the authority of a government to create, enforce, and
+89 carry out laws within a jurisdiction.
+90 (d) "State entity" means:
+91 (i) any department, agency, board, commission, or other instrumentality of the state;
+92 or
+93 (ii) a political subdivision of the state.
+94 (2) Pursuant to the Ninth and Tenth Amendments of the United States Constitution, Utah
+95 solemnly affirms the state's sovereignty and fully and unconditionally reserves and
+96 asserts all rights and powers, directly and indirectly related to those rights and powers.
+97 (3) The affirmation, reservation, and assertion of state sovereignty under Subsection (2)
+98 includes rights and claims of set-off by the state for any amounts the state claims to have
+- 3 -
+
+S.B. 75 12-15 11:22
+99 been inequitably or unlawfully caused or imposed by the federal government.
+100 (4) The federal government is a government of limited jurisdiction and power.
+101 (5)(a) The state has general governing authority under the state's inherent police power
+102 jurisdiction over all governing matters within the state affecting public welfare,
+103 safety, health, and morality, as recognized under the Tenth Amendment to the United
+104 States Constitution.
+105 (b) The state affirms that the state has never ceded legislative jurisdiction over federal
+106 proprietary interest lands, which account for approximately 35 million acres in Utah,
+107 or 96% of federally controlled lands in the state.
+108 (c) The subject areas within the state's police powers jurisdiction over federal proprietary
+109 interest lands include, without limitation:
+110 (i) natural resources;
+111 (ii) water resources and water rights;
+112 (iii) agriculture;
+113 (iv) health, safety, and welfare;
+114 (v) land health, access, and productivity;
+115 (vi) zoning and planning;
+116 (vii) enforcement of state law;
+117 (viii) education; and
+118 (ix) energy resources.
+119 (d) In asserting the state's inherent police power, a state entity shall:
+120 (i) identify federally controlled lands that are federal proprietary interest lands;[ and]
+121 (ii) presume that all federally controlled lands are federal proprietary interest lands
+122 unless the federal government can demonstrate[, through specific constitutional
+123 enumeration or cession of legislative jurisdiction by the state,] that the federal
+124 government:
+125 (A) has constitutional or legislative jurisdiction over the lands[.] through formal
+126 cession of legislative jurisdiction by the Legislature; and
+127 (B) has filed valid federal acceptance of exclusive jurisdiction over the lands in
+128 accordance with 40 U.S.C. Sec. 3112.
+129 (e) Before October 1, 2028, each state agency shall seek to execute agreements for
+130 forest, grazing, wildlife management, rangeland, watershed restoration, and other
+131 related services on landscape-scale lands, as that term is defined in Section
+132 63L-11-501, consistent with 16 U.S.C. Sec. 2113a.
+- 4 -
+
+12-15 11:22 S.B. 75
+133 (6) The federalism canon, as prescribed by the United States Supreme Court, requires
+134 courts to presume that federal law does not preempt state law because of the sovereignty
+135 the states enjoy under the United States Constitution, as amended.
+136 (7) The balance of governing jurisdiction and power protects the diversity of the states and
+137 ensures the self-governing voice of the people.
+138 (8)(a) Jurisdiction over all governing subject matters arising within the state is presumed
+139 to reside with the state except as otherwise enumerated in the United States
+140 Constitution, as amended.
+141 (b) The presumption of state jurisdiction under this Subsection (8) may only be
+142 overcome if the federal government demonstrates that jurisdiction over the subject
+143 matter in question is specifically enumerated to the federal government under the
+144 United States Constitution, as amended.
+145 (c) If a conflict arises whereby the federal government asserts jurisdiction over subject
+146 matters not enumerated under the United States Constitution, as amended, the federal
+147 government bears the burden of establishing federal jurisdiction over the subject
+148 matter through coordination with the state.
+149 Section 2. Section 63L-11-501 is amended to read:
+150 63L-11-501 . Definitions.
+151 As used in this part:
+152 (1) "Controller" means a person that manages or controls the condition or use of
+153 landscape-scale lands.
+154 (2) "Cross-boundary harm" means a condition originating on landscape-scale lands that
+155 materially impairs any of the following beyond the boundaries of the landscape-scale
+156 lands:
+157 (a) air or water quality;
+158 (b) wildlife or wildlife habitat;
+159 (c) the access, health, or productivity of adjacent lands; or
+160 (d) the health or safety of the public.
+161 (3) "Degraded condition" means a condition of landscape-scale lands that violates a duty of
+162 care standard described in Subsection 63L-11-504(1).
+163 [(1)] (4) "Department" means the Department of Natural Resources created in Section
+164 79-2-201.
+165 [(2)] (5) "Division" means the Division of Forestry, Fire, and State Lands created in Section
+166 65A-1-4.
+- 5 -
+
+S.B. 75 12-15 11:22
+167 [(3)] (6) "Forested area" means an acre of land containing [50% or greater] at least 10%
+168 canopy cover from tree species.
+169 [(4)] (7) "Geographic Information System" or "GIS" means a computer driven data
+170 integration and map production system that interrelates disparate layers of data to
+171 specific geographic locations.
+172 [(5)] (8) "High value mineral area" means an area within priority mineral lands that:
+173 (a) [are close in proximity to] is near mineral processing and transport infrastructure;
+174 (b) [have] has minimal conflicts with other resources; and
+175 (c) [have] has the highest potential for responsible mineral production consistent with
+176 multiple use and sustained yield.
+177 [(6)] (9) "Landscape access" means a point of access for ingress and egress by the public
+178 from landscape-scale lands, including:
+179 (a) a road;
+180 (b) a trail; or
+181 (c) another access point that is open to the public.
+182 [(7)] (10) "Landscape health" means the ecological health of landscape-scale lands,
+183 including:
+184 (a) appropriate forest or foliage cover;
+185 (b) prevalence of invasive or disruptive species;
+186 (c) the ability of the lands to recover from disturbance or disaster; and
+187 (d) any other ecological health parameter identified in department rule made in
+188 accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act.
+189 [(8)] (11) "Landscape productivity" means the total output or extraction of natural resources
+190 from landscape-scale lands consistent with multiple use and sustained yield.
+191 [(9)] (12) "Landscape-scale lands" means one or more contiguous tracts of land:
+192 (a) greater than or equal to [250,000] 100,000 acres;
+193 (b) under common title, lease, or unified management; and
+194 (c) within the state.
+195 [(10)] (13) "Multiple use" means the same as that term is defined in Section 63L-8-102.
+196 [(11)] (14) "Polygon" means a GIS-generated representation of a geographic area for spatial
+197 analysis.
+198 [(12)] (15) "Priority mineral lands" means landscape-scale lands containing deposits of:
+199 (a) a mineral identified in the most recent list of:
+200 (i) critical minerals published by the United States Geological Survey; or
+- 6 -
+
+12-15 11:22 S.B. 75
+201 (ii) critical materials published by the United States Department of Energy;
+202 (b) a mineral, element, substance, or material designated as critical by the Secretary of
+203 the Interior in accordance with 30 U.S.C. Sec. 1606; and
+204 (c) a mineral designated as critical, rare, strategic, or energy-rich by department rule
+205 made in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act.
+206 (16) "Public right-of-way" means a public highway, road, or right-of-way held by the state
+207 or a political subdivision, including an R.S. 2477 right-of-way, as that term is defined in
+208 Section 72-5-301.
+209 [(13)] (17) "Sustained yield" means the same as that term is defined in Section 63L-8-102.
+210 Section 3. Section 63L-11-504 is enacted to read:
+211 63L-11-504 . Duty of care standards -- Office to monitor lands for violations --
+212 Coordination.
+213 (1) An owner or controller of landscape-scale lands owes a duty to the public to reasonably
+214 maintain the landscape-scale lands in a condition that:
+215 (a) provides reasonable lawful access necessary for:
+216 (i) emergency response;
+217 (ii) wildfire suppression;
+218 (iii) search and rescue;
+219 (iv) maintenance of public infrastructure; and
+220 (v) ingress to and egress from property adjacent to or severed by the landscape-scale
+221 lands;
+222 (b) provides reasonable protection against catastrophic wildfire, including protection
+223 against the accumulation of hazardous fuel loads;
+224 (c) provides for the control of noxious weeds and invasive plants as required by state
+225 and federal law;
+226 (d) does not cause or materially contribute to cross-boundary harm;
+227 (e) does not cause or materially contribute to a violation of an applicable state or federal
+228 air or water quality standard;
+229 (f) does not constitute a catastrophic public nuisance, as that term is defined in Section
+230 11-51a-102; and
+231 (g) does not constitute a landscape public nuisance condition identified by the division
+232 under Section 63L-11-503.
+233 (2) The duty described in Subsection (1):
+234 (a) applies to an owner or controller of landscape-scale lands regardless of whether the
+- 7 -
+
+S.B. 75 12-15 11:22
+235 owner or controller:
+236 (i) is a public, private, or governmental entity;
+237 (ii) leases or permits the use of the landscape-scale lands to a third party; or
+238 (iii) is the state, a state agency, a political subdivision of the state, or an independent
+239 state entity;
+240 (iv) is the United States, a federal agency, or a federal land management authority;
+241 and
+242 (b) is intended to be consistent with:
+243 (i) state and federal standards for managing landscape-scale lands;
+244 (ii) the principles of sovereignty and presumptions of jurisdictional authority
+245 described in Section 63G-16-101.
+246 (3) The office shall monitor landscape-scale lands in the state for violations of the duty of
+247 care standards established under Subsection (1).
+248 (4) The office may coordinate with federal agencies, state entities, political subdivisions,
+249 and private landowners to:
+250 (a) identify degraded conditions on landscape-scale lands;
+251 (b) develop cooperative measures to correct or mitigate degraded conditions;
+252 (c) identify opportunities for joint land-management projects; and
+253 (d) subject to the direction and approval of the executive director and the governor,
+254 negotiate agreements to improve landscape access, health, safety, or productivity.
+255 Section 4. Section 63L-11-505 is enacted to read:
+256 63L-11-505 . Determination of degraded conditions -- County petition -- Notice --
+257 Abatement -- Enforcement.
+258 (1)(a) The office may make a determination, based on the best scientific evidence
+259 available, that landscape-scale lands are in a degraded condition under Subsection
+260 63L-11-504(1).
+261 (b) A determination by the office under Subsection (1)(a) shall include:
+262 (i) identification of the affected landscape-scale lands;
+263 (ii) a description of the degraded condition giving rise to the determination;
+264 (iii) identification of the duty of care standard described in Subsection 63L-11-504(1)
+265 that the degraded condition violates;
+266 (iv) the best available scientific evidence supporting the determination; and
+267 (v) reasonably practicable measures that may correct or mitigate the condition.
+268 (c) The office shall submit a determination made under Subsection (1)(a) to the
+- 8 -
+
+12-15 11:22 S.B. 75
+269 Federalism Commission for review.
+270 (2)(a) The chief executive officer of a county in which landscape-scale lands are located
+271 may petition the office to make a determination regarding the landscape-scale lands
+272 under Subsection (1)(a).
+273 (b) If the office receives a petition for a determination under Subsection (2)(a), the office
+274 shall:
+275 (i) send a copy of the petition to the chairs of the Federalism Commission; and
+276 (ii) respond to the petition in writing no later than 90 days after receipt, stating:
+277 (A) whether the office will make or decline to make a determination; and
+278 (B) the basis for the office's decision.
+279 (3) In determining whether landscape-scale lands violate the duty of care standards
+280 described in Subsection 63L-11-504(1), the office shall consider:
+281 (a) the geography, ecology, and historic condition of the lands;
+282 (b) the nature and extent of any existing or potential cross-boundary harm;
+283 (c) the availability and cost of reasonably practicable measures to correct or mitigate the
+284 condition; and
+285 (d) whether the condition results from an act, omission, natural event, or a combination
+286 of these factors.
+287 (4) For landscape-scale lands that the office determines are in a degraded condition, the
+288 office shall provide to each owner and controller of the landscape-scale lands:
+289 (a) the written determination described in Subsection (1); and
+290 (b) notice that the owner or controller has no more than 90 days after receiving the
+291 determination to respond by:
+292 (i) correcting or mitigating the degraded condition;
+293 (ii) providing information disputing the determination;
+294 (iii) proposing an alternative means of correcting or mitigating the condition; or
+295 (iv) requesting a conference with the office in accordance with Subsection (5).
+296 (5) The office shall make reasonable efforts to resolve a determination under Subsection (1)
+297 through voluntary compliance, a cooperative agreement, or other mutually acceptable
+298 remedy by providing the owner or controller an opportunity to participate in a
+299 conference concerning:
+300 (a) the factual basis for the determination;
+301 (b) measures to correct or mitigate the degraded condition; and
+302 (c) a reasonable schedule for implementing measures to correct or mitigate the degraded
+- 9 -
+
+S.B. 75 12-15 11:22
+303 condition.
+304 (6)(a) After considering a timely response to the notice described in Subsection (4)(b)
+305 and the outcome of a conference under Subsection (5), the office shall issue a final
+306 determination:
+307 (i) affirming, modifying, or withdrawing the determination made under Subsection (1);
+308 and
+309 (ii) if applicable:
+310 (A) identifying any measures required to correct or mitigate the degraded
+311 condition; and
+312 (B) establishing a reasonable period for completing the measures required to
+313 correct or mitigate the degraded condition.
+314 (b) A final determination issued by the office under Subsection (6)(a):
+315 (i) authorizes the state or a political subdivision of the state to take abatement action
+316 under the final determination to correct or mitigate the degraded condition; and
+317 (ii) does not limit the authority of the state or a political subdivision of the state to
+318 take abatement action in accordance with Title 11, Chapter 51a, Catastrophic
+319 Public Nuisance Act.
+320 (7)(a) If an owner or controller of landscape-scale lands fails to correct or mitigate a
+321 degraded condition within the period specified in a final determination under
+322 Subsection (6)(a), the attorney general may bring a civil action in a district court to
+323 seek:
+324 (i) an injunction to require the owner or controller to correct or mitigate the degraded
+325 condition; and
+326 (ii) a civil penalty not to exceed $1,000 for each day the owner or controller fails to
+327 comply with the requirements of the final determination.
+328 (b) In a civil action brought under this section, a district court may:
+329 (i) order injunctive relief;
+330 (ii) impose a civil penalty to the extent provided in Subsection (7)(a)(ii);
+331 (iii) award attorney fees and costs to the attorney general if the attorney general
+332 prevails; or
+333 (iv) take a combination of actions under this Subsection (7).
+334 Section 5. Section 63L-11-506 is enacted to read:
+335 63L-11-506 . Access to school and institutional trust lands -- Inventory --
+336 Administration required to evaluate and seek access -- Report to interim committee.
+- 10 -
+
+12-15 11:22 S.B. 75
+337 (1) As used in this section:
+338 (a) "Administration" means the School and Institutional Trust Lands Administration
+339 created in Section 53C-1-201.
+340 (b) "Trust lands" means the same as that term is defined in Section 53C-1-103.
+341 (2) Before July 1, 2028, the office, in coordination with the administration, shall establish
+342 and maintain an inventory of trust lands for which access is unavailable or materially
+343 impaired because of a condition, closure, restriction, or other action affecting access
+344 across landscape-scale lands.
+345 (3) For each parcel with unavailable or materially impaired access identified in the
+346 inventory described in Subsection (2), the administration shall coordinate with the office
+347 to:
+348 (a) evaluate whether access is available under applicable state or federal law;
+349 (b) determine whether an access restriction materially impairs the reasonable use,
+350 enjoyment, or productivity of the trust lands; and
+351 (c) seek access under 16 U.S.C. Sec. 3210 or another applicable provision of law, unless
+352 the director of the administration decides, in writing, that seeking access is not in the
+353 interest of the beneficiaries.
+354 (4) Before October 31 of each year, the office and the administration shall report to the
+355 Federalism Commission and the Natural Resources, Agriculture, and Environment
+356 Interim Committee:
+357 (a) regarding the inventory described in Subsection (2):
+358 (i) the number and acreage of affected parcels of trust lands;
+359 (ii) efforts taken by the administration to obtain access;
+360 (iii) if the director of the administration decides not to seek access under Subsection
+361 (3)(c), the basis for the director's decision to not seek access;
+362 (iv) unresolved access restrictions; and
+363 (v) to the extent reasonably ascertainable, the effect of an access restriction on the
+364 value or revenue-producing potential of the affected trust lands; and
+365 (b) to the extent reasonably ascertainable in available federal records, the amount
+366 described in Section 9 of the Utah Enabling Act representing five percent of the net
+367 proceeds of sales of public lands within this state.
+368 Section 6. Section 63L-11-507 is enacted to read:
+369 63L-11-507 . Public rights-of-way -- Access preserved -- Record of restrictions.
+370 (1) An owner or controller that is not the jurisdictional authority for a parcel of
+- 11 -
+
+S.B. 75 12-15 11:22
+371 landscape-scale lands may not, by unilateral action:
+372 (a) establish or extinguish the status or scope of a public right-of-way;
+373 (b) deny or condition access to land that the owner or controller does not hold; or
+374 (c) displace a determination of the jurisdictional authority regarding the condition or use
+375 of land, a public nuisance, or public safety.
+376 (2)(a) Before July 1, 2028, the office, in coordination with the Department of
+377 Transportation, created in Section 72-1-201, and counties, shall establish and
+378 maintain a record of:
+379 (i) public rights-of-way across landscape-scale lands; and
+380 (ii) a closure, gated entry, barrier, or other restriction identified by a state entity or
+381 political subdivision that prevents or materially limits access to a public
+382 right-of-way across landscape-scale lands.
+383 (b) To the extent reasonably available, the record shall identify:
+384 (i) the location and nature of the restriction;
+385 (ii) the entity responsible for the restriction;
+386 (iii) if ascertainable, the stated basis for the restriction;
+387 (iv) the effect of the restriction on emergency response, search and rescue, wildfire
+388 suppression, public infrastructure, or access to state, trust, or private land; and
+389 (v) the effect of an access restriction on the value or revenue-producing potential of
+390 any affected lands.
+391 (3) An entry identifying a public right-of-way in the record described in Subsection (2):
+392 (a) constitutes prima facie evidence of the existence and scope of the public right-of-way
+393 in a proceeding in which state law supplies the rule of decision, if entered after:
+394 (i) public notice reasonably expected to inform all interested parties; and
+395 (ii) an opportunity for a public hearing;
+396 (b) does not create or enlarge a duty of the state or a political subdivision to maintain a
+397 road or right-of-way; or
+398 (c) does not affect a remedy available to the state or a political subdivision under an
+399 applicable provision of state or federal law.
+400 Section 7. Section 63L-11-508 is enacted to read:
+401 63L-11-508 . Landscape-scale lands cost report -- Cost report submitted to
+402 interim committees for review.
+403 (1)(a) Before November 30 of each year, the office shall, in coordination with applicable
+404 state entities, prepare and publish a report of reasonably ascertainable costs resulting
+- 12 -
+
+12-15 11:22 S.B. 75
+405 from degraded conditions on landscape-scale lands, including:
+406 (i) costs to the state and the political subdivisions of the state, by county; and
+407 (ii) estimated future costs that may be avoided by the owner or controller of the
+408 landscape-scale lands, including the United States, by correcting or mitigating a
+409 degraded condition in the reporting year rather than in a future year.
+410 (b) The cost report may include costs associated with:
+411 (i) wildfire suppression;
+412 (ii) watershed restoration and water treatment;
+413 (iii) airshed management and air quality;
+414 (iv) damaged roads and other public infrastructure;
+415 (v) emergency response;
+416 (vi) invasive species control;
+417 (vii) grazing and rangeland management;
+418 (viii) outdoor recreation;
+419 (ix) wildlife and habitat restoration; and
+420 (x) other remediation that the state or a political subdivision may undertake to correct
+421 or mitigate a degraded condition.
+422 (c) The office shall submit the cost report to the Federalism Commission and the Natural
+423 Resources, Agriculture, and Environment Interim Committee for review.
+424 (2) If reasonably ascertainable, the office shall identify in the cost report described in
+425 Subsection (1):
+426 (a) the estimated cost to correct or mitigate a degraded condition over a defined period
+427 of time;
+428 (b) the estimated future cost if corrective action is delayed; and
+429 (c) opportunities for cooperative remediation among state, local, federal, and private
+430 entities.
+431 (3) Nothing in this section creates a cause of action or establishes liability for an amount
+432 identified in a report.
+433 Section 8. Section 63L-11-509 is enacted to read:
+434 63L-11-509 . Federal jurisdictional record -- Department of Agriculture and
+435 Food to submit requests for cooperative authority.
+436 (1)(a) The office shall request from each federal agency that administers landscape-scale
+437 lands in the state a copy of any instrument by which:
+438 (i) the United States has accepted legislative jurisdiction for each parcel of
+- 13 -
+
+S.B. 75 12-15 11:22
+439 landscape-scale lands administered by the federal agency in accordance with 40
+440 U.S.C. Sec. 3112 or a substantially similar provision of federal law; and
+441 (ii) the Legislature has formally ceded legislative jurisdiction of the landscape-scale
+442 lands.
+443 (b) The office shall maintain and publish a registry of:
+444 (i) the requests made under Subsection (1)(a);
+445 (ii) the responses the office receives from federal agencies; and
+446 (iii) the parcels for which no instrument of formal cession or acceptance has been
+447 produced.
+448 (2) The Department of Agriculture and Food, created in Section 4-2-102, shall:
+449 (a) submit a program to each federal agency that administers landscape-scale lands in the
+450 state for the control of noxious plants on landscape-scale lands consistent with the
+451 provisions of 43 U.S.C. Sec. 2701;
+452 (b) seek cooperative agreements consistent with 7 U.S.C. Sec. 2814; and
+453 (c) before September 30 of each year, report to the office each approval or refusal
+454 received from a federal agency under this Subsection (2).
+455 (3) Before October 31 of each year, the office shall report to the Federalism Commission:
+456 (a) updates to the registry described in Subsection (1)(b); and
+457 (b) approvals and refusals reported by the Department of Agriculture and Food under
+458 Subsection (2)(c).
+459 Section 9. Section 63L-11-510 is enacted to read:
+460 63L-11-510 . Preservation of rights -- Severability.
+461 (1) Nothing in this part:
+462 (a) transfers or adjudicates title to real property;
+463 (b) adjudicates the existence or scope of a right-of-way against the United States;
+464 (c) is intended to direct a federal officer, to regulate the United States as a sovereign, or
+465 to condition the exercise of federal constitutional authority;
+466 (d) authorizes a state entity to regulate the United States as a governmental entity except
+467 to the extent permitted by federal law; or
+468 (e) limits an authority or remedy otherwise available to the state or a political
+469 subdivision.
+470 (2) If a provision of this part limiting the effect of a unilateral determination under
+471 Subsection 63L-11-507(1), authorizing the record of public rights-of-way and access
+472 restrictions described in Subsection 63L-11-507(2), or applying a duty of care standard
+- 14 -
+
+12-15 11:22 S.B. 75
+473 to a particular owner or controller is held invalid by a final decision of a court, the
+474 remainder of this part shall be given effect without the invalid provision or application,
+475 including:
+476 (a) the duty of care standards described in Subsection 63L-11-504(1);
+477 (b) the determination, notice, conference, and resolution provisions of Section
+478 63L-11-505;
+479 (c) the inventory, record, registry, and reporting requirements of Sections 63L-11-506
+480 through 63L-11-509; and
+481 (d) any other provision capable of operating independently.
+482 Section 10. Effective Date.
+483 This bill takes effect on May 5, 2027.
+- 15 -

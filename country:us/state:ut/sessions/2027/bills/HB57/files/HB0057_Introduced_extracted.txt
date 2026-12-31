@@ -1,0 +1,64 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-08 12:22 H.B. 57
+1 Child Suicide Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Lisa Shepherd
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses suicide by a child who has been abused.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ clarifies that an actor can be charged under the criminal offense of child abuse homicide if
+9 the child dies by suicide after being subjected to child abuse and the suicide is a direct or
+10 proximate result of the abuse.
+11 Money Appropriated in this Bill:
+12 None
+13 Other Special Clauses:
+14 None
+15 Utah Code Sections Affected:
+16 AMENDS:
+17 76-5-208, as last amended by Laws of Utah 2026, Chapter 248
+18
+19 Be it enacted by the Legislature of the state of Utah:
+20 Section 1. Section 76-5-208 is amended to read:
+21 76-5-208 . Child abuse homicide -- Penalties.
+22 (1)(a) As used in this section, "child abuse" means an offense described in Section
+23 76-5-109, 76-5-109.2, 76-5-109.3, or 76-5-114.
+24 (b) Terms defined in Section 76-1-101.5 apply to this section.
+25 (2) Unless a violation amounts to aggravated murder as described in Section 76-5-202, an
+26 actor commits child abuse homicide if:
+27 (a)(i) the actor causes the death of another individual who is younger than 18 years
+28 old; and
+29 (ii) the individual's death results from child abuse; and
+30 (b)(i) the child abuse is done recklessly under Subsection 76-5-109.2(3)(b);
+H.B.
+57
+
+H.B. 57 12-08 12:22
+31 (ii) the child abuse is done with criminal negligence under Subsection
+32 76-5-109.2(3)(c); or
+33 (iii) under circumstances not amounting to the type of child abuse homicide
+34 described in Subsection (2)(b)(i), the child abuse is done intentionally, knowingly,
+35 recklessly, or with criminal negligence, under Subsection 76-5-109(3)(a), (b), or
+36 (c).
+37 (3)(a) A violation of Subsection (2) under the circumstances described in Subsection
+38 (2)(b)(i) is a first degree felony.
+39 (b) A violation of Subsection (2) under the circumstances described in Subsection
+40 (2)(b)(ii) or (iii) is a second degree felony.
+41 (4) An individual's death under Subsection (2) includes an individual's suicide if the suicide
+42 was a direct or proximate result of the actor's conduct described in Subsection (2)(b).
+43 Section 2. Effective Date.
+44 This bill takes effect on May 5, 2027.
+- 2 -

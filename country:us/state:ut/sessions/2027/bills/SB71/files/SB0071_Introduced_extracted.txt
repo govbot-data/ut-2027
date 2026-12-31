@@ -1,0 +1,75 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-14 12:13 S.B. 71
+1 Firearm Safety Hold Agreement Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Chris H. Wilson
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses agreements between persons to keep or store a firearm.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ provides civil liability protection in certain circumstances for a person who enters into an
+9 agreement to keep or store a firearm due to an individual's concern that the individual
+10 could be a danger to the individual or another individual; and
+1 1 ▸ allows a person who enters into an agreement to keep or store a firearm to sell or dispose
+12 of the firearm if the individual does not return to claim the firearm.
+13 Money Appropriated in this Bill:
+14 None
+15 Other Special Clauses:
+16 None
+17 Utah Code Sections Affected:
+18 ENACTS:
+19 53-5a-506, Utah Code Annotated 1953
+20
+21 Be it enacted by the Legislature of the state of Utah:
+22 Section 1. Section 53-5a-506 is enacted to read:
+23 53-5a-506 . Temporary firearm storage agreements -- Civil liability.
+24 (1) As used in this section, "safety hold agreement" means an agreement between a person
+25 and an individual who is an owner of a firearm in which the person agrees to:
+26 (a)(i) take physical possession of the individual's firearm for a specified time period;
+27 or
+28 (ii) allow the individual, for a specific time period, to store the individual's firearm in
+29 a locked container or receptacle on the person's property that is accessible only by
+30 the individual during the specified time period; and
+S.B.
+71
+
+S.B. 71 12-14 12:13
+31 (b) undertake an action described in Subsection (1)(a), due to the individual's concern
+32 that the individual could be a danger to the individual or another individual.
+33 (2) A person who enters into a safety hold agreement with an individual is not liable for
+34 civil damages or penalties for an act or omission arising out of the safety hold
+35 agreement, including returning the firearm to the individual, that results in damage or
+36 theft of the firearm or personal injury or death of an individual if:
+37 (a) the person is not prohibited by state or federal law from possessing a firearm;
+38 (b) the person has not received money or other consideration from the individual to take
+39 physical possession of the firearm or to allow the individual to store the firearm on
+40 the person's property;
+41 (c) the damage or theft of the firearm, or personal injury or death to an individual, is not
+42 the result from an act or omission of the person that constitutes gross negligence or
+43 intentional misconduct; and
+44 (d) the person has complied with the terms of the agreement, including the time period
+45 agreed upon with the individual for the person to retain physical possession of the
+46 firearm or to allow the individual to store the firearm on the person's property.
+47 (3) If an individual does not reclaim the individual's firearm within 30 days after the day on
+48 which the specified time period under the safety hold agreement has expired, the person
+49 may, subject to applicable state and federal law, sell or otherwise dispose of the firearm.
+50 (4) This section does not require a person to:
+51 (a) enter into a safety hold agreement; or
+52 (b) return a firearm to an individual who is prohibited by state or federal law from
+53 possessing the firearm.
+54 Section 2. Effective Date.
+55 This bill takes effect on May 5, 2027.
+- 2 -

@@ -1,0 +1,54 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-15 13:08 H.B. 133
+1 Hunter Education Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Lili Bitner
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses hunter education requirements.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ requires course instruction in firearm suppressors; and
+9 ▸ makes technical and conforming requirements.
+10 Money Appropriated in this Bill:
+11 None
+12 Other Special Clauses:
+13 None
+14 Utah Code Sections Affected:
+15 AMENDS:
+16 23A-4-1003, as renumbered and amended by Laws of Utah 2023, Chapter 103
+17
+18 Be it enacted by the Legislature of the state of Utah:
+19 Section 1. Section 23A-4-1003 is amended to read:
+20 23A-4-1003 . Instruction in hunter education -- Issuance of certificate of
+21 competency.
+22 (1) The division shall provide for an individual interested in obtaining an instructor's
+23 certificate in hunter education a course of instruction in:
+24 (a) the safe handling of firearms and firearm suppressors;
+25 (b) conservation;
+26 (c) hunting ethics;
+27 (d) information required by Subsection 23A-4-1001(1)(b); and
+28 (e) related subject matter.
+29 (2) A certified instructor may, on a voluntary basis, give instruction in the course of hunter
+30 education, as established by the division, to eligible persons. The division shall issue a
+H.B.
+133
+
+H.B. 133 12-15 13:08
+31 certificate of competency in hunter education upon the successful completion of the
+32 course.
+33 Section 2. Effective Date.
+34 This bill takes effect on May 5, 2027.
+- 2 -

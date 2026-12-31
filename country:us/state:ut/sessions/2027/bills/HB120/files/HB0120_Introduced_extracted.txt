@@ -1,0 +1,436 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-14 15:03 H.B. 120
+1 Cougar Management
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: John Arthur
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses the management of cougars as wildlife.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ allows certain individuals to hunt or trap cougar on landowner's land or leased land;
+9 ▸ designates a portion of revenue from a permit to take cougars;
+1 0 ▸ removes the year round season for taking or trapping cougar;
+1 1 ▸ requires a permit to take cougars subject to the rule or proclamation of the Wildlife Board;
+1 2 ▸ requires adoption of a management plan for cougars;
+1 3 ▸ provides for the taking of cougars in relationship to cooperative wildlife management
+14 units;
+1 5 ▸ addresses livestock damage or depredation by predators; and
+1 6 ▸ makes technical and conforming amendments.
+17 Money Appropriated in this Bill:
+18 None
+19 Other Special Clauses:
+20 None
+21 Utah Code Sections Affected:
+22 AMENDS:
+23 23A-3-208, as last amended by Laws of Utah 2024, Chapter 347
+24 23A-4-401, as last amended by Laws of Utah 2023, Chapter 345 and renumbered and
+25 amended by Laws of Utah 2023, Chapter 103
+26 23A-4-706, as last amended by Laws of Utah 2023, Chapter 345 and renumbered and
+27 amended by Laws of Utah 2023, Chapter 103
+28 23A-4-707, as last amended by Laws of Utah 2023, Chapter 345 and renumbered and
+29 amended by Laws of Utah 2023, Chapter 103
+30 23A-7-101, as last amended by Laws of Utah 2023, Chapter 345 and renumbered and
+H.B.
+120
+
+H.B. 120 12-14 15:03
+31 amended by Laws of Utah 2023, Chapter 103
+32 23A-7-102, as last amended by Laws of Utah 2023, Chapter 345 and renumbered and
+33 amended by Laws of Utah 2023, Chapter 103
+34 23A-7-204, as last amended by Laws of Utah 2023, Chapter 345 and renumbered and
+35 amended by Laws of Utah 2023, Chapter 103
+36 23A-8-101, as last amended by Laws of Utah 2025, Chapter 116
+37 23A-8-201, as last amended by Laws of Utah 2025, Chapter 116
+38 23A-8-202, as last amended by Laws of Utah 2025, Chapter 116
+39 ENACTS:
+40 23A-1-208, Utah Code Annotated 1953
+41 23A-4-704.5, Utah Code Annotated 1953
+42
+43 Be it enacted by the Legislature of the state of Utah:
+44 Section 1. Section 23A-1-208 is enacted to read:
+45 23A-1-208 . Taking of cougars on landowner's land.
+46 (1) Without obtaining a permit under Section 23A-4-704.5, an individual may hunt or trap
+47 cougar during a period beginning on January 1 and ending on December 31 if:
+48 (a) the individual is:
+49 (i) a landowner or lessee;
+50 (ii) an immediate family member of the landowner or lessee; or
+51 (iii) an employee of the landowner or lessee who is on a regular payroll and not
+52 specifically hired to take a cougar;
+53 (b) the individual possesses a valid hunting or combination license;
+54 (c) when the cougar is taken, the cougar is located on private land owned or leased by
+55 the landowner or lessee; and
+56 (d) the landowner or lessee and the individual comply with the requirements related to
+57 hunting or trapping of a cougar on the landowner's land or leased land that are
+58 provided by a rule or proclamation of the Wildlife Board.
+59 (2) The Wildlife Board shall include in the requirements described in Subsection (1)(d), a
+60 requirement to:
+61 (a) notify the division of the location of the taking of a cougar within the time period
+62 specified by the Wildlife Board; and
+63 (b) make reasonable efforts to prevent the cougar from wasting.
+64 (3) An individual allowed to hunt or trap cougar under this section is not required to
+- 2 -
+
+12-14 15:03 H.B. 120
+65 comply with Chapter 8, Wildlife Damage, to take a cougar in accordance with this
+66 section.
+67 (4) The Wildlife Board may establish a temporary, geographically limited restriction on
+68 taking a cougar under this section.
+69 Section 2. Section 23A-3-208 is amended to read:
+70 23A-3-208 . Portion of revenue from license, permit, and certificate of
+71 registration fees deposited into Wildlife Habitat Account.
+72 (1) Fifty cents of the fee charged for a one-day fishing license shall be deposited [in] into
+73 the Wildlife Habitat Account created in Section 23A-3-207.
+74 (2) Three dollars and fifty cents of the fee charged for any of the following licenses or
+75 permits shall be deposited [in] into the Wildlife Habitat Account created in Section
+76 23A-3-207:
+77 (a) a fishing license, except any one-day fishing license;
+78 (b) a hunting license;
+79 (c) a combination license;
+80 (d) a furbearer license; or
+81 (e) a fishing permit.
+82 (3) Four dollars and seventy-five cents of the fee charged for any of the following
+83 certificates of registration or permits shall be deposited [in] into the Wildlife Habitat
+84 Account created in Section 23A-3-207:
+85 (a) a certificate of registration for the dedicated hunter program;
+86 (b) a big game permit;
+87 (c) a bear permit;
+88 (d) a cougar permit;
+89 [(d)] (e) a turkey permit; or
+90 [(e)] (f) a muskrat permit.
+91 Section 3. Section 23A-4-401 is amended to read:
+92 23A-4-401 . Resident fishing and hunting license -- Use of fee.
+93 (1) A resident, after paying the fee established by the Wildlife Board, may obtain, as
+94 provided by the Wildlife Board's rules, a combination license to:
+95 (a) fish;
+96 (b) hunt for small game; and
+97 [(c) hunt or trap cougar during a period beginning on January 1 and ending on December
+98 31; and]
+- 3 -
+
+H.B. 120 12-14 15:03
+99 [(d)] (c) apply for or obtain a big game, cougar, bear, or turkey hunting permit.
+100 (2) Up to $1 of the combination license fee may be used for the hunter education program
+101 for any of the following:
+102 (a) instructor and student training;
+103 (b) assisting local organizations with development;
+104 (c) maintenance of existing facilities; or
+105 (d) operation and maintenance of the hunter education program.
+106 (3)(a) Up to 50 cents of the combination license fee may be used for the upland game
+107 program to:
+108 (i) acquire pen-raised birds; or
+109 (ii) capture and transplant upland game species.
+110 (b) The combination license fee revenue designated for the upland game program by
+111 Subsection (3)(a) is in addition to combination license fee revenue that may be used
+112 for the upland game program as provided by Sections 23A-3-207 and 23A-3-208.
+113 Section 4. Section 23A-4-704.5 is enacted to read:
+114 23A-4-704.5 . Cougar hunting permit -- Management plan.
+115 (1) An individual 12 years old or older may apply for or obtain a permit to take a cougar as
+116 provided by a rule or proclamation of the Wildlife Board upon:
+117 (a) paying the cougar hunting permit fee established by the Wildlife Board; and
+118 (b) possessing a valid hunting or combination license.
+119 (2) An individual 11 years old may apply for or obtain a cougar hunting permit consistent
+120 with the requirements of Subsection (1) if that individual's 12th birthday falls within the
+121 calendar year in which the permit is issued.
+122 (3)(a) The division shall:
+123 (i) prepare a management plan for cougars statewide that provides for the long-term
+124 sustainability of cougar populations while addressing livestock depredation,
+125 public safety, and other wildlife management objectives; and
+126 (ii) submit the plan to the Wildlife Board by no later than December 31, 2027, for the
+127 Wildlife Board's approval.
+128 (b) Upon approval of the plan by the Wildlife Board, the division shall manage cougars
+129 in accordance with the management plan.
+130 (c) In preparing a management plan, the division shall confer with federal and state land
+131 managers, private landowners, sportsmen, ranchers, and other interested parties with
+132 relevant scientific or management expertise.
+- 4 -
+
+12-14 15:03 H.B. 120
+133 (d) Until a management plan for cougars is prepared in accordance with this section and
+134 approved by the Wildlife Board, the division shall manage cougars as available data
+135 dictates.
+136 (e) The division or Wildlife Board may revise a management plan as the division or
+137 Wildlife Board determines necessary after conferring with the persons listed in
+138 Subsection (3)(c).
+139 (4) The division shall use one dollar of a cougar permit fee collected from a resident for the
+140 hunter education program.
+141 Section 5. Section 23A-4-706 is amended to read:
+142 23A-4-706 . Resident hunting license -- Use of fee.
+143 (1) A resident may obtain a hunting license after paying the fee established by the Wildlife
+144 Board.
+145 (2) A hunting license authorizes the licensee to, according to this title and the Wildlife
+146 Board's rules and proclamations:
+147 (a) take small game; and
+148 [(b) hunt or trap cougar during a period beginning on January 1 and ending on
+149 December 31; and]
+150 [(c)] (b) apply for or obtain a big game, cougar, bear, or turkey hunting permit.
+151 (3) Up to $1 of the hunting license fee may be used for the hunter education program.
+152 (4)(a) Up to 50 cents of the hunting license fee may be used for the upland game
+153 program to:
+154 (i) acquire pen-raised birds; or
+155 (ii) capture and transplant upland game species.
+156 (b) The hunting license fee revenue designated for the upland game program by
+157 Subsection (4)(a) is in addition to hunting license fee revenue that may be used for
+158 the upland game program as provided by Sections 23A-3-207 and 23A-3-208.
+159 Section 6. Section 23A-4-707 is amended to read:
+160 23A-4-707 . Nonresident hunting license -- Use of fee.
+161 (1) A nonresident may obtain a hunting license after paying the fee established by the
+162 Wildlife Board.
+163 (2) A hunting license authorizes the licensee to, according to this title and the Wildlife
+164 Board's rules and proclamations:
+165 (a) take small game; and
+166 [(b) hunt or trap cougar during a period beginning on January 1 and ending on
+- 5 -
+
+H.B. 120 12-14 15:03
+167 December 31; and]
+168 [(c)] (b) apply for or obtain a big game, cougar, bear, or turkey hunting permit.
+169 (3)(a) Up to 50 cents of the hunting license fee may be used for the upland game
+170 program to:
+171 (i) acquire pen-raised birds; or
+172 (ii) capture and transplant upland game species.
+173 (b) The hunting license fee revenue designated for the upland game program by
+174 Subsection (3)(a) is in addition to hunting license fee revenue that may be used for
+175 the upland game program as provided by Sections 23A-3-207 and 23A-3-208.
+176 Section 7. Section 23A-7-101 is amended to read:
+177 23A-7-101 . Definitions.
+178 As used in this chapter:
+179 (1) "Cooperative wildlife management unit" means a generally contiguous area of land that
+180 is:
+181 (a) open for hunting small game, waterfowl, turkey, cougar, or big game; and
+182 (b) registered in accordance with this chapter and rules of the Wildlife Board.
+183 (2) "Cooperative wildlife management unit agent" means a person appointed by a
+184 landowner, landowner association, or landowner association operator to perform the
+185 functions described in Section 23A-7-207.
+186 (3) "Cooperative wildlife management unit authorization" means a card, label, ticket, or
+187 other identifying document authorizing the possessor to hunt small game or waterfowl in
+188 a cooperative wildlife management unit.
+189 (4) "Cooperative wildlife management unit permit" means a permit authorizing the
+190 possessor to hunt turkey, cougar, or big game in a cooperative wildlife management unit.
+191 (5) "Landowner association" means a landowner or an organization of owners of private
+192 lands who operates a cooperative wildlife management unit.
+193 (6) "Landowner association operator" means a person designated by a landowner
+194 association to operate the cooperative wildlife management unit.
+195 Section 8. Section 23A-7-102 is amended to read:
+196 23A-7-102 . Rulemaking authority of Wildlife Board.
+197 The Wildlife Board may make and enforce rules applicable to cooperative wildlife
+198 management units organized for the hunting of small game, waterfowl, turkey, cougar, or big
+199 game that in the Wildlife Board's judgment are necessary to administer and enforce this
+200 chapter.
+- 6 -
+
+12-14 15:03 H.B. 120
+201 Section 9. Section 23A-7-204 is amended to read:
+202 23A-7-204 . Permits -- Acreage and lands that may be included -- Posting of
+203 boundaries.
+204 (1) The division shall provide cooperative wildlife management unit authorizations for
+205 hunting small game or waterfowl to the cooperative wildlife management unit, free of
+206 charge.
+207 (2) At least 50% of the cooperative wildlife management unit authorizations for hunting
+208 small game or waterfowl provided to a cooperative wildlife management unit shall be
+209 offered for sale to the general public at the times and places designated on the
+210 application for a certificate of registration.
+211 (3)(a) A cooperative wildlife management unit organized for hunting small game or
+212 waterfowl shall consist of private land.
+213 (b) At least 75% of the acreage within the boundaries of a cooperative wildlife
+214 management unit organized for the hunting of small game or waterfowl shall be open
+215 to hunting by holders of valid authorizations.
+216 (4)(a) The Wildlife Board may establish the maximum number of permits that may be
+217 issued per acre, except as provided in Subsection (4)(b).
+218 (b) A cooperative wildlife management unit shall issue one buck deer permit or less per
+219 every 320 acres to be eligible to receive buck deer permits.
+220 (5)(a) The division may issue cooperative wildlife management unit permits for hunting
+221 turkey, cougar, or big game to permittees:
+222 (i) qualifying through a public drawing; or
+223 (ii) named by the cooperative wildlife management unit operator.
+224 (b) The Wildlife Board may specify by rule, made in accordance with Title 63G,
+225 Chapter 3, Utah Administrative Rulemaking Act, those persons who are eligible to
+226 draw a cooperative wildlife management unit permit in a public drawing.
+227 (6)(a) A cooperative wildlife management unit organized for hunting turkey, cougar, or
+228 big game shall consist of private land to the extent practicable. Public land may be
+229 included within a cooperative wildlife management unit if:
+230 (i) the public land is completely surrounded by private land or is otherwise
+231 inaccessible to the general public;
+232 (ii) including public land is necessary to establish a readily identifiable boundary; or
+233 (iii) including public land is necessary to achieve turkey, cougar, or big game
+234 management objectives.
+- 7 -
+
+H.B. 120 12-14 15:03
+235 (b) If public land is included within a cooperative wildlife management unit:
+236 (i) the landowner association shall meet applicable federal or state land use
+237 requirements on the public land; and
+238 (ii) the Wildlife Board shall increase the number of permits or hunting opportunities
+239 made available to the general public to reflect the proportion of public lands to
+240 private lands within the cooperative wildlife management unit.
+241 (7) A landowner association shall:
+242 (a) clearly post the boundaries of the cooperative wildlife management unit by
+243 displaying signs containing information prescribed by rule of the Wildlife Board at
+244 the locations specified in Subsection 23A-5-317(1)(c); and
+245 (b) provide a written copy of the landowner association's guidelines to each holder of an
+246 authorization or permit.
+247 Section 10. Section 23A-8-101 is amended to read:
+248 23A-8-101 . Definitions.
+249 As used in this chapter:
+250 (1) "72 hours" means a time period that begins with the hour a request for action is made
+251 pursuant to Section 23A-8-402 and ends 72 hours later with the exclusion of any hour
+252 that occurs on the day of a legal holiday that is on a Monday or Friday and listed in
+253 Section 63G-1-301.
+254 (2) "Cultivated crops" means:
+255 (a) annual or perennial crops harvested from or on cleared and planted land;
+256 (b) perennial orchard trees on cleared and planted land;
+257 (c) crop residues that have forage value for livestock; and
+258 (d) pastures.
+259 (3) "Depredation" means an act causing damage or death.
+260 (4) "Depredation mitigation plan" means the plan described in Subsection 23A-8-402(2).
+261 (5) "Growing season" means the portion of a year in which local conditions permit normal
+262 plant growth.
+263 (6) "Livestock" means cattle, sheep, horses, goats, or turkeys.
+264 (7) "Management unit" means a prescribed area of contiguous land designated by the
+265 division for the purpose of managing a species of big game animal.
+266 (8) "Mitigation review panel" means the panel created under Section 23A-8-404.
+267 (9)(a) For purposes of Part 2, Damage in General, "predator" means a [mountain lion]
+268 cougar or bear.
+- 8 -
+
+12-14 15:03 H.B. 120
+269 (b) For purposes of Part 4, Damage by Big Game, "predator" means a cougar, bear, or
+270 coyote.
+271 (10) "Predator control program" means a program of the Department of Agriculture and
+272 Food that helps resolve conflicts with wildlife to protect agriculture, other property and
+273 natural resources, and to safeguard human health and safety.
+274 (11) "State trapper" means an individual of the Department of Agriculture and Food within
+275 the predator control program.
+276 (12) For purposes of Section 23A-8-302, "turkey" means a wild, free-ranging turkey and
+277 does not include a privately owned or domestic turkey.
+278 (13)(a) "Wolf" means the gray wolf Canis lupus.
+279 (b) "Wolf" does not mean a wolf hybrid with a domestic dog.
+280 Section 11. Section 23A-8-201 is amended to read:
+281 23A-8-201 . Procedure to obtain compensation for livestock damage done by
+282 bear, cougar, wolf, or eagle.
+283 (1)(a)(i) Except as provided by Subsection (1)(a)(ii), if livestock are damaged by a
+284 bear, [mountain lion] cougar, wolf, or an eagle, the owner may receive
+285 compensation for the fair market value of the damage to the livestock.
+286 (ii) The owner of livestock may not receive compensation if the livestock is damaged
+287 by a wolf within an area where a wolf is endangered or threatened under the
+288 Endangered Species Act of 1973, 16 U.S.C. Sec. 1531, et seq.
+289 (b) To obtain compensation under this section, the owner of the damaged livestock shall
+290 notify the division of the damage as soon as possible, but no later than four days after
+291 the damage to the livestock is discovered.
+292 (c) The owner shall notify the division each time damage to livestock is discovered.
+293 (2) The livestock owner shall file a proof of loss form, provided by the division, no later
+294 than 30 days after the original notification of damage to livestock was given to the
+295 division by the owner.
+296 (3)(a)(i) The division, with the assistance of the Department of Agriculture and Food,
+297 shall:
+298 (A) within 30 days after the owner files the proof of loss form, either accept or
+299 deny the claim for damages; and
+300 (B) subject to Subsections (3)(a)(ii) through (3)(a)(iv), pay the accepted claims to
+301 the extent money appropriated by the Legislature is available for this purpose.
+302 (ii) Money appropriated from the Wildlife Resources Account may be used to
+- 9 -
+
+H.B. 120 12-14 15:03
+303 provide compensation for only up to 50% of the fair market value of damaged
+304 livestock.
+305 (iii) Money appropriated from the Wildlife Resources Account may not be used to
+306 provide compensation for livestock damaged by an eagle or a wolf.
+307 (iv) The division may not pay an eagle damage claim until the division has paid all
+308 accepted [mountain lion] cougar and bear livestock damage claims for the fiscal
+309 year.
+310 (b) The division may not pay [mountain lion] cougar, bear, wolf, or eagle damage claims
+311 to a livestock owner unless the owner has filed a completed livestock form and the
+312 appropriate fee as outlined in Section 4-23-107 for the immediately preceding and
+313 current year.
+314 (c) The division's payment is subject to a 3:1 multiplier for a bear or [mountain lion]
+315 cougar damage claim if the livestock owner has demonstrated and documented
+316 husbandry practices to prevent losses including daily contact with the livestock and
+317 the use of guardian animals.
+318 (d) The division may not pay damage claims in excess of the total number of animals of
+319 a single species owned by an individual producer.
+320 (e)(i) Unless the division denies a claim for the reason identified in Subsection (3)(b),
+321 the owner may appeal the decision to a panel consisting of one person selected by
+322 the owner, one person selected by the division, and a third person selected by the
+323 first two panel members.
+324 (ii) The panel shall decide whether the division should pay all of the claim, a portion
+325 of the claim, or none of the claim.
+326 (4) The Wildlife Board may make rules, in accordance with Title 63G, Chapter 3, Utah
+327 Administrative Rulemaking Act, and enforce rules to administer and enforce this section.
+328 Section 12. Section 23A-8-202 is amended to read:
+329 23A-8-202 . Livestock depredation by predators.
+330 (1) If a predator harasses, chases, disturbs, harms, attacks, or kills livestock, within 96
+331 hours of the act:
+332 (a) in a depredation case, the livestock owner, an immediate family member, or an
+333 employee of the livestock owner on a regular payroll and not specifically hired to
+334 take a predator, may take predators subject to the requirements of this section;
+335 (b) a landowner or livestock owner may notify the division of the depredation or human
+336 health and safety concerns, who may authorize a local hunter to take the offending
+- 10 -
+
+12-14 15:03 H.B. 120
+337 predator or notify a state trapper; or
+338 (c) the livestock owner may notify a state trapper of the depredation who may take the
+339 depredating predator.
+340 (2) A depredating predator may be taken at any time by a state trapper, supervised by the
+341 Department of Agriculture and Food, while acting in the performance of the state trapper
+342 assigned duties and in accordance with procedures approved by the division.
+343 (3)(a) A depredating predator may be taken by an individual authorized in Subsection
+344 (1)(a):
+345 (i) with a weapon authorized by the division, pursuant to rules made by the Wildlife
+346 Board in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking
+347 Act, for taking the predator; or
+348 (ii) only using snares:
+349 (A) with written authorization from the director;
+350 (B) subject to the conditions and restrictions set out in the written authorization;
+351 and
+352 (C) if the division verifies that there has been a chronic depredation situation
+353 when numerous livestock have been killed by a predator as described in rule
+354 made by the Wildlife Board in accordance with Title 63G, Chapter 3, Utah
+355 Administrative Rulemaking Act.
+356 (b) An individual authorized in Subsection (1)(a) to take depredating predators may take
+357 no more than two bears per incident.
+358 (4)(a) In accordance with Subsection (4)(b), the division may issue a depredation permit
+359 to take a predator on specified private lands and public land grazing allotments with a
+360 chronic depredation situation when numerous livestock have been killed by predators.
+361 (b) The division may:
+362 (i) issue one or more depredation permits to an affected livestock owner or a designee
+363 of the affected livestock owner, provided that the livestock owner does not receive
+364 monetary consideration from the designee for the opportunity to use the
+365 depredation permit;
+366 (ii) determine the legal weapons and methods of taking allowed; and
+367 (iii) specify the area and season that the depredation permit is valid.
+368 (5)(a) A predator taken under Subsection (1)(a) or (4) remains the property of the state
+369 and shall be delivered to a division office or employee with 96 hours of the take.
+370 (b) The division may issue a predatory damage permit to a person who has taken a
+- 11 -
+
+H.B. 120 12-14 15:03
+371 depredating predator under Subsection (1)(a) that authorizes the individual to keep
+372 the carcass.
+373 (c) An individual who takes a predator under Subsection (1)(a) or (4) may acquire and
+374 use a limited entry permit or harvest objective permit in the same year.
+375 (d) Notwithstanding Subsections (5)(b) and (c), a person may retain no more than one
+376 predator carcass annually.
+377 (6) Money derived from the sale of a predator taken under this section shall be deposited
+378 into the Wildlife Resources Account created in Section 23A-3-201.
+379 (7) Nothing in this section prohibits the division from permitting the removal of a bear
+380 causing damage to cultivated crops on cleared and planted land pursuant to rule made by
+381 the Wildlife Board in accordance with Title 63G, Chapter 3, Utah Administrative
+382 Rulemaking Act.
+383 (8) Nothing is this section prohibits receiving compensation for livestock damage done by a
+384 bear, [mountain lion] cougar, wolf, or eagle in accordance with Section 23A-8-201.
+385 Section 13. Effective Date.
+386 This bill takes effect on May 5, 2027.
+- 12 -

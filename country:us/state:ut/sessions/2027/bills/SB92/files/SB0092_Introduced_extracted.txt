@@ -1,0 +1,119 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-23 11:48 S.B. 92
+1 Confiscated and Unclaimed Firearms Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Wayne A. Harper
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions related to confiscated and unclaimed firearms.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ allows a law enforcement agency that has possession of a confiscated or unclaimed
+9 firearm to destroy the firearm if the destruction of the firearm serves the public safety
+10 interests of the law enforcement agency's jurisdiction;
+1 1 ▸ provides that a law enforcement agency seeking to destroy a confiscated or unclaimed
+12 firearm is not required to use the services of a federally licensed firearms dealer to
+13 destroy the firearm;
+1 4 ▸ changes the requirement that the Department of Public Safety must contract with a
+15 federally licensed firearms dealer to sell or destroy confiscated or unclaimed firearms in
+16 the state to a discretionary action; and
+1 7 ▸ makes technical and conforming changes.
+18 Money Appropriated in this Bill:
+19 None
+20 Other Special Clauses:
+21 None
+22 Utah Code Sections Affected:
+23 AMENDS:
+24 77-11a-403, as last amended by Laws of Utah 2026, Chapter 283
+25
+26 Be it enacted by the Legislature of the state of Utah:
+27 Section 1. Section 77-11a-403 is amended to read:
+28 77-11a-403 . Disposition of firearms no longer needed as evidence.
+29 (1) As used in this section:
+30 (a) "Confiscated or unclaimed firearm" means a firearm that is subject to disposal by an
+S.B.
+92
+
+S.B. 92 12-23 11:48
+31 agency under Section 53-5a-503 or 77-11a-402.
+32 (b) "Department" means the Department of Public Safety created in Section 53-1-103.
+33 (c) "Federally licensed firearms dealer" means a person:
+34 (i) licensed as a dealer under 18 U.S.C. Sec. 923; and
+35 (ii) engaged in the business of selling firearms.
+36 (d) "State-approved dealer" means the federally licensed firearms dealer that contracts
+37 with the department under Subsection (4).
+38 (2) An agency shall dispose of a confiscated or unclaimed firearm by:
+39 (a) selling or destroying the confiscated or unclaimed firearm in accordance with
+40 Subsection (3);
+41 (b) giving the confiscated or unclaimed firearm to the state-approved dealer to sell or
+42 destroy in accordance with Subsection (4) and the agreement between the
+43 state-approved dealer and the department; or
+44 (c) after the agency obtains approval from the legislative body of the agency's
+45 jurisdiction, transferring the confiscated or unclaimed firearm to the Bureau of
+46 Forensic Services, created in Section 53-10-401, or another public forensic laboratory
+47 for testing.
+48 (3)(a) An agency that elects to dispose of a confiscated or unclaimed firearm under
+49 Subsection (2)(a) shall:
+50 (i) sell the confiscated or unclaimed firearm to a federally licensed firearms dealer
+51 and apply the proceeds from the sale to a public interest use; or
+52 (ii) subject to Subsection (3)(b), destroy the firearm, if the agency determines that:
+53 (A) the condition of a confiscated or unclaimed firearm makes the firearm unfit
+54 for sale;[ or]
+55 (B) the confiscated or unclaimed firearm is associated with a notorious crime[.] ; or
+56 (C) destruction of the firearm serves the public safety interests of the agency's
+57 jurisdiction.
+58 (b) An agency seeking to destroy a firearm under Subsection (3)(a)(ii) is not required to
+59 use the services of a federally licensed firearms dealer to destroy the firearm.
+60 [(b)] (c) Before an agency applies the proceeds of a sale of a confiscated or unclaimed
+61 firearm to a public interest use, the agency shall obtain from the legislative body of
+62 the agency's jurisdiction:
+63 (i) permission to apply the proceeds of the sale to a public interest use; and
+64 (ii) the designation and approval of the public interest use to which the agency
+- 2 -
+
+12-23 11:48 S.B. 92
+65 applies the proceeds.
+66 (4)(a)(i) The department [shall] may, in accordance with Title 63G, Chapter 6a, Utah
+67 Procurement Code, contract with a federally licensed firearms dealer to sell or
+68 destroy [all ]confiscated or unclaimed firearms in the state.
+69 (ii) The term of an agreement executed in accordance with this Subsection (4) may
+70 not exceed five years.
+71 (iii) Nothing in this Subsection (4) prevents the department from contracting with the
+72 same federally licensed firearms dealer more than once.
+73 (b) An agreement executed in accordance with Subsection (4)(a) shall:
+74 (i) address the amount of money that the federally licensed firearms dealer is entitled
+75 to retain from the sale of each confiscated or unclaimed firearm as compensation
+76 for the federally licensed firearms dealer's performance under the agreement;
+77 (ii) require the federally licensed firearms dealer to donate, on behalf of the state, all
+78 proceeds from the sale of a confiscated or unclaimed firearm, except the amount
+79 described in Subsection (4)(b)(i), to an organization that:
+80 (A) is exempt from taxation under Section 501(c)(3) or (19), Internal Revenue
+81 Code;
+82 (B) complies with any applicable licensing or registration requirements in the state;
+83 (C) primarily helps the families of law enforcement officers in the state who die in
+84 the line of duty;
+85 (D) gives financial assistance to the families of law enforcement officers in the
+86 state who die in the line of duty; and
+87 (E) provides other assistance to children of active law enforcement officers,
+88 including scholarships;
+89 (iii) state that if the federally licensed firearms dealer determines that the condition of
+90 a confiscated or unclaimed firearm makes the firearm unfit for sale, the federally
+91 licensed firearms dealer shall destroy the firearm; and
+92 (iv) provide a procedure by which the department can ensure that the federally
+93 licensed firearms dealer complies with the provisions of the agreement and
+94 applicable law.
+95 Section 2. Effective Date.
+96 This bill takes effect on May 5, 2027.
+- 3 -

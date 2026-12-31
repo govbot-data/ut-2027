@@ -1,0 +1,140 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-28 12:38 H.B. 149
+1 Coaching Policy Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Sahara Hayes
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses policies to prevent and respond to abusive coaching practices in public
+6 schools.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ defines terms;
+1 0 ▸ requires the State Board of Education to create a model policy regarding abusive
+11 coaching practices that:
+12 ● establishes best practices for coaching and interactions between coaches and students;
+13 ● prohibits abusive coaching practices and retaliation;
+14 ● establishes complaint, reporting, investigation, and disciplinary procedures; and
+15 ● promotes parental involvement and safeguards for one-on-one interactions between
+16 coaches and students;
+1 7 ▸ requires a local education agency to adopt a policy based on the model policy; and
+1 8 ▸ authorizes the State Board of Education to make rules.
+19 Money Appropriated in this Bill:
+20 None
+21 Other Special Clauses:
+22 This bill provides a special effective date.
+23 Utah Code Sections Affected:
+24 ENACTS:
+25 53G-9-217, Utah Code Annotated 1953
+26
+27 Be it enacted by the Legislature of the state of Utah:
+28 Section 1. Section 53G-9-217 is enacted to read:
+29 53G-9-217 . Model policy on coaching.
+30 (1) As used in this section:
+H.B.
+149
+
+H.B. 149 12-28 12:38
+31 (a)(i) "Abusive coaching practice" means conduct by a coach that creates a harmful
+32 environment for a student.
+33 (ii) "Abusive coaching practice" includes conduct by a coach toward a student that
+34 constitutes:
+35 (A) harmful or offensive physical contact;
+36 (B) sexual misconduct or harassment;
+37 (C) inappropriate sexual language; or
+38 (D) conduct that a reasonable person would find psychologically abusive.
+39 (b) "Coach" means an individual who, on behalf of an LEA or public school, directs,
+40 supervises, or assists with an extracurricular activity or activity in which a student
+41 participates, regardless of whether the individual receives compensation.
+42 (c) "Public school" means:
+43 (i) a school under the control of a school district;
+44 (ii) a charter school; or
+45 (iii) the Utah Schools for the Deaf and the Blind.
+46 (d) "School employee" means the same as that term is defined in Section 53G-8-509.1.
+47 (2) The state board shall, in collaboration with the Utah Interscholastic Athletic
+48 Administrators Association, create and post on the state board's website, a model policy
+49 to prevent and address abusive coaching practices in public schools that:
+50 (a) establishes best practices for a coach to:
+51 (i) promote the physical, emotional, and psychological safety of a student;
+52 (ii) provide instruction, correction, and feedback in a manner that respects the dignity
+53 of a student;
+54 (iii) use developmentally appropriate coaching methods;
+55 (iv) maintain appropriate professional boundaries with a student; and
+56 (v) model appropriate and respectful behavior;
+57 (b) prohibits a coach from:
+58 (i) engaging in an abusive coaching practice;
+59 (ii) discouraging an authorized individual from reporting an abusive coaching
+60 practice;
+61 (iii) making comments about a student's body, weight, or physical appearance that
+62 ridicule, demean, or place inappropriate pressure on the student, while allowing
+63 constructive feedback that relates to the student's health, safety, or athletic
+64 performance; or
+- 2 -
+
+12-28 12:38 H.B. 149
+65 (iv) retaliating against an individual who reports an abusive coaching practice or
+66 participates in an investigation of an abusive coaching practice;
+67 (c) establishes best practices for interactions between a coach and a student that:
+68 (i) minimize one-on-one interactions in isolated settings;
+69 (ii) encourage one-on-one interactions to occur in a location observable by another
+70 adult; and
+71 (iii) provide a student's parent a reasonable opportunity to attend or observe a planned
+72 one-on-one interaction;
+73 (d) establishes standards for appropriate communication between a coach and a student;
+74 (e) allows a coach, parent, student, or school employee to submit a complaint alleging an
+75 abusive coaching practice;
+76 (f) establishes reporting requirements for an individual who learns of an abusive
+77 coaching practice; and
+78 (g) establishes procedures for an LEA to:
+79 (i) receive and respond to a complaint alleging an abusive coaching practice;
+80 (ii) promptly investigate a complaint;
+81 (iii) protect a student from retaliation;
+82 (iv) take immediate action when reasonably necessary to protect a student from harm;
+83 and
+84 (v) take appropriate disciplinary or corrective action if the LEA determines that an
+85 individual violated the LEA's policy.
+86 (3) An LEA shall:
+87 (a) before July 1, 2028, adopt:
+88 (i) the model policy the state board creates under Subsection (2)(a); or
+89 (ii) an amended version of the model policy described in Subsection (2)(a) that:
+90 (A) reflects local needs and circumstances; and
+91 (B) addresses the prevention, reporting, and response to abusive coaching
+92 practices;
+93 (b) after adopting a policy in accordance with Subsection (3)(a):
+94 (i) post the policy on the LEA's public website;
+95 (ii) provide training to each coach on the content and requirements of the policy;
+96 (iii) submit the policy to the state board;
+97 (iv) periodically review the LEA's policy and implementation of the policy; and
+98 (v) designate an individual to receive complaints alleging an abusive coaching
+- 3 -
+
+H.B. 149 12-28 12:38
+99 practice and oversee the LEA's compliance with the policy; and
+100 (c) establish procedures to:
+101 (i) promptly notify an individual who submits a complaint of the LEA's receipt of the
+102 complaint;
+103 (ii) initiate an investigation of the complaint no later than 30 days after the day on
+104 which the LEA receives the complaint;
+105 (iii) conduct the investigation as thoroughly and expeditiously as possible; and
+106 (iv) when appropriate, take immediate action to protect a student or stop an activity
+107 until the LEA can restore an environment that is not harmful.
+108 (4) If an LEA fails to adopt a policy in accordance with Subsection (3)(a), the state board
+109 shall designate the model policy described in Subsection (2)(a) as the policy that applies
+110 to the LEA until the LEA adopts a policy that complies with this section.
+111 (5) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+112 state board may make rules to implement this section.
+113 Section 2. Effective Date.
+114 This bill takes effect on July 1, 2027.
+- 4 -

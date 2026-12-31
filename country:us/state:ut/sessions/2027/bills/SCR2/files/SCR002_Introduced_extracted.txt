@@ -1,0 +1,113 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-10 15:27 S.C.R. 2
+1 Concurrent Resolution Concerning Federal Educational Data Collection
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Lincoln Fillmore
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This resolution urges the United States Department of Education to publicly report the
+6 family structure data it already collects through the National Assessment of Educational
+7 Progress.
+8 Highlighted Provisions:
+9 This resolution:
+1 0 ▸ recognizes that the National Assessment of Educational Progress already collects family
+11 structure data but does not publicly report it; and
+1 2 ▸ urges the United States Department of Education to publicly report that data in a manner
+13 that protects individual privacy.
+14 Money Appropriated in this Bill:
+15 None
+16 Other Special Clauses:
+17 None
+18
+19 Be it resolved by the Legislature of the state of Utah, the Governor concurring therein:
+20 WHEREAS, the National Assessment of Educational Progress, also known as the Nation's
+21 Report Card, is the largest nationally representative and continuing assessment of what
+22 students in the United States know and can do, and is administered by the National Center for
+23 Education Statistics within the United States Department of Education;
+24 WHEREAS, in addition to measuring student achievement, the National Assessment of
+25 Educational Progress administers student survey questionnaires that collect contextual
+26 information about students in order to place achievement results in context and to allow
+27 meaningful comparisons among student groups;
+28 WHEREAS, beginning in 2013, the National Assessment of Educational Progress added to
+29 its student questionnaire a question asking, in substance, whether any of a list of individuals
+30 live in the student's home, with response options that include a mother, father, stepmother,
+S.C.R.
+2
+
+S.C.R. 2 12-10 15:27
+31 stepfather, and foster or other legal guardian, thereby collecting detailed information about
+32 each student's family structure;
+33 WHEREAS, from 2013 through 2024, this same question has appeared on National
+34 Assessment of Educational Progress student questionnaires across the subjects of mathematics,
+35 reading, science, civics, geography, and United States history, and in grades four, eight, and
+36 twelve, representing a deliberate and sustained decision to gather family structure information
+37 from students nationwide;
+38 WHEREAS, the National Assessment of Educational Progress reports and disaggregates
+39 student achievement results across at least 11 separate student and school categories, including
+40 race and ethnicity, sex, socioeconomic status, disability status, English learner status, parental
+41 education, school type, charter status, school location, and region of the country;
+42 WHEREAS, despite collecting family structure information for more than a decade, the
+43 National Assessment of Educational Progress has not reported student achievement results by
+44 family structure, nor made that information readily available through the National Assessment
+45 of Educational Progress Data Explorer or other public reporting tools;
+46 WHEREAS, the student categories that federal law requires the National Assessment of
+47 Educational Progress to report establish a floor, and not a ceiling, and nothing prohibits the
+48 National Assessment of Educational Progress from reporting student achievement results by
+49 additional categories such as family structure, as it already does for six categories that are not
+50 required by law;
+51 WHEREAS, a 2026 analysis of the National Survey of Children's Health published by the
+52 American Enterprise Institute found that, after controlling for race, income, parental education,
+53 sex, and age, family structure was as predictive of, or more predictive of, these outcomes than
+54 race, family income, or student sex;
+55 WHEREAS, the absence of public reporting of this data deprives the state's educators,
+56 researchers, policymakers, parents, and students of valuable insight into one of the potentially
+57 significant factors influencing academic achievement, and limits the ability of the state to
+58 understand the causes of student success and student struggle;
+59 WHEREAS, reporting this data would impose no new burden and would require no new
+60 collection of information from students, families, or schools, because the National Assessment
+61 of Educational Progress already gathers, holds, and maintains the underlying data;
+62 WHEREAS, the Legislature is committed to protecting the privacy of individual students
+63 and families, and understands that family structure data can be reported in the aggregate in a
+64 manner that safeguards individual confidentiality, as is already done for every other category
+- 2 -
+
+12-10 15:27 S.C.R. 2
+65 the National Assessment of Educational Progress reports; and
+66 WHEREAS, transparency in publicly funded education data serves the interests of students,
+67 families, and the public, and supports sound, evidence-based decisions by educators and
+68 policymakers:
+69 NOW, THEREFORE, BE IT RESOLVED that the Legislature of the state of Utah, the
+70 Governor concurring therein, respectfully urges the United States Department of Education
+71 and the National Center for Education Statistics to disaggregate, report, and make publicly
+72 available the family structure data that the National Assessment of Educational Progress has
+73 collected from students since 2013.
+74 BE IT FURTHER RESOLVED that the Legislature encourages the United States
+75 Department of Education and the National Center for Education Statistics to report student
+76 achievement results disaggregated by family structure alongside the other student and school
+77 categories the National Assessment of Educational Progress already reports, and to make that
+78 information readily accessible through the National Assessment of Educational Progress Data
+79 Explorer and other public reporting tools.
+80 BE IT FURTHER RESOLVED that the Legislature encourages the United States
+81 Department of Education and the National Center for Education Statistics to make this data
+82 available in a timely manner, recognizing that the underlying information has already been
+83 collected.
+84 BE IT FURTHER RESOLVED that the Legislature respectfully requests that this family
+85 structure data be reported in a manner that protects the privacy and confidentiality of
+86 individual students and families, consistent with the safeguards already applied to every other
+87 reporting category.
+88 BE IT FURTHER RESOLVED that copies of this resolution be sent to the United States
+89 Secretary of Education, the Commissioner of the National Center for Education Statistics, and
+90 the members of Utah's congressional delegation.
+- 3 -

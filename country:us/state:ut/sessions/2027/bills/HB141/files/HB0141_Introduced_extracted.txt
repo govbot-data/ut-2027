@@ -1,0 +1,252 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-18 10:48 H.B. 141
+1 Missing Individuals Investigation Training Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Angela Romero
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill enacts provisions for training of peace officers regarding missing individuals,
+6 including training related to the murder and disappearance of an Indigenous individual.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ defines terms;
+1 0 ▸ requires that the Office of American Indian-Alaska Native Health and Family Services
+11 coordinate with the Peace Officer Standards and Training Division (division) related to
+12 training;
+1 3 ▸ requires the division to create training curriculum related to investigating a missing
+14 individual;
+1 5 ▸ provides the requirements for the curriculum;
+1 6 ▸ addresses updating the curriculum;
+1 7 ▸ requires that the training include a component specific to missing or murdered Indigenous
+18 individuals;
+1 9 ▸ provides that the division shall coordinate with certain persons when developing the
+20 curriculum component addressing missing or murdered Indigenous individuals;
+2 1 ▸ makes voluntary that a peace officer takes the training;
+2 2 ▸ requires reporting of the number of peace officers taking training from the division; and
+2 3 ▸ makes technical and conforming changes.
+24 Money Appropriated in this Bill:
+25 None
+26 Other Special Clauses:
+27 None
+28 Utah Code Sections Affected:
+29 AMENDS:
+30 26B-1-231, as renumbered and amended by Laws of Utah 2023, Chapter 305
+H.B.
+141
+
+H.B. 141 12-18 10:48
+31 53-6-102, as last amended by Laws of Utah -1000, Chapter 394
+32 53-6-202, as last amended by Laws of Utah 2026, Chapter 394
+33
+34 Be it enacted by the Legislature of the state of Utah:
+35 Section 1. Section 26B-1-231 is amended to read:
+36 26B-1-231 . Office of American Indian-Alaska Native Health and Family
+37 Services -- Creation -- Director -- Purpose -- Duties.
+38 (1) As used in this section:
+39 (a) "Director" means the director of the office appointed under Subsection (3).
+40 (b) "Missing or murdered Indigenous individual" means an individual of tribal origin or
+41 a tribal descendant who is missing or is murdered.
+42 [(b)] (c) "Office" means the Office of American Indian-Alaska Native Health and Family
+43 Services created in Subsection (2).
+44 (d) "Peace officer" means the same as that term is defined in Section 53-1-102.
+45 (e) "POST" means the Peace Officer Standards and Training Division created in Section
+46 53-6-103.
+47 (2) There is created within the department the Office of American Indian-Alaska Native
+48 Health and Family Services.
+49 (3) The executive director shall appoint a director of the office who:
+50 (a) has a bachelor's degree from an accredited university or college;
+51 (b) is experienced in administration; and
+52 (c) is knowledgeable about the areas of American Indian-Alaska Native practices.
+53 (4)(a) The director is the administrative head of the office and shall serve under the
+54 supervision of the executive director.
+55 (b) The executive director may hire staff as necessary to carry out the duties of the office
+56 described in Subsection (5)(b).
+57 (5)(a) The purpose of the office is to oversee and coordinate department services for
+58 Utah's American Indian-Alaska Native populations and engage in the activities listed
+59 in Subsection (5)(b).
+60 (b) The office shall:
+61 (i) oversee and coordinate department services for Utah's American Indian-Alaska
+62 Native populations;
+63 (ii) conduct regular and meaningful consultation with Indian tribes when there is a
+64 proposed department action that has an impact on an Indian tribe as a sovereign
+- 2 -
+
+12-18 10:48 H.B. 141
+65 entity;
+66 (iii) monitor agreements between the department and Utah's American Indian-Alaska
+67 Native populations;[ and]
+68 (iv) oversee the health liaison appointed under Section 26B-1-232 and ICWA liaison
+69 appointed under Section 26B-1-233[.] ; and
+70 (v) coordinate with POST in the component addressing a missing or murdered
+71 Indigenous individual of training curriculum created by POST to train a peace
+72 officer conducting an investigation of a missing individual as described in
+73 Subsection 53-6-202(8).
+74 Section 2. Section 53-6-102 is amended to read:
+75 53-6-102 . Definitions.
+76 As used in this chapter:
+77 (1) "Addiction" means the unlawful or habitual use of alcohol or a controlled substance [
+78 which] that endangers public health and safety.
+79 (2) "Certified academy" means a peace officer training institution certified in accordance
+80 with the standards developed under Section 53-6-105.
+81 [(3) Commission" means the State Commission on Criminal and Juvenile Justice created in
+82 Section 63M-7-201.]
+83 [(4)] (3) "Conviction" means an adjudication of guilt regarding criminal conduct, including:
+84 (a) a finding of guilt by a court or a jury;
+85 (b) a guilty plea;
+86 (c) a plea of nolo contendere;
+87 (d) a plea [which] that is held in abeyance pending the successful completion of:
+88 (i) a probationary period; or
+89 (ii) a diversion agreement; or
+90 (e) a conviction [which] that has been expunged or dismissed.
+91 [(5)] (4) "Council" means the Peace Officer Standards and Training Council created in
+92 Section 53-6-106.
+93 [(6)] (5) "Cryptocurrency" means a digital asset that functions as a medium of exchange, a
+94 unit of account, or a store of value, and is secured by cryptography.
+95 [(7)] (6) "Cryptocurrency investigation" means a law enforcement investigation involving
+96 the tracing, analysis, or recovery of cryptocurrency or digital assets.
+97 [(8)] (7) "Department" means the Department of Criminal Justice created in Section
+98 75E-2-102.
+- 3 -
+
+H.B. 141 12-18 10:48
+99 [(9)] (8) "Digital asset" means the same as that term is defined in Section 13-62-101.
+100 [(10)] (9) "Director" means the director of the Peace Officer Standards and Training
+101 Division appointed under Section 53-6-104.
+102 [(11)] (10) "Dispatcher" means an employee of a public safety agency of the state or any of [
+103 its] the state's political subdivisions and whose primary duties are to:
+104 (a)(i) receive calls for one or a combination of, emergency police, fire, and medical
+105 services, and to dispatch the appropriate personnel and equipment in response to
+106 the calls; and
+107 (ii) in response to emergency calls, make urgent decisions affecting the life, health,
+108 and welfare of the public and public safety employees; or
+109 (b) supervise dispatchers or direct a dispatch communication center.
+110 [(12)] (11) "Division" means the Peace Officer Standards and Training Division created in
+111 Section 53-6-103.
+112 (12) "Missing or murdered Indigenous individual" means an individual of tribal origin or a
+113 tribal descendant who is missing or is murdered.
+114 (13) "POST" means the division.
+115 Section 3. Section 53-6-202 is amended to read:
+116 53-6-202 . Basic training course -- Completion required -- Annual training --
+117 Prohibition from exercising powers -- Reinstatement.
+118 (1)(a) The director shall:
+119 (i)(A) suggest and prepare subject material; and
+120 (B) schedule instructors for basic training courses; or
+121 (ii) review the material and instructor choices submitted by a certified academy.
+122 (b) The subject material, instructors, and schedules shall be approved or disapproved by
+123 a majority vote of the council.
+124 (2) The materials shall be reviewed and approved by the council on or before July 1st of
+125 each year and may from time to time be changed or amended by majority vote of the
+126 council.
+127 (3) The basic training in a certified academy:
+128 (a) shall be appropriate for the basic training of peace officers in the techniques of law
+129 enforcement in the discretion of the director;
+130 (b) may not include the use of chokeholds, carotid restraints, or any act that impedes the
+131 breathing or circulation of blood likely to produce a loss of consciousness, as a valid
+132 method of restraint; and
+- 4 -
+
+12-18 10:48 H.B. 141
+133 (c) shall include instruction on identifying, responding to, and reporting a criminal
+134 offense that is motivated by a personal attribute as that term is defined in Section
+135 76-3-203.14.
+136 (4)(a) All peace officers shall satisfactorily complete the basic training course or the
+137 waiver process provided for in this chapter as well as annual certified training of not
+138 less than 40 hours as the director, with the advice and consent of the council, directs.
+139 (b) A peace officer who fails to satisfactorily complete the annual training described in
+140 Subsection (4)(a) shall automatically be prohibited from exercising peace officer
+141 powers until any deficiency is made up.
+142 (c) The annual training described in Subsection (4)(a) shall include training focused on
+143 arrest control and de-escalation training.
+144 (5)(a) Beginning July 1, 2024, all peace officers who are currently employed shall
+145 participate in a training at least every three years focused on the following:
+146 (i) mental health and other crisis intervention responses;
+147 (ii) intervention responses for mental illnesses, autism spectrum disorder, and other
+148 neurological and developmental disorders; and
+149 (iii) responses to sexual traumas and investigations of sexual assault and sexual abuse
+150 in accordance with Section 53-10-908.
+151 (b) A peace officer who is currently employed may participate in training for conducting
+152 an investigation of a missing individual that is created under Subsection (8).
+153 [(b)] (c) Any training in which a peace officer participates as described in Subsection
+154 (5)(a) or (5)(b) shall count toward the peace officer's 40-hour required annual training
+155 described in Subsection (4)(a) for the year in which the peace officer participated in
+156 the training.
+157 (6)(a) The director or the director's designee, in coordination with the council, shall
+158 promulgate the standards for the trainings described in Subsection (4).
+159 (b) The chief law enforcement officer or executive officer of the peace officer's
+160 employing agency shall determine if a peace officer has complied with the standards
+161 established under Subsection (6)(a).
+162 (7)(a) Beginning July 1, 2026, each local law enforcement agency shall ensure that at
+163 least one peace officer employed by the agency completes specialized cryptocurrency
+164 investigation training at least once every three years, focused on:
+165 (i) advanced cryptocurrency tracing and blockchain analysis techniques;
+166 (ii) digital asset seizure procedures and evidence preservation;
+- 5 -
+
+H.B. 141 12-18 10:48
+167 (iii) use of cryptocurrency investigation tools and software;
+168 (iv) legal requirements for cryptocurrency search warrants and subpoenas;
+169 (v) coordination with federal agencies and cryptocurrency exchanges; and
+170 (vi) recovery and liquidation of seized digital assets.
+171 (b) The director or the director's designee, in coordination with the council, shall create
+172 standards for the trainings described in Subsection (7)(a).
+173 (c) The chief law enforcement officer or executive officer of the peace officer's
+174 employing agency shall determine if a peace officer has complied with the standards
+175 created under Subsection (7)(b).
+176 (d) A peace officer who completes the specialized training described in Subsection (7)(a)
+177 may assist other local law enforcement agencies with cryptocurrency investigations.
+178 (8)(a) By no later than December 1, 2027, the division shall create a training curriculum
+179 designed for a peace officer conducting an investigation of a missing individual.
+180 (b) The division shall:
+181 (i) design the training curriculum required by this Subsection (8) so that the training
+182 curriculum may be taken electronically; and
+183 (ii) review and update the training curriculum at least once every three years.
+184 (c) The training curriculum shall include a component that addresses the unique issues
+185 raised by investigating a missing or murdered Indigenous individual that covers:
+186 (i) methods that a peace officer may use to gather accurate and complete information
+187 relating to the race, ethnicity, and tribal affiliation of a missing or murdered
+188 Indigenous individual;
+189 (ii) principles of tribal sovereignty and how the principles relate to an investigation
+190 into the disappearance or murder of a missing or murdered Indigenous individual;
+191 (iii) for each federally recognized Indian Tribe located, in whole or in part, within the
+192 state, the tribe's government, history, and culture;
+193 (iv) federal, state, and tribal laws that relate to an investigation into the disappearance
+194 or murder of a missing or murdered Indigenous individual;
+195 (v) methods of coordination with family members of a missing or murdered
+196 Indigenous individual during the investigation into the disappearance or murder of
+197 the missing or murdered Indigenous individual; and
+198 (vi) best practices for interviewing family members of a missing or murdered
+199 Indigenous individual during the investigation into the disappearance or murder of
+200 the missing or murdered Indigenous individual.
+- 6 -
+
+12-18 10:48 H.B. 141
+201 (d) For purposes of the component of the training curriculum described in Subsection
+202 (8)(c), the division shall coordinate with the following to develop the training
+203 curriculum:
+204 (i) the Office of American Indian-Alaska Native Health and Family Services created
+205 in Section 26B-1-231;
+206 (ii) each federally recognized Indian Tribe located, in whole or in part, within the
+207 state;
+208 (iii) a university;
+209 (iv) a non-profit organization; and
+210 (v) any other person with subject-matter expertise relating to the training curriculum.
+211 (9) The division shall report annually by no later than November 30 to the Law
+212 Enforcement and Criminal Justice Interim Committee and Criminal Justice
+213 Appropriations Subcommittee the number of peace officers who take a course described
+214 in this section in the previous calendar year, including the training curriculum designed
+215 under Subsection (8) for an investigation of a missing individual.
+216 Section 4. Effective Date.
+217 This bill takes effect on May 5, 2027.
+- 7 -

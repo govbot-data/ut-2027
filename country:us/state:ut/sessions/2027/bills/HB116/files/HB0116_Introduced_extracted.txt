@@ -1,0 +1,80 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-14 13:34 H.B. 116
+1 Airport Transition Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Stephanie Gricius
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill modifies provisions related to state funding of private airports and transition to
+6 public use airports.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ establishes requirements for a privately owned airport to receive certain state money;
+1 0 ▸ requires a privately owned airport receiving state money to:
+11 ● be designated by the Department of Transportation as a significant private airport;
+12 ● receive support from the applicable local legislative body to operate as an airport open
+13 to public use; and
+14 ● be recognized by the Federal Aviation Administration as open to public use;
+1 5 ▸ provides an exception for certain state money awarded or committed before July 1, 2027;
+16 and
+1 7 ▸ makes technical and conforming changes.
+18 Money Appropriated in this Bill:
+19 None
+20 Other Special Clauses:
+21 None
+22 Utah Code Sections Affected:
+23 AMENDS:
+24 72-10-416, as last amended by Laws of Utah 2025, First Special Session, Chapter 17
+25
+26 Be it enacted by the Legislature of the state of Utah:
+27 Section 1. Section 72-10-416 is amended to read:
+28 72-10-416 . Private airports designated as significant.
+29 (1) Upon request from an owner of a private airport, the department shall determine
+30 whether to designate a private airport as a significant private airport.
+H.B.
+116
+
+H.B. 116 12-14 13:34
+31 (2) The department shall designate a private airport as a significant private airport if the
+32 department determines that the private airport:
+33 (a) is registered with the Federal Aviation Administration;
+34 (b) appears on aeronautical charts published by the Federal Aviation Administration; and
+35 (c) has significant infrastructure investment, such as a paved runway, lighting, fuel
+36 facilities, or more than 20 based aircraft.
+37 (3) If the department designates a private airport as a significant private airport, the
+38 department shall notify the relevant municipality or county of:
+39 (a) the department's designation; and
+40 (b) the municipality's or county's responsibility to make the recording described in
+41 Section 10-20-214 or 17-71-504.
+42 (4) Beginning July 1, 2027, the department may not award state money administered by the
+43 department for airport purposes to the owner or operator of a privately owned airport
+44 unless:
+45 (a) the department has designated the airport as a significant private airport under
+46 Subsection (2);
+47 (b) the legislative body of each municipality or county in which the airport is located has
+48 adopted a resolution supporting the operation of the airport as an airport open to
+49 public use; and
+50 (c) the airport is recognized by the Federal Aviation Administration as an airport open to
+51 public use.
+52 (5) The owner or operator of an airport seeking state money described in Subsection (4)
+53 shall provide the department with documentation sufficient to establish compliance with
+54 Subsections (4)(b) and (c).
+55 (6) Subsection (4) does not apply to state money that, before July 1, 2027:
+56 (a) the department awarded to the owner or operator of a privately owned airport; or
+57 (b) the department committed to the owner or operator of a privately owned airport
+58 under an executed grant or other funding agreement.
+59 Section 2. Effective Date.
+60 This bill takes effect on May 5, 2027.
+- 2 -

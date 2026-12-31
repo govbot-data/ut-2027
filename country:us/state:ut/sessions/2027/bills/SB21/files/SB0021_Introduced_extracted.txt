@@ -1,0 +1,668 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-04 13:29 S.B. 21
+1 Utah Retirement Systems Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Wayne A. Harper
+House Sponsor: Rex P. Shipp
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Retirement and Independent Entities Interim Committee recommended this bill.
+6 Legislative Vote: 9 voting for 0 voting against 4 absent
+7 General Description:
+8 This bill modifies the Utah State Retirement and Insurance Benefit Act.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ addresses how the Utah State Retirement Office resolves erroneous contributions from a
+12 participating employer;
+1 3 ▸ clarifies that a local government employee is eligible for an optional coverage exemption
+14 only if the employee is an at-will employee;
+1 5 ▸ provides that the time period during which an employee may change between Tier II
+16 systems is the same, regardless of whether the employee elected the Tier II system or
+17 defaulted into the Tier II system by operation of law; and
+1 8 ▸ makes technical and conforming changes.
+19 Money Appropriated in this Bill:
+20 None
+21 Other Special Clauses:
+22 None
+23 Utah Code Sections Affected:
+24 AMENDS:
+25 49-11-601, as last amended by Laws of Utah 2015, Chapter 243
+26 49-12-203, as last amended by Laws of Utah 2026, Chapter 291
+27 49-13-203, as last amended by Laws of Utah 2026, Chapter 291
+28 49-22-201, as last amended by Laws of Utah 2022, Chapter 171
+29 49-22-205, as last amended by Laws of Utah 2026, Chapter 291
+30 49-23-201, as last amended by Laws of Utah 2023, Chapters 59, 290
+S.B.
+21
+
+S.B. 21 12-04 13:29
+31 49-23-203, as last amended by Laws of Utah 2022, Chapter 171
+32
+33 Be it enacted by the Legislature of the state of Utah:
+34 Section 1. Section 49-11-601 is amended to read:
+35 49-11-601 . Payment of employer contributions -- Penalties for failure to comply
+36 -- Adjustments to be made.
+37 (1) The employer contributions, fees, premium taxes, contribution adjustments, and other
+38 required payments shall be paid to the office by the participating employer as
+39 determined by the executive director.
+40 (2) A participating employer that fails to withhold the amount of any member contributions,
+41 as soon as administratively possible, shall also pay the member contributions to the
+42 office out of its own funds.
+43 (3) Except as limited by Subsections (6) and (7), if a participating employer does not make
+44 the contributions required by this title within 30 days of the end of the pay period, the
+45 participating employer is liable to the office as provided in Section 49-11-604 for:
+46 (a) delinquent contributions;
+47 (b) interest on the delinquent contributions as calculated under Section 49-11-503; and
+48 (c) a penalty equal to the greater of:
+49 (i) $250; or
+50 (ii) 50% of the total contributions for the employees for the period of the reporting
+51 error.
+52 (4) The executive director may waive all or any part of the interest, penalties, expenses, and
+53 fees if the executive director finds there were extenuating circumstances surrounding the
+54 participating employer's failure to comply with this section.
+55 (5) Contributions made in error will be credited or refunded to the participating employer or
+56 member that made the contributions.
+57 (6)(a) An employer described in Subsection 49-12-202(2)(c) or (d), or Subsection
+58 49-13-202(2)(c), (d), or (e) that paid retirement benefits to an employee or retiree that
+59 were not required by this title may offer the retirement benefits paid to the employee
+60 as a substantial substitute to service credit and retirement benefits that may have been
+61 earned by the employee under this title.
+62 (b) An employee who received retirement benefits under Subsection (6)(a) may sign an
+63 affidavit that:
+64 (i) acknowledges the substantial substitute received by the employee under
+- 2 -
+
+12-04 13:29 S.B. 21
+65 Subsection (6)(a); and
+66 (ii) irrevocably relinquishes service credit and retirement benefits that may have
+67 accrued to the employee under this title effective from the employee's date of
+68 employment with the employer described in Subsection (6)(a) to the date of the
+69 employer's election under Section 49-12-202 or 49-13-202.
+70 (c) Nothing in this section shall be construed to diminish an employer's right to recover
+71 past retirement benefits other than Social Security, paid to an employee or retiree, in
+72 error or under mistaken belief that the employer was not a participating employer.
+73 (7) If the employer files with the office an irrevocable written relinquishment of service
+74 credit signed by the member or retiree:
+75 (a) the office shall proportionally reduce any delinquent contributions, penalties, fees, or
+76 interest assessed against a participating employer in connection with a member or
+77 retiree described in Subsection (6)(a); and
+78 (b) the system has no liability to the employee for benefits relinquished under
+79 Subsection (6)(b).
+80 Section 2. Section 49-12-203 is amended to read:
+81 49-12-203 . Exclusions from membership in system.
+82 (1) The following employees are not eligible for service credit in this system:
+83 (a) subject to the requirements of Subsection (2), an employee whose employment status
+84 is temporary in nature due to the nature or the type of work to be performed;
+85 (b) except as provided under Subsection (3)(a), an employee of an institution of higher
+86 education who participates in a retirement system with a public or private retirement
+87 system, organization, or company designated by the Utah Board of Higher Education,
+88 or the technical college board of trustees for an employee of each technical college,
+89 during any period in which required contributions based on compensation have been
+90 paid on behalf of the employee by the employer;
+91 (c) an employee serving as an exchange employee from outside the state for an employer
+92 who has not elected to make all of the employer's exchange employees eligible for
+93 service credit in this system;
+94 (d) an executive department head of the state, a member of the State Tax Commission,
+95 the Public Service Commission, and a member of a full-time or part-time board or
+96 commission who files a formal request for exemption;
+97 (e) an employee of the Department of Workforce Services who is covered under another
+98 retirement system allowed under Title 35A, Chapter 4, Employment Security Act;
+- 3 -
+
+S.B. 21 12-04 13:29
+99 (f) an employee who is employed on or after July 1, 2009, with an employer that has
+100 elected, before July 1, 2009, to be excluded from participation in this system under
+101 Subsection 49-12-202(2)(c);
+102 (g) an employee who is employed on or after July 1, 2014, with an employer that has
+103 elected, before July 1, 2014, to be excluded from participation in this system under
+104 Subsection 49-12-202(2)(d);
+105 (h) an employee who is employed with a withdrawing entity that has elected under
+106 Section 49-11-623, before January 1, 2017, to exclude:
+107 (i) new employees from participation in this system under Subsection 49-11-623(3)(a);
+108 or
+109 (ii) all employees from participation in this system under Subsection 49-11-623(3)(b);
+110 (i) an employee described in Subsection (1)(i)(i) or (ii) who is employed with a
+111 withdrawing entity that has elected under Section 49-11-624, before January 1, 2018,
+112 to exclude:
+113 (i) new employees from participation in this system under Subsection 49-11-624(3)(a);
+114 or
+115 (ii) all employees from participation in this system under Subsection 49-11-624(3)(b);
+116 (j) an employee who is employed with a withdrawing entity that has elected under
+117 Section 49-11-625, before July 1, 2022, to exclude all employees from participation
+118 in this system; or
+119 (k) an employee who is employed with a withdrawing entity that elects under Section
+120 49-11-626 to exclude:
+121 (i) new employees from participation in this system under Subsection 49-11-626(3)(a);
+122 or
+123 (ii) all employees from participation in this system under Subsection 49-11-626(3)(b).
+124 (2) If an employee whose status is temporary in nature due to the nature of type of work to
+125 be performed:
+126 (a) is employed for a term that exceeds six months and the employee otherwise qualifies
+127 for service credit in this system, the participating employer shall report and certify to
+128 the office that the employee is a regular full-time employee effective the beginning of
+129 the seventh month of employment; or
+130 (b) was previously terminated before being eligible for service credit in this system and
+131 is reemployed within three months of termination by the same participating
+132 employer, the participating employer shall report and certify that the member is a
+- 4 -
+
+12-04 13:29 S.B. 21
+133 regular full-time employee when the total of the periods of employment equals six
+134 months and the employee otherwise qualifies for service credits in this system.
+135 (3)(a) Upon cessation of the participating employer contributions, an employee under
+136 Subsection (1)(b) is eligible for service credit in this system.
+137 (b) Notwithstanding the provisions of Subsection (1)(f), any eligibility for service credit
+138 earned by an employee under this chapter before July 1, 2009, is not affected under
+139 Subsection (1)(f).
+140 (c) Notwithstanding the provisions of Subsection (1)(g), any eligibility for service credit
+141 earned by an employee under this chapter before July 1, 2014, is not affected under
+142 Subsection (1)(g).
+143 (4) Upon filing a written request for exemption with the office, the following employees
+144 shall be exempt from coverage under this system:
+145 (a) a full-time student or the spouse of a full-time student and individuals employed in a
+146 trainee relationship;
+147 (b) an elected official;
+148 (c) an executive department head of the state, a member of the State Tax Commission, a
+149 member of the Public Service Commission, and a member of a full-time or part-time
+150 board or commission;
+151 (d) an employee of the Governor's Office of Planning and Budget;
+152 (e) an employee of the Governor's Office of Economic Development;
+153 (f) an employee of the Department of Criminal Justice;
+154 (g) an employee of the Office of the Governor;
+155 (h) an employee of the Public Lands Policy Coordinating Office, created in Section
+156 63L-11-201;
+157 (i) an employee of the Office of the State Auditor;
+158 (j) an employee of the Office of the State Treasurer;
+159 (k) any other member who is permitted to make an election under Section 49-11-406;
+160 [(l) a person appointed as a city manager or chief city administrator or another person
+161 employed by a municipality, county, or other political subdivision, who is an at-will
+162 employee;]
+163 (l) an at-will employee employed by a municipality, county, or other political
+164 subdivision, including an at-will employee serving as a city or county manager or a
+165 chief administrator;
+166 (m) an employee of an interlocal cooperative agency created under Title 11, Chapter 13,
+- 5 -
+
+S.B. 21 12-04 13:29
+167 Interlocal Cooperation Act, who is engaged in a specialized trade customarily
+168 provided through membership in a labor organization that provides retirement
+169 benefits to the organization's members;
+170 (n) an employee serving as an exchange employee from outside the state for an
+171 employer who has elected to make all of the employer's exchange employees eligible
+172 for service credit in this system;
+173 (o) the adjutant general of the Utah National Guard appointed under Section 39A-1-201
+174 and each individual listed in Subsection 39A-1-203(1); and
+175 (p) an at-will employee who reports directly to:
+176 (i) the attorney general; or
+177 (ii) an employee who reports directly to the attorney general.
+178 (5)(a) Each participating employer shall prepare and maintain a list designating those
+179 positions eligible for exemption under Subsection (4).
+180 (b) An employee may not be exempted unless the employee is employed in an exempted
+181 position designated by the participating employer.
+182 (6)(a) In accordance with this section, Section 49-13-203, and Section 49-22-205, a
+183 municipality, county, or political subdivision may not exempt a total of more than 50
+184 positions or a number equal to 10% of the eligible employees of the municipality,
+185 county, or political subdivision, whichever is less.
+186 (b) A municipality, county, or political subdivision may exempt at least one regular
+187 full-time employee.
+188 (7) Each participating employer shall:
+189 (a) maintain a list of employee exemptions; and
+190 (b) update the employee exemptions in the event of any change.
+191 (8) The office may make rules to implement this section.
+192 (9) An employee's exclusion, exemption, participation, or election described in this section:
+193 (a) shall be made in accordance with this section; and
+194 (b) is subject to requirements under federal law and rules made by the board.
+195 Section 3. Section 49-13-203 is amended to read:
+196 49-13-203 . Exclusions from membership in system.
+197 (1) The following employees are not eligible for service credit in this system:
+198 (a) subject to the requirements of Subsection (2), an employee whose employment status
+199 is temporary in nature due to the nature or the type of work to be performed;
+200 (b) except as provided under Subsection (3)(a), an employee of an institution of higher
+- 6 -
+
+12-04 13:29 S.B. 21
+201 education who participates in a retirement system with a public or private retirement
+202 system, organization, or company designated by the Utah Board of Higher Education,
+203 or the technical college board of trustees for an employee of each technical college,
+204 during any period in which required contributions based on compensation have been
+205 paid on behalf of the employee by the employer;
+206 (c) an employee serving as an exchange employee from outside the state for an employer
+207 who has not elected to make all of the employer's exchange employees eligible for
+208 service credit in this system;
+209 (d) an executive department head of the state or a legislative director, senior executive
+210 employed by the governor's office, a member of the State Tax Commission, a
+211 member of the Public Service Commission, and a member of a full-time or part-time
+212 board or commission who files a formal request for exemption;
+213 (e) an employee of the Department of Workforce Services who is covered under another
+214 retirement system allowed under Title 35A, Chapter 4, Employment Security Act;
+215 (f) an employee who is employed with an employer that has elected to be excluded from
+216 participation in this system under Subsection 49-13-202(5), effective on or after the
+217 date of the employer's election under Subsection 49-13-202(5);
+218 (g) an employee who is employed with a withdrawing entity that has elected under
+219 Section 49-11-623, before January 1, 2017, to exclude:
+220 (i) new employees from participation in this system under Subsection 49-11-623(3)(a);
+221 or
+222 (ii) all employees from participation in this system under Subsection 49-11-623(3)(b);
+223 (h) an employee described in Subsection (1)(h)(i) or (ii) who is employed with a
+224 withdrawing entity that has elected under Section 49-11-624, before January 1, 2018,
+225 to exclude:
+226 (i) new employees from participation in this system under Subsection 49-11-624(3)(a);
+227 or
+228 (ii) all employees from participation in this system under Subsection 49-11-624(3)(b);
+229 (i) an employee who is employed with a withdrawing entity that has elected under
+230 Section 49-11-625, before July 1, 2022, to exclude all employees from participation
+231 in this system; or
+232 (j) an employee who is employed with a withdrawing entity that elects under Section
+233 49-11-626 to exclude:
+234 (i) new employees from participation in this system under Subsection 49-11-626(3)(a);
+- 7 -
+
+S.B. 21 12-04 13:29
+235 or
+236 (ii) all employees from participation in this system under Subsection 49-11-626(3)(b).
+237 (2) If an employee whose status is temporary in nature due to the nature of type of work to
+238 be performed:
+239 (a) is employed for a term that exceeds six months and the employee otherwise qualifies
+240 for service credit in this system, the participating employer shall report and certify to
+241 the office that the employee is a regular full-time employee effective the beginning of
+242 the seventh month of employment; or
+243 (b) was previously terminated before being eligible for service credit in this system and
+244 is reemployed within three months of termination by the same participating
+245 employer, the participating employer shall report and certify that the member is a
+246 regular full-time employee when the total of the periods of employment equals six
+247 months and the employee otherwise qualifies for service credits in this system.
+248 (3)(a) Upon cessation of the participating employer contributions, an employee under
+249 Subsection (1)(b) is eligible for service credit in this system.
+250 (b) Notwithstanding the provisions of Subsection (1)(f), any eligibility for service credit
+251 earned by an employee under this chapter before the date of the election under
+252 Subsection 49-13-202(5) is not affected under Subsection (1)(f).
+253 (4) Upon filing a written request for exemption with the office, the following employees
+254 shall be exempt from coverage under this system:
+255 (a) a full-time student or the spouse of a full-time student and individuals employed in a
+256 trainee relationship;
+257 (b) an elected official;
+258 (c) an executive department head of the state, a member of the State Tax Commission, a
+259 member of the Public Service Commission, and a member of a full-time or part-time
+260 board or commission;
+261 (d) an employee of the Governor's Office of Planning and Budget;
+262 (e) an employee of the Governor's Office of Economic Development;
+263 (f) an employee of the Department of Criminal Justice;
+264 (g) an employee of the Office of the Governor;
+265 (h) an employee of the Office of the State Auditor;
+266 (i) an employee of the Office of the State Treasurer;
+267 (j) any other member who is permitted to make an election under Section 49-11-406;
+268 [(k) a person appointed as a city manager or chief city administrator or another person
+- 8 -
+
+12-04 13:29 S.B. 21
+269 employed by a municipality, county, or other political subdivision, who is an at-will
+270 employee;]
+271 (k) an at-will employee employed by a municipality, county, or other political
+272 subdivision, including an at-will employee serving as a city or county manager or a
+273 chief administrator;
+274 (l) an employee of an interlocal cooperative agency created under Title 11, Chapter 13,
+275 Interlocal Cooperation Act, who is engaged in a specialized trade customarily
+276 provided through membership in a labor organization that provides retirement
+277 benefits to the labor organization's members;
+278 (m) an employee serving as an exchange employee from outside the state for an
+279 employer who has elected to make all of the employer's exchange employees eligible
+280 for service credit in this system;
+281 (n) the adjutant general of the Utah National Guard appointed under Section 39A-1-201
+282 and each individual listed in Subsection 39A-1-203(1); and
+283 (o) an at-will employee who reports directly to:
+284 (i) the attorney general; or
+285 (ii) an employee who reports directly to the attorney general.
+286 (5)(a) Each participating employer shall prepare and maintain a list designating those
+287 positions eligible for exemption under Subsection (4).
+288 (b) An employee may not be exempted unless the employee is employed in a position
+289 designated by the participating employer.
+290 (6)(a) In accordance with this section, Section 49-12-203, and Section 49-22-205, a
+291 municipality, county, or political subdivision may not exempt a total of more than 50
+292 positions or a number equal to 10% of the eligible employees of the municipality,
+293 county, or political subdivision, whichever is less.
+294 (b) A municipality, county, or political subdivision may exempt at least one regular
+295 full-time employee.
+296 (7) Each participating employer shall:
+297 (a) maintain a list of employee exemptions; and
+298 (b) update the employee exemptions in the event of any change.
+299 (8) The office may make rules to implement this section.
+300 (9) An employee's exclusion, exemption, participation, or election described in this section:
+301 (a) shall be made in accordance with this section; and
+302 (b) is subject to requirements under federal law and rules made by the board.
+- 9 -
+
+S.B. 21 12-04 13:29
+303 Section 4. Section 49-22-201 is amended to read:
+304 49-22-201 . System membership -- Eligibility.
+305 (1) Beginning July 1, 2011, a participating employer shall participate in this system.
+306 (2)(a) A person initially entering regular full-time employment with a participating
+307 employer on or after July 1, 2011, who does not have service credit accrued before
+308 July 1, 2011, in a Tier I system or plan administered by the board, is eligible:
+309 (i) as a member for service credit and defined contributions under the Tier II hybrid
+310 retirement system established by Part 3, Tier II Hybrid Retirement System; or
+311 (ii) as a participant for defined contributions under the Tier II defined contribution
+312 plan established by Part 4, Tier II Defined Contribution Plan.
+313 (b) A person initially entering regular full-time employment with a participating
+314 employer on or after July 1, 2011, shall:
+315 (i) make an election to participate in the system created under this chapter:
+316 (A) as a member for service credit and defined contributions under the Tier II
+317 hybrid retirement system established by Part 3, Tier II Hybrid Retirement
+318 System; or
+319 (B) as a participant for defined contributions under the Tier II defined contribution
+320 plan established by Part 4, Tier II Defined Contribution Plan; and
+321 (ii) electronically submit to the office notification of the member's election under
+322 Subsection (2)(b)(i) in a manner approved by the office.
+323 [(c) An election made by a person initially entering regular full-time employment with a
+324 participating employer under this Subsection (2) is irrevocable beginning one year
+325 from the date of eligibility for accrual of benefits.]
+326 [(d)] (c) If no election is made under Subsection (2)(b)(i), the person shall become a
+327 member eligible for service credit and defined contributions under the Tier II hybrid
+328 retirement system established by Part 3, Tier II Hybrid Retirement System.
+329 (d) Beginning one year after the day on which a person described in Subsection (2)(a) is
+330 eligible for accrual of benefits, the person's system membership or plan participation
+331 is irrevocable and may not change, regardless of whether the person's system
+332 membership or plan participation results:
+333 (i) from an election made under Subsection (2)(b)(i); or
+334 (ii) by operation of law through the application of Subsection (2)(c).
+335 (3) Notwithstanding the provisions of this section and except as provided in Subsection (4),
+336 an elected official initially entering office on or after July 1, 2011:
+- 10 -
+
+12-04 13:29 S.B. 21
+337 (a) is only eligible to participate in the Tier II defined contribution plan established
+338 under Part 4, Tier II Defined Contribution Plan;
+339 (b) is not eligible to participate in the Tier II hybrid retirement system established under
+340 Part 3, Tier II Hybrid Retirement System; and
+341 (c) is vested immediately in the elected official's benefit and the benefit is
+342 nonforfeitable, including the total amount contributed by the participating employer
+343 and the total amount contributed by the member in the Tier II defined contribution
+344 plan.
+345 (4) A legislator or full-time elected official initially entering office on or after July 1, 2011,
+346 who has previously accrued service credit:
+347 (a) in a Tier I retirement system or plan administered by the board shall continue in the
+348 Tier I system or plan for which the legislator or full-time elected official is eligible; or
+349 (b) in a Tier II hybrid retirement system shall continue in the Tier II system for which
+350 the full-time elected official is eligible.
+351 Section 5. Section 49-22-205 is amended to read:
+352 49-22-205 . Exemptions from participation in system.
+353 (1) Upon filing a written request for exemption with the office, the following employees are
+354 exempt from participation in the system as provided in this section:
+355 (a) an executive department head of the state;
+356 (b) a member of the State Tax Commission;
+357 (c) a member of the Public Service Commission;
+358 (d) a member of a full-time or part-time board or commission;
+359 (e) an employee of the Governor's Office of Planning and Budget;
+360 (f) an employee of the Governor's Office of Economic Development;
+361 (g) an employee of the Department of Criminal Justice;
+362 (h) an employee of the Office of the Governor;
+363 (i) an employee of the Office of the State Auditor;
+364 (j) an employee of the Office of the State Treasurer;
+365 (k) any other member who is permitted to make an election under Section 49-11-406;
+366 [(l) an individual appointed as a city manager or appointed as a city administrator or
+367 another at-will employee of a municipality, county, or other political subdivision;]
+368 (l) an at-will employee employed by a municipality, county, or other political
+369 subdivision, including an at-will employee serving as a city or county manager or a
+370 chief administrator;
+- 11 -
+
+S.B. 21 12-04 13:29
+371 (m) an employee of an interlocal cooperative agency created under Title 11, Chapter 13,
+372 Interlocal Cooperation Act, who is engaged in a specialized trade customarily
+373 provided through membership in a labor organization that provides retirement
+374 benefits to the labor organization's members;
+375 (n) an employee serving as an exchange employee from outside the state for an
+376 employer who has elected to make all of the employer's exchange employees eligible
+377 for service credit in this system;
+378 (o) the adjutant general of the Utah National Guard appointed under Section 39A-1-201
+379 and each individual listed in Subsection 39A-1-203(1); and
+380 (p) an at-will employee who reports directly to:
+381 (i) the attorney general; or
+382 (ii) an employee who reports directly to the attorney general.
+383 (2)(a) A participating employer shall prepare and maintain a list designating those
+384 positions eligible for exemption under Subsection (1).
+385 (b) An employee may not be exempted unless the employee is employed in a position
+386 designated by the participating employer[ under Subsection (1)].
+387 (3)(a) In accordance with this section, Section 49-12-203, and Section 49-13-203, a
+388 municipality, county, or political subdivision may not exempt a total of more than 50
+389 positions or a number equal to 10% of the eligible employees of the municipality,
+390 county, or political subdivision, whichever is less.
+391 (b) A municipality, county, or political subdivision may exempt at least one regular
+392 full-time employee.
+393 (4) Each participating employer shall:
+394 (a) maintain a list of employee exemptions; and
+395 (b) update an employee exemption in the event of any change.
+396 (5) Beginning on the effective date of the exemption for an employee who elects to be
+397 exempt in accordance with Subsection (1):
+398 (a) for a member of the Tier II defined contribution plan:
+399 (i) the participating employer shall contribute the nonelective contribution and the
+400 amortization rate described in Section 49-22-401, except that the nonelective
+401 contribution is exempt from the vesting requirements of Subsection
+402 49-22-401(3)(a);
+403 (ii) the member may make voluntary deferrals as provided in Section 49-22-401; and
+404 (iii) the member is not eligible for additional service credit in the plan for the period
+- 12 -
+
+12-04 13:29 S.B. 21
+405 of exempt employment; and
+406 (b) for a member of the Tier II hybrid retirement system:
+407 (i) the participating employer shall contribute the nonelective contribution and the
+408 amortization rate described in Section 49-22-401, except that the contribution is
+409 exempt from the vesting requirements of Subsection 49-22-401(3)(a);
+410 (ii) the member may make voluntary deferrals as provided in Section 49-22-401; and
+411 (iii) the member is not eligible for additional service credit in the system for the
+412 period of exempt employment.
+413 (6) If an employee who is a member of the Tier II hybrid retirement system subsequently
+414 revokes the election of exemption made under Subsection (1), the provisions described
+415 in Subsection (5)(b) shall no longer be applicable and the coverage for the employee
+416 shall be effective prospectively as provided in Part 3, Tier II Hybrid Retirement System.
+417 (7)(a) All employer contributions made on behalf of an employee shall be invested in
+418 accordance with Subsection 49-22-303(3)(a) or 49-22-401(4)(a) until the one-year
+419 election period under Subsection [49-22-201(2)(c)] 49-22-201(2)(d) is expired if the
+420 employee:
+421 (i) elects to be exempt in accordance with Subsection (1); and
+422 (ii) continues employment with the participating employer through the one-year
+423 election period under Subsection [49-22-201(2)(c)] 49-22-201(2)(d).
+424 (b) An employee is entitled to receive a distribution of the employer contributions made
+425 on behalf of the employee and all associated investment gains and losses if the
+426 employee:
+427 (i) elects to be exempt in accordance with Subsection (1); and
+428 (ii) terminates employment before the one-year election period under Subsection [
+429 49-22-201(2)(c)] 49-22-201(2)(d).
+430 (8)(a) The office shall make rules to implement this section.
+431 (b) The rules made under this Subsection (8) shall include provisions to allow the
+432 exemption provided under Subsection (1) to apply to all contributions made
+433 beginning on or after July 1, 2011, on behalf of an exempted employee who began
+434 the employment before May 8, 2012.
+435 (9) An employee's exemption, participation, or election described in this section:
+436 (a) shall be made in accordance with this section; and
+437 (b) is subject to requirements under federal law and rules made by the board.
+438 Section 6. Section 49-23-201 is amended to read:
+- 13 -
+
+S.B. 21 12-04 13:29
+439 49-23-201 . System membership -- Eligibility.
+440 (1) Except as provided in Subsections (3) and (4), beginning July 1, 2011, a participating
+441 employer that employs public safety service employees or firefighter service employees
+442 shall participate in this system.
+443 (2)(a) A public safety service employee or a firefighter service employee initially
+444 entering employment with a participating employer on or after July 1, 2011, who
+445 does not have service credit accrued before July 1, 2011, in a Tier I system or plan
+446 administered by the board, is eligible:
+447 (i) as a member for service credit and defined contributions under the Tier II hybrid
+448 retirement system established by Part 3, Tier II Hybrid Retirement System; or
+449 (ii) as a participant for defined contributions under the Tier II defined [contributions]
+450 contribution plan established by Part 4, Tier II Defined Contribution Plan.
+451 (b) A public safety service employee or a firefighter service employee initially entering
+452 employment with a participating employer on or after July 1, 2011, shall:
+453 (i) make an election to participate in the system created under this chapter:
+454 (A) as a member for service credit and defined contributions under the Tier II
+455 hybrid retirement system established by Part 3, Tier II Hybrid Retirement
+456 System; or
+457 (B) as a participant for defined contributions under the Tier II defined contribution
+458 plan established by Part 4, Tier II Defined Contribution Plan; and
+459 (ii) electronically submit to the office notification of the member's election under
+460 Subsection (2)(b)(i) in a manner approved by the office.
+461 [(c) An election made by a public safety service employee or firefighter service
+462 employee initially entering employment with a participating employer under this
+463 Subsection (2) is irrevocable beginning one year from the date of eligibility for
+464 accrual of benefits.]
+465 [(d)] (c) If no election is made under Subsection (2)(b)(i), the public safety service
+466 employee or firefighter service employee shall become a member eligible for service
+467 credit and defined contributions under the Tier II hybrid retirement system
+468 established by Part 3, Tier II Hybrid Retirement System.
+469 (d) Beginning one year after the day on which a person described in Subsection (2)(a) is
+470 eligible for accrual of benefits, the person's system membership or plan participation
+471 is irrevocable and may not change, regardless of whether the person's system
+472 membership or plan participation results:
+- 14 -
+
+12-04 13:29 S.B. 21
+473 (i) from an election made under Subsection (2)(b)(i); or
+474 (ii) by operation of law through the application of Subsection (2)(c).
+475 (3)(a) Beginning July 1, 2015, a public safety service employee who is a dispatcher
+476 employed by:
+477 (i) the state shall be eligible for service credit in this system; and
+478 (ii) a participating employer other than the state shall be eligible for service credit in
+479 this system if the dispatcher's participating employer elects to cover the
+480 participating employer's dispatchers under this system.
+481 (b) A participating employer's election to cover the participating employer's dispatchers
+482 under this system under Subsection (3)(a)(ii) is irrevocable and shall be documented
+483 by a resolution adopted by the governing body of the participating employer in
+484 accordance with rules made by the office.
+485 (c) A dispatcher's service before July 1, 2015, or before a date specified by resolution of
+486 a participating employer under Subsection (3)(b), is not eligible for service credit in
+487 this system.
+488 (4) An employer is eligible to participate in this system if the employer employs emergency
+489 medical service personnel and meets the requirements of Subsections (5) and (6).
+490 (5)(a) Beginning July 1, 2023, a firefighter service employee who is an emergency
+491 medical service personnel employed by a participating employer shall be eligible for
+492 service credit in this system if the emergency medical service personnel's
+493 participating employer elects to cover the participating employer's emergency service
+494 personnel under this system.
+495 (b)(i) A participating employer's election under Subsection (5)(a) to cover the
+496 participating employer's emergency medical service personnel under this system is
+497 irrevocable.
+498 (ii) A participating employer shall document an election under Subsection (5)(a) by a
+499 resolution adopted by the governing body of the participating employer in
+500 accordance with rules made by the office.
+501 (c)(i) An emergency medical service personnel's service before July 1, 2023, is not
+502 eligible for service credit in this system.
+503 (ii) For an emergency medical service personnel employed by a participating
+504 employer, the emergency medical service personnel's service before the date the
+505 participating employer adopts a resolution described in Subsection (5)(b)(ii) is not
+506 eligible for service credit in this system.
+- 15 -
+
+S.B. 21 12-04 13:29
+507 (6)(a) The fire chief, or if there is not a fire chief for the participating employer, the
+508 emergency services director, shall verify that an individual meets the definition of
+509 emergency medical service personnel.
+510 (b)(i) Each participating employer participating in this system that employs
+511 emergency medical service personnel shall submit annually to the office a
+512 schedule indicating which emergency medical service personnel positions are
+513 covered under this system under this chapter.
+514 (ii) The office may require documentation to justify the inclusion of any position
+515 under this section.
+516 (7) A public safety service employee who is transferred or promoted to an administration
+517 position requiring the performance of duties that consist primarily of management or
+518 supervision of public safety service employees shall continue to earn public safety
+519 service credit in this system during the period in which the employee remains employed
+520 in the same department.
+521 (8) An employee of the Department of Corrections shall continue to earn public safety
+522 service credit in this system if:
+523 (a) the employee's position is no longer covered under this system for new employees
+524 hired on or after July 1, 2015; and
+525 (b) the employee:
+526 (i) remains employed by the Department of Corrections;
+527 (ii) meets the eligibility requirements of this system;
+528 (iii) was hired into a position covered by this system before July 1, 2015; and
+529 (iv) has not had a break in service on or after July 1, 2015.
+530 (9) An employee of the Department of Health and Human Services who is transferred from
+531 the Department of Corrections' clinical services bureau to provide a clinical or health
+532 care service to an inmate as defined in Section 64-13-1 shall continue to earn public
+533 safety service credit in this system if:
+534 (a) the employee's position is no longer covered under this system for new employees
+535 hired on or after July 1, 2015; and
+536 (b) the employee:
+537 (i) remains employed by the Department of Corrections or the Department of Health
+538 and Human Services;
+539 (ii) meets the eligibility requirements of this system;
+540 (iii) was hired into a position covered by this system before July 1, 2015; and
+- 16 -
+
+12-04 13:29 S.B. 21
+541 (iv) has not had a break in service on or after July 1, 2015.
+542 Section 7. Section 49-23-203 is amended to read:
+543 49-23-203 . Exemptions from participation in system.
+544 (1) Upon filing a written request for exemption with the office, the following employees are
+545 exempt from participation in the system as provided in this section if the employee is a
+546 public safety service employee or firefighter service employee and is:
+547 (a) an executive department head of the state;
+548 (b) an elected or appointed sheriff of a county;
+549 (c) an elected or appointed chief of police of a municipality; or
+550 (d) the chief of any fire department or district.
+551 (2)(a) A participating employer shall prepare a list designating those positions eligible
+552 for exemption under Subsection (1).
+553 (b) An employee may not be exempted unless the employee is employed in a position
+554 designated by the participating employer under Subsection (1).
+555 (3) Each participating employer shall:
+556 (a) file each employee exemption annually with the office; and
+557 (b) update an employee exemption in the event of any change.
+558 (4) Beginning on the effective date of the exemption for an employee who elects to be
+559 exempt in accordance with Subsection (1):
+560 (a) for a member of the Tier II defined contribution plan:
+561 (i) the participating employer shall contribute the nonelective contribution and the
+562 amortization rate described in Section 49-23-401, except that the contribution is
+563 exempt from the vesting requirements of Subsection 49-23-401(3)(a);
+564 (ii) the member may make voluntary deferrals as provided in Section 49-23-401; and
+565 (iii) the member is not eligible for additional service credit in the plan for the period
+566 of exempt employment; and
+567 (b) for a member of the Tier II hybrid retirement system:
+568 (i) the participating employer shall contribute the nonelective contribution and the
+569 amortization rate described in Section 49-23-401, except that the contribution is
+570 exempt from the vesting requirements of Subsection 49-23-401(3)(a);
+571 (ii) the member may make voluntary deferrals as provided in Section 49-23-401; and
+572 (iii) the member is not eligible for additional service credit in the system for the
+573 period of exempt employment.
+574 (5) If an employee who is a member of the Tier II hybrid retirement system subsequently
+- 17 -
+
+S.B. 21 12-04 13:29
+575 revokes the election of exemption made under Subsection (1), the provisions described
+576 in Subsection (4)(b) shall no longer be applicable and the coverage for the employee
+577 shall be effective prospectively as provided in Part 3, Tier II Hybrid Retirement System.
+578 (6)(a) All employer contributions made on behalf of an employee shall be invested in
+579 accordance with Subsection 49-23-302(3)(a) or 49-23-401(4)(a) until the one-year
+580 election period under Subsection [49-23-201(2)(c)] 49-23-201(2)(d) is expired if the
+581 employee:
+582 (i) elects to be exempt in accordance with Subsection (1); and
+583 (ii) continues employment with the participating employer through the one-year
+584 election period under Subsection [49-23-201(2)(c)] 49-23-201(2)(d).
+585 (b) An employee is entitled to receive a distribution of the employer contributions made
+586 on behalf of the employee and all associated investment gains and losses if the
+587 employee:
+588 (i) elects to be exempt in accordance with Subsection (1); and
+589 (ii) terminates employment prior to the one-year election period under Subsection [
+590 49-23-201(2)(c)] 49-23-201(2)(d).
+591 (7)(a) The office shall make rules to implement this section.
+592 (b) The rules made under this Subsection (7) shall include provisions to allow the
+593 exemption provided under Subsection (1) to apply to all contributions made
+594 beginning on or after July 1, 2011, on behalf of an exempted employee who began
+595 the employment before May 8, 2012.
+596 (8) An employee's exemption, participation, or election described in this section:
+597 (a) shall be made in accordance with this section; and
+598 (b) is subject to requirements under federal law and rules made by the board.
+599 Section 8. Effective Date.
+600 This bill takes effect on May 5, 2027.
+- 18 -

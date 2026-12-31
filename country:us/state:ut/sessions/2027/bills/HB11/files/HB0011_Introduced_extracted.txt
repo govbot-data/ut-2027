@@ -1,0 +1,55 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-03 09:55 H.B. 11
+1 Health Care Patient Reporting to the Division of Professional Licensing
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Stephanie Gricius
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Health and Human Services Interim Committee recommended this bill.
+6 Legislative Vote: 13 voting for 0 voting against 6 absent
+7 General Description:
+8 This bill requires health care providers to inform patients how the patient can report
+9 unprofessional or unlawful conduct in certain circumstances.
+10 Highlighted Provisions:
+11 This bill:
+1 2 ▸ requires health care providers that receive a disclosure of potential unprofessional or
+13 unlawful conduct to provide information about how to report the concern to the Division
+14 of Professional Licensing.
+15 Money Appropriated in this Bill:
+16 None
+17 Other Special Clauses:
+18 None
+19 Utah Code Sections Affected:
+20 AMENDS:
+21 26B-2-221, as renumbered and amended by Laws of Utah 2023, Chapter 305
+22
+23 Be it enacted by the Legislature of the state of Utah:
+24 Section 1. Section 26B-2-221 is amended to read:
+25 26B-2-221 . Reporting health care providers.
+26 (1) A health care facility licensed under this part which reports disciplinary
+27 information on a licensed nurse to the Division of Professional Licensing within the
+28 Department of Commerce as required by Section 58-31b-702 is entitled to the immunity
+29 from liability provided by that section.
+30 (2) A health care provider or a health care provider's employee shall provide, in writing at
+H.B.
+11
+
+H.B. 11 12-03 09:55
+31 the time of the disclosure, information about how an individual may file a complaint
+32 with the Division of Professional Licensing if the individual discloses a concern about a
+33 current or former provider's potential unprofessional or unlawful conduct.
+34 Section 2. Effective Date.
+35 This bill takes effect on May 5, 2027.
+- 2 -

@@ -1,0 +1,76 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-11 13:57 H.B. 101
+1 Speech Pathology Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Doug Welton
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions related to appropriations for teaching supplies and materials.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ defines a term;
+9 ▸ provides teaching supplies and materials to a speech-language pathologist;
+1 0 ▸ allows teachers and speech-language pathologists to carry forward unused money for
+11 teaching supplies and materials; and
+1 2 ▸ makes technical and conforming changes.
+13 Money Appropriated in this Bill:
+14 None
+15 Other Special Clauses:
+16 This bill provides a special effective date.
+17 Utah Code Sections Affected:
+18 AMENDS:
+19 53F-2-527, as last amended by Laws of Utah 2025, Chapter 6
+20
+21 Be it enacted by the Legislature of the state of Utah:
+22 Section 1. Section 53F-2-527 is amended to read:
+23 53F-2-527 . Appropriations for teaching supplies and materials.
+24 (1) As used in this section:
+25 (a) "Classroom teacher" means a teacher [who] that:
+26 (i) [is assigned by an LEA in ] an LEA assigns to a permanent teacher position filled
+27 by one teacher or two or more job-sharing teachers [employed by an LEA] an LEA
+28 employs;
+29 (ii) is licensed and paid on an LEA's salary schedule;
+30 (iii) is employed for an entire contract period; and
+H.B.
+101
+
+H.B. 101 12-11 13:57
+31 (iv) is primarily responsible to provide instruction or a combination of instructional
+32 and counseling services to students in public schools.
+33 (b) "Speech-language pathologist" means an individual who:
+34 (i) holds a license issued under Title 58, Chapter 41, Speech-language Pathology and
+35 Audiology Licensing Act;
+36 (ii) an LEA employs for an entire contract period; and
+37 (iii) provides speech-language pathology services to students in a public school.
+38 [(b)] (c) "Teaching supplies and materials" means consumable and non-consumable
+39 items that are used for educational or therapeutic purposes by teachers or
+40 speech-language pathologists in a classroom [activities] activity that [are approved by
+41 the LEA] an LEA approves.
+42 (2) [For the fiscal year that begins on or after July 1, 2024, and except ] Except as provided
+43 in Subsection (3), the state board shall distribute money appropriated for teaching
+44 supplies and materials as follows:
+45 (a) $500 to each classroom teacher position for pre-kindergarten special education and
+46 kindergarten through grade 6;[ and]
+47 (b) $250 to each classroom teacher position for grades 7 through 12[.] ; and
+48 (c) $375 to each speech-language pathologist.
+49 (3) If funding is insufficient to provide the per-teacher amounts described in Subsection (2),
+50 the state board may proportionally adjust the per-teacher amount based on the amount of
+51 available funding.
+52 (4) An LEA shall allow the classroom teacher or speech-language pathologist to carry
+53 forward unused money distributed under this section for at least three fiscal years after
+54 the fiscal year in which the state board distributes the money.
+55 Section 2. Effective Date.
+56 This bill takes effect on July 1, 2027.
+- 2 -

@@ -1,0 +1,142 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-11 14:41 H.B. 107
+1 Safety Restraint Requirements
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Jake Fitisemanu
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses the use of a safety restraint device in a motor vehicle.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ defines terms;
+9 ▸ establishes requirements for progressing from a rear-facing child restraint device to a
+10 forward-facing child restraint device, a belt-positioning booster seat, and a safety belt;
+1 1 ▸ requires a child younger than 13 years old to be transported in a rear seat of a motor
+12 vehicle when a rear seat is available;
+1 3 ▸ assigns responsibility for securing a child to a passenger supervising the child when using
+14 a service provided through a transportation network company or taxicab; and
+1 5 ▸ makes technical changes.
+16 Money Appropriated in this Bill:
+17 None
+18 Other Special Clauses:
+19 None
+20 Utah Code Sections Affected:
+21 AMENDS:
+22 41-6a-1803, as last amended by Laws of Utah 2024, Chapter 351
+23 41-6a-1805, as last amended by Laws of Utah 2018, Chapter 320
+24 ENACTS:
+25 41-6a-1807, Utah Code Annotated 1953
+26
+27 Be it enacted by the Legislature of the state of Utah:
+28 Section 1. Section 41-6a-1803 is amended to read:
+29 41-6a-1803 . Driver and passengers -- Seat belt or child restraint device required.
+30 [(1)(a) Except as provided in Subsection (1)(c), the operator of a motor vehicle operated
+H.B.
+107
+
+H.B. 107 12-11 14:41
+31 on a highway shall:]
+32 [(i) wear a properly adjusted and fastened safety belt;]
+33 [(ii) provide for the protection of each person younger than eight years old by using a
+34 child restraint device to restrain each person in the manner prescribed by the
+35 manufacturer of the device; and]
+36 [(iii) provide for the protection of each person that is at least eight years old and no
+37 less than 16 years old by securing, or causing to be secured, a properly adjusted
+38 and fastened safety belt on each person.]
+39 [(b) Notwithstanding the requirement under Subsection (1)(a)(ii), a child under eight
+40 years old who is 57 inches tall or taller:]
+41 [(i) is exempt from the requirement in Subsection (1)(a)(ii) to be in a child restraint
+42 device; and]
+43 [(ii) shall use a properly adjusted and fastened safety belt as required in Subsection
+44 (1)(a)(iii).]
+45 [(c) An adult passenger who is utilizing transportation network services described in
+46 Section 13-51-102 or a taxicab described in Section 53-3-102 shall:]
+47 [(i) provide for the protection of each person younger than eight years old who is
+48 under the adult's supervision by using a child restraint device to restrain the person
+49 in the manner prescribed by the manufacturer of the device; and]
+50 [(ii) provide for the protection of each person who is under the adult's supervision
+51 and is at least eight years old and no less than 16 years old by securing, or causing
+52 to be secured, a properly adjusted and fastened safety belt on the person.]
+53 (1) Except as provided in Subsection (3), the operator of a motor vehicle operated on a
+54 highway shall:
+55 (a) wear a properly adjusted and fastened safety belt; and
+56 (b) ensure that each passenger younger than 16 years old is restrained in compliance
+57 with the applicable child restraint or safety belt requirements described in Section
+58 41-6a-1807.
+59 (2) [A person ] An individual who is 16 years old or older [who] and is a passenger in a
+60 motor vehicle operated on a highway shall wear a properly adjusted and fastened safety
+61 belt.
+62 [(3) If more than one person is not using a child restraint device or wearing a safety belt in
+63 violation of Subsection (1), it is considered only one offense, and the driver may receive
+64 only one citation for that offense.]
+- 2 -
+
+12-11 14:41 H.B. 107
+65 (3) If a passenger who is 18 years old or older is using a service provided through a
+66 transportation network company as described in Section 13-51-102 or a taxicab
+67 described in Section 53-3-102, the passenger shall ensure that each child who is under
+68 the passenger's supervision is restrained in compliance with the applicable child restraint
+69 or safety belt requirements described in Section 41-6a-1807.
+70 (4) If an operator fails to safely restrain more than one passenger as required in Subsection
+71 (1), it is considered only one offense and the operator may receive only one citation for
+72 that offense.
+73 Section 2. Section 41-6a-1805 is amended to read:
+74 41-6a-1805 . Penalty for violation.
+75 (1)(a) [A person ] An individual who violates Section 41-6a-1803 or Section 41-6a-1807
+76 is guilty of an infraction and [shall be fined a maximum of $45] may be fined not
+77 more than $45.
+78 [(b) Until July 1, 2018, a peace officer may not issue a citation to an individual for a
+79 violation of Section 41-6a-1803 if the person has not previously been warned for a
+80 violation of Section 41-6a-1803 but shall issue the individual a warning informing
+81 the individual that operating or being a passenger in a vehicle without wearing a
+82 properly adjusted and fastened safety belt is prohibited.]
+83 [(c)] (b) The court shall waive [all of the fine] the fine for a first violation of [Subsection
+84 41-6a-1803(1)(a)(ii)] Section 41-6a-1807 that requires the use of a child restraint
+85 device if the person submits proof of acquisition, rental, or purchase of a child
+86 restraint device.
+87 (2) Points for a motor vehicle reportable violation, as defined under Section 53-3-102, may
+88 not be assessed against [a person] an individual for a violation of Section 41-6a-1803 or
+89 Section 41-6a-1807.
+90 Section 3. Section 41-6a-1807 is enacted to read:
+91 41-6a-1807 . Child restraint device requirements.
+92 (1) As used in this section, "child" means an individual who is younger than 16 years old.
+93 (2) An operator shall restrain a child who is younger than two years old in a rear-facing
+94 child restraint device until the child exceeds the maximum height or weight allowed by
+95 the manufacturer of the child restraint device.
+96 (3) If a child is no longer required to be restrained in a rear-facing child restraint device as
+97 described in Subsection (2), an operator shall restrain the child in a forward-facing child
+98 restraint device equipped with an internal harness until the child exceeds the maximum
+- 3 -
+
+H.B. 107 12-11 14:41
+99 height or weight allowed by the manufacturer of the child restraint device.
+100 (4) If a child exceeds the maximum height or weight allowed by the manufacturer of the
+101 forward-facing child restraint device, an operator shall restrain the child in a
+102 belt-positioning booster seat until the child meets the safety belt fit requirements
+103 described in Subsection (5).
+104 (5) An operator may restrain a child using the motor vehicle's lap-shoulder safety belt
+105 without a child restraint device if:
+106 (a) the child sits with the child's back against the vehicle seat;
+107 (b) the child's knees bend over the edge of the vehicle seat;
+108 (c) the lap portion fits snugly across the child's thighs and lower hips and not the child's
+109 abdomen; and
+110 (d) the shoulder strap snugly crosses the center of the child's chest and not the child's
+111 neck.
+112 (6) In addition to the restraint requirements in this section, an operator shall transport a
+113 child who is younger than 13 years old in a rear seat of the motor vehicle if the motor
+114 vehicle is equipped with a rear seat and an appropriate rear seat is available for the child.
+115 Section 4. Effective Date.
+116 This bill takes effect on May 5, 2027.
+- 4 -

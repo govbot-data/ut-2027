@@ -1,0 +1,68 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-11 14:17 S.B. 69
+1 Water Right Protest Application Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Stephanie Pitcher
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses protests related to water applications.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ directs the state engineer to credit the filing fee if an individual protests an application
+9 subsequent to an application that is withdrawn;
+1 0 ▸ authorizes rulemaking; and
+1 1 ▸ makes technical and conforming changes.
+12 Money Appropriated in this Bill:
+13 None
+14 Other Special Clauses:
+15 None
+16 Utah Code Sections Affected:
+17 AMENDS:
+18 73-3-7, as last amended by Laws of Utah 2026, Chapter 296
+19
+20 Be it enacted by the Legislature of the state of Utah:
+21 Section 1. Section 73-3-7 is amended to read:
+22 73-3-7 . Protests.
+23 (1) Subject to Subsection (2), a person interested may file a protest with the state engineer:
+24 (a) within 20 days after the notice is published, if the adjudicative proceeding is
+25 informal; and
+26 (b) within 30 days after the notice is published, if the adjudicative proceeding is formal.
+27 (2) The state engineer shall:
+28 (a) consider a protest only to the extent the protest addresses a basis for which the state
+29 engineer may approve or reject the application; and
+30 (b) approve or reject the application.
+S.B.
+69
+
+S.B. 69 12-11 14:17
+31 (3)(a) In accordance with Subsection (3)(b), the state engineer shall credit an individual
+32 the full amount of the filing fee paid to protest an application if:
+33 (i) the application is withdrawn before the state engineer approves or rejects the
+34 application;
+35 (ii) the individual pays the filing fee to protest the withdrawn application;
+36 (iii) the individual submits a protest on a subsequent application within two years of
+37 paying the filing fee for the protest of the withdrawn application; and
+38 (iv) the state engineer determines that the subsequent application and the individual's
+39 protest of the subsequent application are substantially similar to the withdrawn
+40 application and the individual's protest on the withdrawn application.
+41 (b) If an individual has a credit under Subsection (3)(a), to file a protest of a subsequent
+42 application described in Subsection (3)(a)(iv), the individual is required to pay only
+43 the amount of the filing fee for the subsequent protest in excess of the credit amount.
+44 (c) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+45 state engineer may make rules providing for a process to claim a credit under this
+46 Subsection (3).
+47 Section 2. Effective Date.
+48 This bill takes effect on May 5, 2027.
+- 2 -

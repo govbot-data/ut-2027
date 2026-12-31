@@ -1,0 +1,195 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-09 12:44 S.B. 48
+1 Driver License Amendments for Unhoused Individuals
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Jen Plumb
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill provides a fee waiver for an individual applying for a driver license who is
+6 experiencing homelessness.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ provides a fee waiver for an individual who is experiencing homelessness who is
+10 applying for a driver license;
+1 1 ▸ provides the verification needed for the application to qualify for the fee waiver; and
+1 2 ▸ makes other technical changes for consistency.
+13 Money Appropriated in this Bill:
+14 None
+15 Other Special Clauses:
+16 None
+17 Utah Code Sections Affected:
+18 AMENDS:
+19 53-3-105, as last amended by Laws of Utah 2026, Chapter 337
+20
+21 Be it enacted by the Legislature of the state of Utah:
+22 Section 1. Section 53-3-105 is amended to read:
+23 53-3-105 . Fees for licenses, renewals, extensions, reinstatements, rescheduling,
+24 and identification cards.
+25 Except as provided in Subsection (39), the following fees apply under this chapter:
+26 (1) An original class D license application under Section 53-3-205 is $52.
+27 (2) An original provisional license application for a class D license under Section 53-3-205
+28 is $39.
+29 (3) An original limited term license application under Section 53-3-205 is $32.
+30 (4) An original application for a motorcycle endorsement under Section 53-3-205 is $18.
+S.B.
+48
+
+S.B. 48 12-09 12:44
+31 (5) An original application for a taxicab endorsement under Section 53-3-205 is $14.
+32 (6) A learner permit application under Section 53-3-210.5 is $19.
+33 (7) A renewal of a class D license under Section 53-3-214 is $52 unless Subsection (12)
+34 applies.
+35 (8) A renewal of a provisional license application for a class D license under Section
+36 53-3-214 is $52.
+37 (9) A renewal of a limited term license application under Section 53-3-214 is $32.
+38 (10) A renewal of a motorcycle endorsement under Section 53-3-214 is $18.
+39 (11) A renewal of a taxicab endorsement under Section 53-3-214 is $14.
+40 (12) A renewal of a class D license for an individual 65 and older under Section 53-3-214 is
+41 $27.
+42 (13) An extension of a class D license under Section 53-3-214 is $42 unless Subsection (17)
+43 applies.
+44 (14) An extension of a provisional license application for a class D license under Section
+45 53-3-214 is $42.
+46 (15) An extension of a motorcycle endorsement under Section 53-3-214 is $18.
+47 (16) An extension of a taxicab endorsement under Section 53-3-214 is $14.
+48 (17) An extension of a class D license for an individual 65 and older under Section 53-3-214
+49 is $22.
+50 (18) An original or renewal application for a commercial class A, B, or C license or an
+51 original or renewal of a provisional commercial class A or B license under Part 4,
+52 Uniform Commercial Driver License Act, is $52.
+53 (19) A commercial class A, B, or C license skills test is $78.
+54 (20) Each original CDL endorsement for passengers, hazardous material, double or triple
+55 trailers, or tankers is $9.
+56 (21) An original CDL endorsement for a school bus under Part 4, Uniform Commercial
+57 Driver License Act, is $9.
+58 (22) A renewal of a CDL endorsement under Part 4, Uniform Commercial Driver License
+59 Act, is $9.
+60 (23)(a) A retake of a CDL knowledge test provided for in Section 53-3-205 is $26.
+61 (b) A retake of a CDL skills test provided for in Section 53-3-205 is $52.
+62 (24) A retake of a CDL endorsement test provided for in Section 53-3-205 is $9.
+63 (25) A duplicate class A, B, C, or D license certificate under Section 53-3-215 is $23.
+64 (26)(a) A license reinstatement application under Section 53-3-205 is $40.
+- 2 -
+
+12-09 12:44 S.B. 48
+65 (b) A license reinstatement application under Section 53-3-205 for an alcohol, drug, or
+66 combination of alcohol and any drug-related offense is $45 in addition to the fee
+67 under Subsection (26)(a).
+68 (27)(a)(i) An administrative fee for license reinstatement after an alcohol, drug, or
+69 combination of alcohol and any drug-related offense under Section 41-6a-520,
+70 53-3-223, or 53-3-231 or an alcohol, drug, or combination of alcohol and any
+71 drug-related offense under Part 4, Uniform Commercial Driver License Act, is
+72 $262.
+73 (ii) Seven dollars of the fee described in Subsection (27)(a)(i) shall be deposited into
+74 the General Fund.
+75 (b) The administrative fee described in Subsection (27)(a)(i) is in addition to the fees
+76 under Subsection (26).
+77 (28)(a) An administrative fee for providing the driving record of a driver under Section
+78 53-3-104 or 53-3-420 is $8.
+79 (b) The division may not charge for a report furnished under Section 53-3-104 to a
+80 municipal, county, state, or federal agency.
+81 (29) A rescheduling fee under Section 53-3-205 or 53-3-407 is $25.
+82 (30)(a) Except as provided under Subsections (30)(b) and (c), an identification card
+83 application under Section 53-3-808 is $23.
+84 (b) An identification card application under Section 53-3-808 for a person with a
+85 disability, as defined in 42 U.S.C. Sec. 12102, is $17.
+86 (c) A fee may not be charged for an identification card application if the individual
+87 applying:
+88 (i)(A) has not been issued a Utah driver license;
+89 (B) is indigent; and
+90 (C) is at least 18 years old;
+91 (ii) submits written verification that the individual is homeless, as defined in Section
+92 26B-3-207, a person who is homeless, as defined in Section 35A-5-302, or a child
+93 or youth who is homeless, as defined in 42 U.S.C. Sec. 11434a(2), from:
+94 (A) a homeless shelter, as defined in Section 35A-16-305;
+95 (B) a permanent housing, permanent, supportive, or transitional facility, as defined
+96 in Section 35A-5-302;
+97 (C) the Department of Workforce Services; [or]
+98 (D) a homeless service provider as verified by the Department of Workforce
+- 3 -
+
+S.B. 48 12-09 12:44
+99 Services as described in Section 26B-8-113; or
+100 [(D)] (E) a local educational agency liaison for homeless children and youth
+101 designated under 42 U.S.C. Sec. 11432(g)(1)(J)(ii); or
+102 (iii) is under 26 years old and submits written verification that the individual:
+103 (A) is in the custody of the Division of Child and Family Services; or
+104 (B) was in the custody of the Division of Child and Family Services but is no
+105 longer in the custody of the Division of Child and Family Services due to the
+106 individual's age.
+107 (31)(a) An extension of a regular identification card under Subsection 53-3-807(4) for a
+108 person with a disability, as defined in 42 U.S.C. Sec. 12102, is $17.
+109 (b) The fee described in Subsection (31)(a) is waived if the applicant submits written
+110 verification that the individual is homeless, as defined in Section 26B-3-207, or a
+111 person who is homeless, as defined in Section 35A-5-302, or a child or youth who is
+112 homeless, as defined in 42 U.S.C. Sec. 11434a(2), from:
+113 (i) a homeless shelter, as defined in Section 35A-16-305;
+114 (ii) a permanent housing, permanent, supportive, or transitional facility, as defined in
+115 Section 35A-5-302;
+116 (iii) the Department of Workforce Services;
+117 (iv) a homeless service provider as verified by the Department of Workforce Services
+118 as described in Section 26B-8-113; or
+119 (v) a local educational agency liaison for homeless children and youth designated
+120 under 42 U.S.C. Sec. 11432(g)(1)(J)(ii).
+121 (32)(a) An extension of a regular identification card under Subsection 53-3-807(5) is
+122 $23.
+123 (b) The fee described in Subsection (32)(a) is waived if the applicant submits written
+124 verification that the individual is homeless, as defined in Section 26B-3-207, or a
+125 person who is homeless, as defined in Section 35A-5-302, from:
+126 (i) a homeless shelter, as defined in Section 35A-16-305;
+127 (ii) a permanent housing, permanent, supportive, or transitional facility, as defined in
+128 Section 35A-5-302;
+129 (iii) the Department of Workforce Services; [or]
+130 (iv) a homeless service provider as verified by the Department of Workforce Services
+131 as described in Section 26B-8-113[.] ; or
+132 (v) a local education agency liaison for homeless children and youth designated
+- 4 -
+
+12-09 12:44 S.B. 48
+133 under 42 U.S.C. Sec. 11432(g)(1)(J)(ii).
+134 (33) In addition to any license application fees collected under this chapter, the division
+135 shall impose on individuals submitting fingerprints in accordance with Section
+136 53-3-205.5 the fees that the Bureau of Criminal Identification is authorized to collect for
+137 the services the Bureau of Criminal Identification provides under Section 53-3-205.5.
+138 (34) An original mobility vehicle permit application under Section 41-6a-1118 is $30.
+139 (35) A renewal of a mobility vehicle permit under Section 41-6a-1118 is $30.
+140 (36) A duplicate mobility vehicle permit under Section 41-6a-1118 is $12.
+141 (37) An original driving privilege card application under Section 53-3-207 is $32.
+142 (38) A renewal of a driving privilege card application under Section 53-3-207 is $23.
+143 (39) A fee may not be charged for an original class D license application, original
+144 provisional license application for a class D license, or a learner permit application if the
+145 individual applying[ is]:
+146 (a)(i) is under 26 years old; and
+147 [(b)] (ii) submits written verification that the individual:
+148 [(i)] (A) is in the custody of the Division of Child and Family Services; or
+149 [(ii)] (B) was in the custody of the Division of Child and Family Services but is no
+150 longer in the custody of the Division of Child and Family Services due to the
+151 individual's age[.] ; or
+152 (b) submits written verification that the individual is homeless, as defined in Section
+153 26B-3-207, or is a person who is homeless, as defined in Section 35A-5-302, or a
+154 child or youth who is homeless, as defined in 42 U.S.C. Sec. 11434a(2), from:
+155 (i) a homeless shelter, as defined in Section 35A-16-305;
+156 (ii) a permanent housing, permanent supportive, or transitional facility, as defined in
+157 Section 35A-5-302;
+158 (iii) the Department of Workforce Services;
+159 (iv) a homeless service provider as verified by the Department of Workforce Services
+160 as described in Section 26B-8-113; or
+161 (v) a local educational agency liaison for homeless children and youth designated
+162 under 42 U.S.C. Sec. 11432(g)(1)(J)(ii).
+163 (40) An administrative fee to add an interdicted person identifier to a license certificate
+164 under Section 53-3-236 or identification card under Section 53-3-805 is $7.
+165 Section 2. Effective Date.
+166 This bill takes effect on May 5, 2027.
+- 5 -

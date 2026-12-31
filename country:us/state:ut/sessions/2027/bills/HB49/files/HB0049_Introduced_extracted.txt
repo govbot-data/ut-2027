@@ -1,0 +1,501 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-08 10:19 H.B. 49
+1 Skilled Nursing Facility Upper Payment Limit Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Katy Hall
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Health and Human Services Interim Committee recommended this bill.
+6 Legislative Vote: 10 voting for 2 voting against 7 absent
+7 General Description:
+8 This bill establishes requirements for the Nursing Care Facility Non-State
+9 Government-Owned Upper Payment Limit program.
+10 Highlighted Provisions:
+11 This bill:
+1 2 ▸ limits administrative fees the Department of Health and Human Services (department)
+13 charges to a non-state government entity to the department's actual costs for
+14 administering the Nursing Care Facility Non-State Government-Owned Upper Payment
+15 Limit Program (program);
+1 6 ▸ establishes requirements for a nursing facility that participates in the program, including:
+17 ● requirements for spending a certain percentage of revenue on direct patient care;
+18 ● minimum staffing requirements; and
+19 ● reporting requirements;
+2 0 ▸ provides penalties for a nursing facility's failure to meet requirements;
+2 1 ▸ requires a non-state government entity to submit an annual report to the Division of
+22 Integrated Healthcare (division) related to the non-state government entity's finances;
+2 3 ▸ requires the division to publish certain information on the division's website;
+2 4 ▸ requires the division to establish a program to require nursing facilities participating in
+25 the program to meet certain quality improvement metrics;
+2 6 ▸ provides rulemaking authority;
+2 7 ▸ defines terms; and
+2 8 ▸ makes technical and conforming changes.
+29 Money Appropriated in this Bill:
+30 None
+H.B.
+49
+
+H.B. 49 12-08 10:19
+31 Other Special Clauses:
+32 None
+33 Utah Code Sections Affected:
+34 AMENDS:
+35 26B-3-130, as last amended by Laws of Utah 2024, Chapter 286
+36 ENACTS:
+37 26B-3-145, Utah Code Annotated 1953
+38 26B-3-146, Utah Code Annotated 1953
+39
+40 Be it enacted by the Legislature of the state of Utah:
+41 Section 1. Section 26B-3-130 is amended to read:
+42 26B-3-130 . Medicaid intergovernmental transfer report -- Approval
+43 requirements.
+44 (1) As used in this section:
+45 (a)(i) "Intergovernmental transfer" means the transfer of public funds from:
+46 (A) a local government entity to another nonfederal governmental entity; or
+47 (B) from a nonfederal, government owned health care facility regulated under
+48 Chapter 2, Part 2, Health Care Facility Licensing and Inspection, to another
+49 nonfederal governmental entity.
+50 (ii) "Intergovernmental transfer" does not include:
+51 (A) the transfer of public funds from one state agency to another state agency; or
+52 (B) a transfer of funds from the University of Utah Hospitals and Clinics.
+53 (b)(i) "Intergovernmental transfer program" means a federally approved
+54 reimbursement program or category that is authorized by the Medicaid state plan
+55 or waiver authority for intergovernmental transfers.
+56 (ii) "Intergovernmental transfer program" does not include the addition of a provider
+57 to an existing intergovernmental transfer program.
+58 (c) "Local government entity" means a county, city, town, special service district,
+59 special district, or local education agency as that term is defined in Section 63J-5-102.
+60 (d) "Non-state government entity" means a hospital authority, hospital district, health
+61 care district, special service district, county, or city.
+62 (2)(a) An entity that receives federal Medicaid dollars from the department as a result of
+63 an intergovernmental transfer shall, on or before August 1, 2017, and on or before
+64 August 1 each year thereafter, provide the department with:
+- 2 -
+
+12-08 10:19 H.B. 49
+65 (i) information regarding the payments funded with the intergovernmental transfer as
+66 authorized by and consistent with state and federal law;
+67 (ii) information regarding the entity's ability to repay federal funds, to the extent
+68 required by the department in the contract for the intergovernmental transfer; and
+69 (iii) other information reasonably related to the intergovernmental transfer that may
+70 be required by the department in the contract for the intergovernmental transfer.
+71 (b) On or before October 15, 2017, and on or before October 15 each subsequent year,
+72 the department shall prepare a report for the Executive Appropriations Committee
+73 that includes:
+74 (i) the amount of each intergovernmental transfer under Subsection (2)(a);
+75 (ii) a summary of changes to CMS regulations and practices that are known by the
+76 department regarding federal funds related to an intergovernmental transfer
+77 program; and
+78 (iii) other information the department gathers about the intergovernmental transfer
+79 under Subsection (2)(a).
+80 (3) The department shall not create a new intergovernmental transfer program after July 1,
+81 2017, unless the department reports to the Executive Appropriations Committee, in
+82 accordance with Section 63J-5-206, before submitting the new intergovernmental
+83 transfer program for federal approval. The report shall include information required by
+84 Subsection 63J-5-102(1)(e) and the analysis required in Subsections (2)(a) and (b).
+85 (4)(a) The department shall enter into new Nursing Care Facility Non-State
+86 Government-Owned Upper Payment Limit program contracts and contract
+87 amendments adding new nursing care facilities and new non-state government entity
+88 operators in accordance with this Subsection (4).
+89 (b)(i) If the nursing care facility expects to receive less than $1,000,000 in federal
+90 funds each year from the Nursing Care Facility Non-State Government-Owned
+91 Upper Payment Limit program, excluding seed funding and administrative fees
+92 paid by the non-state government entity, the department shall enter into a Nursing
+93 Care Facility Non-State Government-Owned Upper Payment Limit program
+94 contract with the non-state government entity operator of the nursing care facility.
+95 (ii) If the nursing care facility expects to receive between $1,000,000 and
+96 $10,000,000 in federal funds each year from the Nursing Care Facility Non-State
+97 Government-Owned Upper Payment Limit program, excluding seed funding and
+98 administrative fees paid by the non-state government entity, the department shall
+- 3 -
+
+H.B. 49 12-08 10:19
+99 enter into a Nursing Care Facility Non-State Government-Owned Upper Payment
+100 Limit program contract with the non-state government entity operator of the
+101 nursing care facility after receiving the approval of the Executive Appropriations
+102 Committee.
+103 (iii) If the nursing care facility expects to receive more than $10,000,000 in federal
+104 funds each year from the Nursing Care Facility Non-State Government-Owned
+105 Upper Payment Limit program, excluding seed funding and administrative fees
+106 paid by the non-state government entity, the department may not approve the
+107 application without obtaining approval from the Legislature and the governor.
+108 (c) A non-state government entity may not participate in the Nursing Care Facility
+109 Non-State Government-Owned Upper Payment Limit program unless the non-state
+110 government entity is a special service district, county, or city that operates a hospital
+111 or holds a license under Chapter 2, Part 2, Health Care Facility Licensing and
+112 Inspection.
+113 (d) Each non-state government entity that participates in the Nursing Care Facility
+114 Non-State Government-Owned Upper Payment Limit program shall certify to the
+115 department that:
+116 (i) the non-state government entity is a local government entity that is able to make
+117 an intergovernmental transfer under applicable state and federal law;
+118 (ii) the non-state government entity has sufficient public funds or other permissible
+119 sources of seed funding that comply with the requirements in 42 C.F.R. Part 433,
+120 Subpart B;
+121 (iii) the funds received from the Nursing Care Facility Non-State
+122 Government-Owned Upper Payment Limit program are:
+123 (A) for each nursing care facility, available for patient care until the end of the
+124 non-state government entity's fiscal year; and
+125 (B) used exclusively for operating expenses for nursing care facility operations,
+126 patient care, capital expenses, rent, royalties, and other operating expenses; and
+127 (iv) the non-state government entity has completed all licensing, enrollment, and
+128 other forms and documents required by federal and state law to register a change
+129 of ownership with the department and with CMS.
+130 (5) The department shall add a nursing care facility to an existing Nursing Care Facility
+131 Non-State Government-Owned Upper Payment Limit program contract if:
+132 (a) the nursing care facility is managed by or affiliated with the same non-state
+- 4 -
+
+12-08 10:19 H.B. 49
+133 government entity that also manages one or more nursing care facilities that are
+134 included in an existing Nursing Care Facility Non-State Government-Owned Upper
+135 Payment Limit program contract; and
+136 (b) the non-state government entity makes the certification described in Subsection
+137 (4)(d)(ii).
+138 (6)(a) The department may not increase the percentage of the administrative fee paid by
+139 a non-state government entity to the department under the Nursing Care Facility
+140 Non-State Government-Owned Upper Payment Limit program.
+141 (b) After January 1, 2028, the department may not charge an administrative fee to a
+142 non-state government entity under the Nursing Care Facility Non-State
+143 Government-Owned Upper Payment Limit program that exceeds the department's
+144 actual cost to administer the Nursing Care Facility Non-State Government-Owned
+145 Upper Payment Limit program.
+146 (7) The department may not condition participation in the Nursing Care Facility Non-State
+147 Government-Owned Upper Payment Limit program on:
+148 (a) a requirement that the department be allowed to direct or determine the types of
+149 patients that a non-state government entity will treat or the course of treatment for a
+150 patient in a non-state government nursing care facility; or
+151 (b) a requirement that a non-state government entity or nursing care facility post a bond,
+152 purchase insurance, or create a reserve account of any kind.
+153 (8) The non-state government entity shall have the primary responsibility for ensuring
+154 compliance with Subsection (4)(d)(ii).
+155 (9)(a) The department may not enter into a new Nursing Care Facility Non-State
+156 Government-Owned Upper Payment Limit program contract before January 1, 2019.
+157 (b) Subsection (9)(a) does not apply to:
+158 (i) a new Nursing Care Facility Non-State Government-Owned Upper Payment Limit
+159 program contract that was included in the federal funds request summary under
+160 Section 63J-5-201 for fiscal year 2018; or
+161 (ii) a nursing care facility that is operated or managed by the same company as a
+162 nursing care facility that was included in the federal funds request summary under
+163 Section 63J-5-201 for fiscal year 2018.
+164 Section 2. Section 26B-3-145 is enacted to read:
+165 26B-3-145 . Nursing Care Facility Non-State Government-Owned Upper
+166 Payment Limit program requirements -- Reporting -- Penalties.
+- 5 -
+
+H.B. 49 12-08 10:19
+167 (1) As used in this section:
+168 (a) "Certified nurse aide" means a nursing aide certified by the department and as
+169 defined in department rule.
+170 (b) "Declared public health emergency" means the same as that term is defined in
+171 Section 58-85-106.
+172 (c) "Direct care staff" means an individual who is a health care provider that provides
+173 hands-on care services to a resident of a nursing facility.
+174 (d) "Direct patient care" means the care, services, and supplies that address a resident's
+175 physical, behavioral, social, or clinical needs.
+176 (e)(i) "Direct patient care cost" means an expenditure for the care, services, and
+177 supplies that directly address a resident's physical, behavioral, social, or clinical
+178 needs, as determined by the division in rules the division makes in accordance
+179 with Title 63G, Chapter 3, Utah Administrative Rulemaking Act.
+180 (ii) "Direct patient care cost" includes expenditures in the following cost categories:
+181 (A) resident-facing staffing;
+182 (B) plant operation and maintenance;
+183 (C) laundry and linen services;
+184 (D) resident beauty and barber services;
+185 (E) housekeeping;
+186 (F) resident dietary services;
+187 (G) nursing administration;
+188 (H) resident recreational activities and social services;
+189 (I) health care provider education;
+190 (J) medical director services;
+191 (K) resident transportation;
+192 (L) laboratory services;
+193 (M) podiatry and optometry;
+194 (N) dental services;
+195 (O) behavioral health services, including psychology and psychiatry;
+196 (P) physical therapy and occupational therapy;
+197 (Q) speech therapy and audiology therapy;
+198 (R) pharmacy services and prescription drugs; and
+199 (S) non-medical and medical supplies.
+200 (iii) "Direct patient care cost" does not include:
+- 6 -
+
+12-08 10:19 H.B. 49
+201 (A) an administrative cost other than nursing administration;
+202 (B) a capital expense;
+203 (C) debt services;
+204 (D) a tax, other than a sales tax or payroll tax attributable to direct patient care;
+205 (E) rent or a lease payment;
+206 (F) a fiscal service;
+207 (G) an ownership distribution;
+208 (H) a management fee, except for the portion of the fee that the nursing facility
+209 demonstrates is directly attributable to direct patient care;
+210 (I) compensation paid to an individual who is not actively engaged in providing
+211 services to the nursing facility;
+212 (J) a related-party payment to the extent that the payment exceeds the fair market
+213 value of the property or service provided; or
+214 (K) any other expenditure that the division establishes in rules made in accordance
+215 with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, does not
+216 directly address a resident's physical, behavioral, social, or clinical needs.
+217 (f) "Expense" means all operating and non-operating expenses, before extraordinary
+218 gains, that a nursing facility reports in a facility cost profile.
+219 (g) "Facility cost profile" means a nursing facility's annual cost report to the division.
+220 (h) "Health care provider" means the same as that term is defined in Section 78B-3-403.
+221 (i) "Immediate family member" means a spouse, child, parent, sibling, grandparent, or
+222 grandchild.
+223 (j) "Licensed nurse" means an individual who is licensed under Title 58, Chapter 31b,
+224 Nurse Practice Act.
+225 (k) "Natural disaster" means the same as that term is defined in Section 63G-6a-803.
+226 (l) "Non-program revenue" means a non-state government entity's operating revenue that
+227 does not include program revenue.
+228 (m) "Non-state government entity" means the same as that term is defined in Section
+229 26B-3-130.
+230 (n) "Nursing facility" means a nursing care facility that:
+231 (i) is enrolled as a Medicaid provider;
+232 (ii) participates in the program; and
+233 (iii) receives or is eligible to receive a supplemental Medicaid payment under the
+234 program.
+- 7 -
+
+H.B. 49 12-08 10:19
+235 (o) "Patient care spending quotient" means the amount of a nursing facility's resident
+236 care revenue spent on direct patient care calculated by dividing the nursing facility's
+237 direct patient care costs for the reporting year by the nursing facility's resident care
+238 revenue for the reporting year.
+239 (p) "Program" means the Nursing Care Facility Non-State Government-Owned Upper
+240 Payment Limit program described in Section 26B-3-130.
+241 (q) "Program revenue" means the revenue retained by a non-state government entity
+242 from the program that a nursing facility does not spend on direct patient care.
+243 (r) "Quality improvement incentive program" means the nursing home quality
+244 improvement incentive program established as part of the Medicaid state plan.
+245 (s) "Related party" means a person that, directly or indirectly through one or more
+246 intermediaries:
+247 (i) controls, is controlled by, or is under common control with a nursing facility;
+248 (ii) owns 5% or more of a nursing facility or an entity that controls the nursing
+249 facility;
+250 (iii) manages or provides administrative services to a nursing facility; or
+251 (iv) is an immediate family member of an individual described in Subsections (1)(s)(i)
+252 through (iii).
+253 (t) "Resident" means an individual who receives health care services from a nursing
+254 facility.
+255 (u)(i) "Resident care revenue" means the total operating revenue received by or on
+256 behalf of a nursing facility from a resident, government payer, or third-party payer
+257 to pay for:
+258 (A) a resident's occupancy or health care at a facility;
+259 (B) resident care; or
+260 (C) the facility's operation.
+261 (ii) "Resident care revenue" does not include:
+262 (A) reimbursements for capital expenditures;
+263 (B) quality improvement program incentive payments;
+264 (C) an intergovernmental transfer or other amount provided as the non-federal
+265 share of a Medicaid payment;
+266 (D) an amount the facility is legally required to remit to the department or another
+267 governmental entity;
+268 (E) a grant legally restricted to a capital project or another purpose unrelated to
+- 8 -
+
+12-08 10:19 H.B. 49
+269 facility operations;
+270 (F) funds received from the federal government as reimbursement for expenses
+271 related to a federally declared emergency;
+272 (G) insurance proceeds attributable to a casualty loss;
+273 (H) proceeds from the sale of real or personal property; or
+274 (I) extraordinary or non-operating revenue that the division excludes in rules the
+275 division makes in accordance with Title 63G, Chapter 3, Utah Administrative
+276 Rulemaking Act.
+277 (v)(i) "Resident-facing staffing" means staffing expenditures for an individual who
+278 provides services directly to a resident.
+279 (ii) "Resident-facing staffing" includes:
+280 (A) salary and wages;
+281 (B) employee benefits;
+282 (C) payroll taxes;
+283 (D) worker compensation costs;
+284 (E) training expenses; and
+285 (F) contract staffing expenses.
+286 (2)(a) Beginning January 1, 2028, a nursing facility shall demonstrate on the nursing
+287 facility's facility cost profile and additional forms or reports that the division requires
+288 in rule the division makes in accordance with Title 63G, Chapter 3, Utah
+289 Administrative Rulemaking Act, that the nursing facility's patient care spending
+290 quotient is at least 70%.
+291 (b) The division shall determine a nursing facility's compliance with Subsection (2)(a)
+292 on an annual basis.
+293 (c) A nursing facility shall demonstrate that an expenditure included in the calculation of
+294 the patient care spending quotient:
+295 (i) qualifies as a direct patient care cost expenditure;
+296 (ii) is reasonable and necessary;
+297 (iii) is supported by adequate documentation; and
+298 (iv) has not been included in more than one expenditure category.
+299 (3)(a) Beginning January 1, 2028, a nursing facility shall provide, during each 24-hour
+300 period, an average of at least three and six-tenths hours of direct care by direct care
+301 staff per resident per day, including:
+302 (i) two hours of direct care by a certified nurse aide per resident per day; and
+- 9 -
+
+H.B. 49 12-08 10:19
+303 (ii) one hour of direct care by a licensed nurse per day.
+304 (b) In calculating the hours under this Subsection (3), a nursing facility:
+305 (i) may only include hours:
+306 (A) that a direct care staff actually worked;
+307 (B) during which the direct care staff was assigned to provide, or to clinically
+308 supervise, direct patient care; and
+309 (C) that are supported by payroll records, timekeeping records, contract labor
+310 records, or other records the division requires; and
+311 (ii) may not include:
+312 (A) paid leave;
+313 (B) time spent on administrative duties or duties unrelated to direct patient care;
+314 (C) time spent on services provided to an individual who is not a resident; or
+315 (D) time worked by an individual whose required license or certification was
+316 invalid at the time the individual provided the service.
+317 (c) The division shall calculate resident days using daily resident census information the
+318 nursing facility reports.
+319 (4)(a) Beginning January 1, 2028, a nursing facility shall have on duty at all times at
+320 least:
+321 (i) one certified nurse aide for every 20 residents; and
+322 (ii) one licensed nurse for every 40 residents.
+323 (b) For purposes of Subsection (4)(a), a nursing facility shall:
+324 (i) calculate the number of required staff members using the number of residents
+325 physically present in the nursing facility; and
+326 (ii) round a fraction of a required staff member up to the next whole number.
+327 (c) A nursing facility's compliance:
+328 (i) with Subsection (3) does not excuse noncompliance with this Subsection (4); and
+329 (ii) with this Subsection (4) does not excuse noncompliance with Subsection (3).
+330 (d) This Subsection (4) does not limit a nursing facility's obligation to provide additional
+331 staff necessary to satisfy resident acuity, resident needs, or any other applicable state
+332 or federal requirement.
+333 (5)(a) A nursing facility violates this section if the nursing facility:
+334 (i) fails to meet the minimum patient care spending quotient required under
+335 Subsection (2);
+336 (ii) fails to satisfy a staffing requirement described in Subsection (3) or (4); or
+- 10 -
+
+12-08 10:19 H.B. 49
+337 (iii) fails to submit a complete and accurate report required under rules the
+338 department makes in accordance with Title 63G, Chapter 3, Utah Administrative
+339 Rulemaking Act.
+340 (b) If a nursing facility violates this section as described in Subsection (5)(a), the nursing
+341 facility is ineligible to receive incentives in accordance with the quality improvement
+342 incentive program.
+343 (c) If a nursing facility violates this section as described in Subsection (5)(a)(i), the
+344 division shall impose a penalty in an amount equal to the difference between:
+345 (i) 70% of the nursing facility's resident care revenue for the reporting year; and
+346 (ii) the facility's direct patient care cost expenditures for the reporting year.
+347 (d) If a nursing facility violates Subsection (5)(a)(ii) or (iii), the division may:
+348 (i) require a nursing facility to submit and implement a corrective action plan;
+349 (ii) impose a penalty in an amount that is equal to all or a portion of a supplemental
+350 Medicaid payment under the program; or
+351 (iii) take both actions described in Subsections (5)(d)(i) and (ii).
+352 (6)(a) The division shall collect an amount due under Subsection (5), including by any
+353 of the following methods:
+354 (i) deducting from a Medicaid payment owed to the nursing facility;
+355 (ii) withholding a future supplemental Medicaid payment under the program;
+356 (iii) recovering a supplemental Medicaid payment previously made under the
+357 program; or
+358 (iv) requiring direct payment of the penalty.
+359 (b) Before imposing a penalty or implementing another remedy described in Subsection
+360 (5), the division shall provide notice to the nursing facility that includes:
+361 (i) a description of the nature of the violation;
+362 (ii) the amount of the penalty or description of the remedy that the division will
+363 impose; and
+364 (iii) the deadline for the nursing facility to pay a penalty or comply with another
+365 remedy.
+366 (c) The division shall use penalties collected under this Subsection (6) to provide
+367 incentives for quality improvement in accordance with the quality improvement
+368 incentive program.
+369 (d) A penalty imposed under this section is in addition to, and does not affect, a nursing
+370 facility's obligation to make any other payment or repayment required by state or
+- 11 -
+
+H.B. 49 12-08 10:19
+371 federal law.
+372 (e) The division may not implement any remedy described in this section to the extent
+373 the implementation would result in a direct violation of federal law or regulations.
+374 (7)(a) The division may waive a requirement described in Subsection (2), (3), or (4), if
+375 the nursing facility demonstrates that unexpected or exceptional circumstances
+376 prevented compliance.
+377 (b) The division may exclude from the calculation under Subsection (2) or (5),
+378 extraordinary revenue or extraordinary expenses if the extraordinary revenue or
+379 extraordinary expense is the result of:
+380 (i) a natural disaster;
+381 (ii) a declared public health emergency;
+382 (iii) an emergency repair necessary to protect resident health or safety; or
+383 (iv) another extraordinary circumstance the division establishes in rule the division
+384 makes in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking
+385 Act.
+386 (c)(i) A waiver the division grants under this Subsection (7) may not exceed one year.
+387 (ii) The division may renew a waiver the division grants under this Subsection (7) if
+388 the division makes a new determination under Subsection (7)(a) or (7)(b).
+389 (8) A non-state government entity that participates in the program shall annually submit a
+390 report to the division, in accordance with rules the division makes in accordance with
+391 Title 63G, Chapter 3, Utah Administrative Rulemaking Act, that includes:
+392 (a) program revenue, including a detailed accounting of how the non-state government
+393 entity spent program revenue;
+394 (b) disaggregated management fee amounts that each nursing facility paid to the
+395 non-state government entity, including a description of services performed in
+396 exchange for the management fee;
+397 (c) the non-state government entity's annual independently audited financial statement,
+398 including documentation of any deficiencies in internal controls;
+399 (d) a statement from the non-state government entity that indicates whether the non-state
+400 government entity's non-program revenue is sufficient to cover the non-state
+401 government entity's expenses without program revenue; and
+402 (e) any other information the division requires.
+403 (9) The division shall make rules in accordance with Title 63G, Chapter 3, Utah
+404 Administrative Rulemaking Act, to implement this section, including rules to establish:
+- 12 -
+
+12-08 10:19 H.B. 49
+405 (a) reporting requirements, including the method for a nursing facility to demonstrate:
+406 (i) the portion of a management fee directly attributable to direct patient care; and
+407 (ii) the extent that a related-party payment exceeds the fair market value of the
+408 property or service provided;
+409 (b) as the department deems necessary, additional expenditures that:
+410 (i) directly address a resident's physical, behavioral, social, or clinical needs; and
+411 (ii) do not directly address a resident's physical, behavioral, social, or clinical needs;
+412 (c) extraordinary revenue or non-operating revenue that is excluded from the calculation
+413 of resident care revenue for purposes of this section;
+414 (d) the forms and reporting requirements described in Subsection (2) for a nursing
+415 facility to demonstrate compliance with this section;
+416 (e) reporting requirements and methodologies for a nursing facility to demonstrate
+417 compliance with Subsections (3) and (4);
+418 (f) penalties for a violation of Subsections (3) and (4), as described in Subsection (7)(b);
+419 (g) requirements for demonstrating unexpected or exceptional circumstances that
+420 prevented a nursing facility's compliance with this section for purposes of granting a
+421 waiver under Subsection (7)(a);
+422 (h) other extraordinary circumstances described in Subsection (7)(b);
+423 (i) reporting requirements for the report described in Subsection (8); and
+424 (j) timelines for compliance with division rules and this section.
+425 (10) Beginning on July 1, 2028, the division shall annually publish on the division's
+426 website, for each nursing facility:
+427 (a) the nursing facility's patient care spending quotient;
+428 (b) the nursing facility's compliance status with Subsections (2), (3), and (4);
+429 (c) the amount of any penalty the division imposed under this section;
+430 (d) the status of the nursing facility's corrective action plan required under this section, if
+431 any; and
+432 (e) any current waiver the division granted to the nursing facility under Subsection (7)(a).
+433 Section 3. Section 26B-3-146 is enacted to read:
+434 26B-3-146 . Nursing facility quality improvement program.
+435 (1) As used in this section:
+436 (a) "Nursing facility" the same as that term is defined in Section 26B-3-145.
+437 (b) "Quality improvement program" means the program the division establishes to
+438 require a nursing facility to meet certain quality metrics.
+- 13 -
+
+H.B. 49 12-08 10:19
+439 (2) The division shall:
+440 (a) establish a quality improvement program; and
+441 (b) on or before January 1, 2028, make rules in accordance with Title 63G, Chapter 3,
+442 Utah Administrative Rulemaking Act, to establish at least 15 quality metrics for
+443 nursing facilities participating in the quality improvement program.
+444 Section 4. Effective Date.
+445 This bill takes effect on May 5, 2027.
+- 14 -

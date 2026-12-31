@@ -1,0 +1,333 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-14 15:00 H.B. 119
+1 Material Harmful to Minors Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Nicholeen P. Peck
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses provisions related to material harmful to minors.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ prohibits the State Board of Education from issuing an educator license to an individual if
+9 the individual encourages, directs, or commands a minor to view material harmful to
+10 minors;
+1 1 ▸ for professions licensed by the Division of Professional Licensing, amends unprofessional
+12 conduct provisions to include a licensee's conduct that encourages, directs, or commands
+13 a minor to view material harmful to minors; and
+1 4 ▸ creates the criminal offense of encouraging a minor to view material harmful to minors
+15 that is applicable if:
+16 ● an actor encourages, directs, or commands a minor to view material harmful to minors;
+17 and
+18 ● the actor occupies a position of special trust in relation to the minor.
+19 Money Appropriated in this Bill:
+20 None
+21 Other Special Clauses:
+22 None
+23 Utah Code Sections Affected:
+24 AMENDS:
+25 53E-6-603, as last amended by Laws of Utah 2026, Chapter 490
+26 58-1-501, as last amended by Laws of Utah 2026, Chapter 64
+27 ENACTS:
+28 76-5c-205.5, Utah Code Annotated 1953
+29
+30 Be it enacted by the Legislature of the state of Utah:
+H.B.
+119
+
+H.B. 119 12-14 15:00
+31 Section 1. Section 53E-6-603 is amended to read:
+32 53E-6-603 . Ineligibility for educator license.
+33 (1) The state board may refuse to issue a license to a license applicant if the state board
+34 finds good cause for the refusal, including behavior of the applicant:
+35 (a) found pursuant to a criminal, civil, or administrative matter after reasonable
+36 opportunity for the applicant to contest the allegation; and
+37 (b) considered, as behavior of an educator, to be:
+38 (i) immoral, unprofessional, or incompetent behavior; or
+39 (ii) a violation of standards of ethical conduct, performance, or professional
+40 competence.
+41 (2) The state board may not issue, renew, or reinstate an educator license if the license
+42 applicant or educator:
+43 (a) was convicted of a felony of a sexual nature;
+44 (b) pled guilty to a felony of a sexual nature;
+45 (c) entered a plea of no contest to a felony of a sexual nature;
+46 (d) entered a plea in abeyance to a felony of a sexual nature;
+47 (e) was convicted of a sexual offense under Title 76, Chapter 5, Part 4, Sexual Offenses,
+48 against a minor child;
+49 (f) engaged in sexually explicit conduct, as defined in Section 76-5b-103, with a student
+50 who is a minor;
+51 (g) engaged in sexually explicit conduct, as defined in Section 76-5b-103, with a student
+52 who:
+53 (i) is not enrolled in an adult education program in an LEA;
+54 (ii) is not a minor; and
+55 (iii)(A) is enrolled in an LEA where the license applicant or educator is employed;
+56 or
+57 (B) is a participant in an extracurricular program in which the educator is
+58 involved; [or]
+59 (h) admits to the state board or UPPAC that the license applicant or educator committed
+60 conduct that amounts to:
+61 (i) a felony of a sexual nature; or
+62 (ii) a sexual offense or sexually explicit conduct described in Subsection (2)(e), (f), or
+63 (g)[.] ; or
+64 (i) intentionally encourages, directs, or commands a minor to view material that is
+- 2 -
+
+12-14 15:00 H.B. 119
+65 harmful to minors as those terms are defined in Section 76-5c-101.
+66 (3)(a) If an individual is ineligible for licensure under Subsection (2), a public school
+67 may not:
+68 (i) employ the individual in the public school in a paid or unpaid capacity; or
+69 (ii) allow the individual to volunteer in the public school.
+70 (b) If an individual is ineligible for licensure under Subsection (1) for conduct that does
+71 not fall within Subsection (2), the restriction described in Subsection (3)(a) applies
+72 only if:
+73 (i) the conduct underlying the ineligibility determination involved:
+74 (A) actual physical, emotional, or psychological harm to a child;
+75 (B) a credible risk of harm to a child;
+76 (C) sexual misconduct, grooming, or boundary violations;
+77 (D) abuse, exploitation, violence, or serious endangerment; or
+78 (E) conduct demonstrating an ongoing threat to student safety; or
+79 (ii) the state board issues written findings demonstrating:
+80 (A) a specific, articulable risk to students or the school environment; and
+81 (B) that a lesser restriction is insufficient to protect student safety.
+82 (c) The restriction described in Subsection (3)(a) does not apply automatically to an
+83 individual who is ineligible for licensure under Subsection (1) if the underlying
+84 conduct involved:
+85 (i) administrative or documentation errors;
+86 (ii) procedural or communication failures;
+87 (iii) record keeping mistakes;
+88 (iv) unintentional misstatements unrelated to student safety; or
+89 (v) technical violations that lack evidence of actual harm or credible risk of harm to
+90 students.
+91 (4)(a) If the state board denies licensure under this section, the state board shall
+92 immediately notify the applicant of:
+93 (i) the denial; and
+94 (ii) the applicant's right to request a hearing before UPPAC.
+95 (b) Upon receipt of a notice described in Subsection (4)(a), an applicant may, within 30
+96 days after the day on which the applicant received the notice, request a hearing before
+97 UPPAC for the applicant to review and respond to all evidence upon which the state
+98 board based the denial.
+- 3 -
+
+H.B. 119 12-14 15:00
+99 (c) If the state board receives a request for a hearing described in Subsection (4)(b), the
+100 state board shall direct UPPAC to hold a hearing.
+101 Section 2. Section 58-1-501 is amended to read:
+102 58-1-501 . Unlawful and unprofessional conduct.
+103 (1) "Unlawful conduct" means conduct, by any person, that is defined as unlawful under
+104 this title and includes when the person:
+105 (a) practices or engages in, represents oneself to be practicing or engaging in, or
+106 attempts to practice or engage in any profession requiring licensure under this title,
+107 except the behavioral health technician under Chapter 60, Part 6, Behavioral Health
+108 Coach and Technician Licensing Act, if the person is:
+109 (i) not licensed to do so or not exempted from licensure under this title; or
+110 (ii) restricted from doing so by a suspended, revoked, restricted, temporary,
+111 probationary, or inactive license;
+112 (b)(i) impersonates another licensee or practicing a profession under a false or
+113 assumed name, except as permitted by law; or
+114 (ii) for a licensee who has had a license under this title reinstated following
+115 disciplinary action, practicing the same profession using a different name than the
+116 name used before the disciplinary action, except as permitted by law and after
+117 notice to, and approval by, the division;
+118 (c) knowingly employs any other person to practice or engage in or attempt to practice
+119 or engage in any profession licensed under this title if the employee is not licensed to
+120 do so under this title;
+121 (d) knowingly permits the person's authority to practice or engage in any profession
+122 licensed under this title to be used by another, except as permitted by law;
+123 (e) obtains a passing score on a licensure examination, applying for or obtaining a
+124 license, or otherwise dealing with the division or a licensing board through the use of
+125 fraud, forgery, or intentional deception, misrepresentation, misstatement, or omission;
+126 (f)(i) issues, or engages in aiding and abetting in the issuance of, an order or
+127 prescription for a drug or device to a person located in this state:
+128 (A) without prescriptive authority conferred by a license issued under this title, or
+129 by an exemption to licensure under this title; or
+130 (B) with prescriptive authority conferred by an exception issued under this title or
+131 a multistate practice privilege recognized under this title, if the prescription
+132 was issued without first obtaining information, in the usual course of
+- 4 -
+
+12-14 15:00 H.B. 119
+133 professional practice, that is sufficient to establish a diagnosis, to identify
+134 underlying conditions, and to identify contraindications to the proposed
+135 treatment; and
+136 (ii) Subsection (1)(f)(i) does not apply to treatment rendered in an emergency, on-call
+137 or cross coverage situation, provided that the person that issues the prescription
+138 has prescriptive authority conferred by a license under this title, or is exempt from
+139 licensure under this title; [or]
+140 (g) engages in aiding or abetting any other person to violate any statute, rule, or order
+141 regulating a profession under this title.
+142 (2)(a) "Unprofessional conduct" means conduct, by a licensee or applicant, that is
+143 defined as unprofessional conduct under this title or under any rule adopted under
+144 this title and includes when a licensee or applicant:
+145 (i) violates any statute, rule, or order regulating a profession under this title;
+146 (ii) violates or engages in aiding or abetting any other person to violate, any generally
+147 accepted professional or ethical standard applicable to an occupation or profession
+148 regulated under this title;
+149 (iii) subject to the provisions of Subsection (4), engages in conduct that results in
+150 conviction, a plea of nolo contendere, or a plea of guilty or nolo contendere that is
+151 held in abeyance pending the successful completion of probation with respect to a
+152 crime that, when considered with the functions and duties of the profession for
+153 which the license was issued or is to be issued, bears a substantial relationship to
+154 the licensee's or applicant's ability to safely or competently practice the profession;
+155 (iv) engages in conduct that results in disciplinary action, including reprimand,
+156 censure, diversion, probation, suspension, or revocation, by any other licensing or
+157 regulatory authority having jurisdiction over the licensee or applicant in any
+158 profession if the conduct would, in this state, constitute grounds for denial of
+159 licensure or disciplinary proceedings under Section 58-1-401;
+160 (v) engages in conduct, including the use of intoxicants, drugs, narcotics, or similar
+161 chemicals, to the extent that the conduct does, or might reasonably be considered
+162 to, impair the ability of the licensee or applicant to perform licensed duties with
+163 reasonable skill and safety;
+164 (vi) practices or attempts to practice a profession regulated under this title despite
+165 being physically or mentally unfit to do so;
+166 (vii) practices or attempts to practice a profession regulated under this title through
+- 5 -
+
+H.B. 119 12-14 15:00
+167 gross incompetence, gross negligence, or a pattern of incompetency or negligence;
+168 (viii) practices or attempts to practice a profession requiring licensure under this title
+169 by any form of action or communication which is false, misleading, deceptive, or
+170 fraudulent;
+171 (ix) practices or attempts to practice a profession regulated under this title beyond the
+172 scope of the licensee's competency, abilities, or education;
+173 (x) practices or attempts to practice a profession regulated under this title beyond the
+174 scope of the licensee's license;
+175 (xi) acts or attempts to act to prohibit or inhibit the ability of a licensee's customer,
+176 patient, or other consumer of the licensee's goods or services from making a
+177 complaint to a licensing or regulatory authority, including through the use of a
+178 contract provision;
+179 (xii) verbally, physically, mentally, or sexually abuses or exploits any person through
+180 conduct connected with the licensee's practice under this title or otherwise
+181 facilitated by the licensee's license;
+182 (xiii) acts as a supervisor without meeting the qualification requirements for that
+183 position that are defined by statute or rule;
+184 (xiv) issues, or engages in aiding and abetting in the issuance of, an order or
+185 prescription for a drug or device:
+186 (A) without first obtaining information in the usual course of professional
+187 practice, that is sufficient to establish a diagnosis, to identify conditions, and to
+188 identify contraindications to the proposed treatment; or
+189 (B) with prescriptive authority conferred by an exception issued under this title, or
+190 a multi-state practice privilege recognized under this title, if the prescription
+191 was issued without first obtaining information, in the usual course of
+192 professional practice, that is sufficient to establish a diagnosis, to identify
+193 underlying conditions, and to identify contraindications to the proposed
+194 treatment;
+195 (xv) violates a provision of Section 58-1-501.5;
+196 (xvi) violates the terms of an order governing a license;
+197 (xvii) violates Section 58-1-511; or
+198 (xviii) intentionally encourages, directs, or commands a minor to view material that
+199 is harmful to minors as those terms are defined in Section 76-5c-101; or
+200 [(xviii)] (xix) a violation of a provision of Title 63G, Chapter 33, Part 3, Free Exercise
+- 6 -
+
+12-14 15:00 H.B. 119
+201 of Religious Beliefs or Conscience, by a health care provider, as defined in
+202 Section 63G-33-301.
+203 (b) "Unprofessional conduct" does not include:
+204 (i) a health care provider, as defined in Section 78B-3-403 and who is licensed under
+205 this title, deviating from medical norms or established practices if the conditions
+206 described in Subsection (5) are met; and
+207 (ii) notwithstanding Section 58-1-501.6, a health care provider advertising that the
+208 health care provider deviates from medical norms or established practices,
+209 including the maladies the health care provider treats, if the health care provider:
+210 (A) does not guarantee any results regarding any health care service;
+211 (B) fully discloses on the health care provider's website that the health care
+212 provider deviates from medical norms or established practices with a
+213 conspicuous statement; and
+214 (C) includes the health care provider's contact information on the website.
+215 (3) Unless otherwise specified by statute or administrative rule, in a civil or administrative
+216 proceeding that the division commences under this title, a person subject to any of the
+217 unlawful and unprofessional conduct provisions of this title is strictly liable for each
+218 violation.
+219 (4) The following are not evidence of engaging in unprofessional conduct under Subsection
+220 (2)(a)(iii):
+221 (a) an arrest not followed by a conviction; or
+222 (b) a conviction for which an individual's incarceration has ended more than five years
+223 before the date of the division's consideration, unless:
+224 (i) after the incarceration the individual has engaged in additional conduct that results
+225 in another conviction, a plea of nolo contendere, or a plea of guilty or nolo
+226 contendere that is held in abeyance pending the successful completion of
+227 probation; or
+228 (ii) the conviction was for:
+229 (A) a violent felony as defined in Section 76-3-203.5;
+230 (B) a felony related to a criminal sexual act under Title 76, Chapter 5, Part 4,
+231 Sexual Offenses, or Title 76, Chapter 5b, Sexual Exploitation Act;
+232 (C) a felony related to criminal fraud or embezzlement, including a felony under
+233 Title 76, Chapter 6, Part 5, Fraud, or Title 76, Chapter 6, Part 4, Theft; or
+234 (D) a crime or a pattern of crimes that demonstrates a substantial potential to harm
+- 7 -
+
+H.B. 119 12-14 15:00
+235 Utah patients or consumers, as the director may determine in a process the
+236 division defines by rule the division makes in accordance with Title 63G,
+237 Chapter 3, Utah Administrative Rulemaking Act.
+238 (5) In accordance with Subsection (2)(b)(i), a health care provider may deviate from
+239 medical norms or established practices if:
+240 (a) the health care provider does not deviate outside of the health care provider's scope
+241 of practice and possesses the education, training, and experience to competently and
+242 safely administer the alternative health care service;
+243 (b) the health care provider does not provide an alternative health care service that is
+244 otherwise contrary to any state or federal law;
+245 (c) the alternative health care service has reasonable potential to be of benefit to the
+246 patient to whom the alternative health care service is to be given;
+247 (d) the potential benefit of the alternative health care service outweighs the known
+248 harms or side effects of the alternative health care service;
+249 (e) the alternative health care service is reasonably justified under the totality of the
+250 circumstances;
+251 (f) after diagnosis but before providing the alternative health care service:
+252 (i) the health care provider educates the patient on the health care services that are
+253 within the medical norms and established practices;
+254 (ii) the health care provider discloses to the patient that the health care provider is
+255 recommending an alternative health care service that deviates from medical norms
+256 and established practices;
+257 (iii) the health care provider discusses the rationale for deviating from medical norms
+258 and established practices with the patient;
+259 (iv) the health care provider discloses any potential risks associated with deviation
+260 from medical norms and established practices; and
+261 (v) the patient signs and acknowledges a notice of deviation; and
+262 (g) before providing an alternative health care service, the health care provider discloses
+263 to the patient that the patient may enter into an agreement describing what would
+264 constitute the health care provider's negligence related to deviation.
+265 (6) As used in this section, "notice of deviation" means a written notice a health care
+266 provider provides to a patient that:
+267 (a) is specific to the patient;
+268 (b) indicates that the health care provider is deviating from medical norms or established
+- 8 -
+
+12-14 15:00 H.B. 119
+269 practices in the health care provider's recommendation for the patient's treatment;
+270 (c) describes how the alternative health care service deviates from medical norms or
+271 established practices;
+272 (d) describes the potential risks and benefits associated with the alternative health care
+273 service;
+274 (e) describes the health care provider's reasonably justified rationale regarding the
+275 reason for the deviation; and
+276 (f) provides clear and unequivocal notice to the patient that the patient is agreeing to
+277 receive the alternative health care service which is outside medical norms and
+278 established practices.
+279 Section 3. Section 76-5c-205.5 is enacted to read:
+280 76-5c-205.5 . Encouraging a minor to view material harmful to minors.
+281 (1)(a) As used in this section, "position of special trust" means the same as that term is
+282 defined in Section 76-5-404.1.
+283 (b) Terms defined in Sections 76-1-101.5, 76-5c-101, and 76-5c-201 apply to this
+284 section.
+285 (2) An actor commits encouraging a minor to view material harmful to minors if:
+286 (a) the actor intentionally encourages, directs, or commands a minor to view material
+287 harmful to minors; and
+288 (b) the actor occupies a position of special trust in relation to the minor described in
+289 Subsection (2)(a).
+290 (3) A violation of Subsection (2) is a class A misdemeanor.
+291 Section 4. Effective Date.
+292 This bill takes effect on May 5, 2027.
+- 9 -

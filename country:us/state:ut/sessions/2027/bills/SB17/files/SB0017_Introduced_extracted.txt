@@ -1,0 +1,104 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-03 16:52 S.B. 17
+1 Domesticated Elk Advisory Council Sunset Extension
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Derrin R. Owens
+House Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Natural Resources, Agriculture, and Environment Interim Committee recommended
+6 this bill.
+7 Legislative Vote: 15 voting for 0 voting against 4 absent
+8 General Description:
+9 This bill addresses the sunset repeal of an advisory council for the Domesticated Elk Act.
+10 Highlighted Provisions:
+11 This bill:
+1 2 ▸ extends the sunset date of the Domesticated Elk Act advisory council to July 1, 2032; and
+1 3 ▸ makes technical and conforming changes.
+14 Money Appropriated in this Bill:
+15 None
+16 Other Special Clauses:
+17 None
+18 Utah Code Sections Affected:
+19 AMENDS:
+20 4-39-104 (Effective 05/05/27) (Repealed 07/01/27), as last amended by Laws of Utah
+21 2017, Chapters 181, 345
+22 63I-1-204 (Effective 05/05/27), as last amended by Laws of Utah 2026, Chapter 19
+23
+24 Be it enacted by the Legislature of the state of Utah:
+25 Section 1. Section 4-39-104 is amended to read:
+26 4-39-104 (Effective 05/05/27) (Repealed 07/01/27). Domesticated Elk Act
+27 advisory council.
+28 (1) The department shall establish a Domesticated Elk Act advisory council to give advice
+29 and make recommendations on policies and rules adopted pursuant to this chapter.
+30 (2) The advisory council shall consist of 10 members appointed by the commissioner[ of
+S.B.
+17
+
+S.B. 17 12-03 16:52
+31 agriculture] to four-year terms as follows:
+32 (a) one member, recommended by the executive director of the Department of Natural
+33 Resources, shall represent the Department of Natural Resources;
+34 (b) two members, one of whom shall be the state veterinarian, shall represent the [
+35 Department of Agriculture] department;
+36 (c) one member shall represent the livestock industry;
+37 (d) one member, recommended by the executive director of the Department of Natural
+38 Resources from a list of candidates submitted by the Division of Wildlife Resources,
+39 shall represent wildlife interests; and
+40 (e) five members, recommended by the [Department of Agriculture] department, shall
+41 represent the domesticated elk industry.
+42 (3) Notwithstanding the requirements of Subsection (2), the commissioner shall, at the time
+43 of appointment or reappointment, adjust the length of terms to ensure that the terms of
+44 council members are staggered so that approximately half of the council is appointed
+45 every two years.
+46 (4) When a vacancy occurs in the membership for any reason, the replacement shall be
+47 appointed for the unexpired term.
+48 (5)(a) A majority of the advisory council constitutes a quorum.
+49 (b) A quorum is necessary for the council to act.
+50 (6) A member may not receive compensation or benefits for the member's service, but may
+51 receive per diem and travel expenses in accordance with:
+52 (a) Section 63A-3-106;
+53 (b) Section 63A-3-107; and
+54 (c) rules made by the Division of Finance pursuant to Sections 63A-3-106 and
+55 63A-3-107.
+56 Section 2. Section 63I-1-204 is amended to read:
+57 63I-1-204 (Effective 05/05/27). Repeal dates: Title 4.
+58 (1) Section 4-2-108, Agricultural Advisory Board created -- Composition -- Responsibility
+59 -- Terms of office -- Compensation -- Executive committee, is repealed July 1, 2028.
+60 (2) Section 4-17-104, Creation of State Weed Committee -- Membership -- Powers and
+61 duties -- Expenses, is repealed July 1, 2036.
+62 (3) Title 4, Chapter 18, Part 3, Utah Soil Health Program, is repealed July 1, 2036.
+63 (4) Section 4-20-103, Utah Grazing Improvement Program Advisory Board -- Duties, is
+64 repealed July 1, 2032.
+- 2 -
+
+12-03 16:52 S.B. 17
+65 (5) Section 4-23-104, Agricultural and Wildlife Damage Prevention Board created --
+66 Composition -- Appointment -- Terms -- Vacancies -- Compensation, is repealed July 1,
+67 2034.
+68 (6) Section 4-23-105, Board responsibilities -- Damage prevention policy -- Rules --
+69 Methods to control predators and depredating birds and animals, is repealed July 1, 2034.
+70 (7) Section 4-24-104, Livestock Brand Board created -- Composition -- Terms -- Removal
+71 -- Quorum for transaction of business -- Compensation -- Duties, is repealed July 1,
+72 2035.
+73 (8) Section 4-39-104, Domesticated Elk Act advisory council, is repealed July 1, [2027]
+74 2032.
+75 (9) Title 4, Chapter 46, Part 2, Land Conservation Board, is repealed July 1, 2027.
+76 (10) Subsection 4-46-304(2)(d), regarding the Land Conservation Board, is repealed July 1,
+77 2027.
+78 (11) Subsection 4-46-401(3)(a), regarding the Land Conservation Board, is repealed July 1,
+79 2027.
+80 Section 3. Effective Date.
+81 This bill takes effect on May 5, 2027.
+- 3 -

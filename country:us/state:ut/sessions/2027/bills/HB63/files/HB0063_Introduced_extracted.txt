@@ -1,0 +1,106 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-09 09:37 H.B. 63
+1 Educator Liability Insurance
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Logan J. Monson
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill requires the risk manager to offer a professional liability insurance option for
+6 certain public employees.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ defines terms;
+1 0 ▸ requires the risk manager to offer a professional liability insurance option for certain
+11 public employees; and
+1 2 ▸ makes conforming changes.
+13 Money Appropriated in this Bill:
+14 None
+15 Other Special Clauses:
+16 None
+17 Utah Code Sections Affected:
+18 AMENDS:
+19 63A-4-101.5, as last amended by Laws of Utah 2022, Chapter 169
+20
+21 Be it enacted by the Legislature of the state of Utah:
+22 Section 1. Section 63A-4-101.5 is amended to read:
+23 63A-4-101.5 . Risk manager -- Appointment -- Duties.
+24 (1) As used in this section, "K-12 personnel" means a public employee of a local education
+25 agency, as that term is defined in Section 53E-1-102.
+26 [(1)] (2)(a) There is created within the department the Division of Risk Management.
+27 (b) The executive director shall, with the approval of the governor, appoint a risk
+28 manager as the division director, who shall be qualified by education and experience
+29 in the management of general property and casualty insurance.
+30 [(2)] (3) The risk manager shall:
+H.B.
+63
+
+H.B. 63 12-09 09:37
+31 (a) except as provided in Subsection [(4)] (5), acquire and administer the following
+32 purchased by the state or any captive insurance company created by the risk manager:
+33 (i) all property and casualty insurance;
+34 (ii)(A) professional liability insurance options for K-12 personnel; and
+35 (B) professional liability insurance for public employees not covered under
+36 Subsection (3)(a)(ii)(A) if the risk manager determines there is sufficient
+37 demand;
+38 [(ii)] (iii) reinsurance of property and casualty insurance, and professional liability
+39 insurance; and
+40 [(iii)] (iv) subject to Section 34A-2-203, workers' compensation insurance;
+41 (b) make rules, in accordance with Title 63G, Chapter 3, Utah Administrative
+42 Rulemaking Act:
+43 (i) prescribing reasonable and objective underwriting and risk control standards for:
+44 (A) all covered entities of the Risk Management Fund; and
+45 (B) management of the professional liability insurance described in Subsection
+46 (3)(a)(ii); and
+47 [(B)] (C) any captive insurance company created by the risk manager;
+48 (ii) prescribing the risks to be covered by the Risk Management Fund and the extent
+49 to which these risks will be covered;
+50 (iii) prescribing the properties, risks, deductibles, and amount limits eligible for
+51 payment out of the Risk Management Fund;
+52 (iv) prescribing procedures for making claims and proof of loss; and
+53 (v) establishing procedures for the resolution of disputes relating to coverage or
+54 claims, which may include binding arbitration;
+55 (c) implement a risk management and loss prevention program for covered entities for
+56 the purpose of reducing risks, accidents, and losses to assist covered entities in
+57 fulfilling their responsibilities for risk control and safety;
+58 (d) coordinate and cooperate with any covered entity having responsibility to manage
+59 and protect state properties, including:
+60 (i) the state fire marshal;
+61 (ii) the director of the Division of Facilities Construction and Management;
+62 (iii) the Department of Public Safety;
+63 (iv) institutions of higher education;
+64 (v) school districts; and
+- 2 -
+
+12-09 09:37 H.B. 63
+65 (vi) charter schools;
+66 (e) maintain records necessary to fulfill the requirements of this section;
+67 (f) manage the Risk Management Fund and any captive insurance company created by
+68 the risk manager in accordance with economically and actuarially sound principles to
+69 produce adequate reserves for the payment of contingencies, including unpaid and
+70 unreported claims, and may purchase any insurance or reinsurance considered
+71 necessary to accomplish this objective; and
+72 (g) inform the covered entity's governing body and the governor when any covered
+73 entity fails or refuses to comply with reasonable risk control recommendations made
+74 by the risk manager.
+75 [(3)] (4) Before the effective date of any rule, the risk manager shall provide a copy of the
+76 rule to each covered entity affected by it.
+77 [(4)] (5) The risk manager may not use a captive insurance company created by the risk
+78 manager to purchase:
+79 (a) workers' compensation insurance;
+80 (b) health insurance; or
+81 (c) life insurance.
+82 Section 2. Effective Date.
+83 This bill takes effect on May 5, 2027.
+- 3 -

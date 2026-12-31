@@ -1,0 +1,88 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-11 14:20 H.B. 103
+1 Rental Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Grant Amjad Miller
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions relating to damages in a proceeding involving an owner and a
+6 tenant.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ removes the trebling of damages against a defendant in a proceeding involving an owner
+10 and a tenant; and
+1 1 ▸ makes technical and conforming changes.
+12 Money Appropriated in this Bill:
+13 None
+14 Other Special Clauses:
+15 None
+16 Utah Code Sections Affected:
+17 AMENDS:
+18 78B-6-811, as last amended by Laws of Utah 2026, Chapter 401
+19
+20 Be it enacted by the Legislature of the state of Utah:
+21 Section 1. Section 78B-6-811 is amended to read:
+22 78B-6-811 . Judgment for restitution, damages, and rent -- Immediate
+23 enforcement -- Remedies.
+24 (1)(a) A court may:
+25 (i) enter a judgment upon the merits or upon default; and
+26 (ii) issue an order of restitution regardless of whether a judgment is entered.
+27 (b) A judgment entered in favor of the plaintiff shall include an order for the restitution
+28 of the premises as provided in Section 78B-6-812.
+29 (c) If the proceeding is for unlawful detainer after neglect or failure to perform any
+30 condition or covenant of the lease or agreement under which the property is held, or
+H.B.
+103
+
+H.B. 103 12-11 14:20
+31 after default in the payment of rent, the judgment shall also declare the forfeiture of
+32 the lease or agreement.
+33 (d)(i) A forfeiture under Subsection (1)(c) does not release a defendant from any
+34 obligation for payments on a lease for the remainder of the lease's term.
+35 (ii) Subsection (1)(d)(i) does not change any obligation on either party to mitigate
+36 damages.
+37 (2) The jury or the court, if the proceeding is tried without a jury or upon the defendant's
+38 default, shall also assess the damages resulting to the plaintiff from any of the following:
+39 (a) forcible entry;
+40 (b) forcible or unlawful detainer;
+41 (c) waste of the premises during the defendant's tenancy, if waste is alleged in the
+42 complaint and proved at trial;
+43 (d) the amounts due under the contract; and
+44 (e) the abatement by eviction of a private nuisance as described in Section 78B-6a-303.
+45 (3) The court shall enter the judgment against the defendant for the rent and for [three times
+46 the amount of the ]damages assessed under Subsections (2)(a) through (2)(e).
+47 (4)(a) If the proceeding is for unlawful detainer, the court shall issue execution upon the
+48 judgment immediately after the entry of the judgment.
+49 (b) In all cases, the court may issue and enforce the judgment [may be issued and
+50 enforced ]immediately.
+51 (5) In an action under this chapter, the court:
+52 (a) shall award costs and reasonable attorney fees to the prevailing party;
+53 (b) may modify a judgment for additional amounts owed if a motion is submitted within
+54 180 days on the earlier of the day on which:
+55 (i) the order of restitution is enforced; or
+56 (ii) the defendant vacates the premises; and
+57 (c) may grant a party additional time for a motion under Subsection (5)(b).
+58 (6)(a) If the court issues an order of restitution, the defendant shall provide a current
+59 address to the court and the plaintiff within 30 days [of] after the day on which the
+60 court issues the order of restitution.
+61 (b) Failure of a defendant to provide an address under Subsection (6)(a) does not require
+62 the plaintiff or the court to bear the burden of seeking out the defendant to provide
+63 notice for [any] a subsequent proceeding.
+64 Section 2. Effective Date.
+- 2 -
+
+12-11 14:20 H.B. 103
+65 This bill takes effect on May 5, 2027.
+- 3 -

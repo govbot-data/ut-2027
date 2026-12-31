@@ -1,0 +1,316 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-28 12:48 H.B. 150
+1 Unlawful Detainer Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: David Shallenberger
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions relating to unlawful detainer.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ provides that, under the repair and deduct remedy, a renter may take commercially
+9 reasonable steps to correct a deficient condition in a residential rental unit;
+1 0 ▸ defines "quit";
+1 1 ▸ amends the circumstances under which a tenant is guilty of unlawful detainer;
+1 2 ▸ provides that a tenant is guilty of unlawful detainer if an animal under the control of the
+13 tenant engages in certain acts;
+1 4 ▸ provides that a tenant is guilty of unlawful detainer if the tenant violates a provision of the
+15 lease agreement that the lease agreement designates as an incurable violation; and
+1 6 ▸ makes technical changes.
+17 Money Appropriated in this Bill:
+18 None
+19 Other Special Clauses:
+20 None
+21 Utah Code Sections Affected:
+22 AMENDS:
+23 57-22-6, as last amended by Laws of Utah 2023, Chapter 401
+24 78B-6-801, as last amended by Laws of Utah 2026, Chapter 130
+25 78B-6-802, as last amended by Laws of Utah 2026, Chapter 401
+26
+27 Be it enacted by the Legislature of the state of Utah:
+28 Section 1. Section 57-22-6 is amended to read:
+29 57-22-6 . Renter remedies for deficient condition of residential rental unit.
+30 (1) As used in this section:
+H.B.
+150
+
+H.B. 150 12-28 12:48
+31 (a) "Corrective period" means:
+32 (i) for a standard of habitability, three calendar days; and
+33 (ii) for a requirement imposed by a rental agreement, 10 calendar days.
+34 (b) "Deficient condition" means a condition of a residential rental unit that:
+35 (i) violates a standard of habitability or a requirement of the rental agreement; and
+36 (ii) is not caused by:
+37 (A) the renter, the renter's family, or the renter's guest or invitee; and
+38 (B) a use that would violate:
+39 (I) the rental agreement; or
+40 (II) a law applicable to the renter's use of the residential rental unit.
+41 (c) "Notice of deficient condition" means the notice described in Subsection (2).
+42 (d) "Rent abatement remedy" means the remedy described in Subsection (4)(a)(i).
+43 (e) "Renter remedy" means:
+44 (i) a rent abatement remedy; or
+45 (ii) a repair and deduct remedy.
+46 (f) "Repair and deduct remedy" means the remedy described in Subsection (4)(a)(ii).
+47 (g) "Standard of habitability" means a standard:
+48 (i) relating to the condition of a residential rental unit; and
+49 (ii) that an owner is required to ensure that the residential rental unit meets as
+50 required under Subsection 57-22-3(1) or Subsection 57-22-4(1)(a) or (b)(i), (ii), or
+51 (iii).
+52 (2)(a) If a renter believes that the renter's residential rental unit has a deficient condition,
+53 the renter may give the owner written notice as provided in Subsection (2)(b).
+54 (b) A notice under Subsection (2)(a) shall:
+55 (i) describe each deficient condition;
+56 (ii) state that the owner has the corrective period, stated in terms of the applicable
+57 number of days, to correct each deficient condition;
+58 (iii) state the renter remedy that the renter has chosen if the owner does not, within
+59 the corrective period, take substantial action toward correcting each deficient
+60 condition;
+61 (iv) provide the owner permission to enter the residential rental unit to make
+62 corrective action; and
+63 (v) be served on the owner as provided in:
+64 (A) Section 78B-6-805; or
+- 2 -
+
+12-28 12:48 H.B. 150
+65 (B) the rental agreement.
+66 (3)(a) As used in this Subsection (3), "dangerous condition" means a deficient condition
+67 that poses a substantial risk of:
+68 (i) imminent loss of life; or
+69 (ii) significant physical harm.
+70 (b) If a renter believes that the renter's residential rental unit has a dangerous condition,
+71 the renter may notify the owner of the dangerous condition by any means that is
+72 reasonable under the circumstances.
+73 (c) An owner shall:
+74 (i) within 24 hours after receiving notice under Subsection (3)(b) of a dangerous
+75 condition, commence remedial action to correct the dangerous condition; and
+76 (ii) diligently pursue remedial action to completion.
+77 (d) Notice under Subsection (3)(b) of a dangerous condition does not constitute a notice
+78 of deficient condition, unless the notice also meets the requirements of Subsection (2).
+79 (4)(a) Subject to Subsection (4)(b), if an owner fails to take substantial action, before the
+80 end of the corrective period, toward correcting a deficient condition described in a
+81 notice of deficient condition:
+82 (i) if the renter chose the rent abatement remedy in the notice of deficient condition:
+83 (A) the renter's rent is abated as of the date of the notice of deficient condition to
+84 the owner;
+85 (B) the rental agreement is terminated;
+86 (C) the owner shall immediately pay to the renter:
+87 (I) the entire security deposit that the renter paid under the rental agreement;
+88 and
+89 (II) a prorated refund for any prepaid rent, including any rent the renter paid for
+90 the period after the date on which the renter gave the owner the notice of
+91 deficient condition; and
+92 (D) the renter shall vacate the residential rental unit within 10 calendar days after
+93 the expiration of the corrective period; or
+94 (ii) if the renter chose the repair and deduct remedy in the notice of deficient
+95 condition, and subject to Subsection (4)(c), the renter:
+96 (A) may:
+97 (I) take commercially reasonable steps to hire a licensed and insured contractor
+98 to correct the deficient condition described in the notice of deficient
+- 3 -
+
+H.B. 150 12-28 12:48
+99 condition; and
+100 (II) deduct from future rent the amount the renter paid to correct the deficient
+101 condition, not to exceed an amount equal to two months' rent; and
+102 (B) shall:
+103 (I) maintain all receipts documenting the amount the renter paid to correct the
+104 deficient condition; and
+105 (II) provide a copy of those receipts to the owner within five calendar days
+106 after the beginning of the next rental period.
+107 (b) A renter is not entitled to a renter remedy if the renter is not in compliance with all
+108 requirements under Section 57-22-5.
+109 (c)(i) If a residential rental unit is not fit for occupancy, an owner may:
+110 (A) determine not to correct a deficient condition described in a notice of deficient
+111 condition; and
+112 (B) terminate the rental agreement.
+113 (ii) If an owner determines not to correct a deficient condition and terminates the
+114 rental agreement under Subsection (4)(c)(i):
+115 (A) the owner shall:
+116 (I) notify the renter in writing no later than the end of the corrective period; and
+117 (II) within 10 calendar days after the owner terminates the rental agreement,
+118 pay to the renter:
+119 (Aa) any prepaid rent, prorated as provided in Subsection (4)(c)(ii)(B); and
+120 (Bb) any deposit due the renter;
+121 (B) the rent shall be prorated to the date the owner terminates the rental agreement
+122 under Subsection (4)(c)(i); and
+123 (C) the renter may not be required to vacate the residential rental unit sooner than
+124 10 calendar days after the owner notifies the renter under Subsection
+125 (4)(c)(ii)(A)(I).
+126 (5)(a) After the corrective period expires, a renter may bring an action in a court with
+127 jurisdiction under Title 78A, Judiciary and Judicial Administration, to enforce the
+128 renter remedy that the renter chose in the notice of deficient condition.
+129 (b) In an action under Subsection (5)(a), the court shall endorse on the summons that the
+130 owner is required to appear and defend the action within three business days.
+131 (c) If, in an action under Subsection (5)(a), the court finds that the owner unjustifiably
+132 refused to correct a deficient condition or failed to use due diligence to correct a
+- 4 -
+
+12-28 12:48 H.B. 150
+133 deficient condition, the renter is entitled to any damages, in addition to the applicable
+134 renter remedy.
+135 (d) An owner who disputes that a condition of the residential rental unit violates a
+136 requirement of the rental agreement may file a counterclaim in an action brought
+137 against the owner under Subsection (5)(a).
+138 (6) An owner may not be held liable under this chapter for a claim for mental suffering or
+139 anguish.
+140 (7) In an action under this chapter, the court may award costs and reasonable attorney fees
+141 to the prevailing party.
+142 Section 2. Section 78B-6-801 is amended to read:
+143 78B-6-801 . Definitions.
+144 As used in this chapter:
+145 (1) "Commercial tenant" means [any] a tenant who may be a body politic and corporate,
+146 partnership, association, or company.
+147 (2)(a) "Constable" means an individual acting at the direction of:
+148 (i) a city, as described in Section 10-7-87; or
+149 (ii) a county, as described in Title 17, Chapter 78, Part 6, Constables.
+150 (b) "Constable" also means an individual who, beginning January 1, 2027, is licensed as
+151 a constable under Title 58, Chapter 91, Constables Licensing Act, regardless of
+152 whether the constable is providing services for a contracting governmental entity or a
+153 private client.
+154 (3) "Forcible detainer" means:
+155 (a) holding and keeping by force, or by menaces and threats of violence, the possession
+156 of [any ]real property, whether acquired peaceably or otherwise; or
+157 (b) unlawfully entering real property during the absence of the occupants or at night,
+158 and, after demand is made for the surrender of the property, refusing for a period of
+159 three days to surrender the property to the former occupant.
+160 (4) "Forcible entry" means:
+161 (a) entering [any ]real property by:
+162 (i) breaking open doors, windows, or other parts of a house;
+163 (ii) fraud, intimidation, or stealth; or
+164 (iii) any kind of violence or circumstances of terror; or
+165 (b) after entering peaceably upon real property, turning out by force, threats, or
+166 menacing conduct the party in actual possession.
+- 5 -
+
+H.B. 150 12-28 12:48
+167 (5) "Occupant of real property" means [one who] an individual who, within five days [
+168 preceding] before an unlawful [entry] entry, was in the peaceable and undisturbed
+169 possession of the property.
+170 (6) "Owner":
+171 (a) means the actual owner of the premises;
+172 (b) has the same meaning as landlord under common law and the statutes of this state;
+173 and
+174 (c) includes the owner's designated agent or successor to the estate.
+175 (7)(a) "Peaceable possession" means having a legal right to possession.
+176 (b) "Peaceable possession" does not include:
+177 (i) the occupation of premises by a trespasser; or
+178 (ii) continuing to occupy real property after being served with [ ]an order of
+179 restitution issued by a court [of competent] with jurisdiction[ .] .
+180 (8) "Quit" means to vacate the premises.
+181 [(8)] (9)(a) "Tenant" means [any natural person and any individual] a person, including a
+182 commercial tenant.
+183 (b) "Tenant" does not include a person [or entity ]that has no legal right to the premises.
+184 [(9)] (10) "Trespasser" means a person or entity that occupies real property but never had
+185 possessory rights in the premises.
+186 [(10)] (11) "Unlawful detainer" means unlawfully remaining in possession of property after
+187 receiving a notice to quit, served as required by this chapter, and failing to comply with
+188 that notice.
+189 [(11)] (12) "Willful exclusion" means preventing the tenant from entering into the premises
+190 with intent to deprive the tenant of entry.
+191 Section 3. Section 78B-6-802 is amended to read:
+192 78B-6-802 . Unlawful detainer by tenant for a term less than life.
+193 (1) A tenant holding real property for a term less than life is guilty of an unlawful detainer
+194 if the tenant, in person or by a subtenant, guest, or an invitee:
+195 (a) [continues in possession, in person or by subtenant, of the property or any] remains
+196 on the premises or a part of the [property] premises, after the expiration of the
+197 specified term or period for which [it is] the premises are let to the tenant, which
+198 specified term or period, whether established by express or implied contract, or
+199 whether written or parol, shall be terminated without notice at the expiration of the
+200 specified term or period;
+- 6 -
+
+12-28 12:48 H.B. 150
+201 (b) having leased [real property] the premises for an indefinite time with monthly or
+202 other periodic rent reserved:
+203 (i) [continues in possession of the property in person or by subtenant] remains on the
+204 premises after the end of [any] a month or period, in cases where the owner, the
+205 owner's designated agent, or [any] a successor in estate of the owner, 15 calendar
+206 days or more before the end of that month or period, has served notice requiring
+207 the tenant to quit [the premises ]at the expiration of that month or period; or
+208 (ii) in cases of tenancies at will, remains in possession of the premises after the
+209 expiration of a notice of not less than five calendar days;
+210 (c) continues in possession, in person or by subtenant, after default in the payment of [
+211 any ]rent or other amounts due and after a notice in writing requiring in the
+212 alternative the payment of the rent and other amounts due or the surrender of the
+213 detained premises, has remained uncomplied with for a period of three business days
+214 after service, which notice may be served at any time after the rent becomes due;
+215 (d) assigns or sublets the leased premises contrary to the covenants of the lease, or
+216 commits or permits waste on the premises and remains on the premises after service
+217 of a three calendar days' notice to quit;
+218 (e) sets up or carries on [any ]unlawful business on or in the premises and remains on
+219 the premises after service of a three calendar days' notice to quit;
+220 (f) suffers, permits, or maintains on or about the premises [any] a nuisance, including
+221 private nuisance as that term is defined in Section 78B-6-1107 and remains on the
+222 premises after service of a three calendar days' notice to quit;
+223 (g)(i) has charge, care, custody, or control of an animal that attacks a person,
+224 domestic animal, or species of protected wildlife, regardless of whether:
+225 (A) the charge, care, custody, or control is temporary; or
+226 (B) a guest on the premises has possession of the animal; and
+227 (ii) remains on the premises after service of a three calendar days' notice to quit;
+228 (h)(i) violates a provision in the lease agreement that the lease agreement states is an
+229 incurable violation; and
+230 (ii) remains on the premises after service of three calendar days' notice to quit;
+231 [(g)] (i) commits a criminal act on the premises and remains [in possession] on the
+232 premises after service of a three calendar days' notice to quit;
+233 [(h)] (j) [continues in possession, in person or by subtenant,] remains on the premises
+234 after a neglect or failure to perform [any] a condition or covenant of the lease or
+- 7 -
+
+H.B. 150 12-28 12:48
+235 agreement under which the real property is held, other than those previously
+236 mentioned, and after notice in writing requiring in the alternative the performance of
+237 the conditions or covenant or the surrender of the real property, served upon the
+238 tenant and upon [any] a subtenant in actual occupation of the premises remains
+239 uncomplied with for three calendar days after service; or
+240 [(i)] (k)(i) is a tenant under a bona fide tenancy as described in Section 702 of the
+241 Protecting Tenants at Foreclosure Act; and
+242 (ii) [continues in possession] remains on the premises after the effective date of a
+243 notice to vacate given in accordance with Section 702 of the Protecting Tenants at
+244 Foreclosure Act.
+245 (2) After service of the notice and the time period required for the notice, the tenant, [any] a
+246 subtenant in actual occupation of the premises, [any] a mortgagee of the term, or other
+247 person interested in the lease's continuance may perform the condition or covenant and
+248 save the lease from forfeiture, except that if the covenants and conditions of the lease
+249 violated by the lessee cannot afterwards be performed, or the violation cannot be
+250 brought into compliance, a notice provided for in Subsections (1)(d) through [(g)] (i)
+251 may be given.
+252 (3) Unlawful detainer by an owner resident of a mobile home is determined under Title 57,
+253 Chapter 16, Mobile Home Park Residency Act.
+254 (4) The notice provisions for nuisance in Subsections (1)(d) through [(g)] (i) do not apply to
+255 an action for abatement by eviction of a private nuisance as described in Section
+256 78B-6a-303.
+257 (5) The notice to vacate requirement under 15 U.S.C. Sec. 9058(c), which is part of the
+258 Coronavirus Aid, Relief, and Economic Security Act, Pub. L. 116-136:
+259 (a) applies only to a notice provided to a tenant of a covered dwelling in a covered
+260 property as that term is defined in 15 U.S.C. Sec. 9058(a);
+261 (b) applies only to the amount of time before a tenant may be required to vacate a
+262 covered property through an order of restitution as provided by Section 78B-6-812;
+263 (c) for a notice provided under Subsection (1)(c), applies only when delinquent rent or
+264 other amounts have accrued during the 120-day moratorium described in 15 U.S.C.
+265 Sec. 9058(b);
+266 (d) does not require that a tenant be given more than three business days after service to
+267 pay rent and other amounts due under a notice provided under Subsection (1)(c);
+268 (e) does not apply to a notice provided under Subsections (1)(d) through[ (h)] (j);
+- 8 -
+
+12-28 12:48 H.B. 150
+269 (f) does not prohibit or nullify the service of [any] a notice described in this section; and
+270 (g) does not limit the accrual of damages under Section 78B-6-811.
+271 (6) Service of a notice as provided by 15 U.S.C. Sec. 9058(c) or under Subsection (5) does
+272 not nullify the service or validity of any other notice provided in accordance with this
+273 section.
+274 Section 4. Effective Date.
+275 This bill takes effect on May 5, 2027.
+- 9 -

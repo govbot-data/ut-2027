@@ -1,0 +1,339 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-15 12:04 S.B. 78
+1 Online Age Verification Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Calvin R. Musselman
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions related to age verification by publishers and distributors of
+6 material harmful to minors.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ defines terms;
+1 0 ▸ requires a commercial entity that is subject to age verification requirements to use a
+11 reasonable location verification method to determine whether an individual is located in
+12 the state;
+1 3 ▸ modifies data retention requirements, including allowing a commercial entity or third
+14 party to retain, for a limited period, information necessary to demonstrate compliance;
+1 5 ▸ authorizes the Division of Consumer Protection (division) to make rules establishing
+16 additional data retention requirements;
+1 7 ▸ requires the division to make rules establishing standards for a reasonable location
+18 verification method;
+1 9 ▸ provides a presumption of compliance for a commercial entity that uses a location
+20 verification method that meets the division's standards; and
+2 1 ▸ makes technical and conforming changes.
+22 Money Appropriated in this Bill:
+23 None
+24 Other Special Clauses:
+25 None
+26 Utah Code Sections Affected:
+27 AMENDS:
+28 78B-3-1001, as last amended by Laws of Utah 2026, Chapter 220
+29 78B-3-1002, as last amended by Laws of Utah 2026, Chapter 220
+30 78B-3-1003, as last amended by Laws of Utah 2026, Chapter 291
+S.B.
+78
+
+S.B. 78 12-15 12:04
+31 78B-3-1004, as enacted by Laws of Utah 2026, Chapter 220
+32 78B-3-1005, as enacted by Laws of Utah 2026, Chapter 220
+33 78B-3-1006, as enacted by Laws of Utah 2026, Chapter 220
+34 78B-3-1008, as enacted by Laws of Utah 2026, Chapter 220
+35
+36 Be it enacted by the Legislature of the state of Utah:
+37 Section 1. Section 78B-3-1001 is amended to read:
+38 78B-3-1001 . Definitions.
+39 As used in this [chapter] part:
+40 (1) "Commercial entity" includes corporations, limited liability companies, partnerships,
+41 limited partnerships, sole proprietorships, or other legally recognized entities.
+42 (2) "Commission" means the State Tax Commission described in Section 59-1-201.
+43 (3) "Digitized identification card" means a data file available on any mobile device which
+44 has connectivity to the internet through a state-approved application that allows the
+45 mobile device to download the data file from a state agency or an authorized agent of a
+46 state agency that contains all of the data elements visible on the face and back of a
+47 license or identification card and displays the current status of the license or
+48 identification card.
+49 (4) "Distribute" means to issue, sell, give, provide, deliver, transfer, transmute, circulate, or
+50 disseminate by any means.
+51 (5) "Division" means the Division of Consumer Protection created in Section [13-2-1]
+52 13-2-102.
+53 (6) "Internet" means the international computer network of both federal and non-federal
+54 interoperable packet switched data networks.
+55 (7) "Location obfuscation tool" means a virtual private network, proxy server,
+56 location-spoofing application, modified device, or other technology or means that
+57 disguises or misrepresents the geographic location of an individual or a device.
+58 (8) "Location verification method" means a method, process, or technology that a
+59 commercial entity, or a third party acting on behalf of a commercial entity, uses to
+60 determine whether an individual is located in this state.
+61 [(7)] (9) "Material harmful to minors" means:
+62 (a) any material that the average person, applying contemporary community standards,
+63 would find, taking the material as a whole and with respect to minors, is designed to
+64 appeal to, or is designed to pander to, the prurient interest;
+- 2 -
+
+12-15 12:04 S.B. 78
+65 (b) material that exploits, is devoted to, or principally consists of descriptions of actual,
+66 simulated, or animated display or depiction of any of the following, in a manner
+67 patently offensive with respect to minors:
+68 (i) pubic hair, anus, vulva, genitals, or nipple of the female breast;
+69 (ii) touching, caressing, or fondling of nipples, breasts, buttocks, anuses, or genitals;
+70 or
+71 (iii) sexual intercourse, masturbation, sodomy, bestiality, oral copulation,
+72 flagellation, excretory functions, exhibitions, or any other sexual act; and
+73 (c) the material taken as a whole lacks serious literary, artistic, political, or scientific
+74 value for minors.
+75 [(8)] (10) "Minor" means any person under 18 years old.
+76 [(9)] (11) "News-gathering organization" means any of the following:
+77 (a) an employee of a newspaper, news publication, or news source, printed or on an
+78 online or mobile platform, of current news and public interest, while operating as an
+79 employee as provided in this subsection, who can provide documentation of such
+80 employment with the newspaper, news publication, or news source; or
+81 (b) an employee of a radio broadcast station, television broadcast station, cable
+82 television operator, or wire service while operating as an employee as provided in
+83 this subsection, who can provide documentation of such employment.
+84 [(10)] (12) "Publish" means to communicate or make information available to another
+85 person or entity on a publicly available internet website.
+86 [(11)] (13) "Reasonable age verification methods" means the processes or means used by a
+87 commercial entity to verify that the person seeking to access the material is 18 years old
+88 or older including by:
+89 (a) use of a digitized identification card as defined in this section;
+90 (b) verification through an independent, third-party age verification service that
+91 compares the personal information entered by the individual who is seeking access to
+92 the material that is available from a commercially available database, or aggregate of
+93 databases, that is regularly used by government agencies and businesses for the
+94 purpose of age and identity verification;
+95 (c) any commercially reasonable method that relies on public or private transactional
+96 data to verify the age of the person attempting to access the material; or
+97 (d) any process or means established by the division by rule under [Section 78B-3-1005]
+98 Subsection 78B-3-1005(1)(b).
+- 3 -
+
+S.B. 78 12-15 12:04
+99 (14)(a) "Reasonable location verification method" means a location verification method
+100 that is designed to accurately determine whether an individual is located in this state,
+101 including whether the individual is using a location obfuscation tool.
+102 (b) "Reasonable location verification method" includes:
+103 (i) use of geolocation data from an individual's device, including global positioning
+104 system, wireless network, or cellular network data, in combination with a method
+105 that detects the use of a location obfuscation tool; and
+106 (ii) verification through an independent, third-party geolocation service that uses
+107 multiple sources of data to determine an individual's geographic location and to
+108 detect the use of a location obfuscation tool.
+109 (c) "Reasonable location verification method" does not include a location verification
+110 method that determines an individual's geographic location using only one or both of
+111 the following:
+112 (i) the individual's internet protocol address; or
+113 (ii) information the individual reports.
+114 [(12)] (15) "Substantial portion" means more than 33-1/3% of total material on a website,
+115 which meets the definition of "material harmful to minors" as defined in this section.
+116 [(13)] (16)(a) "Transactional data" means a sequence of information that documents an
+117 exchange, agreement, or transfer between an individual, commercial entity, or third
+118 party used for the purpose of satisfying a request or event.
+119 (b) "Transactional data" includes records from mortgage, education, and employment
+120 entities.
+121 Section 2. Section 78B-3-1002 is amended to read:
+122 78B-3-1002 . Age verification requirement -- Retention of data -- Location
+123 verification -- Exceptions.
+124 (1)(a) A commercial entity that knowingly and intentionally publishes or distributes
+125 material harmful to minors on the internet from a website that contains a substantial
+126 portion of material harmful to minors shall perform reasonable age verification
+127 methods to verify the age of an individual located in this state who is attempting to
+128 access the material.
+129 (b) There is a rebuttable presumption that a website contains a substantial portion of
+130 material harmful to minors if the commercial entity:
+131 (i) markets or brands the website as primarily providing material harmful to minors;
+132 (ii) uses a website name, domain name, or subdomain that indicates the website
+- 4 -
+
+12-15 12:04 S.B. 78
+133 primarily provides material harmful to minors; or
+134 (iii) advertises or promotes material harmful to minors as a primary feature of the
+135 website.
+136 (2)(a) [A] Except as provided in Subsection (2)(b), a commercial entity or third party that
+137 performs [the required ]age verification [shall ] or uses a location verification method
+138 may not retain any identifying information of the individual after [access has been
+139 granted to the material] the individual's attempt to access the material ends, whether
+140 because access is granted, access is denied, or the individual abandons the attempt.
+141 (b) A commercial entity or third party described in Subsection (2)(a) may retain
+142 information that is reasonably necessary to demonstrate compliance with Subsection
+143 (1)(a) or (3) if the commercial entity or third party:
+144 (i) retains the information for no longer than 30 days after the day on which the
+145 individual's attempt to access the material ends;
+146 (ii) segregates the information from other information that the commercial entity or
+147 third party collects;
+148 (iii) does not use or disclose the information for any purpose other than
+149 demonstrating compliance with Subsection (1)(a) or (3) to the division or a court;
+150 (iv) maintains reasonable administrative, technical, and physical data security
+151 practices designed to protect the confidentiality and integrity of the information;
+152 (v) permanently and completely erases the information at the end of the period
+153 described in Subsection (2)(b)(i); and
+154 (vi) complies with any additional requirements established by the division by rule
+155 made under Subsection 78B-3-1005(1)(c).
+156 [(3) An individual is considered to be accessing the website from ]
+157 (3)(a) For purposes of this section, an individual is located in this state if the individual
+158 is actually located in [the] this state, regardless of whether the individual is using a [
+159 virtual private network, proxy server, or other means to disguise or misrepresent the
+160 individual's geographic location] location obfuscation tool to make it appear that the
+161 individual is [accessing a website from a location] located outside this state.
+162 (b) A commercial entity described in Subsection (1)(a) shall use a reasonable location
+163 verification method to determine whether an individual attempting to access the
+164 material is located in this state.
+165 (c) If a commercial entity determines, using a location verification method, that an
+166 individual is using a location obfuscation tool, the commercial entity shall, before
+- 5 -
+
+S.B. 78 12-15 12:04
+167 granting the individual access to the material:
+168 (i) confirm, using a reasonable location verification method, that the individual is not
+169 located in this state; or
+170 (ii) perform reasonable age verification methods to verify the age of the individual.
+171 (d) A commercial entity that complies with Subsections (3)(b) and (c) does not violate
+172 Subsection (1)(a) solely because an individual located in this state accesses the
+173 material without age verification, unless the commercial entity knew that the
+174 individual was located in this state.
+175 (4) A commercial entity that operates a website that contains a substantial portion of
+176 material harmful to minors may not facilitate or encourage the use of a [virtual private
+177 network, proxy server, or other means] location obfuscation tool to circumvent age
+178 verification requirements, including by providing to an individual located in this state:
+179 (a) instructions on how to use a virtual private network or proxy server to access the
+180 website; or
+181 (b) means [for individuals in this state ]to circumvent geofencing or blocking.
+182 (5) This section shall not apply to any bona fide news or public interest broadcast, website
+183 video, report, or event and shall not be construed to affect the rights of a news-gathering
+184 organization.
+185 (6) No internet service provider, affiliate or subsidiary of an internet service provider,
+186 search engine, or cloud service provider shall be held to have violated the provisions of
+187 this section solely for providing access or connection to or from a website or other
+188 information or content on the internet, or a facility, system, or network not under that
+189 provider's control, including transmission, downloading, storing, or providing access, to
+190 the extent that such provider is not responsible for the creation of the content of the
+191 communication that constitutes material harmful to minors.
+192 Section 3. Section 78B-3-1003 is amended to read:
+193 78B-3-1003 . Liability for publishers and distributors -- Liability of a parent or
+194 guardian for repeated offenses by a minor on school grounds.
+195 (1) A commercial entity that is found to have violated Section 78B-3-1002 shall be liable to
+196 an individual for damages resulting from a minor's accessing the material, including
+197 court costs and reasonable attorney fees as ordered by the court.
+198 (2) A commercial entity that is found to have knowingly retained identifying information of [
+199 the] an individual [after access has been granted to the individual] in violation of
+200 Subsection 78B-3-1002(2) shall be liable to the individual for damages resulting from
+- 6 -
+
+12-15 12:04 S.B. 78
+201 retaining the identifying information, including court costs and reasonable attorney fees
+202 as ordered by the court.
+203 (3)(a) Except as provided in Subsection (3)(f), if a person suffers damages from a minor
+204 committing the same offense repeatedly on school grounds for an offense in Title 76,
+205 Criminal Offenses, or Title 80, Utah Juvenile Code, the person may bring a cause of
+206 action against a parent or guardian with legal custody of the minor to recover costs
+207 and damages caused by the repeated offense.
+208 (b) The parent or guardian is not liable for costs or damages under Subsection (3)(a) if
+209 the parent or guardian made a reasonable effort to supervise and direct the minor.
+210 (c) If a parent or guardian is found liable under this section, the court may waive part or
+211 all of the parent's or guardian's liability for costs or damages if the court finds:
+212 (i) good cause; or
+213 (ii) that the parent or guardian reported the minor's wrongful conduct to law
+214 enforcement after the parent or guardian knew of the minor's wrongful conduct.
+215 (d) A report is not required under Subsection (3)(c)(ii) from a parent or guardian if the
+216 minor was arrested or apprehended by law enforcement.
+217 (e) An adjudication or a conviction of a minor for a repeated offense under Title 76,
+218 Criminal Offenses, or Title 80, Utah Juvenile Code, is not required for a civil action
+219 to be brought under this section.
+220 (f) A person may not bring a cause of action against the state, an agency of the state, or a
+221 contracted provider of an agency of the state, under this Subsection (3).
+222 Section 4. Section 78B-3-1004 is amended to read:
+223 78B-3-1004 . Enforcement powers of the division.
+224 (1) The division shall administer and enforce the provisions of this [chapter] part, in
+225 accordance with Title 13, Chapter 2, Division of Consumer Protection.
+226 (2) The division may coordinate with the Office of the Attorney General and the Internet
+227 Crimes Against Children Task Force in conducting investigations under this section.
+228 (3)(a) In addition to the division's enforcement powers under Title 13, Chapter 2,
+229 Division of Consumer Protection:
+230 (i) the division director may impose an administrative fine of up to $2,500 for each
+231 violation of this [chapter] part; and
+232 (ii) the division may bring an action in court to enforce a provision of this [chapter]
+233 part.
+234 (b) In a court action by the division to enforce a provision of this [chapter] part, the court
+- 7 -
+
+S.B. 78 12-15 12:04
+235 may:
+236 (i) declare that the act or practice violates a provision of this [chapter] part;
+237 (ii) enjoin actions that violate this [chapter] part;
+238 (iii) order disgorgement of any money received in violation of this [chapter] part;
+239 (iv) order payment of disgorged money to an injured purchaser or consumer;
+240 (v) impose a civil penalty of up to $2,500 for each violation of this [chapter] part;
+241 (vi) award actual damages to an injured purchaser or consumer; and
+242 (vii) award any other relief that the court deems reasonable and necessary.
+243 (c) If a court grants judgment or injunctive relief to the division, the court shall award
+244 the division:
+245 (i) reasonable attorney fees;
+246 (ii) court costs; and
+247 (iii) investigative fees.
+248 (4)(a) A person who violates an administrative or court order issued for a violation of
+249 this [chapter] part is subject to a civil penalty of no more than $5,000 for each
+250 violation.
+251 (b) A civil penalty authorized under this section may be imposed in a civil action.
+252 (5) Money received for the payment of a fine or civil penalty imposed under this section
+253 shall be deposited into the Minor Online Safety Restricted Account created in Section
+254 78B-3-1007.
+255 (6) Nothing in this [chapter] part shall displace any other available remedies or rights
+256 authorized under the laws of this state or the United States.
+257 (7) [ ]The division shall notify the commission in writing of any commercial entity that the
+258 division determines is required to perform age verification under Section 78B-3-1002.
+259 Section 5. Section 78B-3-1005 is amended to read:
+260 78B-3-1005 . Rulemaking authority.
+262 (1) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+263 division may make rules:
+264 [(1)] (a) establishing standards and processes for determining whether a website contains
+265 a substantial portion of material harmful to minors, including methodologies for
+266 calculating the percentage of material harmful to minors on a website;[ and]
+267 [(2)] (b) establishing reasonable age verification standards that commercial entities may
+268 meet to comply with [Section 78B-3-1002] Subsection 78B-3-1002(1)(a), including
+269 standards for:
+- 8 -
+
+12-15 12:04 S.B. 78
+270 [(a)] (i) third-party age verification services;
+271 [(b)] (ii) protecting user privacy and data security; and
+272 [(c)] (iii) verifying the reliability and accuracy of age verification methods; and
+273 [(d)] (c) [retaining, protecting, and securely disposing of any information obtained as a
+274 result of age verification.] establishing requirements, in addition to the requirements
+275 described in Subsection 78B-3-1002(2)(b), for retaining, protecting, and erasing
+276 information that a commercial entity or third party retains under Subsection
+277 78B-3-1002(2)(b).
+278 (2) On or before January 1, 2028, in accordance with Title 63G, Chapter 3, Utah
+279 Administrative Rulemaking Act, the division shall make rules establishing standards for
+280 a reasonable location verification method.
+281 Section 6. Section 78B-3-1006 is amended to read:
+282 78B-3-1006 . Safe harbor -- Presumption of compliance.
+284 (1) A commercial entity [is deemed in compliance] complies with the age verification
+285 requirements of [Section 78B-3-1002] Subsection 78B-3-1002(1)(a) if the commercial
+286 entity uses an age verification method that meets the standards established by the
+287 division by rule under [Section 78B-3-1005] Subsection 78B-3-1005(1)(b).
+288 (2) There is a rebuttable presumption that a commercial entity complies with Subsections
+289 78B-3-1002(3)(b) and (c) if the commercial entity uses, in good faith, a location
+290 verification method that meets the standards established by the division by rule under
+291 Subsection 78B-3-1005(2).
+292 Section 7. Section 78B-3-1008 is amended to read:
+293 78B-3-1008 . Severability.
+294 (1) If any provision of this [chapter] part or the application of any provision to any person or
+295 circumstance is held invalid by a final decision of a court of competent jurisdiction, the
+296 remainder of this [chapter] part shall be given effect without the invalid provision or
+297 application.
+298 (2) The provisions of this [chapter] part are severable.
+299 Section 8. Effective Date.
+300 This bill takes effect on May 5, 2027.
+- 9 -

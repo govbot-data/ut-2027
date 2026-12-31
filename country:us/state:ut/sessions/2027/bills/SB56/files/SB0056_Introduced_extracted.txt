@@ -1,0 +1,274 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-10 15:17 S.B. 56
+1 Sex, Kidnap, and Child Abuse Offender Registry Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Todd Weiler
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill addresses provisions related to the Sex, Kidnap, and Child Abuse Offender
+6 Registry.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ requires an entity responsible for registering an offender on the Sex, Kidnap, and Child
+10 Abuse Offender Registry (the registry) to:
+11 ● give the offender a written list of the information the offender is statutorily required to
+12 provide;
+13 ● obtain and record the information the offender provides; and
+14 ● provide the offender with a written document signed by the entity that details the
+15 information that the entity received from the offender for the offender's review;
+1 6 ▸ requires the Department of Public Safety to clearly indicate on the registry's website
+17 whether an offender is a sex offender, kidnap offender, or child abuse offender; and
+1 8 ▸ makes technical and conforming changes.
+19 Money Appropriated in this Bill:
+20 None
+21 Other Special Clauses:
+22 None
+23 Utah Code Sections Affected:
+24 AMENDS:
+25 53-29-302 (Effective 05/05/27) (Partially Repealed 01/01/30), as last amended by Laws
+26 of Utah 2026, Chapter 291
+27 53-29-404 (Effective 05/05/27), as enacted by Laws of Utah 2025, Chapter 291
+28
+29 Be it enacted by the Legislature of the state of Utah:
+30 Section 1. Section 53-29-302 is amended to read:
+S.B.
+56
+
+S.B. 56 12-10 15:17
+31 53-29-302 (Effective 05/05/27) (Partially Repealed 01/01/30). Law enforcement
+32 and agency responsibilities related to the registry.
+33 (1) As used in this section:
+34 (a) "Dynamic factors" means an individual's individual characteristics, issues, resources,
+35 or circumstances that:
+36 (i) can change or be influenced; and
+37 (ii) affect the risk of:
+38 (A) recidivism; or
+39 (B) violating conditions of probation or parole.
+40 (b) "Multi-domain assessment" means an evaluation process or tool that reports in
+41 quantitative and qualitative terms an offender's condition, stability, needs, resources,
+42 dynamic factors, and static factors that affect the offender's transition into the
+43 community and compliance with conditions of probation or parole.
+44 (c) "Static factors" means an individual's individual characteristics, issues, resources, or
+45 circumstances that:
+46 (i) are unlikely to be changeable or influenced; and
+47 (ii) affect the risk of:
+48 (A) recidivism; or
+49 (B) violating conditions of probation or parole.
+50 (2) A law enforcement agency shall:
+51 (a) in the manner prescribed by the department, inform the department of:
+52 (i) the receipt of a report or complaint of a registrable offense, within three business
+53 days after the day on which the law enforcement agency received the report or
+54 complaint; and
+55 (ii) the arrest of an individual suspected of a registrable offense, within five business
+56 days after the day on which the law enforcement agency arrested the individual;
+57 (b) comply with Subsection (10); and
+58 (c) comply with the requirements described in Section 53-29-308.
+59 (3) The Department of Corrections shall:
+60 (a) register an offender in the custody of the Department of Corrections with the
+61 department upon:
+62 (i) placement on probation;
+63 (ii) commitment to a secure correctional facility operated by or under contract with
+64 the Department of Corrections;
+- 2 -
+
+12-10 15:17 S.B. 56
+65 (iii) release from confinement to parole status, termination or expiration of sentence,
+66 or escape;
+67 (iv) entrance to and release from any community-based residential program operated
+68 by or under contract with the Department of Corrections; or
+69 (v) termination of probation or parole;
+70 (b)(i) for an offender convicted after May 7, 2025, of an offense committed in this
+71 state that requires the individual to register as a sex offender, conduct, if available,
+72 multi-domain assessments that are validated for the population and offense type of
+73 the offender to inform the treatment and supervision needs of the offender; and
+74 (ii) 30 days after the day on which a calendar quarterly period ends, submit the
+75 results of any risk assessments completed under Subsection (3)(b)(i) during the
+76 preceding quarter to the Department of Criminal Justice;
+77 (c) comply with Subsection (10); and
+78 (d) ensure the Division of Adult Probation and Parole created in Section 64-14-202
+79 complies with the requirements described in Sections 53-29-309 and 64-14-203.
+80 (4) The sheriff of the county in which an offender is confined shall:
+81 (a) register an offender with the department, as required under this chapter, if the
+82 offender is not in the custody of the Department of Corrections and is confined in a
+83 correctional facility not operated by or under contract with the Department of
+84 Corrections upon:
+85 (i) commitment to the correctional facility; and
+86 (ii) release from confinement;
+87 (b) comply with Subsection (10); and
+88 (c) comply with the requirements described in Sections 17-72-301 and 53-29-308.
+89 (5)(a) Except as provided in Subsection (5)(b), if an offender is sent on an assignment
+90 outside a secure facility, including being assigned for firefighting or disaster control,
+91 the official who has physical custody of the offender shall, within a reasonable time
+92 after the day of the offender's removal from the secure facility, notify the local law
+93 enforcement agencies where the offender is assigned.
+94 (b) Subsection (5)(a) does not apply to an offender temporarily released from a secure
+95 facility setting who is under the supervision of a correctional facility official.
+96 (6) The division shall:
+97 (a) register an offender in the custody of the division with the department, as required
+98 under this chapter, before the offender's release from custody of the division; and
+- 3 -
+
+S.B. 56 12-10 15:17
+99 (b) comply with Subsection (10).
+100 (7) A state mental hospital shall:
+101 (a) register an offender committed to the state mental hospital with the department, as
+102 required under this chapter, upon the offender's admission and upon the offender's
+103 discharge; and
+104 (b) comply with Subsection (10).
+105 (8)(a) A municipal or county law enforcement agency shall:
+106 (i) register an offender who resides within the agency's jurisdiction and is not under
+107 the supervision of the Division of Adult Probation and Parole within the
+108 Department of Corrections;
+109 (ii) comply with Subsection (10); and
+110 (iii) comply with the requirements described in Section 53-29-308.
+111 (b) A municipal or county law enforcement agency may conduct offender registration
+112 under this chapter, if the agency ensures that the agency's staff responsible for
+113 registration:
+114 (i) have received initial training by the department and have been certified by the
+115 department as qualified and authorized to conduct registrations and enter offender
+116 registration information into the registry database; and
+117 (ii) annually certifies with the department.
+118 (9) An agency in the state that registers with the department an offender on probation, an
+119 offender who has been released from confinement to parole status or termination, or an
+120 offender whose sentence has expired, shall inform the offender of the duty to comply
+121 with the continuing registration requirements of this chapter during the period of
+122 registration required in Section 53-29-203, including:
+123 (a) notification to the state agencies in the states where the registrant presently resides
+124 and plans to reside when moving across state lines;
+125 (b) verification of address at least every 60 days in accordance with a parole agreement
+126 for lifetime parolees; and
+127 (c) notification to the out-of-state agency where the offender is living, regardless of
+128 whether the offender is a resident of that state.
+129 (10) If an entity that is required to register an offender under this section discovers that a
+130 sex offender does not have a residential address to provide under Subsection
+131 53-29-304(4)(a)(ii), the entity shall, within one business day after the day on which the
+132 entity discovers the information, coordinate with the department, in accordance with
+- 4 -
+
+12-10 15:17 S.B. 56
+133 Section 53-29-406, to ensure that:
+134 (a) the sex offender will begin to be monitored under the monitoring program described
+135 in Section 53-29-406; or
+136 (b) the responsible entity under Section 53-29-406 seeks an arrest warrant for the sex
+137 offender.
+138 (11) An entity registering an offender with the department under Subsections (3)(a), (4)(a),
+139 (6)(a), (7)(a), or (8)(a) shall, when registering the offender:
+140 (a) provide the offender with a written list of the information the offender is required to
+141 provide under Subsection 53-29-304(4)(a);
+142 (b) obtain and record the information the offender provides under Subsection
+143 53-29-304(4)(a); and
+144 (c) provide the offender with a written document signed by the entity that details the
+145 information described in Subsection (11)(b) that the entity received from the offender.
+146 Section 2. Section 53-29-404 is amended to read:
+147 53-29-404 (Effective 05/05/27). Sex, Kidnap, and Child Abuse Offender
+148 Notification and Registration website.
+149 (1) The department shall maintain a Sex, Kidnap, and Child Abuse Offender Notification
+150 and Registration website on the [Internet] internet available to the public.
+151 (2) The registration website shall be indexed by both the surname of the offender and by
+152 postal codes.
+153 (3)(a) Except as provided in Subsection (3)(b), the registration website shall include the
+154 following information:
+155 (i) all names and aliases by which the offender is or has been known, but not
+156 including any online identifiers;
+157 (ii) the addresses of the offender's primary, secondary, and temporary residences;
+158 (iii) a physical description, including the offender's date of birth, height, weight, eye
+159 color, and hair color;
+160 (iv) the make, model, color, year, and plate number of any vehicle or vehicles the
+161 offender owns or regularly drives;
+162 (v) a current photograph of the offender;
+163 (vi) a list of all professional licenses that authorize the offender to engage in an
+164 occupation or carry out a trade or business;
+165 (vii) each educational institution in Utah at which the offender is employed or is a
+166 student;
+- 5 -
+
+S.B. 56 12-10 15:17
+167 (viii) a list of places where the offender works as a volunteer;
+168 (ix) any registrable offenses for which the offender has been convicted or adjudicated
+169 and a clear indication of the offender's resulting status as a sex offender, kidnap
+170 offender, or child abuse offender as described in Subsection 53-29-202(2); and
+171 (x) other relevant identifying information of the offender as determined by the
+172 department.
+173 (b) The department shall redact any information the department receives under
+174 Subsection (3)(a) that, if disclosed, could reasonably identify a victim.
+175 (4)(a) The department shall enable the public to search the registration website to
+176 determine if the following search criteria are linked to an offender:
+177 (i) telephone numbers or other designations for an offender provided under
+178 Subsection 53-29-304(4)(a)(vii);
+179 (ii) online identifiers or other addresses for an offender provided under Subsection
+180 53-29-304(4)(a)(ix); and
+181 (iii) names and [Internet] internet addresses of websites on which an offender is
+182 registered using an online identifier, including the online identifier used to access
+183 the website.
+184 (b) The department shall ensure that a search performed using the criteria in Subsection
+185 (4)(a):
+186 (i) provides the individual requesting the search with only information regarding
+187 whether the criteria are linked to an offender; and
+188 (ii) does not return the name or any other identifying information about an offender.
+189 (c) The department is not required to:
+190 (i) report the results of the search under Subsection (4)(a) to a law enforcement
+191 agency; or
+192 (ii) based on the results of a search under Subsection (4)(a), open an investigation.
+193 (5)(a) Subject to Subsection (5)(b), the department shall place a disclaimer on the
+194 registration website informing the public that:
+195 (i) the information contained on the site is obtained from offenders and the
+196 department does not guarantee the information's accuracy or completeness;
+197 (ii) members of the public are not allowed to use the information to harass or threaten
+198 an offender or a member of an offender's family; and
+199 (iii) harassment, stalking, or threats against an offender or an offender's family are
+200 prohibited and may violate Utah criminal laws.
+- 6 -
+
+12-10 15:17 S.B. 56
+201 (b) Before a user may access the registry website, the department shall require the user
+202 to indicate that the user has read the disclaimer, understands the disclaimer, and
+203 agrees to comply with the disclaimer's terms.
+204 (6)(a) If an offender was under 18 years old at the time of committing a registrable
+205 offense described in Subsection 53-29-202(1)(a), (c), or (f), and as a result is required
+206 to register on the registry, the department shall maintain, but not publish, the
+207 offender's information on the registration website.
+208 (b)(i) If, based on the information provided to the department by the sentencing court,
+209 prosecuting entity, offender, or offender's counsel, the department cannot
+210 determine whether the offender is eligible for an exemption to publication on the
+211 registration website as described in Subsection (6)(a), the department shall
+212 continue to publish the offender's information on the registration website.
+213 (ii) Information may be provided to the department at any time in order to clarify the
+214 offender's age at the time the offender committed the registrable offense.
+215 (iii) This section does not prohibit the department from seeking or receiving
+216 information from individuals or entities other than those identified in Subsection
+217 (6)(b)(i).
+218 (c) This Subsection (6):
+219 (i) applies to an offender with a registration requirement on or after May 3, 2023,
+220 regardless of when the offender was first required to register; and
+221 (ii) does not apply to an offender who is required to register for the offender's lifetime
+222 due to the offender being convicted of two or more registrable offenses or being
+223 convicted of one registrable offense and, at the time of the conviction for the
+224 registrable offense, being previously required to register as an offender for an
+225 offense committed as a juvenile as described in Subsection 53-29-203(1)(b).
+226 (7) In the case of an offender adjudicated in an external jurisdiction as a juvenile and
+227 required to register under this chapter the department shall maintain, but not publish, the
+228 offender's information on the registration website if the external jurisdiction where the
+229 juvenile offender was adjudicated does not publish the juvenile offender's information
+230 on a public website.
+231 (8) Any information in the department's possession not listed in Subsection (3)(a) that is not
+232 available to the public shall be shared:
+233 (a) for a purpose under this chapter; or
+234 (b) in accordance with Section 63G-2-206.
+- 7 -
+
+S.B. 56 12-10 15:17
+235 Section 3. Effective Date.
+236 This bill takes effect on May 5, 2027.
+- 8 -

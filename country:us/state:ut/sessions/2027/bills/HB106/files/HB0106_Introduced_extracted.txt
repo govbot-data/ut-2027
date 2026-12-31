@@ -1,0 +1,157 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-11 14:36 H.B. 106
+1 Local Land Use Revisions
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Raymond P. Ward
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill deals with minimum lot sizes in residential zones.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ defines the term "low-growth municipality";
+9 ▸ beginning January 1, 2028, provides that:
+10 ● in a residential zone of a low-growth municipality, a one-family dwelling on a lot that
+11 is at least 2,500 square feet in size shall be a permitted use or a conditional use;
+12 ● in a residential zone of a low-growth municipality, a two-family dwelling on a lot that
+13 is at least 5,000 square feet in size shall be a permitted use or a conditional use; and
+14 ● if a low-growth municipality does not designate by ordinance that one- or two-family
+15 dwellings on lots of certain sizes are a conditional use in a residential zone, then one-
+16 or two-family dwellings on lots of certain sizes are a permitted use in the residential
+17 zone;
+1 8 ▸ provides a delayed effective date; and
+1 9 ▸ makes technical and conforming changes.
+20 Money Appropriated in this Bill:
+21 None
+22 Other Special Clauses:
+23 None
+24 Utah Code Sections Affected:
+25 AMENDS:
+26 10-20-618, as renumbered and amended by Laws of Utah 2025, First Special Session,
+27 Chapter 15
+28
+29 Be it enacted by the Legislature of the state of Utah:
+30 Section 1. Section 10-20-618 is amended to read:
+H.B.
+106
+
+H.B. 106 12-11 14:36
+31 10-20-618 . Regulation of building design elements prohibited -- Regulation of
+32 parking spaces prohibited -- Exceptions -- Lots of a certain size permitted or conditional
+33 under certain circumstances.
+34 (1) As used in this section:
+35 (a) "Affordable housing" means housing occupied or reserved for occupancy that is
+36 priced at 80% of the county median home price.
+37 (b) "Building design element" means:
+38 (i) exterior color;
+39 (ii) type or style of exterior cladding material;
+40 (iii) style, dimensions, or materials of a roof structure, roof pitch, or porch;
+41 (iv) exterior nonstructural architectural ornamentation;
+42 (v) location, design, placement, or architectural styling of a window or door;
+43 (vi) location, design, placement, or architectural styling of a garage door, not
+44 including a rear-loading garage door;
+45 (vii) number or type of rooms;
+46 (viii) interior layout of a room;
+47 (ix) minimum square footage over 1,000 square feet, not including a garage;
+48 (x) rear yard landscaping requirements;
+49 (xi) minimum building dimensions; or
+50 (xii) a requirement to install front yard fencing.
+51 (c) "Low-growth municipality" means a municipality that:
+52 (i) is a specified municipality required to develop and submit a moderate income
+53 housing plan as described in Chapter 21, Part 2, Municipal Plans for Housing; and
+54 (ii) experienced a 10% or less increase in the total number of residential housing
+55 units in the municipality over the previous five years, as determined by the county
+56 assessor.
+57 (d) "Owner-occupied" means a housing unit in which the individual who owns the
+58 housing unit, solely or jointly, lives as the individual's primary residence for no less
+59 than five years.
+60 [(d)] (e) "Specified municipality" means the same as that term is defined in Section
+61 10-21-101.
+62 [(e)] (f) "Unobstructed" means a parking space that has no permanent barriers that would
+63 unreasonably reduce the size of an available parking space described in Subsection (4).
+64 (2) Except as provided in Subsection (3), a municipality may not impose a requirement for
+- 2 -
+
+12-11 14:36 H.B. 106
+65 a building design element on a one- or two-family dwelling.
+66 (3) Subsection (2) does not apply to:
+67 (a) a dwelling located within an area designated as a historic district in:
+68 (i) the National Register of Historic Places;
+69 (ii) the state register as defined in Section 9-8a-402; or
+70 (iii) a local historic district or area, or a site designated as a local landmark, created
+71 by ordinance before January 1, 2021, except as provided under Subsection (3)(b);
+72 (b) an ordinance enacted as a condition for participation in the National Flood Insurance
+73 Program administered by the Federal Emergency Management Agency;
+74 (c) an ordinance enacted to implement the requirements of the Utah Wildland Urban
+75 Interface Code adopted under Section 15A-2-103;
+76 (d) building design elements agreed to under a development agreement;
+77 (e) a dwelling located within an area that:
+78 (i) is zoned primarily for residential use; and
+79 (ii) was substantially developed before calendar year 1950;
+80 (f) an ordinance enacted to implement water efficient landscaping in a rear yard;
+81 (g) an ordinance enacted to regulate type of cladding, in response to findings or evidence
+82 from the construction industry of:
+83 (i) defects in the material of existing cladding; or
+84 (ii) consistent defects in the installation of existing cladding;
+85 (h) a land use regulation, including a planned unit development or overlay zone, that a
+86 property owner requests:
+87 (i) the municipality to apply to the owner's property; and
+88 (ii) in exchange for an increase in density or other benefit not otherwise available as a
+89 permitted use in the zoning area or district; or
+90 (i) an ordinance enacted to mitigate the impacts of an accidental explosion:
+91 (i) in excess of 20,000 pounds of trinitrotoluene equivalent;
+92 (ii) that would create overpressure waves greater than .2 pounds per square inch; and
+93 (iii) that would pose a risk of damage to a window, garage door, or carport of a
+94 facility located within the vicinity of the regulated area.
+95 (4) A municipality that is a specified municipality may not:
+96 (a) require that the dimensions of a single parking space for a one- or two-family
+97 dwelling or town home be:
+98 (i) for unobstructed, enclosed, or covered parking:
+- 3 -
+
+H.B. 106 12-11 14:36
+99 (A) more than 10 feet wide; or
+100 (B) more than 20 feet long; or
+101 (ii) for uncovered parking:
+102 (A) more than nine feet wide; or
+103 (B) more than 20 feet long;
+104 (b) restrict an unobstructed tandem parking space from satisfying two parking spaces as
+105 part of a minimum parking space requirement; and
+106 (c) restrict a two-car garage from satisfying two parking spaces as part of a minimum
+107 parking space requirement.
+108 (5) A municipality may not require a garage for a single-family attached or detached
+109 dwelling that is owner-occupied affordable housing.
+110 (6) If a municipality requires a garage, the municipality shall count each parking space
+111 within the garage as part of the municipality's minimum parking space requirement as
+112 described in Section 10-21-303.
+113 (7) Nothing in this section prohibits a municipality from requiring on-site parking for
+114 owner-occupied affordable housing.
+115 (8)(a) Beginning January 1, 2028, in a residential zone of a low-growth municipality:
+116 (i) a one-family dwelling on a lot that is at least 2,500 square feet in size shall be:
+117 (A) a permitted use; or
+118 (B) a conditional use; and
+119 (ii) a two-family dwelling on a lot that is at least 5,000 square feet in size shall be:
+120 (A) a permitted use; or
+121 (B) a conditional use.
+122 (b)(i) Beginning January 1, 2028, if a low-growth municipality does not designate by
+123 ordinance that a one-family dwelling on a lot that is at least 2,500 square feet in
+124 size is a conditional use in a residential zone, then a one-family dwelling on a lot
+125 of at least 2,500 square feet is a permitted use in the residential zone.
+126 (ii) Beginning January 1, 2028, if a low-growth municipality does not designate by
+127 ordinance that a two-family dwelling on a lot that is at least 5,000 square feet in
+128 size is a conditional use in a residential zone, then a two-family dwelling on a lot
+129 of at least 5,000 square feet is a permitted use in the residential zone.
+130 Section 2. Effective Date.
+131 This bill takes effect on May 5, 2027.
+- 4 -

@@ -1,0 +1,112 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-14 15:23 H.B. 125
+1 Noise Camera Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: John Arthur
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill enacts provisions related to the use of a noise camera.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ defines terms;
+9 ▸ allows a county or municipality to use a noise camera to enforce a noise-related ordinance;
+1 0 ▸ allows a law enforcement agency to issue a citation based on evidence collected by a
+11 noise camera;
+1 2 ▸ creates restrictions on the use of data collected from a noise camera; and
+1 3 ▸ makes certain information related to the use of a noise camera available for public
+14 inspection.
+15 Money Appropriated in this Bill:
+16 None
+17 Other Special Clauses:
+18 None
+19 Utah Code Sections Affected:
+20 ENACTS:
+21 41-6a-1719, Utah Code Annotated 1953
+22
+23 Be it enacted by the Legislature of the state of Utah:
+24 Section 1. Section 41-6a-1719 is enacted to read:
+25 41-6a-1719 . Noise Camera.
+26 (1) As used in this section:
+27 (a) "Noise camera" means an automated system that:
+28 (i) uses sound-measuring equipment to detect sound emitted by a motor vehicle;
+29 (ii) captures photographic or video evidence of the motor vehicle, including license
+30 plate information; and
+H.B.
+125
+
+H.B. 125 12-14 15:23
+31 (iii) is capable of associating the measured sound level with the motor vehicle.
+32 (b) "Noise violation" means a violation of a municipal or county ordinance regulating
+33 noise emitted from a motor vehicle.
+34 (2) A county or municipality may authorize the use of a noise camera within the county or
+35 municipality if:
+36 (a) the county or municipality's legislative body adopts an ordinance authorizing the use
+37 of a noise camera;
+38 (b) the noise camera is used only to enforce a noise violation;
+39 (c) the county or municipality posts a sign providing notice that a noise camera is in use
+40 at the location monitored by the noise camera; and
+41 (d) the noise camera is periodically tested and calibrated in accordance with standards
+42 established by the county or municipality.
+43 (3) A law enforcement agency with jurisdiction over a location monitored by a noise
+44 camera may issue a citation for a noise violation based on evidence collected by the
+45 noise camera if:
+46 (a) the noise camera detects a sound level that constitutes a noise violation;
+47 (b) the evidence collected by the noise camera identifies the motor vehicle that produced
+48 the sound; and
+49 (c) a law enforcement officer reviews the evidence collected by the noise camera and
+50 determines that probable cause exists that a noise violation occurred.
+51 (4)(a) The registered owner of a motor vehicle is liable for a citation issued under
+52 Subsection (3) for a noise violation involving the motor vehicle.
+53 (b) A citation described in Subsection (3) shall include:
+54 (i) the date, time, and location of the alleged offense;
+55 (ii) the maximum sound level, in decibels, allowed by the applicable ordinance;
+56 (iii) the sound level, in decibels, recorded by the noise camera;
+57 (iv) an image identifying the motor vehicle;
+58 (v) the license plate number of the motor vehicle;
+59 (vi) a deadline for response; and
+60 (vii) instructions for contesting a citation.
+61 (5)(a) Except as provided in Subsection (5)(b), a county, municipality, or law
+62 enforcement agency may collect, retain, use, or disclose data collected by a noise
+63 camera only to enforce a noise violation.
+64 (b) A county, municipality, or law enforcement agency may disclose data collected by a
+- 2 -
+
+12-14 15:23 H.B. 125
+65 noise camera:
+66 (i) to the registered owner of the motor vehicle in connection with a citation;
+67 (ii) to a court or prosecuting entity in a proceeding arising from the citation;
+68 (iii) pursuant to a court order; or
+69 (iv) as otherwise required by law.
+70 (c) A county, municipality, or law enforcement agency may not keep data collected by a
+71 noise camera if the data does not establish that the noise camera detected a noise
+72 violation.
+73 (6) A noise camera may not continuously record audio or video data.
+74 (7) A county or municipality may not agree to purchase or lease a noise camera if the
+75 purchase, lease, operation, or maintenance of the noise camera is conditioned on:
+76 (a) the number of citations issued; or
+77 (b) the amount of fines or fees collected.
+78 (8) A county or municipality using a noise camera shall make the following information
+79 available for public inspection:
+80 (a) each location at which a noise camera is used;
+81 (b) the applicable noise threshold;
+82 (c) the county or municipality's policy governing the use and retention of data;
+83 (d) the terms of a contract for the purchase, lease, operation, or maintenance of a noise
+84 camera;
+85 (e) the number of citations issued using evidence from a noise camera;
+86 (f) the total fine revenue generated; and
+87 (g) the amount paid to each noise-camera vendor.
+88 Section 2. Effective Date.
+89 This bill takes effect on May 5, 2027.
+- 3 -

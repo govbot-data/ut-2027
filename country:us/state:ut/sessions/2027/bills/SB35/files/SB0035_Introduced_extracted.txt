@@ -1,0 +1,147 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-07 14:20 S.B. 35
+1 Rental Housing Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Stephanie Hollist
+House Sponsor: David Shallenberger
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Business and Labor Interim Committee recommended this bill.
+6 Legislative Vote: 9 voting for 5 voting against 6 absent
+7 General Description:
+8 This bill enacts provisions related to rental housing.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ requires the Department of Commerce to report to the Business and Labor Interim
+12 Committee regarding property management complaints received and enforcement
+13 actions taken over a one-year period;
+1 4 ▸ requires that the Division of Real Estate create and make publicly available a model rental
+15 agreement;
+1 6 ▸ establishes requirements for the model rental agreement; and
+1 7 ▸ provides that an owner and a renter may not enter into a rental agreement unless the rental
+18 agreement is the model rental agreement or complies with the model rental agreement.
+19 Money Appropriated in this Bill:
+20 None
+21 Other Special Clauses:
+22 None
+23 Utah Code Sections Affected:
+24 AMENDS:
+25 13-1-19, as enacted by Laws of Utah 2026, Chapter 142
+26 57-22-2, as last amended by Laws of Utah 2017, Chapter 19
+27 ENACTS:
+28 57-22-8, Utah Code Annotated 1953
+29
+30 Be it enacted by the Legislature of the state of Utah:
+S.B.
+35
+
+S.B. 35 12-07 14:20
+31 Section 1. Section 13-1-19 is amended to read:
+32 13-1-19 . Property management report required.
+33 (1) As used in this section:
+34 (a) "Department" means the Department of Commerce.
+35 (b) "Property management" means the same as that term is defined in Section 61-2f-102.
+36 (2) Before August 31, 2026, the department shall make a recommendation to the Business
+37 and Labor Interim Committee regarding the jurisdiction of the Division of Consumer
+38 Protection and the Division of Real Estate over a person engaged in property
+39 management that:
+40 (a) identifies areas in which the jurisdiction of the Division of Consumer Protection and
+41 the Division of Real Estate overlap in relation to a person engaged in property
+42 management;
+43 (b) makes recommendations on whether to realign the jurisdiction of the Division of
+44 Consumer Protection or the Division of Real Estate to avoid duplicative jurisdiction
+45 over a person engaged in property management; and
+46 (c) identifies statutory changes to accomplish the recommendations described in
+47 Subsection (2)(b).
+48 (3) In developing the recommendation described in Subsection (2), the department shall
+49 consult with:
+50 (a) the Real Estate Commission;
+51 (b) the Division of Consumer Protection;
+52 (c) the Division of Real Estate;
+53 (d) one or more [person] persons engaged in property management; and
+54 (e) any other person the department determines has subject matter expertise to help
+55 develop the recommendation.
+56 (4) Before October 31, 2027, the department shall make a report to the Business and Labor
+57 Interim Committee that describes, for the period between July 1, 2026, and July 1, 2027:
+58 (a) the number and type of complaints the Division of Real Estate receives that involve
+59 property management;
+60 (b) the number of actions the Division of Real Estate takes under Section 61-2f-404 that
+61 involve property management;
+62 (c) the number and type of complaints the Division of Consumer Protection receives that
+63 involve property management; and
+64 (d) the number of actions the Division of Consumer Protection takes under Section
+- 2 -
+
+12-07 14:20 S.B. 35
+65 13-2-107 that involve property management.
+66 Section 2. Section 57-22-2 is amended to read:
+67 57-22-2 . Definitions.
+68 As used in this chapter:
+69 (1)(a) "Owner" means the owner, lessor, or sublessor of a residential rental unit.
+70 (b) "Owner" for purposes of notice and other communication required or allowed under
+71 this chapter, unless the agent or manager specifies otherwise in writing in the rental
+72 agreement, includes a:
+73 (i) [ A ]managing agent[,] ;
+74 (ii) [ ]leasing agent[,] ; or[ ]
+75 (iii) resident manager[ is considered an owner for purposes of notice and other
+76 communication required or allowed under this chapter unless the agent or
+77 manager specifies otherwise in writing in the rental agreement].
+78 (2) "Rental agreement" means [any agreement, written or oral, which] an agreement that
+79 establishes or modifies the terms, conditions, rules, or any other provisions regarding the
+80 use and occupancy of a residential rental unit.
+81 (3) "Rental application" means an application required by an owner as a prerequisite to the
+82 owner entering into a rental agreement for a residential rental unit.
+83 (4) "Renter" means [any] a person entitled under a rental agreement to occupy a residential
+84 rental unit to the exclusion of others.
+85 (5)(a) "Residential rental unit" means a renter's principal place of residence and includes
+86 the appurtenances, grounds, and facilities held out for the use of the residential renter
+87 generally, and any other area or facility provided to the renter in the rental agreement.
+88 (b) [ It] "Residential rental unit" does not include facilities contained in a boarding or
+89 rooming house or similar facility, mobile home lot, or recreational property rented on
+90 an occasional basis.
+91 Section 3. Section 57-22-8 is enacted to read:
+92 57-22-8 . Model rental agreement.
+93 (1) As used in this section, "division" means the Division of Real Estate created in Section
+94 61-2-202.
+95 (2)(a) Before November 1, 2027, in accordance with Title 63G, Chapter 3, Utah
+96 Administrative Rulemaking Act, the division shall make rules to create and make
+97 publicly available a model rental agreement that:
+98 (i) complies with this chapter and other applicable law;
+- 3 -
+
+S.B. 35 12-07 14:20
+99 (ii) uses plain language;
+100 (iii) states each right and obligation of the renter and owner under applicable law that
+101 relates to the rental agreement; and
+102 (iv) requires that an owner identify:
+103 (A) the rights, responsibilities, and financial obligations of the owner and the
+104 renter;
+105 (B) the amount of rent and when rent is due;
+106 (C) the amount and purpose of each fixed, non-rent expense;
+107 (D) the amount and purpose of each use-based, non-rent expense
+108 (E) the method for calculating each use-based, non-rent expense;
+109 (F) each circumstance under which the renter may be required to pay an additional
+110 charge; and
+111 (G) each notice, deadline, and remedy applicable to the owner or renter under the
+112 rental agreement.
+113 (b) The division shall:
+114 (i) update the model rental agreement every odd-numbered year; and
+115 (ii) make the revised model rental agreement publicly available before December 1 of
+116 each odd-numbered year.
+117 (3) An owner and a renter may not enter into a rental agreement unless the rental agreement:
+118 (a) is the model rental agreement described in Subsection (2); or
+119 (b) complies with Subsections (2)(a)(i) through (iv).
+120 Section 4. Effective Date.
+121 This bill takes effect on May 5, 2027.
+- 4 -

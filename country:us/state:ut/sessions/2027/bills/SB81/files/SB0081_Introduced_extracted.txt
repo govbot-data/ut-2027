@@ -1,0 +1,352 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-15 13:34 S.B. 81
+1 School Turnaround Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Lincoln Fillmore
+House Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions regarding the designation and monitoring of springboard
+6 schools and continuous improvement experts.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ requires the State Board of Education to:
+10 ● more stringently evaluate a springboard school that exited school improvement and
+11 regressed;
+12 ● actively monitor schools that exit school improvement during the following four-year
+13 cycle to ensure sustained performance;
+14 ● evaluate continuous improvement experts based on client school performance after
+15 exiting school improvement; and
+16 ● ensure that exit criteria is based on student achievement and school performance
+17 improvement rather than statistical ranking;
+1 8 ▸ requires contracts for continuous improvement experts to include certain clauses
+19 regarding payment of the expert's professional fees, including a performance
+20 improvement component; and
+2 1 ▸ makes technical and conforming changes.
+22 Money Appropriated in this Bill:
+23 None
+24 Other Special Clauses:
+25 This bill provides a special effective date.
+26 Utah Code Sections Affected:
+27 AMENDS:
+28 53E-5-302, as last amended by Laws of Utah 2022, Chapter 473
+29 53E-5-303, as last amended by Laws of Utah 2022, Chapter 473
+30 53E-5-305, as last amended by Laws of Utah 2022, Chapter 473
+S.B.
+81
+
+S.B. 81 12-15 13:34
+31 53E-5-306, as last amended by Laws of Utah 2023, Chapter 164
+32
+33 Be it enacted by the Legislature of the state of Utah:
+34 Section 1. Section 53E-5-302 is amended to read:
+35 53E-5-302 . State board to designate springboard schools -- Needs assessment.
+36 (1) The state board shall:
+37 (a) beginning in the 2025-2026 school year, and every four years thereafter, designate a
+38 school as a springboard school; and
+39 (b)(i) conduct a needs assessment for a springboard school by thoroughly analyzing
+40 the root causes of the springboard school's performance qualifying the school for
+41 designation as a springboard school[.] ; and
+42 (ii) if the school met exit criteria for a springboard school or elevate school under
+43 Subsection 53E-5-306(2)(a), and the state board actively monitored the school
+44 under Subsection 53E-5-305(5)(c):
+45 (A) assess the reason the school's prior improvement did not continue;
+46 (B) subject the school to stricter exit criteria or a requirement for a compressed
+47 timeline in the school's improvement plan during the subsequent school
+48 improvement cycle; and
+49 (C) consider the possibility of the state board restructuring the school under
+50 Subsection 53E-5-306(4).
+51 (2) The state board may use up to 5% of the appropriation provided under this part to hire
+52 or contract with one or more individuals to conduct a needs assessment described in
+53 Subsection (1)(b).
+54 Section 2. Section 53E-5-303 is amended to read:
+55 53E-5-303 . Required action for district springboard schools and district elevate
+56 schools -- Notification to parents and municipality for springboard schools.
+57 (1) In accordance with deadlines established by the state board, a local school board of a
+58 springboard school or elevate school shall:
+59 (a) establish a school improvement committee composed of the following members:
+60 (i) the local school board member who represents the voting district where the
+61 springboard school or elevate school is located;
+62 (ii) the school principal;
+63 (iii) three parents of students enrolled in the springboard school or elevate school
+64 appointed by the chair of the school community council;
+- 2 -
+
+12-15 13:34 S.B. 81
+65 (iv) one teacher at the springboard school or elevate school appointed by the
+66 principal;
+67 (v) one teacher at the springboard school or elevate school appointed by the school
+68 district superintendent; and
+69 (vi) one school district administrator;
+70 (b) solicit proposals from a continuous improvement expert identified by the state board
+71 under Section 53E-5-305;
+72 (c) partner with the school improvement committee to select a proposal;
+73 (d) submit the [proposal] proposals described in Subsection (1)(b) to the state board for
+74 review and approval; and
+75 (e) subject to Subsections (3) and (4), contract with a continuous improvement expert.
+76 (2) A proposal described in Subsection (1)(b) shall include a:
+77 (a) strategy to address the root causes of the springboard school's or elevate school's low
+78 performance identified through the needs assessment described in Section 53E-5-302;
+79 and
+80 (b) scope of work to facilitate implementation of the strategy that includes at least the
+81 activities described in Subsection (4)(b).
+82 (3) A local school board may not select a continuous improvement expert that is:
+83 (a) the school district; or
+84 (b) an employee of the school district.
+85 (4) A contract between a local school board and a continuous improvement expert:
+86 (a) shall be based on an explicit stipulation of desired outcomes and consequences for
+87 not meeting goals, including cancellation of the contract;
+88 (b) shall include a scope of work that requires the continuous improvement expert to at a
+89 minimum:
+90 (i) develop and implement, in partnership with the school improvement committee, a
+91 school improvement plan that meets the criteria described in Subsection (5);
+92 (ii) monitor the effectiveness of a school improvement plan through reliable means of
+93 evaluation, including on-site visits, observations, surveys, analysis of student
+94 achievement data, and interviews;
+95 (iii) provide ongoing implementation support and project management for a school
+96 improvement plan;
+97 (iv) provide high-quality professional learning personalized for school staff that is
+98 designed to build:
+- 3 -
+
+S.B. 81 12-15 13:34
+99 (A) the leadership capacity of the school principal;
+100 (B) the instructional capacity of school staff; and
+101 (C) educators' capacity with data-driven strategies by providing actionable,
+102 embedded data practices; and
+103 (v) leverage support from community partners to coordinate an efficient delivery of
+104 supports to students inside and outside the classroom;
+105 (c) may include a scope of work that requires the continuous improvement expert to:
+106 (i) develop sustainable school district and school capacities to effectively respond to
+107 the academic and behavioral needs of students in high poverty communities; or
+108 (ii) other services that respond to the needs assessment conducted under Section
+109 53E-5-302;
+110 (d) shall include travel costs and payment milestones[; and] , including that:
+111 (i) the continuous improvement expert may not receive more than 50% of the expert's
+112 professional fees at the beginning of the expert's work for the school; and
+113 (ii) the continuous improvement expert may not receive the balance of the expert's
+114 professional fees until the expert successfully helps the school improve the
+115 school's performance within three school years after the school is designated as a
+116 springboard school or elevate school; and
+117 (e) may include pay for performance provisions.
+118 (5) A school improvement committee shall partner with the continuous improvement expert
+119 selected under Subsection (1) to develop and implement a school improvement plan that:
+120 (a) addresses the root causes of the springboard school's or elevate school's low
+121 performance identified through the needs assessment described in Section 53E-5-302;
+122 (b) includes recommendations regarding changes to the springboard school's or elevate
+123 school's personnel, culture, curriculum, assessments, instructional practices,
+124 governance, leadership, finances, policies, or other areas that may be necessary to
+125 implement the school improvement plan;
+126 (c) includes measurable student achievement goals and objectives and benchmarks by
+127 which to measure progress;
+128 (d) includes a professional development plan that identifies a strategy to address
+129 problems of instructional practice;
+130 (e) includes a detailed budget specifying how the school improvement plan will be
+131 funded;
+132 (f) includes a plan to assess and monitor progress;
+- 4 -
+
+12-15 13:34 S.B. 81
+133 (g) includes a plan to communicate and report data on progress to stakeholders; and
+134 (h) includes a timeline for implementation.
+135 (6) A local school board of a springboard school or elevate school shall:
+136 (a) prioritize school district funding and resources to the springboard school or elevate
+137 school;
+138 (b) grant the springboard school or elevate school streamlined authority over staff,
+139 schedule, policies, budget, and academic programs to implement the school
+140 improvement plan;
+141 (c) assist the continuous improvement expert and the springboard school or elevate
+142 school with:
+143 (i) addressing the root cause of the springboard school's or elevate school's low
+144 performance; and
+145 (ii) the development or implementation of a school improvement plan; and
+146 (d) for a springboard school, provide initial and annual notice:
+147 (i) that includes the following information regarding the springboard school:
+148 (A) the school's improvement status;
+149 (B) the goals, benchmarks, and timetable in the school's improvement plan and
+150 any progress toward the goals, benchmarks, and timetable; and
+151 (C) how the community may provide support to the school and students of the
+152 school inside and outside the classroom; and
+153 (ii) to:
+154 (A) parents of students enrolled in the school, using the same form of
+155 communication the local school board regularly uses to communicate with
+156 parents; and
+157 (B) the governing council and the mayor of the municipality in which the school is
+158 located.
+159 (7)(a) On or before June 1 of an initial remedial year, a school improvement committee
+160 shall submit the school improvement plan to the local school board for approval.
+161 (b) Except as provided in Subsection (7)(c), on or before July 1 of an initial remedial
+162 year, a local school board of a springboard school or elevate school shall submit the
+163 school improvement plan to the state board for approval.
+164 (c) If the local school board does not approve the school improvement plan submitted
+165 under Subsection (7)(a), the school improvement committee may appeal the
+166 disapproval in accordance with rules made by the state board as described in
+- 5 -
+
+S.B. 81 12-15 13:34
+167 Subsection 53E-5-305(6).
+168 (8) A local school board, or a local school board's designee, shall annually report to the
+169 state board progress toward the goals, benchmarks, and timetable in a springboard
+170 school's or elevate school's improvement plan.
+171 Section 3. Section 53E-5-305 is amended to read:
+172 53E-5-305 . State board to identify continuous improvement experts -- Review
+173 and approval of school improvement plans -- Appeals process -- Monitoring.
+174 (1) Beginning with the 2023-2024 school year, and every three years thereafter, the state
+175 board shall identify two or more approved continuous improvement experts, through a
+176 standard procurement process, [that] with which a springboard school or elevate school
+177 may contract [with ]to:
+178 (a) respond to the needs assessment conducted under Section 53E-5-302; and
+179 (b) provide the services described in Section 53E-5-303 or 53E-5-304, as applicable.
+180 (2) In identifying continuous improvement experts under Subsection (1), the state board
+181 shall identify experts that:
+182 (a) have a credible track record of improving student academic achievement in public
+183 schools with various demographic characteristics, as measured by statewide
+184 assessments described in Section 53E-4-301, including demonstrated successful
+185 outcomes using the post-improvement monitoring described in Subsection (5)(c) in
+186 schools in Utah;
+187 (b) have experience designing, implementing, and evaluating data-driven instructional
+188 systems in public schools;
+189 (c) have experience coaching public school administrators and teachers on designing
+190 data-driven school improvement plans;
+191 (d) have experience working with the various education entities that govern public
+192 schools;
+193 (e) have experience coordinating the services provided to participating schools by other
+194 experts or providers;
+195 (f) have experience delivering high-quality professional development in instructional
+196 effectiveness to public school administrators and teachers; and
+197 (g) are willing to partner with any springboard school or elevate school in the state,
+198 regardless of location.
+199 (3)(a) The state board shall:
+200 (i) review a proposal submitted for approval under Section 53E-5-303 or 53E-5-304
+- 6 -
+
+12-15 13:34 S.B. 81
+201 no later than 30 days after the day on which the proposal is submitted;
+202 (ii) review a school improvement plan submitted for approval under Subsection
+203 53E-5-303(7)(b) or under Subsection 53E-5-304(9)(b) within 30 days of
+204 submission; and
+205 (iii) approve a school improvement plan that:
+206 (A) is timely;
+207 (B) is well-developed; and
+208 (C) meets the criteria described in Subsection 53E-5-303(5).
+209 (b) The state board may not approve a school improvement plan that is not aligned with
+210 the needs assessment conducted under Section 53E-5-302.
+211 (4)(a) Subject to legislative appropriations, when a school improvement plan is approved
+212 by the state board, the state board shall distribute funds to each LEA governing board
+213 with a springboard school or elevate school to carry out the provisions of Sections
+214 53E-5-303 and 53E-5-304.
+215 (b) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the
+216 state board shall make rules establishing a distribution method and allowable uses of
+217 the funds described in Subsection (4)(a).
+218 (5) The state board shall:
+219 (a) monitor and assess progress toward the goals, benchmarks and timetable in each
+220 school improvement plan;[ and]
+221 (b) act as a liaison between a local school board, springboard school or elevate school,
+222 and continuous improvement expert[. ] ;
+223 (c) actively monitor a school that meets the exit criteria for a springboard school or
+224 elevate school described in Subsection 53E-5-306(2)(a) during the four-year cycle
+225 described in Subsection 53E-5-302(1) following the school's improvement and exit to
+226 ensure successful and continued improvement, including early-warning metrics that
+227 could trigger additional intervention; and
+228 (d) identify continuous improvement experts whose contracted springboard or elevate
+229 schools:
+230 (i) sustain the school's performance improvements or continue to improve after
+231 meeting exit criteria; or
+232 (ii) decline in performance after meeting exit criteria.
+233 (6)(a) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act,
+234 the state board shall make rules to establish an appeals process for:
+- 7 -
+
+S.B. 81 12-15 13:34
+235 (i) a springboard district school or elevate district school that is not granted approval
+236 from the district school's local school board under Subsection 53E-5-303(7)(b);
+237 (ii) a springboard charter school or elevate charter school that is not granted approval
+238 from the charter school's charter school governing board under Subsection
+239 53E-5-304(9)(b); and
+240 (iii) a local school board or charter school governing board that is not granted
+241 approval from the state board under Subsection (3)(a) or (b).
+242 (b) The state board shall ensure that rules made under Subsection (6)(a) require an
+243 appeals process described in:
+244 (i) Subsections (6)(a)(i) and (ii) to be resolved on or before July 1 of the initial
+245 remedial year; and
+246 (ii) Subsection (6)(a)(iii) to be resolved on or before August 15 of the initial remedial
+247 year.
+248 (7) Except as provided in Subsection (8), if the amount is approved by the state board in an
+249 open meeting, the state board may use a portion of the funds appropriated by the
+250 Legislature to carry out the provisions of this part for:
+251 (a) administration; or
+252 (b) other school improvement supports for all public schools, including for data
+253 resources.
+254 (8) For the 2020-21, 2021-22, and 2022-23 school years, if the state board approves the use
+255 in an open meeting, the state board may use funds the Legislature appropriated in prior
+256 years to carry out the provisions of this part:
+257 (a) for administration;
+258 (b) up to $1,000,000 to contract with a provider, through a request for proposals process,
+259 to pilot complementary approaches to school improvement that draw on community
+260 resources and engagement; and
+261 (c) to analyze the effectiveness of supports provided:
+262 (i) under this part; and
+263 (ii) by other school improvement programs.
+264 Section 4. Section 53E-5-306 is amended to read:
+265 53E-5-306 . Implications for failing to improve school performance.
+266 (1) As used in this section, "high performing charter school" means the same as that term is
+267 defined in Section 53G-5-502.
+268 (2)(a) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act,
+- 8 -
+
+12-15 13:34 S.B. 81
+269 the state board shall make rules establishing:
+270 (i) the final remedial year for a cohort;
+271 (ii) exit criteria for a springboard school or elevate school that is based on student
+272 achievement and school performance rather than the school's ranking in
+273 comparison with other peer schools in a given year or range of years;
+274 (iii) criteria for granting a school an extension as described in Subsection (3); and
+275 (iv) implications for a springboard school that does not meet exit criteria after the
+276 school's final remedial year or the last school year of the extension period
+277 described in Subsection (3).
+278 (b) In establishing exit criteria for a springboard school, the state board shall:
+279 (i) determine for each springboard school the number of points awarded under the
+280 school accountability system that represent a substantive improvement over the
+281 number of points awarded under the school accountability system in the school
+282 year immediately preceding the initial remedial year; and
+283 (ii) establish a method to provide a target for each springboard school.
+284 (c) The state board shall through a competitively awarded contract engage a third party
+285 with expertise in school accountability and assessments to[ ] :
+286 (i) verify the exit criteria adopted under [Subsections (2)(a)(i) and (ii).] Subsection
+287 (2)(a)(ii); and
+288 (ii) certify that a school that meets the exit criteria genuinely improves rather than
+289 statistically ranks differently based on the performance of other peer schools.
+290 (3)(a) A springboard school may petition the state board for an extension to continue
+291 school improvement efforts for up to two years if the springboard school does not
+292 meet the exit criteria established by the state board as described in Subsection (2).
+293 (b) A school that has been granted an extension under this Subsection (3) is eligible for
+294 continued funding under Section 53E-5-305.
+295 (4) If a springboard school does not meet exit criteria after the school's final remedial year
+296 or the last school year of the extension period, the state board may intervene by:
+297 (a) restructuring a district school, which may include:
+298 (i) contract management; or
+299 (ii) conversion to a charter school;
+300 (b) restructuring a charter school by:
+301 (i) terminating a school's charter agreement;
+302 (ii) closing a charter school; or
+- 9 -
+
+S.B. 81 12-15 13:34
+303 (iii) transferring operation and control of the charter school to:
+304 (A) a high performing charter school; or
+305 (B) the school district in which the charter school is located; or
+306 (c) other appropriate action as determined by the state board.
+307 Section 5. Effective Date.
+308 This bill takes effect on July 1, 2027.
+- 10 -

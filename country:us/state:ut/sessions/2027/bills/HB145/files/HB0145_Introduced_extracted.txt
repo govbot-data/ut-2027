@@ -1,0 +1,2092 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-22 14:41 H.B. 145
+1 Surveillance Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Drew Howells
+Senate Sponsor:
+2
+3 LONG TITLE
+4 General Description:
+5 This bill modifies provisions relating to government use of surveillance systems and
+6 surveillance data.
+7 Highlighted Provisions:
+8 This bill:
+9 ▸ defines terms;
+1 0 ▸ establishes requirements and restrictions for government use of certain surveillance
+11 systems and related data;
+1 2 ▸ establishes requirements for accessing, retaining, sharing, and deleting surveillance data;
+1 3 ▸ establishes warrant requirements and exceptions to gain access to or share certain
+14 surveillance data;
+1 5 ▸ modifies requirements relating to government acquisition and use of surveillance data
+16 from other entities;
+1 7 ▸ establishes requirements for surveillance system vendors and contracts;
+1 8 ▸ establishes requirements for auditing, reporting, oversight, and public disclosure
+19 regarding government use of certain surveillance systems;
+2 0 ▸ creates a pilot program that allows a limited number of law enforcement agencies to
+21 retain surveillance data for an extended period;
+2 2 ▸ establishes enforcement provisions, penalties, and remedies for violations;
+2 3 ▸ modifies provisions relating to biometric surveillance and facial recognition;
+2 4 ▸ repeals provisions relating to automatic license plate reader systems; and
+2 5 ▸ makes technical and conforming changes.
+26 Money Appropriated in this Bill:
+27 None
+28 Other Special Clauses:
+29 None
+30 Utah Code Sections Affected:
+H.B.
+145
+
+H.B. 145 12-22 14:41
+31 AMENDS:
+32 53G-8-805, as last amended by Laws of Utah 2026, Chapter 170
+33 63G-2-305, as last amended by Laws of Utah 2026, Chapter 370
+34 63G-7-301, as last amended by Laws of Utah 2025, First Special Session, Chapter 9
+35 72-1-212, as last amended by Laws of Utah 2025, Chapter 452
+36 77-23d-102, as last amended by Laws of Utah 2024, Chapter 216
+37 77-23d-106, as enacted by Laws of Utah 2024, Chapter 216
+38 77-23e-102, as last amended by Laws of Utah 2025, First Special Session, Chapter 9
+39 77-23e-103, as enacted by Laws of Utah 2021, Chapter 200
+40 ENACTS:
+41 63A-19-701, Utah Code Annotated 1953
+42 63A-19-702, Utah Code Annotated 1953
+43 63A-19-703, Utah Code Annotated 1953
+44 63A-19-704, Utah Code Annotated 1953
+45 63A-19-705, Utah Code Annotated 1953
+46 63A-19-706, Utah Code Annotated 1953
+47 63A-19-707, Utah Code Annotated 1953
+48 63A-19-708, Utah Code Annotated 1953
+49 63A-19-709, Utah Code Annotated 1953
+50 63A-19-710, Utah Code Annotated 1953
+51 63A-19-711, Utah Code Annotated 1953
+52 63A-19-712, Utah Code Annotated 1953
+53 63A-19-713, Utah Code Annotated 1953
+54 63A-19-714, Utah Code Annotated 1953
+55 63A-19-717, Utah Code Annotated 1953
+56 RENUMBERS AND AMENDS:
+57 63A-19-715, (Renumbered from 41-6a-2005, as last amended by Laws of Utah 2023,
+58 Chapter 524)
+59 63A-19-716, (Renumbered from 41-6a-2006, as last amended by Laws of Utah 2023,
+60 Chapter 524)
+61 REPEALS:
+62 41-6a-2001, as enacted by Laws of Utah 2013, Chapter 447
+63 41-6a-2002, as last amended by Laws of Utah 2024, Chapter 251
+64 41-6a-2003, as last amended by Laws of Utah 2025, First Special Session, Chapter 9
+- 2 -
+
+12-22 14:41 H.B. 145
+65 41-6a-2004, as last amended by Laws of Utah 2023, Chapter 524
+66
+67 Be it enacted by the Legislature of the state of Utah:
+68 Section 1. Section 53G-8-805 is amended to read:
+69 53G-8-805 . Panic alert device -- Security cameras -- Key box.
+70 (1) As used in this section:
+71 (a) "Universal access key box" means a UL Standard 1037 compliant secure container
+72 designed to store and protect emergency access keys and devices.
+73 (b) "Emergency responder" means law enforcement, fire service, or emergency medical
+74 personnel authorized by local authorities to respond to school emergencies.
+75 (2) In accordance with the results of the school safety needs assessment described in
+76 Section 53G-8-701.5, an LEA shall provide the following with a wearable panic alert
+77 device that shall communicate directly with public safety answering points:
+78 (a) the lead teacher in each classroom; and
+79 (b) beginning July 1, 2027, the appropriate school safety personnel described in
+80 Subsection 53G-8-701.5(2).
+81 (3) An LEA shall ensure, before the school year begins, all school building personnel
+82 receive training on the protocol and appropriate use of the panic alert device described in
+83 Subsection (2).
+84 (4) An LEA shall:
+85 (a) ensure all security cameras within a school building are accessible by:
+86 (i) a local law enforcement agency; and
+87 (ii) public safety answering points;
+88 (b) coordinate with a local law enforcement agency to establish appropriate access
+89 protocols; and
+90 (c) physically mark all hallways and doorways consistent with the incident response
+91 method or system the state security chief creates.
+92 (5) A school building shall include universal access key boxes that:
+93 (a) are installed at main entry points;
+94 (b) contain master keys and access devices providing complete access to all areas of the
+95 school;
+96 (c) are accessible only to authorized emergency responders;
+97 (d) are electronically monitored for tampering; and
+98 (e) are weather-resistant and vandal-resistant.
+- 3 -
+
+H.B. 145 12-22 14:41
+99 (6) An LEA shall:
+100 (a) maintain universal access key boxes by:
+101 (i) conducting quarterly inspections;
+102 (ii) updating contents within 24 hours of any lock or access control changes;
+103 (iii) maintaining current key and access device inventories;
+104 (iv) documenting all inspections and updates; and
+105 (v) immediately replacing any damaged or malfunctioning boxes;
+106 (b) coordinate with local emergency responders to:
+107 (i) determine optimal box placement;
+108 (ii) establish access protocols;
+109 (iii) maintain current emergency contact information; and
+110 (iv) conduct annual reviews of box usage and effectiveness; and
+111 (c) include universal access key box locations and protocols in:
+112 (i) school emergency response plans;
+113 (ii) building schematic diagrams provided to emergency responders; and
+114 (iii) school safety and security training materials.
+115 (7) The state board shall:
+116 (a) establish standards for:
+117 (i) box installation and placement;
+118 (ii) access control and monitoring;
+119 (iii) maintenance schedules; and
+120 (iv) compliance verification;
+121 (b) in direct coordination with the state security chief, ensure new construction or major
+122 remodeling of a school building shall include the installation of automated external
+123 defibrillators in appropriate locations as the state board determines; and
+124 (c) provide technical assistance to LEAs implementing this section.
+125 (8) Nothing in this section:
+126 (a) affects requirements for fire department key boxes under applicable building or fire
+127 codes; or
+128 (b) restricts additional security measures implemented by LEAs that exceed these
+129 requirements.
+130 (9) This section is not subject to the restrictions in Section [41-6a-2003] 63A-19-702.
+131 Section 2. Section 63A-19-701 is enacted to read:
+132 Part 7. Enhanced Surveillance Systems
+- 4 -
+
+12-22 14:41 H.B. 145
+133 63A-19-701 . Definitions.
+134 As used in this part:
+135 (1) "Aggregate data" means information that:
+136 (a) is combined so that the information does not identify, describe, or permit the
+137 recognition of a particular individual, vehicle, or device; and
+138 (b) does not contain a persistent identifier, including a hashed or pseudonymous
+139 identifier, that permits the individual, vehicle, or device described in Subsection (1)(a)
+140 to be recognized over time.
+141 (2) "Alert" means a notification that an enhanced surveillance system generates when
+142 covered data matches information on a hotlist.
+143 (3)(a) "Automatic license plate reader system" means a system of one or more mobile or
+144 fixed cameras used in combination with computer algorithms to convert an image of
+145 a license plate into computer-readable data.
+146 (b) "Automatic license plate reader system" includes software, a database, a network, or
+147 a platform used to store, search, analyze, or share automatic license plate reader data.
+148 (4)(a) "Covered data" means information captured, generated, recognized, resolved,
+149 stored, or derived by an enhanced surveillance system, regardless of form, location,
+150 holder, contractual characterization, or claimed proprietary status.
+151 (b) "Covered data" includes:
+152 (i) an image, video, audio recording, date, time, location, sensor reading, or other
+153 information captured by an enhanced surveillance system in connection with an
+154 identifier;
+155 (ii) an enhanced surveillance system's:
+156 (A) raw footage;
+157 (B) metadata; and
+158 (C) alert, match, inference, score, report, profile, model, analysis, compilation, or
+159 other derived output; and
+160 (iii) information generated by correlating information described in Subsections
+161 (4)(b)(i) and (ii) with another source.
+162 (5) "Data broker" means a business that knowingly collects and sells, licenses, or provides
+163 access to personal data concerning an individual with whom the business does not have
+164 a direct relationship.
+165 (6)(a) "Enhanced surveillance system" means a system, device, software, or service that
+166 automatically or semi-automatically:
+- 5 -
+
+H.B. 145 12-22 14:41
+167 (i) captures, generates, recognizes, or resolves an identifier of:
+168 (A) an individual;
+169 (B) a vehicle; or
+170 (C) a device; and
+171 (ii) records the identifier described in Subsection (6)(a)(i) in a form that permits the
+172 identifier to be:
+173 (A) recognized on a later, separate occasion; or
+174 (B) correlated across times or locations.
+175 (b) "Enhanced surveillance system" includes:
+176 (i) a system that detects or tracks a device by a wireless, Bluetooth, Wi-Fi,
+177 radio-frequency identification, cellular, or other signal or network identifier;
+178 (ii) an automatic license plate reader system; and
+179 (iii) a system that identifies or distinguishes a vehicle by make, model, color, decal,
+180 sticker, rack, modification, damage, or another identifier.
+181 (c) "Enhanced surveillance system" does not include:
+182 (i) a camera, recorder, or body-worn camera that:
+183 (A) captures images or sounds without automated or semi-automated
+184 identification of the captured images or sounds; and
+185 (B) is not connected to a shared surveillance network;
+186 (ii) a system in which an individual knowingly presents an identifier for the purpose
+187 of access control, authentication, payment, or device unlock;
+188 (iii) a medical device used solely for diagnosis, treatment, or to monitor a consenting
+189 patient;
+190 (iv) a system used solely to detect or prevent malicious software, unauthorized
+191 network access, or other cybersecurity threats, if the system does not track the
+192 physical movements of an individual; or
+193 (v) a system used solely to count individuals or vehicles if the system:
+194 (A) does not retain an image or identifier; and
+195 (B) cannot recognize the same individual, vehicle, or device on a later occasion.
+196 (7) "Government entity" means the same as that term is defined in Section 77-23e-102.
+197 (8) "Hotlist" means a list of license plates or vehicles that an automatic license plate reader
+198 system compares against automatic license plate reader data to generate an alert.
+199 (9) "Law enforcement agency" means the same as that term is defined in Section 53-1-102.
+200 (10) "Non-Utah government entity" means an entity of:
+- 6 -
+
+12-22 14:41 H.B. 145
+201 (a) another state government;
+202 (b) the federal government; or
+203 (c) the government of another country.
+204 (11) "Shared surveillance network" means a database, platform, service, or arrangement in
+205 which covered data from systems operated by or for more than one owner is pooled,
+206 stored together, cross-searchable, or made available to a person other than the owner,
+207 including through a national, regional, multijurisdictional, or cross-customer lookup
+208 feature.
+209 (12) "Vendor" means a person that sells, leases, licenses, hosts, maintains, services, or
+210 processes an enhanced surveillance system or covered data for another person and the
+211 person's employees, agent's affiliates, and subprocessors.
+212 (13) "Warrant" means a search warrant issued in accordance with Rule 40 of the Utah Rules
+213 of Criminal Procedure or an equivalent warrant issued by a federal court or a court of
+214 another state.
+215 Section 3. Section 63A-19-702 is enacted to read:
+216 63A-19-702 . Authorized government uses -- Access documentation -- Prohibited
+217 purposes.
+218 (1) Except as otherwise provided in this section, a government entity may use an enhanced
+219 surveillance system or process covered data only:
+220 (a) if the government entity is a law enforcement agency and is using the enhanced
+221 surveillance system or covered data:
+222 (i) as part of an active criminal investigation in which:
+223 (A) a law enforcement officer has documented reasonable suspicion that a crime is
+224 being or has been committed;
+225 (B) the suspected criminal activity described in Subsection (1)(a)(i)(A) may be
+226 connected to an individual, vehicle, device, or location; and
+227 (C) the law enforcement agency's use of the enhanced or covered data is limited to
+228 the individual, vehicle, device, or location described in Subsection (1)(a)(i)(B);
+229 (ii) to apprehend an individual who is the subject of an outstanding arrest warrant;
+230 (iii) to locate a missing or endangered individual; or
+231 (iv) to locate a stolen vehicle or other stolen property;
+232 (b) if the government entity is a law enforcement agency and is using the enhanced
+233 surveillance system or covered data to access the Utah Criminal Justice Information
+234 System to:
+- 7 -
+
+H.B. 145 12-22 14:41
+235 (i) verify valid vehicle registration;
+236 (ii) confirm vehicle identification;
+237 (iii) verify insurance information; or
+238 (iv) identify a stolen vehicle;
+239 (c) to enforce state or local parking laws or regulate the use of a parking facility;
+240 (d) to control access to a secure area;
+241 (e) to collect an electronic toll in accordance with Section 72-6-118;
+242 (f) to enforce motor-carrier law;
+243 (g) by a public transit district, if limited to aggregate data:
+244 (i) to assess parking needs; or
+245 (ii) to conduct travel-pattern analysis;
+246 (h) by an institution of higher education described in Section 53H-1-102, if limited to
+247 aggregate data:
+248 (i) for a purpose described in Subsections (1)(a) through (d); or
+249 (ii) for research or education;
+250 (i) by the Utah Inland Port Authority, if limited to aggregate data, within a project area
+251 to improve supply-chain efficiency or the movement of goods;
+252 (j) by a government-owned international airport for traffic control, parking, security, or
+253 similar operations on the airport campus; or
+254 (k) if limited to aggregate data, to measure traffic volume, vehicle counts, or visitor use
+255 of a park or recreation area.
+256 (2) A government entity that collects covered data through an authorized purpose described
+257 in Subsection (1) shall retain the covered data in a system that:
+258 (a)(i) is on a server owned by the government entity or the state; or
+259 (ii) is on a server not owned by the government entity or the state if:
+260 (A) the government entity exclusively holds and controls the encryption keys;
+261 (B) the vendor who owns the server cannot access unencrypted covered data
+262 unless the government entity authorizes the specific access;
+263 (C) each vendor access of the covered data is individually authenticated and
+264 logged; and
+265 (D) the server environment complies with industry-accepted cybersecurity
+266 standards; and
+267 (b) requires:
+268 (i) a user to be individually authenticated before accessing the system;
+- 8 -
+
+12-22 14:41 H.B. 145
+269 (ii) a user to provide a specific authorized purpose described in Subsection (1) before
+270 accessing the system; and
+271 (iii) if a user is seeking to access the system to investigate a criminal offense under
+272 Subsection (1)(a), the user to:
+273 (A) enter an investigation case number or incident number; and
+274 (B) indicate whether a warrant has been obtained if a warrant is required under
+275 Section 63A-19-703.
+276 (3) A government entity may not authorize a vendor or another person acting on the
+277 government entity's behalf to take an action that the government entity may not take
+278 under this part.
+279 Section 4. Section 63A-19-703 is enacted to read:
+280 63A-19-703 . Access and data retention schedule -- Preservation -- Aggregate
+281 data.
+282 (1)(a) Except as provided in Subsections (7), 63A-19-704(2), 63A-19-704(3), and
+283 63A-19-713(5), and Section 63A-19-712, a government entity that collects covered
+284 data through an authorized purpose described in Subsection 63A-19-702(1) may:
+285 (i) access the covered data for the first seven consecutive days after the day on which
+286 the covered data was collected to accomplish the authorized purpose for which the
+287 covered data was collected;
+288 (ii) only provide access to the covered data to another government entity during the
+289 seven-day period described in Subsection (1)(a)(i) if the other government entity
+290 certifies that the government entity will only access the covered data for an
+291 authorized purpose described in Subsection 63A-19-702(1); and
+292 (iii) for a non-Utah government entity, only provide the information described in
+293 Subsection (3) if the non-Utah government entity complies with the requirements
+294 described in Subsection (3).
+295 (b) On the day after the seven-day period described in Subsection (1)(a)(i) has expired,
+296 the government entity that collected the covered data shall:
+297 (i) retain the covered data in a restricted and encrypted environment under the
+298 government entity's exclusive control;
+299 (ii) only access, or allow another government entity to access, the covered data if the
+300 government entity or other government entity:
+301 (A) obtains a warrant; or
+302 (B) is acting in accordance with an exception described in Subsection (2); and
+- 9 -
+
+H.B. 145 12-22 14:41
+303 (iii) for a non-Utah government entity, only provide the information described in
+304 Subsection (3) if the non-Utah government entity complies with the requirements
+305 described in Subsection (3).
+306 (c) Except as provided in Subsection (4) and Section 63A-19-712, 21 days after the day
+307 on which the covered data is collected, the government entity that collected the
+308 covered data shall permanently and unrecoverably delete the covered data, including
+309 each vendor and backup copy.
+310 (2)(a) A government entity may access covered data, allow another government entity to
+311 access covered data, or provide information to a non-Utah government entity under
+312 Subsection (3), without obtaining a warrant required under Subsection (1)(b)(ii) or
+313 (3)(b)(i), if:
+314 (i) an emergency situation exists that involves imminent danger of death or serious
+315 physical injury to an individual; and
+316 (ii) the government entity determines that the access or providing of information is
+317 necessary to prevent the individual's death or serious physical injury.
+318 (b)(i) A government entity accessing covered data or providing information under
+319 Subsection (2)(a) shall obtain or, if applicable, require the other government entity
+320 or non-Utah government entity to obtain, a warrant no later than 48 hours after
+321 accessing the covered data.
+322 (ii) If a government entity or non-Utah government entity fails to obtain a warrant
+323 that is required under Subsection (2)(b)(i):
+324 (A) the government entity shall immediately ensure that any information obtained
+325 or derived from the covered data is deleted; and
+326 (B) any information obtained or derived from the covered data may not be used in
+327 any administrative, criminal, or civil proceeding.
+328 (3)(a) A non-Utah government entity may not obtain direct access to covered data under
+329 Subsection (1)(a) or (b).
+330 (b) Within the timelines described in Subsections (1)(a) and (b), a non-Utah government
+331 entity may request an analysis of covered data, and a summary of the analysis that
+332 does not include the underlying covered data, from a government entity that owns
+333 covered data if the non-Utah government entity:
+334 (i)(A) provides a warrant to the government entity; or
+335 (B) certifies that no warrant is required in accordance with Subsection (2)(a); and
+336 (ii) additionally certifies that the non-Utah government entity's request concerns
+- 10 -
+
+12-22 14:41 H.B. 145
+337 conduct that:
+338 (A) if committed in this state would constitute a felony or a class A misdemeanor
+339 involving harm or risk of harm to an individual;
+340 (B) is part of a pattern of criminal activity; or
+341 (C) concerns an imminent threat to public safety.
+342 (4) Subject to Subsection (5), a government entity shall retain covered data after the period
+343 described in Subsection (1)(c) if the covered data is:
+344 (a) required to be retained for a longer period in accordance with a warrant;
+345 (b) evidence of a criminal offense; or
+346 (c) evidence in a specific enforcement action or civil action.
+347 (5) A government entity required to retain covered data under Subsection (4) shall:
+348 (a) store the covered data separately from the database in which the enhanced
+349 surveillance system stores covered data; and
+350 (b)(i) for covered data described in Subsection (4)(a), retain the covered data only for
+351 the period described in the warrant;
+352 (ii) for covered data described in Subsection (4)(b):
+353 (A) retain the covered data as evidence in accordance with Title 77, Chapter 11c,
+354 Retention of Evidence; and
+355 (B) delete the covered data if a law enforcement agency or prosecuting attorney
+356 determines that the covered data no longer needs to be retained as evidence
+357 under Title 77, Chapter 11c, Retention of Evidence; or
+358 (iii) for covered data described in Subsection (4)(c), retain the data only for the time
+359 reasonably necessary to accomplish the purpose of the specific enforcement action
+360 or civil action.
+361 (6)(a) A government entity may retain aggregate data for planning or statistical purposes
+362 if the government entity:
+363 (i) irreversibly de-identifies the covered data; and
+364 (ii) documents the method used to irreversibly de-identify the data.
+365 (b) Covered data may not be retained as aggregate data under Subsection (6)(a) if the
+366 covered data retains an identifier that permits recognition of any individual, vehicle,
+367 or device.
+368 (7) Notwithstanding Subsection (1), toll records collected under Section 72-6-118 may be
+369 retained for the period reasonably necessary to collect a toll or penalty, but may not be
+370 used for another purpose without a warrant.
+- 11 -
+
+H.B. 145 12-22 14:41
+371 (8) A government entity that, on May 5, 2027, retains covered data that the government
+372 entity is not permitted to retain under this section shall delete the covered data on or
+373 before July 1, 2027.
+374 Section 5. Section 63A-19-704 is enacted to read:
+375 63A-19-704 . Prohibited uses of enhanced surveillance systems and covered data.
+376 (1) As used in this section:
+377 (a) "Biometric surveillance information" means the same as that term is defined in
+378 Section 77-23d-102.
+379 (b) "Facial recognition comparison" means the same as that term is defined in Section
+380 77-23e-102.
+381 (c) "Generalized surveillance analysis" means an analysis of covered data, regardless of
+382 when the covered data was collected, that uses:
+383 (i) a search designed to identify every individual, vehicle, or device present at a
+384 specific location or within a specific geographic area during a specified period; or
+385 (ii) mass identification of individuals, vehicles, or devices present at a location.
+386 (d) "Individualized movement analysis" means an analysis of covered data, regardless of
+387 when the covered data was collected, that:
+388 (i) identifies individuals, vehicles, or devices that repeatedly travel together or appear
+389 at the same locations at approximately the same times;
+390 (ii) identifies relationships or connections among individuals, vehicles, or devices
+391 based on covered data;
+392 (iii) creates a persistent profile or fingerprint to track an individual or vehicle across
+393 locations; or
+394 (iv) creates a pattern-of-life or movement-history analysis of an individual, vehicle,
+395 or device.
+396 (2) A government entity may not conduct a generalized surveillance analysis at any time.
+397 (3) A government entity may not conduct an individualized movement analysis at any time
+398 unless the government entity:
+399 (a) is a law enforcement agency;
+400 (b) is seeking to conduct the individualized movement analysis within 21 days after the
+401 day on which the covered data underlying the individualized movement analysis was
+402 collected; and
+403 (c)(i) obtains a warrant that describes with particularity:
+404 (A) the individual, vehicle, or device that is the subject of the requested
+- 12 -
+
+12-22 14:41 H.B. 145
+405 individualized movement analysis;
+406 (B) the date range and geographic scope of the individualized movement analysis;
+407 and
+408 (C) the offense or imminent public-safety threat under investigation; or
+409 (ii) is acting in accordance with an exception described in Subsection (4)(a).
+410 (4)(a) A law enforcement agency may conduct an individualized movement analysis
+411 without obtaining a warrant required under Subsection (3)(c)(i) if:
+412 (i) an emergency situation exists that involves imminent danger of death or serious
+413 physical injury to an individual; and
+414 (ii) the law enforcement agency determines that the individualized movement
+415 analysis is necessary to prevent the individual's death or serious physical injury.
+416 (b)(i) A law enforcement agency conducting an individualized movement analysis
+417 under Subsection (4)(a) shall obtain a warrant no later than 48 hours after the law
+418 enforcement agency conducts the individualized movement analysis.
+419 (ii) If a law enforcement agency fails to obtain a warrant that is required under
+420 Subsection (4)(b)(i):
+421 (A) the law enforcement agency shall immediately delete and irretrievably destroy
+422 the results of the individualized movement analysis and any derivative
+423 information; and
+424 (B) the results of the individualized movement analysis and any derivative
+425 information may not be used in any administrative, criminal, or civil
+426 proceeding.
+427 (5) A government entity may not use an enhanced surveillance system or covered data:
+428 (a) to obtain biometric surveillance information or to conduct a facial recognition
+429 comparison;
+430 (b) for a personal purpose;
+431 (c) to target an individual solely on the individual's actual or perceived immigration
+432 status;
+433 (d) to enforce religious, academic, employment, or other noncriminal private discipline;
+434 (e) to target an individual solely because the individual engaged in constitutionally
+435 protected activity;
+436 (f) to identify an individual seeking or providing health care that is lawful in this state;
+437 (g) to enforce a law of another state when the conduct is lawful in this state; or
+438 (h) for any other purpose not described in Subsection 63A-19-702(1).
+- 13 -
+
+H.B. 145 12-22 14:41
+439 (6) A government entity or vendor may not contribute covered data to, or connect an
+440 enhanced surveillance system to, a national, regional, multi-state, multijurisdictional, or
+441 cross-customer aggregation service or search feature.
+442 Section 6. Section 63A-19-705 is enacted to read:
+443 63A-19-705 . Ownership and control -- Vendor contracts.
+444 (1) Beginning January 1, 2029, a government entity that operates an enhanced surveillance
+445 system:
+446 (a) may only enter, renew, or extend a contract with a vendor, including any automatic
+447 contract renewals or extensions, if the contract provides that the government entity:
+448 (i) owns the enhanced surveillance system's hardware; and
+449 (ii) exclusively owns and controls all covered data generated by or for the
+450 government entity, including raw footage, metadata, alerts, and every derived
+451 output, analysis, profile, and model; and
+452 (b) may not enter, renew, or extend a contract with a vendor, including any automatic
+453 contract renewals or extensions, that allows the vendor to:
+454 (i) acquire an ownership interest, license, lien, possessory interest, or other
+455 independent right in the hardware of an enhanced surveillance system or covered
+456 data, regardless of a contract, terms of service, click-through term, license, or
+457 other agreement; and
+458 (ii) except as provided in Subsection (3), use, sell, disclose, aggregate, repurpose, or
+459 train on covered data.
+460 (2) A vendor may process or analyze covered data on a government entity's behalf only:
+461 (a) for an authorized purpose expressly stated in the contract that complies with the
+462 purposes described in Subsection 63A-19-702(1); and
+463 (b) in accordance with the government entity's documented instructions and this part.
+464 (3) In addition to the requirement described in Subsection (1), beginning January 1, 2029,
+465 each contract that a government entity enters into regarding an enhanced surveillance
+466 system or covered data shall:
+467 (a) specify the authorized purpose for the use of the enhanced surveillance system and
+468 covered data and prohibit all other uses;
+469 (b) identify each subprocessor and require advance written approval before adding or
+470 replacing a subprocessor;
+471 (c) require encryption for covered data at all times;
+472 (d) provide the government entity with exclusive control of encryption keys;
+- 14 -
+
+12-22 14:41 H.B. 145
+473 (e) require notice to the government entity and the office no later than 72 hours after
+474 discovery of a suspected or confirmed breach or unauthorized access;
+475 (f) grant the government entity, the office, and the Office of the Legislative Auditor
+476 General audit and testing rights;
+477 (g) identify each storage location for covered data, backup processes, and
+478 backup-deletion cycles;
+479 (h) require return and certified destruction of covered data at the termination of the
+480 contract;
+481 (i) require compliance with retention, deletion, audit-log, notice, and security duties;
+482 (j) prohibit sale, disclosure, pooling, cross-customer search, artificial intelligence
+483 training, and independent vendor use;
+484 (k) require the vendor to cooperate with investigations and individual-notice obligations;
+485 (l) require a vendor to delete any covered data in a manner that makes the data
+486 unrecoverable when required under this part and, upon request, certify the deletion in
+487 writing; and
+488 (m) provide termination, indemnification, financial penalties, and other remedies for
+489 violations.
+490 (4)(a) Beginning January 1, 2029, the Division of Purchasing and General Services, in
+491 consultation with the Division of Technology Services and the office, shall establish
+492 a cooperative contract for enhanced surveillance systems and services that
+493 incorporates the standard terms adopted under this section.
+494 (b) Beginning July 1, 2029, a government entity may acquire or renew an enhanced
+495 surveillance system or service only through the cooperative contract described in
+496 Subsection (4)(a), unless the chief privacy officer determines in writing that an
+497 alternative contract provides equal or greater protection.
+498 Section 7. Section 63A-19-706 is enacted to read:
+499 63A-19-706 . Government access to covered data held by another person.
+500 (1) As used in this section:
+501 (a) "Biometric data" means data derived from a biometric identifier.
+502 (b)(i) "Biometric identifier" means a unique measurable biological, physical, or
+503 behavioral characteristic of an individual that can be used to identify the
+504 individual.
+505 (ii) "Biometric identifier" includes:
+506 (A) an individual's fingerprint;
+- 15 -
+
+H.B. 145 12-22 14:41
+507 (B) an individual's voiceprint;
+508 (C) an individual's retinal or iris pattern;
+509 (D) the measurement, pattern, contour, or other characteristic of an individual's
+510 face;
+511 (E) an individual's gait pattern; and
+512 (F) a biological sample.
+513 (c)(i) "Biological sample" means any human material known to contain DNA.
+514 (ii) "Biological sample" includes:
+515 (A) hair;
+516 (B) fingernails;
+517 (C) semen;
+518 (D) vaginal fluids;
+519 (E) tissue;
+520 (F) blood;
+521 (G) urine;
+522 (H) skin; or
+523 (I) saliva.
+524 (2) A government entity may not purchase, acquire, license, receive, access, or use covered
+525 data, precise geolocation data, movement data, biometric identifiers, or biometric data in
+526 the possession of a private person unless the government entity:
+527 (a)(i) is investigating:
+528 (A) a felony; or
+529 (B) a class A misdemeanor that involves harm or a risk of harm to a person; and
+530 (ii) obtains a warrant; or
+531 (b) is acting in accordance with an exception described in Subsection (4)(a).
+532 (3) A government entity may not receive, access, or use covered data, precise geolocation
+533 data, movement data, biometric identifiers, or biometric data in the possession of a
+534 non-Utah government entity unless:
+535 (a) the non-Utah government entity obtained the covered data, precise geolocation data,
+536 movement data, biometric identifiers, or biometric data in accordance with a warrant;
+537 (b) the government entity obtains a warrant that allows the government entity to receive,
+538 access, or use the covered data, precise geolocation data, movement data, biometric
+539 identifiers, or biometric data;
+540 (c) the receipt, accessing, or use of the covered data, precise geolocation data, movement
+- 16 -
+
+12-22 14:41 H.B. 145
+541 data, biometric identifiers, or biometric data by the government entity is required by
+542 federal law or federal court order; or
+543 (d) the government entity is acting in accordance with an exception described in
+544 Subsection (4)(a).
+545 (4)(a) A government entity may purchase, acquire, license, receive, access, or use
+546 covered data, precise geolocation data, movement data, biometric identifiers, or
+547 biometric data in the possession of a private person or non-Utah government entity
+548 without a warrant required under Subsection (2)(a) or (3) if:
+549 (i)(A) an emergency situation exists that involves imminent danger of death or
+550 serious physical injury to an individual; and
+551 (B) the government entity has determined that the purchasing, acquiring,
+552 licensing, receiving, accessing, or use of the covered data, precise geolocation
+553 data, movement data, biometric identifiers, or biometric data, is necessary to
+554 prevent the death or serious physical injury to an individual described in
+555 Subsection (4)(a)(i)(A);
+556 (ii) purchasing, acquiring, licensing, receiving, accessing, or using the covered data,
+557 precise geolocation data, movement data, biometric identifiers, or biometric data,
+558 is necessary to identify an individual who is:
+559 (A) deceased;
+560 (B) incapacitated; or
+561 (C) at risk and not able to provide the government entity with the individual's
+562 identity; or
+563 (iii) in the case of a private person, the private person voluntarily discloses covered
+564 data, precise geolocation data, movement data, biometric identifiers, or biometric
+565 data that is related to a crime occurring on premises the private person owns or
+566 controls if:
+567 (A) the person is a victim of, or witness to, the crime;
+568 (B) the disclosure is limited to the specific incident described in Subsection
+569 (4)(a)(iii)(A); and
+570 (C) the receiving government entity documents the source, date, scope, and
+571 purpose of the disclosure.
+572 (b)(i) Except as provided in Subsection (4)(b)(ii), if a government entity obtains
+573 covered data, precise geolocation data, movement data, biometric identifiers, or
+574 biometric data, under Subsection (4)(a), the government entity shall permanently
+- 17 -
+
+H.B. 145 12-22 14:41
+575 destroy the covered data, precise geolocation data, movement data, biometric
+576 identifiers, or biometric data, within 72 hours from the time when the government
+577 entity obtained the covered data, precise geolocation data, movement data,
+578 biometric identifiers, or biometric data.
+579 (ii) A government entity does not have to permanently destroy the information
+580 described in Subsection (4)(b)(i) if the government entity obtains a warrant
+581 authorizing further retention of the covered data, precise geolocation data,
+582 movement data, biometric identifiers, or biometric data within the 72-hour time
+583 frame described in Subsection (4)(b)(i).
+584 (5) A government entity may not offer money, equipment, services, preferential access, or
+585 any other thing of value to induce a private person to install, operate, or share an
+586 enhanced surveillance system or covered data.
+587 (6) Nothing in this section limits a criminal defendant's right to seek preservation and
+588 disclosure under Section 63A-19-715.
+589 Section 8. Section 63A-19-707 is enacted to read:
+590 63A-19-707 . Additional requirements for law enforcement use of enhanced
+591 surveillance systems.
+592 (1) A law enforcement agency may not use an enhanced surveillance system unless:
+593 (a) the law enforcement agency has a written policy regarding the use, management, and
+594 auditing of the enhanced surveillance system;
+595 (b) if the enhanced surveillance system contains installed stationary devices to capture
+596 license plate data or other identifiers of vehicles traveling on a state highway, the law
+597 enforcement agency obtains a special use permit as described in Section 72-1-212
+598 from the Department of Transportation before the stationary devices may be
+599 installed; and
+600 (c) the policy described in Subsection (1)(a) and any special use permit granted in
+601 accordance with Subsection (1)(b) are:
+602 (i) posted and publicly available on the appropriate city, county, or state website; or
+603 (ii) posted on the Utah Public Notice Website created in Section 63A-16-601 if the
+604 law enforcement agency does not have access to a website under Subsection
+605 (1)(c)(i).
+606 (2)(a) Before an employee of a law enforcement agency may use or place a mobile
+607 device that is part of an enhanced surveillance system, the employee shall obtain
+608 written authorization for the use or placement of the mobile device from the
+- 18 -
+
+12-22 14:41 H.B. 145
+609 employee's supervisor.
+610 (b) A written authorization described in Subsection (2)(a) shall include:
+611 (i) the authorized purpose for the use or placement of the mobile device under
+612 Subsection 63A-19-702(1)(a) or (b);
+613 (ii) the location or geographic scope that the supervisor determines is appropriate for
+614 the use of the mobile device; and
+615 (iii) the dates and times that the mobile device may be used.
+616 (c) If an employee of a law enforcement agency determines that an emergency exists
+617 that requires the use of a mobile device, the employee:
+618 (i) may use or place the mobile device; and
+619 (ii) shall obtain the written authorization described in Subsection (2)(a) no later than
+620 72 hours after the employee places or begins using the mobile device.
+621 (d) A law enforcement agency using a mobile device under Subsection (2)(a) shall:
+622 (i) retain each written authorization for at least five years; and
+623 (ii) present the written authorizations for any audits conducted under Section
+624 63A-19-708.
+625 Section 9. Section 63A-19-708 is enacted to read:
+626 63A-19-708 . Audit logs -- Misuse detection -- Access suspension.
+627 (1)(a) A government entity that uses an enhanced surveillance system shall maintain an
+628 immutable, tamper-evident audit log for the enhanced surveillance system that
+629 records each:
+630 (i) search, access, approval, export, request, disclosure, and deletion of covered data;
+631 (ii) hotlist addition, change, expiration, revalidation, and removal;
+632 (iii) configuration, retention, permission, and security change;
+633 (iv) vendor or administrator access; and
+634 (v) other administrative action involving the enhanced surveillance system.
+635 (b) Each entry in a log described in Subsection (1)(a) shall identify:
+636 (i) the authorized user's identifier and, in a confidential mapping, the individual
+637 assigned to the identifier;
+638 (ii) date and time;
+639 (iii) action taken;
+640 (iv) case or incident number, if applicable;
+641 (v) crime type or authorized purpose;
+642 (vi) specific written reason;
+- 19 -
+
+H.B. 145 12-22 14:41
+643 (vii) legal authority, including warrant information if applicable; and
+644 (viii) records returned, exported, or disclosed.
+645 (2) A government entity may only delete a log entry described in Subsection (1) if five
+646 years have elapsed since the day after the day on which the entry was recorded.
+647 (3)(a) Except as provided in Subsection (3)(b), a public version of a log may identify an
+648 authorized user's identifier without disclosing the authorized user's name.
+649 (b) The confidential mapping described in Subsection (1)(b)(i) shall be available to a
+650 court, disciplinary authority, the office, the the Office of the Legislative Auditor
+651 General, and an independent auditor.
+652 (4) A government entity shall use automated and manual controls to identify anomalous
+653 access or search patterns, including:
+654 (a) repeated searches for the same individual or vehicle without a common case;
+655 (b) unusually broad geographic or temporal searches;
+656 (c) searches outside the authorized user's duties;
+657 (d) searches lacking complete documentation; and
+658 (e) attempted access to restricted or expired covered data.
+659 (5) If during an audit conducted under this section an employee of a government entity is
+660 flagged as potentially violating a provision of this part, the government entity shall:
+661 (a) suspend the employee's access to any enhanced surveillance system or covered data
+662 pending further investigation;
+663 (b) preserve all relevant records; and
+664 (c) notify the government entity's privacy officer of the employee's suspension.
+665 (6) The log described in Subsection (1) shall be available to the office, the state auditor, the
+666 the Office of the Legislative Auditor General, and an auditor acting under Section
+667 63A-19-709.
+668 Section 10. Section 63A-19-709 is enacted to read:
+669 63A-19-709 . Audits -- Training.
+670 (1)(a) A government entity that operates an enhanced surveillance system shall annually
+671 obtain an independent audit conducted by:
+672 (i) a certified public accountant licensed under Title 58, Chapter 26a, Certified Public
+673 Accountant Licensing Act; or
+674 (ii) an individual certified by a nationally recognized professional organization in
+675 information-systems auditing, information security, or data privacy.
+676 (b) An audit conducted under Subsection (1)(a) shall:
+- 20 -
+
+12-22 14:41 H.B. 145
+677 (i) evaluate the government entity's compliance with this part and the government
+678 entity's policy;
+679 (ii) test the government entity's privacy and security controls;
+680 (iii) review:
+681 (A) a risk-based sample of searches and each search of historical data;
+682 (B) audit logs created in accordance with Section 63A-19-708; and
+683 (C) retention and deletion controls, contracts, and vendor access;
+684 (iv) identify noncompliance and recommend corrective action; and
+685 (v) if applicable, state whether issues identified in previous audits were corrected.
+686 (2) The government entity shall submit the results of the audit conducted under Subsection
+687 (1) to the office by October 1 of each year.
+688 (3) In addition to the independent audit described in Subsection (1), the office:
+689 (a) shall audit each government entity that operates an enhanced surveillance system at
+690 least once every two years; and
+691 (b) may conduct an audit of a government entity that operates an enhanced surveillance
+692 system at any time if the office had received a report of misuse or a security issue
+693 regarding the government entity's use of the enhanced surveillance system.
+694 (4)(a) A government entity that operates an enhanced surveillance system shall ensure
+695 that each employee accessing or using the enhanced surveillance system or covered
+696 data is trained annually on:
+697 (i) the requirements of this part;
+698 (ii) the government entity's policy;
+699 (iii) protected activity and prohibited uses;
+700 (iv) security and breach reporting; and
+701 (v) consequences for misuse.
+702 (b) An employee of a government entity that operates an enhanced surveillance system
+703 may not access or use the enhanced surveillance system or covered data unless the
+704 employee has completed the training described in Subsection (4)(a).
+705 Section 11. Section 63A-19-710 is enacted to read:
+706 63A-19-710 . Public disclosure -- Agency reports -- Statewide report.
+707 (1) A government entity that operates an enhanced surveillance system shall publicly post
+708 on the government entity's website, or on the Utah Public Notice Website created in
+709 Section 63A-16-601 if the government entity does not have a website:
+710 (a) a list and short description of the enhanced surveillance system's capabilities;
+- 21 -
+
+H.B. 145 12-22 14:41
+711 (b) each vendor and subprocessor with which the government entity has a contract to
+712 operate or otherwise assist in operating the enhanced surveillance system;
+713 (c) the general location of each fixed device in the enhanced surveillance system, unless
+714 disclosing the location would create a documented and specific security risk;
+715 (d) retention settings for covered data generated by the enhanced surveillance system;
+716 (e) any sharing agreements regarding the use of the enhanced surveillance system or
+717 generated covered data with entities outside of the government entity;
+718 (f) the government entity's policy regarding the government entity's use, management,
+719 and auditing of the enhanced surveillance system and covered data generated by the
+720 enhance surveillance system; and
+721 (g) the date of the most recent audit of the enhanced surveillance system and covered
+722 data generated by the enhance surveillance system.
+723 (2) On or before October 1 of each year, a government entity that operates an enhanced
+724 surveillance system shall report to the office, in aggregate and without compromising an
+725 active investigation, annual data for the preceding year concerning:
+726 (a) the number of searches the government entity submitted to the enhanced surveillance
+727 system and any related covered data broken down by authorized purpose described in
+728 Subsection 63A-19-702(1);
+729 (b) the number of warrants sought, granted, modified, and denied regarding the use of
+730 the enhanced surveillance system and any related covered data;
+731 (c) the number of individualized movement analyses the government entity conducted
+732 using the enhanced surveillance system and any related covered data under Section
+733 63A-19-704;
+734 (d) the number of uses of the enhanced surveillance system and any related covered data
+735 used in accordance with an exception to a warrant under Subsection 63A-19-703(2);
+736 (e) the number of mobile devices used as part of the enhanced surveillance system under
+737 Subsection 63A-19-707(2);
+738 (f) requests from non-Utah government entities for information under Subsection
+739 63A-19-703(3);
+740 (g) the audit results described in Section 63A-19-710;
+741 (h) confirmed or suspected misuse of the enhanced surveillance system;
+742 (i) access suspensions and corrective actions for misuse of the enhanced surveillance
+743 system; and
+744 (j) if applicable, activity under the data retention pilot program under Section
+- 22 -
+
+12-22 14:41 H.B. 145
+745 63A-19-712.
+746 (3) On or before November 30 each year, the office shall:
+747 (a) publish a statewide report of information received under Subsection (2); and
+748 (b) present the report described in Subsection (3)(a) to the Government Operations
+749 Interim Committee and the Law Enforcement and Criminal Justice Interim
+750 Committee.
+751 Section 12. Section 63A-19-711 is enacted to read:
+752 63A-19-711 . Notice after targeted search.
+753 (1) As used in this section:
+754 (a) "Individualized movement analysis" means the same as that term is defined in
+755 Section 63A-19-704.
+756 (b) "Targeted search" means a search of covered data that names, selects, or is intended
+757 to identify a particular individual, vehicle, or device.
+758 (2)(a) Except as provided in Subsection (3), if a government entity conducts a targeted
+759 search or an individualized movement analysis allowed under this part, the
+760 government entity shall, within 30 days from the day on which the government entity
+761 conducts the targeted search or individualized movement analysis, provide notice to
+762 any known:
+763 (i) owner of any targeted vehicle or device if applicable; and
+764 (ii) individual targeted.
+765 (b) The notice described in Subsection (2)(a):
+766 (i) shall include:
+767 (A) the name of the government entity that conducted the targeted search or
+768 individualized movement analysis;
+769 (B) the date or date range of the targeted search or individualized movement
+770 analysis;
+771 (C) the provision of this part that authorized the government entity to conduct the
+772 targeted search or individualized movement analysis;
+773 (D) the case number used for the targeted search or individualized movement
+774 analysis;
+775 (E) the authorized user identifier of the user that conducted the targeted search or
+776 individualized movement analysis; and
+777 (F) information explaining how to submit a complaint to the office; and
+778 (ii) may not disclose information that would identify a confidential informant or
+- 23 -
+
+H.B. 145 12-22 14:41
+779 reveal investigative methods beyond the fact of the search.
+780 (3)(a)(i) A government entity may petition a court for an order authorizing the
+781 government entity to delay providing the notice required under Subsection (2).
+782 (ii) If a court grants a government entity's petition for a delay under Subsection
+783 (3)(a)(i), the court may permit a delay of up to 90 days from the day on which the
+784 government entity conducted the targeted search or individualized movement
+785 analysis.
+786 (b) A court may grant a petition described in Subsection (3)(a) only if the court finds
+787 sufficient evidence that not authorizing the requested delay would likely:
+788 (i) endanger an individual;
+789 (ii) result in an individual fleeing from a potential criminal prosecution;
+790 (iii) result in the alteration or destruction of evidence;
+791 (iv) result in the intimidation of a witness; or
+792 (v) substantially jeopardize the integrity of an investigation.
+793 (4) A notice described in Subsection (2) is not required for an incidental result that did not
+794 name or target an individual, vehicle, device, account, plate, or identifier.
+795 Section 13. Section 63A-19-712 is enacted to read:
+796 63A-19-712 . Data retention pilot program.
+797 (1) As used in this section, "pilot program" means the data retention pilot program created
+798 in Subsection (2)(a).
+799 (2)(a) The office shall administer a data retention pilot program beginning on July 1,
+800 2027, and ending July 1, 2028, that permits up to five law enforcement agencies to
+801 retain covered data for the timeframe described in Subsection (3) instead of the
+802 21-day deletion period required under Subsection 63A-19-703(1)(c).
+803 (b) For the pilot program, the office shall:
+804 (i) select a mix of large, small, and rural law enforcement agencies; and
+805 (ii) may require a participating law enforcement agency to demonstrate technical and
+806 administrative capacity.
+807 (c) To participate in the pilot program, a law enforcement agency shall comply with the
+808 requirements described in Section 63A-19-705 beginning on the day on which the
+809 law enforcement agency enters the pilot program.
+810 (3) A law enforcement agency participating in the pilot program:
+811 (a) may access covered data, allow another government entity to access covered data, or
+812 provide information regarding covered data to a non-Utah government entity in
+- 24 -
+
+12-22 14:41 H.B. 145
+813 accordance with Subsection 63A-19-703(1)(a), during the first seven days after the
+814 day on which the covered data was collected;
+815 (b) shall, beginning eight days after the day on which covered data is collected, and up
+816 to six months after the day on which the covered data is collected:
+817 (i) retain the covered data in a restricted, encrypted environment under the
+818 government entity's exclusive control;
+819 (ii) only access, or allow another government entity to access, the covered data if the
+820 government entity or other government entity:
+821 (A) obtains a warrant; or
+822 (B) is acting in accordance with an exception described in Subsection
+823 63A-19-703(2); and
+824 (iii) only allow a non-Utah government entity access to the information allowed
+825 under Subsection 63A-19-703(3) if the non-Utah government entity complies with
+826 the requirements described in Subsection 63A-19-703(3); and
+827 (c) notwithstanding Section 63A-19-703 and subject to Subsection (4), six months after
+828 the day on which covered data is collected, the government entity that collected the
+829 covered data shall permanently and unrecoverably delete the covered data, including
+830 each vendor and backup copy.
+831 (4) A government entity may retain covered data during the entire six month period
+832 collected under the pilot program if:
+833 (a) that period extends beyond the end of the pilot program on July 1, 2028; and
+834 (b) the government entity permanently and unrecoverably deletes the covered data,
+835 including each vendor and backup copy, six months after the day on which covered
+836 data is collected under the pilot program.
+837 (5)(a) Each quarter, each law enforcement agency participating in the pilot program shall
+838 report to the office each warrant granted for covered data that is more than 21 days
+839 old, including:
+840 (i) the purpose of the warrant;
+841 (ii) the age of the covered data;
+842 (iii) whether information that is no more than 21 days old could have produced the
+843 same result; and
+844 (iv) the result of the covered data being accessed, including whether there was an
+845 arrest, a criminal charge filed, a conviction obtained, a missing or endangered
+846 individual located, and any other investigative value gained.
+- 25 -
+
+H.B. 145 12-22 14:41
+847 (b) The office shall quarterly publish on the office's website a report of aggregate data
+848 received under Subsection (5)(a), excluding any data that could compromise an
+849 active investigation.
+850 (6) By July 1, 2029, the the Office of the Legislative Auditor General shall evaluate the
+851 pilot program and provide a written report to the Law Enforcement and Criminal Justice
+852 Interim Committee regarding the effectiveness of the pilot program at protecting data
+853 privacy and in assisting in criminal investigations, including whether data older than 21
+854 days produced material results that data no more than 21 days old would not have
+855 produced.
+856 Section 14. Section 63A-19-713 is enacted to read:
+857 63A-19-713 . Human verification and hotlists.
+858 (1) Before a law enforcement officer may conduct a stop, detention, search, or arrest based
+859 on an automated hit, match, alert, or artificial intelligence inference, the law
+860 enforcement officer shall manually verify the information underlying the automated hit,
+861 match, alert, or artificial intelligence inference.
+862 (2) Every hotlist entry used in an enhanced surveillance system shall:
+863 (a) identify the originating agency;
+864 (b) the date the hotlist entry was created;
+865 (c) the legal basis for the hotlist entry; and
+866 (d) an expiration or revalidation date of the hotlist entry.
+867 (3) An expired entry on a hotlist may not generate an alert.
+868 (4) Every government entity that uses an enhanced surveillance system shall track and
+869 report to the law enforcement officer any false or erroneous alerts that led to a stop or
+870 detention conducted by the law enforcement officer.
+871 (5) Notwithstanding any provision of this part, a government entity may receive and act on
+872 a hotlist entry from the National Crime Information Center or a Utah criminal justice
+873 system and may notify another government entity or non-Utah government entity of a
+874 verified alert for an authorized purpose described in Subsection 63A-10-702(1)(a) or (b).
+875 Section 15. Section 63A-19-714 is enacted to read:
+876 63A-19-714 . Government entity corrective action -- Vendor remedies.
+877 (1) If the office finds a pattern of material violations by a government entity regarding an
+878 enhanced surveillance system or covered data, the office may suspend the government
+879 entity's access to an enhanced surveillance system until the office approves a
+880 corrective-action plan.
+- 26 -
+
+12-22 14:41 H.B. 145
+881 (2) A corrective-action plan shall identify:
+882 (a) the government entity's violation and any affected covered data;
+883 (b) immediate containment and preservation steps the government entity shall undertake;
+884 (c) any required discipline, training, technical controls, contract changes, or deletion;
+885 (d) deadlines for compliance with required actions described in Subsections (2)(b) and
+886 (c); and
+887 (e) independent verification of the government entity's subsequent compliance.
+888 (3)(a) Except as provided in Subsection (3)(b), a government entity shall terminate a
+889 contract with a vendor if the government entity determines that the vendor committed
+890 a knowing violation of this part and the vendor has not corrected the violation within
+891 30 days after the day on which the government entity provides notice to the vendor of
+892 the violation.
+893 (b) A government entity may avoid terminating a contract with a vendor under
+894 Subsection (3)(a) if:
+895 (i) the government entity reasonably determines that the immediate termination of the
+896 contract would materially impair public safety; and
+897 (ii) the office approves a written transition plan not exceeding 90 days after the day
+898 on which the government entity provided notice to the vendor of the violation.
+899 (c) A vendor whose contract is terminated for a knowing or uncured material violation
+900 under Subsection (3)(a) is ineligible for a state or local contract involving data or
+901 surveillance for five years.
+902 (d)(i) The government entity and vendor described in Subsection (3)(a) shall, if not
+903 evidence of a criminal offense committed by the vendor, delete all covered data
+904 that was part of the violation and, to the extent technically feasible, an artificial
+905 intelligence model or derived product materially built from the covered data.
+906 (ii) If the government entity has reasonable suspicion that the vendor's violation also
+907 resulted in a criminal offense, the government entity shall retain the covered data
+908 as evidence in accordance with Title 77, Chapter 11c, Retention of Evidence.
+909 Section 16. Section 63A-19-715, which is renumbered from Section 41-6a-2005 is renumbered
+910 and amended to read:
+911 [41-6a-2005] 63A-19-715 . Preservation request.
+912 (1) A [person or governmental] government entity using an [automatic license plate reader]
+913 enhanced surveillance system shall take all steps necessary to preserve captured [plate]
+914 covered data in [its] the government entity's possession for 14 days after the [date] day on
+- 27 -
+
+H.B. 145 12-22 14:41
+915 which the covered data is captured pending the issuance of a court order requiring the
+916 disclosure of the captured [plate] covered data if a [governmental] government entity or a
+917 defendant in a criminal case requesting the captured [plate] covered data submits a
+918 written statement to the [person or governmental] government entity that is using [an
+919 automatic license plate reader] the enhanced surveillance system:
+920 (a) requesting the [person or governmental] government entity to preserve the captured [
+921 plate] covered data;
+922 (b) identifying:
+923 (i) the camera or cameras for which captured [plate] covered data shall be preserved;
+924 (ii) the [license plate for which captured plate data] specific covered data that shall be
+925 preserved; or
+926 (iii) the dates and time frames for which [captured plate] the covered data shall be
+927 preserved; and
+928 (c) notifying the [person or governmental] government entity maintaining the captured [
+929 plate] covered data that the [governmental] government entity or defendant in a
+930 criminal case is applying for a court order for disclosure of the captured [plate]
+931 covered data.
+932 (2)(a) A [governmental] government entity or defendant in a criminal case may apply for
+933 a court order for the disclosure of captured [plate] covered data possessed by a [
+934 governmental] government entity.
+935 (b) A court [that is a court of competent jurisdiction ]shall issue [a court ] an order
+936 requiring the disclosure of captured [plate] covered data if the [governmental]
+937 government entity or defendant in a criminal case offers specific and articulable facts
+938 showing that there are reasonable grounds to believe that the captured [plate] covered
+939 data is relevant and material to an ongoing criminal or missing person investigation.
+940 (3) Captured [plate] covered data that is the subject of an application for a disclosure order
+941 under Subsection (2) may be destroyed at the later of:
+942 (a) the date that an application for an order under Subsection (2) is denied and any
+943 appeal exhausted; or
+944 [(b) the end of 14 days, if the person or governmental entity does not otherwise preserve
+945 the captured plate data; or]
+946 [(c)] (b) the end of the period described in Subsection [41-6a-2004(1)(c)]
+947 63A-19-703(1)(c).
+948 [(4) Notwithstanding Subsection (2), a governmental entity may enter into a memorandum
+- 28 -
+
+12-22 14:41 H.B. 145
+949 of understanding with another governmental entity to share access to an automatic
+950 license plate reader system or captured plate data otherwise authorized by this part.]
+951 [(5) A governmental entity may obtain, receive, or use captured plate data from a
+952 nongovernmental entity only:]
+953 [(a)(i) pursuant to a warrant issued using the procedures described in the Utah Rules
+954 of Criminal Procedure or an equivalent federal warrant; or]
+955 [(ii) using the procedure described in Subsection (2); and]
+956 [(b) for the purposes authorized in Subsection 41-6a-2003(2).]
+957 [(6)(a) A law enforcement agency shall preserve a record of:]
+958 [(i) the number of times a search of captured license plate data is conducted by the
+959 agency or the agency's employees or agents; and]
+960 [(ii) the crime type and incident number associated with each search of captured
+961 license plate data.]
+962 [(b) A law enforcement agency shall preserve a record identified in Subsection (6)(a) for
+963 at least five years.]
+964 Section 17. Section 63A-19-716, which is renumbered from Section 41-6a-2006 is renumbered
+965 and amended to read:
+966 [41-6a-2006] 63A-19-716 . Penalties, remedies, civil cause of action, and employee
+967 discipline for violations.
+969 (1) A person [ ]who knowingly or intentionally uses an enhanced surveillance system
+970 or uses, obtains, or discloses [captured license plate] covered data in violation of this part
+971 is guilty of:
+972 (a) [ ] except as provided in Subsection (1)(b), a class [B] A misdemeanor; or
+973 (b) a third degree felony if:
+974 (i) the violation was for the purpose of stalking, harassing, or locating an individual
+975 for a reason unrelated to the person's professional duties; or
+976 (ii) the violation is the result of the person's knowing or intentional sale of covered
+977 data in violation of this part.
+978 (2) The attorney general may seek a civil penalty against a person, not including an
+979 individual, in the amount of:
+980 (a) $10,000 per violation; or
+981 (b) $50,000 per violation if the violation was the result of an intentional violation.
+982 (3)(a) A person, including the heirs of a deceased individual, who has been injured by a
+983 violation of this part may bring an action against the person that committed the
+- 29 -
+
+H.B. 145 12-22 14:41
+984 violation.
+985 (b) If in an action described in Subsection (3)(a), the court finds by a preponderance of
+986 the evidence that the defendant has committed a violation of this part, the court shall:
+987 (i) enjoin the defendant from a continued violation; and
+988 (ii) if the plaintiff establishes that the violation has injured the plaintiff, award to the
+989 plaintiff, subject to Subsection (3)(d)(ii):
+990 (A) reasonable attorney fees; and
+991 (B) subject to Subsection (3)(c), statutory damages $25,000 for each violation that
+992 was the result of the defendant's intentional conduct or $5,000 for each
+993 violation that was not the result of the defendant's intentional conduct.
+994 (c) A plaintiff does not need to prove economic harm to recover statutory damages under
+995 Subsection (3)(b)(ii)(B).
+996 (d)(i) If a defendant at a criminal trial is found not guilty of a criminal violation of
+997 Subsection (1), the not-guilty verdict does not preclude a court from finding that
+998 the defendant is liable under Subsections (3)(a) and (b).
+999 (ii) If restitution was ordered in a criminal action under Subsection (1), the amount
+1000 ordered shall be deducted from any damages awarded under Subsection
+1001 (3)(b)(ii)(B).
+1002 (4) If a government entity determines that an employee of the government entity
+1003 intentionally violated a provision of this part, the government entity shall:
+1004 (a) proceed with administrative disciplinary action against the employee as well as any
+1005 other applicable discipline or criminal referral;
+1006 (b) refer the employee to the Peace Officer Standards and Training Division for potential
+1007 discipline under Section 53-6-211 if:
+1008 (i) the employee is a peace officer; and
+1009 (ii) the government entity concludes that the employee's violation included conduct
+1010 that was dishonest or deceptive; and
+1011 (c) if the employee remains employed by the law enforcement agency, prohibit the
+1012 employee from accessing any enhanced surveillance system or covered data until all
+1013 disciplinary proceedings, including any conducted by the Peace Officer Standards
+1014 and Training Division, have concluded.
+1015 (5) A government entity or vendor may not retaliate against an employee who in good faith
+1016 reports or assists an investigation of a suspected violation of this part.
+1017 Section 18. Section 63A-19-717 is enacted to read:
+- 30 -
+
+12-22 14:41 H.B. 145
+1018 63A-19-717 . Oversight -- Utah Privacy Commission Review.
+1019 (1) The commission shall annually review this part and recommend any suggested changes
+1020 in the commission's annual report described in Subsection 63A-19-204(3).
+1021 (2) The attorney general may investigate and enforce provisions applicable to vendors, data
+1022 brokers, and other nongovernmental persons.
+1023 (3) The office may make rules in accordance with Title 63G, Chapter 3, Utah
+1024 Administrative Rulemaking Act, regarding:
+1025 (a) for audits conducted under Section 63A-19-709, audit standards and corrective
+1026 actions from audit findings;
+1027 (b) the data retention pilot program described in Section 63A-19-714; and
+1028 (c) certification for security, encryption, and deletion of covered data.
+1029 Section 19. Section 63G-2-305 is amended to read:
+1030 63G-2-305 . Protected records.
+1031 The following records are protected if properly classified by a governmental entity:
+1032 (1) trade secrets as defined in Section 13-24-2 if the person submitting the trade secret
+1033 provides the governmental entity with the information specified in Section 63G-2-309;
+1034 (2)(a) commercial information or nonindividual financial information obtained from a
+1035 person if:
+1036 (i) disclosure of the information could reasonably be expected to result in unfair
+1037 competitive injury to the person submitting the information or would impair the
+1038 ability of the governmental entity to obtain necessary information in the future;
+1039 (ii) the person submitting the information has a greater interest in prohibiting access
+1040 than the public in obtaining access; and
+1041 (iii) the person submitting the information provides the governmental entity with the
+1042 information specified in Section 63G-2-309; or
+1043 (b) confidential economic development information:
+1044 (i)(A) if the information is related to an economic development opportunity;
+1045 (B) that a person provides to a governmental entity involved with recruiting or
+1046 negotiating with the person to expand the person's existing business within the
+1047 state or bring a new business to the state; and
+1048 (C) if the person submitting the information provides the governmental entity with
+1049 the information specified in Section 63G-2-309; or
+1050 (ii) that takes the form of a nondisclosure agreement between a person and a
+1051 governmental entity exploring an economic development opportunity;
+- 31 -
+
+H.B. 145 12-22 14:41
+1052 (3) commercial or financial information acquired or prepared by a governmental entity to
+1053 the extent that disclosure would lead to financial speculations in currencies, securities, or
+1054 commodities that will interfere with a planned transaction by the governmental entity or
+1055 cause substantial financial injury to the governmental entity or state economy;
+1056 (4) records, the disclosure of which could cause commercial injury to, or confer a
+1057 competitive advantage upon a potential or actual competitor of, a commercial project
+1058 entity as defined in Subsection 11-13-103(4);
+1059 (5) test questions and answers to be used in future license, certification, registration,
+1060 employment, or academic examinations;
+1061 (6) records, the disclosure of which would impair governmental procurement proceedings
+1062 or give an unfair advantage to any person proposing to enter into a contract or agreement
+1063 with a governmental entity, except, subject to Subsections (1) and (2), that this
+1064 Subsection (6) does not restrict the right of a person to have access to, after the contract
+1065 or grant has been awarded and signed by all parties:
+1066 (a) a bid, proposal, application, or other information submitted to or by a governmental
+1067 entity in response to:
+1068 (i) an invitation for bids;
+1069 (ii) a request for proposals;
+1070 (iii) a request for quotes;
+1071 (iv) a grant; or
+1072 (v) other similar document; or
+1073 (b) an unsolicited proposal, as defined in Section 63G-6a-712;
+1074 (7) information submitted to or by a governmental entity in response to a request for
+1075 information, except, subject to Subsections (1) and (2), that this Subsection (7) does not
+1076 restrict the right of a person to have access to the information, after:
+1077 (a) a contract directly relating to the subject of the request for information has been
+1078 awarded and signed by all parties; or
+1079 (b)(i) a final determination is made not to enter into a contract that relates to the
+1080 subject of the request for information; and
+1081 (ii) at least two years have passed after the day on which the request for information
+1082 is issued;
+1083 (8) records that would identify real property or the appraisal or estimated value of real or
+1084 personal property, including intellectual property, under consideration for public
+1085 acquisition before any rights to the property are acquired unless:
+- 32 -
+
+12-22 14:41 H.B. 145
+1086 (a) public interest in obtaining access to the information is greater than or equal to the
+1087 governmental entity's need to acquire the property on the best terms possible;
+1088 (b) the information has already been disclosed to persons not employed by or under a
+1089 duty of confidentiality to the entity;
+1090 (c) in the case of records that would identify property, potential sellers of the described
+1091 property have already learned of the governmental entity's plans to acquire the
+1092 property;
+1093 (d) in the case of records that would identify the appraisal or estimated value of
+1094 property, the potential sellers have already learned of the governmental entity's
+1095 estimated value of the property; or
+1096 (e) the property under consideration for public acquisition is a single family residence
+1097 and the governmental entity seeking to acquire the property has initiated negotiations
+1098 to acquire the property as required under Section 78B-6-505;
+1099 (9) records prepared in contemplation of sale, exchange, lease, rental, or other compensated
+1100 transaction of real or personal property including intellectual property, which, if
+1101 disclosed before completion of the transaction, would reveal the appraisal or estimated
+1102 value of the subject property, unless:
+1103 (a) the public interest in access is greater than or equal to the interests in restricting
+1104 access, including the governmental entity's interest in maximizing the financial
+1105 benefit of the transaction; or
+1106 (b) when prepared by or on behalf of a governmental entity, appraisals or estimates of
+1107 the value of the subject property have already been disclosed to persons not
+1108 employed by or under a duty of confidentiality to the entity;
+1109 (10) records created or maintained for civil, criminal, or administrative enforcement
+1110 purposes or audit purposes, or for discipline, licensing, certification, or registration
+1111 purposes, if release of the records:
+1112 (a) reasonably could be expected to interfere with investigations undertaken for
+1113 enforcement, discipline, licensing, certification, or registration purposes;
+1114 (b) reasonably could be expected to interfere with audits, disciplinary, or enforcement
+1115 proceedings;
+1116 (c) would create a danger of depriving a person of a right to a fair trial or impartial
+1117 hearing;
+1118 (d) reasonably could be expected to disclose the identity of a source who is not generally
+1119 known outside of government and, in the case of a record compiled in the course of
+- 33 -
+
+H.B. 145 12-22 14:41
+1120 an investigation, disclose information furnished by a source not generally known
+1121 outside of government if disclosure would compromise the source; or
+1122 (e) reasonably could be expected to disclose investigative or audit techniques,
+1123 procedures, policies, or orders not generally known outside of government if
+1124 disclosure would interfere with enforcement or audit efforts;
+1125 (11) records the disclosure of which would jeopardize the life or safety of an individual;
+1126 (12) records the disclosure of which would jeopardize the security of governmental
+1127 property, governmental programs, or governmental recordkeeping systems from
+1128 damage, theft, or other appropriation or use contrary to law or public policy;
+1129 (13) records that, if disclosed, would jeopardize the security or safety of a correctional
+1130 facility, or records relating to incarceration, treatment, probation, or parole, that would
+1131 interfere with the control and supervision of an offender's incarceration, treatment,
+1132 probation, or parole;
+1133 (14) records that, if disclosed, would reveal recommendations made to the Board of
+1134 Pardons and Parole by an employee of or contractor for the Department of Corrections,
+1135 the Board of Pardons and Parole, or the Department of Health and Human Services that
+1136 are based on the employee's or contractor's supervision, diagnosis, or treatment of any
+1137 person within the board's jurisdiction;
+1138 (15) records and audit workpapers that identify audit, collection, and operational procedures
+1139 and methods used by the State Tax Commission, if disclosure would interfere with
+1140 audits or collections;
+1141 (16) records of a governmental audit agency relating to an ongoing or planned audit until
+1142 the final audit is released;
+1143 (17) records that are subject to the attorney client privilege;
+1144 (18) records prepared for or by an attorney, consultant, surety, indemnitor, insurer,
+1145 employee, or agent of a governmental entity for, or in anticipation of, litigation or a
+1146 judicial, quasi-judicial, or administrative proceeding;
+1147 (19)(a)(i) personal files of a state legislator, including personal correspondence to or
+1148 from a member of the Legislature; and
+1149 (ii) notwithstanding Subsection (19)(a)(i), correspondence that gives notice of
+1150 legislative action or policy may not be classified as protected under this section;
+1151 and
+1152 (b)(i) an internal communication that is part of the deliberative process in connection
+1153 with the preparation of legislation between:
+- 34 -
+
+12-22 14:41 H.B. 145
+1154 (A) members of a legislative body;
+1155 (B) a member of a legislative body and a member of the legislative body's staff; or
+1156 (C) members of a legislative body's staff; and
+1157 (ii) notwithstanding Subsection (19)(b)(i), a communication that gives notice of
+1158 legislative action or policy may not be classified as protected under this section;
+1159 (20)(a) records in the custody or control of the Office of Legislative Research and
+1160 General Counsel, that, if disclosed, would reveal a particular legislator's
+1161 contemplated legislation or contemplated course of action before the legislator has
+1162 elected to support the legislation or course of action, or made the legislation or course
+1163 of action public; and
+1164 (b) notwithstanding Subsection (20)(a), the form to request legislation submitted to the
+1165 Office of Legislative Research and General Counsel is a public document unless a
+1166 legislator asks that the records requesting the legislation be maintained as protected
+1167 records until such time as the legislator elects to make the legislation or course of
+1168 action public;
+1169 (21) a research request from a legislator to a legislative staff member and research findings
+1170 prepared in response to the request;
+1171 (22) drafts, unless otherwise classified as public;
+1172 (23) records concerning a governmental entity's strategy about:
+1173 (a) collective bargaining; or
+1174 (b) imminent or pending litigation;
+1175 (24) records of investigations of loss occurrences and analyses of loss occurrences that may
+1176 be covered by the Risk Management Fund, the Employers' Reinsurance Fund, the
+1177 Uninsured Employers' Fund, or similar divisions in other governmental entities;
+1178 (25) records, other than personnel evaluations, that contain a personal recommendation
+1179 concerning an individual if disclosure would constitute a clearly unwarranted invasion
+1180 of personal privacy, or disclosure is not in the public interest;
+1181 (26) records that reveal the location of historic, prehistoric, paleontological, or biological
+1182 resources that if known would jeopardize the security of those resources or of valuable
+1183 historic, scientific, educational, or cultural information;
+1184 (27) records of independent state agencies if the disclosure of the records would conflict
+1185 with the fiduciary obligations of the agency;
+1186 (28) records of an institution of higher education defined in Section 53H-1-101 regarding
+1187 tenure evaluations, appointments, applications for admissions, retention decisions, and
+- 35 -
+
+H.B. 145 12-22 14:41
+1188 promotions, which could be properly discussed in a meeting closed in accordance with
+1189 Title 52, Chapter 4, Open and Public Meetings Act, provided that records of the final
+1190 decisions about tenure, appointments, retention, promotions, or those students admitted,
+1191 may not be classified as protected under this section;
+1192 (29) records of the governor's office, including budget recommendations, legislative
+1193 proposals, and policy statements, that if disclosed would reveal the governor's
+1194 contemplated policies or contemplated courses of action before the governor has
+1195 implemented or rejected those policies or courses of action or made them public;
+1196 (30) records of the Office of the Legislative Fiscal Analyst relating to budget analysis,
+1197 revenue estimates, and fiscal notes of proposed legislation before issuance of the final
+1198 recommendations in these areas;
+1199 (31) records provided by the United States or by a government entity outside the state that
+1200 are given to the governmental entity with a requirement that they be managed as
+1201 protected records if the providing entity certifies that the record would not be subject to
+1202 public disclosure if retained by it;
+1203 (32) transcripts, minutes, recordings, or reports of the closed portion of a meeting of a
+1204 public body except as provided in Section 52-4-206;
+1205 (33) records that would reveal the contents of settlement negotiations but not including final
+1206 settlements or empirical data to the extent that they are not otherwise exempt from
+1207 disclosure;
+1208 (34) memoranda prepared by staff and used in the decision-making process by an
+1209 administrative law judge, a member of the Board of Pardons and Parole, or a member of
+1210 any other body charged by law with performing a quasi-judicial function;
+1211 (35) records that would reveal negotiations regarding assistance or incentives offered by or
+1212 requested from a governmental entity for the purpose of encouraging a person to expand
+1213 or locate a business in Utah, but only if disclosure would result in actual economic harm
+1214 to the person or place the governmental entity at a competitive disadvantage, but this
+1215 section may not be used to restrict access to a record evidencing a final contract;
+1216 (36) materials to which access must be limited for purposes of securing or maintaining the
+1217 governmental entity's proprietary protection of intellectual property rights including
+1218 patents, copyrights, and trade secrets;
+1219 (37) the name of a donor or a prospective donor to a governmental entity, including an
+1220 institution of higher education defined in Section 53H-1-101, and other information
+1221 concerning the donation that could reasonably be expected to reveal the identity of the
+- 36 -
+
+12-22 14:41 H.B. 145
+1222 donor, provided that:
+1223 (a) the donor requests anonymity in writing;
+1224 (b) any terms, conditions, restrictions, or privileges relating to the donation may not be
+1225 classified protected by the governmental entity under this Subsection (37); and
+1226 (c) except for an institution of higher education defined in Section 53H-1-101, the
+1227 governmental unit to which the donation is made is primarily engaged in educational,
+1228 charitable, or artistic endeavors, and has no regulatory or legislative authority over
+1229 the donor, a member of the donor's immediate family, or any entity owned or
+1230 controlled by the donor or the donor's immediate family;
+1231 (38) accident reports, except as provided in Sections 41-6a-404, 41-12a-202, and 73-18-13;
+1232 (39) a notification of workers' compensation insurance coverage described in Section
+1233 34A-2-205;
+1234 (40) subject to Subsections (40)(g) and (h), the following records of an institution of higher
+1235 education defined in Section 53H-1-101, which have been developed, discovered,
+1236 disclosed to, or received by or on behalf of faculty, staff, employees, or students of the
+1237 institution:
+1238 (a) unpublished lecture notes;
+1239 (b) unpublished notes, data, and information:
+1240 (i) relating to research; and
+1241 (ii) of:
+1242 (A) the institution of higher education defined in Section 53H-1-101; or
+1243 (B) a sponsor of sponsored research;
+1244 (c) unpublished manuscripts;
+1245 (d) creative works in process;
+1246 (e) scholarly correspondence;
+1247 (f) confidential information contained in research proposals;
+1248 (g) this Subsection (40) may not be construed to prohibit disclosure of public
+1249 information required in accordance with Subsection 53H-14-202(2)(a) or (b); and
+1250 (h) this Subsection (40) may not be construed to affect the ownership of a record;
+1251 (41)(a) records in the custody or control of the Office of the Legislative Auditor General
+1252 that would reveal the name of a particular legislator who requests a legislative audit
+1253 before the date that audit is completed and made public; and
+1254 (b) notwithstanding Subsection (41)(a), a request for a legislative audit submitted to the
+1255 Office of the Legislative Auditor General is a public document unless the legislator
+- 37 -
+
+H.B. 145 12-22 14:41
+1256 asks that the records in the custody or control of the Office of the Legislative Auditor
+1257 General that would reveal the name of a particular legislator who requests a
+1258 legislative audit be maintained as protected records until the audit is completed and
+1259 made public;
+1260 (42) records that provide detail as to the location of an explosive, including a map or other
+1261 document that indicates the location of:
+1262 (a) a production facility; or
+1263 (b) a magazine;
+1264 (43) information contained in the statewide database of the Division of Aging and Adult
+1265 Services created by Section 26B-6-210;
+1266 (44) information contained in the Licensing Information System described in Title 80,
+1267 Chapter 2, Child Welfare Services;
+1268 (45) information regarding National Guard operations or activities in support of the
+1269 National Guard's federal mission;
+1270 (46) records provided by any pawn or secondhand business to a law enforcement agency or
+1271 to the central database in compliance with Title 13, Chapter 32a, Pawnshop, Secondhand
+1272 Merchandise, and Catalytic Converter Transaction Information Act;
+1273 (47) information regarding food security, risk, and vulnerability assessments performed by
+1274 the Department of Agriculture and Food;
+1275 (48) except to the extent that the record is exempt from this chapter in accordance with
+1276 Section 63G-2-106, records related to an emergency plan or program, a copy of which is
+1277 provided to or prepared or maintained by the Division of Emergency Management, and
+1278 the disclosure of which would jeopardize:
+1279 (a) the safety of the general public; or
+1280 (b) the security of:
+1281 (i) governmental property;
+1282 (ii) governmental programs; or
+1283 (iii) the property of a private person who provides the Division of Emergency
+1284 Management information;
+1285 (49) records of the Department of Agriculture and Food that provides for the identification,
+1286 tracing, or control of livestock diseases, including any program established under Title
+1287 4, Chapter 24, Utah Livestock Brand and Anti-Theft Act, or Title 4, Chapter 31, Control
+1288 of Animal Disease;
+1289 (50) as provided in Section 26B-2-709:
+- 38 -
+
+12-22 14:41 H.B. 145
+1290 (a) information or records held by the Department of Health and Human Services related
+1291 to a complaint regarding a provider, program, or facility which the department is
+1292 unable to substantiate; and
+1293 (b) information or records related to a complaint received by the Department of Health
+1294 and Human Services from an anonymous complainant regarding a provider, program,
+1295 or facility;
+1296 (51) unless otherwise classified as public under Section 63G-2-301 and except as provided
+1297 under Section 41-1a-116, an individual's home address, home telephone number, or
+1298 personal mobile phone number, if:
+1299 (a) the individual is required to provide the information in order to comply with a law,
+1300 ordinance, rule, or order of a government entity; and
+1301 (b) the subject of the record has a reasonable expectation that this information will be
+1302 kept confidential due to:
+1303 (i) the nature of the law, ordinance, rule, or order; and
+1304 (ii) the individual complying with the law, ordinance, rule, or order;
+1305 (52) the portion of the following documents that contains a candidate's residential or
+1306 mailing address, if the candidate provides to the filing officer another address or phone
+1307 number where the candidate may be contacted:
+1308 (a) a declaration of candidacy, a nomination petition, or a certificate of nomination,
+1309 described in Section 20A-9-201, 20A-9-202, 20A-9-203, 20A-9-404, 20A-9-405,
+1310 20A-9-408, 20A-9-408.5, 20A-9-502, or 20A-9-601;
+1311 (b) an affidavit of impecuniosity, described in Section 20A-9-201; or
+1312 (c) a notice of intent to gather signatures for candidacy, described in Section 20A-9-408;
+1313 (53) the name, home address, work addresses, and telephone numbers of an individual that
+1314 is engaged in, or that provides goods or services for, medical or scientific research that is:
+1315 (a) conducted within the state system of higher education, as described in Section
+1316 53H-1-102; and
+1317 (b) conducted using animals;
+1318 (54) in accordance with Section 78A-12-203, any record of the Judicial Performance
+1319 Evaluation Commission concerning an individual commissioner's vote, in relation to
+1320 whether a judge meets or exceeds minimum performance standards under Subsection
+1321 78A-12-203(4), and information disclosed under Subsection 78A-12-203(5)(e);
+1322 (55) information collected and a report prepared by the Judicial Performance Evaluation
+1323 Commission concerning a judge, unless Section 20A-7-702 or Title 78A, Chapter 12,
+- 39 -
+
+H.B. 145 12-22 14:41
+1324 Judicial Performance Evaluation Commission, requires disclosure of, or makes public,
+1325 the information or report;
+1326 (56) records provided or received by the Public Lands Policy Coordinating Office in
+1327 furtherance of any contract or other agreement made in accordance with Section
+1328 63L-11-202;
+1329 (57) information requested by and provided to the 911 Division under Section 63H-7a-302;
+1330 (58) in accordance with Section 73-10-33:
+1331 (a) a management plan for a water conveyance facility in the possession of the Division
+1332 of Water Resources or the Board of Water Resources; or
+1333 (b) an outline of an emergency response plan in possession of the state or a county or
+1334 municipality;
+1335 (59) the following records in the custody or control of the Office of Inspector General of
+1336 Medicaid Services, created in Section 63A-13-201:
+1337 (a) records that would disclose information relating to allegations of personal
+1338 misconduct, gross mismanagement, or illegal activity of a person if the information
+1339 or allegation cannot be corroborated by the Office of Inspector General of Medicaid
+1340 Services through other documents or evidence, and the records relating to the
+1341 allegation are not relied upon by the Office of Inspector General of Medicaid
+1342 Services in preparing a final investigation report or final audit report;
+1343 (b) records and audit workpapers to the extent they would disclose the identity of a
+1344 person who, during the course of an investigation or audit, communicated the
+1345 existence of any Medicaid fraud, waste, or abuse, or a violation or suspected
+1346 violation of a law, rule, or regulation adopted under the laws of this state, a political
+1347 subdivision of the state, or any recognized entity of the United States, if the
+1348 information was disclosed on the condition that the identity of the person be
+1349 protected;
+1350 (c) before the time that an investigation or audit is completed and the final investigation
+1351 or final audit report is released, records or drafts circulated to a person who is not an
+1352 employee or head of a governmental entity for the person's response or information;
+1353 (d) records that would disclose an outline or part of any investigation, audit survey plan,
+1354 or audit program; or
+1355 (e) requests for an investigation or audit, if disclosure would risk circumvention of an
+1356 investigation or audit;
+1357 (60) records that reveal methods used by the Office of Inspector General of Medicaid
+- 40 -
+
+12-22 14:41 H.B. 145
+1358 Services, the fraud unit, or the Department of Health and Human Services, to discover
+1359 Medicaid fraud, waste, or abuse;
+1360 (61) information provided to the Department of Health and Human Services or the Division
+1361 of Professional Licensing under Subsections 58-67-304(3) and (4) and Subsections
+1362 58-68-304(3) and (4);
+1363 (62) a record described in Section 63G-12-210;
+1364 (63) [captured plate data that is obtained through an automatic license plate reader system
+1365 used by a governmental entity as authorized in Section 41-6a-2003] covered data, as
+1366 defined in Section 63A-19-701, that is maintained by a government entity;
+1367 (64) an audio or video recording created by a body-worn camera, as that term is defined in
+1368 Section 77-7a-103, that records sound or images inside a hospital or health care facility
+1369 as those terms are defined in Section 78B-3-403, inside a clinic of a health care provider,
+1370 as that term is defined in Section 78B-3-403, or inside a human services program as that
+1371 term is defined in Section 26B-2-101, except for recordings that:
+1372 (a) depict the commission of an alleged crime;
+1373 (b) record any encounter between a law enforcement officer and a person that results in
+1374 death or bodily injury, or includes an instance when an officer fires a weapon;
+1375 (c) record any encounter that is the subject of a complaint or a legal proceeding against a
+1376 law enforcement officer or law enforcement agency;
+1377 (d) contain an officer-involved critical incident as defined in Subsection 76-2-408(1)(f);
+1378 or
+1379 (e) have been requested for reclassification as a public record by a subject or authorized
+1380 agent of a subject featured in the recording;
+1381 (65) a record pertaining to the search process for a president of an institution of higher
+1382 education described in Section 53H-3-302;
+1383 (66) an audio recording that is:
+1384 (a) produced by an audio recording device that is used in conjunction with a device or
+1385 piece of equipment designed or intended for resuscitating an individual or for treating
+1386 an individual with a life-threatening condition;
+1387 (b) produced during an emergency event when an individual employed to provide law
+1388 enforcement, fire protection, paramedic, emergency medical, or other first responder
+1389 service:
+1390 (i) is responding to an individual needing resuscitation or with a life-threatening
+1391 condition; and
+- 41 -
+
+H.B. 145 12-22 14:41
+1392 (ii) uses a device or piece of equipment designed or intended for resuscitating an
+1393 individual or for treating an individual with a life-threatening condition; and
+1394 (c) intended and used for purposes of training emergency responders how to improve
+1395 their response to an emergency situation;
+1396 (67) records submitted by or prepared in relation to an applicant seeking a recommendation
+1397 by the Research and General Counsel Subcommittee, the Budget Subcommittee, or the
+1398 Legislative Audit Subcommittee, established under Section 36-12-8, for an employment
+1399 position with the Legislature;
+1400 (68) work papers as defined in Section 31A-2-204;
+1401 (69) a record made available to Adult Protective Services or a law enforcement agency
+1402 under Section 61-1-206;
+1403 (70) a record submitted to the Insurance Department in accordance with Section
+1404 31A-37-201;
+1405 (71) a record described in Section 31A-37-503;
+1406 (72) any record created by the Division of Professional Licensing as a result of Subsection
+1407 58-37f-304(5) or 58-37f-702(2)(a)(ii);
+1408 (73) a record described in Section 72-16-306 that relates to the reporting of an injury
+1409 involving an amusement ride;
+1410 (74) except as provided in Subsection 63G-2-305.5(1), the signature of an individual on a
+1411 political petition, or on a request to withdraw a signature from a political petition,
+1412 including a petition or request described in the following titles:
+1413 (a) Title 10, Utah Municipal Code;
+1414 (b) Title 17, Counties;
+1415 (c) Title 17B, Limited Purpose Local Government Entities - Special Districts;
+1416 (d) Title 17D, Limited Purpose Local Government Entities - Other Entities; and
+1417 (e) Title 20A, Election Code;
+1418 (75) except as provided in Subsection 63G-2-305.5(2), the signature of an individual in a
+1419 voter registration record;
+1420 (76) except as provided in Subsection 63G-2-305.5(3), any signature, other than a signature
+1421 described in Subsection (74) or (75), in the custody of the lieutenant governor or a local
+1422 political subdivision collected or held under, or in relation to, Title 20A, Election Code;
+1423 (77) a Form I-918 Supplement B certification as described in Title 77, Chapter 38, Part 5,
+1424 Victims Guidelines for Prosecutors Act;
+1425 (78) a record submitted to the Insurance Department under Section 31A-48-103;
+- 42 -
+
+12-22 14:41 H.B. 145
+1426 (79) personal information, as defined in Section 63G-26-102, to the extent disclosure is
+1427 prohibited under Section 63G-26-103;
+1428 (80) an image taken of an individual during the process of booking the individual into jail,
+1429 unless:
+1430 (a) the individual is convicted of a criminal offense based upon the conduct for which
+1431 the individual was incarcerated at the time the image was taken;
+1432 (b) a law enforcement agency releases or disseminates the image:
+1433 (i) after determining that the individual is a fugitive or an imminent threat to an
+1434 individual or to public safety and releasing or disseminating the image will assist
+1435 in apprehending the individual or reducing or eliminating the threat; or
+1436 (ii) to a potential witness or other individual with direct knowledge of events relevant
+1437 to a criminal investigation or criminal proceeding for the purpose of identifying or
+1438 locating an individual in connection with the criminal investigation or criminal
+1439 proceeding;
+1440 (c) a judge orders the release or dissemination of the image based on a finding that the
+1441 release or dissemination is in furtherance of a legitimate law enforcement interest; or
+1442 (d) the image is displayed to a person who is permitted to view the image under Section
+1443 17-72-802;
+1444 (81) a record:
+1445 (a) concerning an interstate claim to the use of waters in the Colorado River system;
+1446 (b) relating to a judicial proceeding, administrative proceeding, or negotiation with a
+1447 representative from another state or the federal government as provided in Section
+1448 73-35-205; and
+1449 (c) the disclosure of which would:
+1450 (i) reveal a legal strategy relating to the state's claim to the use of the water in the
+1451 Colorado River system;
+1452 (ii) harm the ability of the Colorado River Authority of Utah or river commissioner to
+1453 negotiate the best terms and conditions regarding the use of water in the Colorado
+1454 River system; or
+1455 (iii) give an advantage to another state or to the federal government in negotiations
+1456 regarding the use of water in the Colorado River system;
+1457 (82) any part of an application described in Section 63N-16-201 that the Governor's Office
+1458 of Economic Development determines is nonpublic, confidential information that if
+1459 disclosed would result in actual economic harm to the applicant, but this Subsection (82)
+- 43 -
+
+H.B. 145 12-22 14:41
+1460 may not be used to restrict access to a record evidencing a final contract or approval
+1461 decision;
+1462 (83) the following records of a drinking water or wastewater facility:
+1463 (a) an engineering or architectural drawing of the drinking water or wastewater facility;
+1464 (b) except as provided in Section 63G-2-106, a record detailing tools or processes the
+1465 drinking water or wastewater facility uses to secure, or prohibit access to, the records
+1466 described in Subsection (83)(a); and
+1467 (c) any record related to an emergency response plan or incident report described in
+1468 Section 19-4-117;
+1469 (84) a statement that an employee of a governmental entity provides to the governmental
+1470 entity as part of the governmental entity's personnel or administrative investigation into
+1471 potential misconduct involving the employee if the governmental entity:
+1472 (a) requires the statement under threat of employment disciplinary action, including
+1473 possible termination of employment, for the employee's refusal to provide the
+1474 statement; and
+1475 (b) provides the employee assurance that the statement cannot be used against the
+1476 employee in any criminal proceeding;
+1477 (85) any part of an application for a Utah Fits All Scholarship account described in Section
+1478 53F-6-402 or other information identifying a scholarship student as defined in Section
+1479 53F-6-401;
+1480 (86) a record:
+1481 (a) concerning a claim to the use of waters in the Great Salt Lake;
+1482 (b) relating to a judicial proceeding, administrative proceeding, or negotiation with a
+1483 person concerning the claim, including a representative from another state or the
+1484 federal government; and
+1485 (c) the disclosure of which would:
+1486 (i) reveal a legal strategy relating to the state's claim to the use of the water in the
+1487 Great Salt Lake;
+1488 (ii) harm the ability of the Great Salt Lake commissioner to negotiate the best terms
+1489 and conditions regarding the use of water in the Great Salt Lake; or
+1490 (iii) give an advantage to another person including another state or to the federal
+1491 government in negotiations regarding the use of water in the Great Salt Lake;
+1492 (87) a consumer complaint described in Section 13-2-112, unless the consumer complaint is
+1493 reclassified as public as described in Subsection 13-2-112(3);
+- 44 -
+
+12-22 14:41 H.B. 145
+1494 (88) a record of the Utah water agent, appointed under Section 73-10g-702:
+1495 (a) concerning a claim to the use of waters;
+1496 (b) relating to a judicial proceeding, administrative proceeding, or negotiation with a
+1497 representative from another state, a tribe, the federal government, or other
+1498 government entity as provided in Title 73, Chapter 10g, Part 7, Utah Water Agent;
+1499 and
+1500 (c) the disclosure of which would:
+1501 (i) reveal a legal strategy relating to the state's claim to the use of the water;
+1502 (ii) harm the ability of the Utah water agent to negotiate the best terms and conditions
+1503 regarding the use of water; or
+1504 (iii) give an advantage to another state, a tribe, the federal government, or other
+1505 government entity in negotiations regarding the use of water;
+1506 (89) a record created or maintained for an investigation of the Prosecutor Conduct
+1507 Commission, created in Section 75E-8-102, that contains any personal identifying
+1508 information of a prosecuting attorney, including:
+1509 (a) a complaint, or a document that is submitted or created for a complaint, received by
+1510 the Prosecutor Conduct Commission; or
+1511 (b) a finding by the Prosecutor Conduct Commission;
+1512 (90) the identity of an agency title insurance producer that makes a report to the Insurance
+1513 Commissioner in accordance with Subsection 31A-23a-204(11)(a);
+1514 (91) a record created, submitted, or maintained for an investigation by the Judicial Conduct
+1515 Commission, created in Section 78A-11-101; and
+1516 (92) a report that a participating plan provider submits to the state treasurer's office in
+1517 accordance with Subsection 67-4-23(5).
+1518 Section 20. Section 63G-7-301 is amended to read:
+1519 63G-7-301 . Waivers of immunity.
+1520 (1)(a) Immunity from suit of each governmental entity is waived as to any contractual
+1521 obligation.
+1522 (b) Actions arising out of contractual rights or obligations are not subject to the
+1523 requirements of Section 63G-7-401, 63G-7-402, 63G-7-403, or 63G-7-601.
+1524 (c) The Division of Water Resources is not liable for failure to deliver water from a
+1525 reservoir or associated facility authorized by Title 73, Chapter 26, Bear River
+1526 Development Act, if the failure to deliver the contractual amount of water is due to
+1527 drought, other natural condition, or safety condition that causes a deficiency in the
+- 45 -
+
+H.B. 145 12-22 14:41
+1528 amount of available water.
+1529 (2) Immunity from suit of each governmental entity is waived:
+1530 (a) as to any action brought to recover, obtain possession of, or quiet title to real or
+1531 personal property;
+1532 (b) as to any action brought to foreclose mortgages or other liens on real or personal
+1533 property, to determine any adverse claim on real or personal property, or to obtain an
+1534 adjudication about any mortgage or other lien that the governmental entity may have
+1535 or claim on real or personal property;
+1536 (c) as to any action based on the negligent destruction, damage, or loss of goods,
+1537 merchandise, or other property while it is in the possession of any governmental
+1538 entity or employee, if the property was seized for the purpose of forfeiture under any
+1539 provision of state law;
+1540 (d) as to any action brought under Section 63A-19-716;
+1541 [(d)] (e) subject to Section 63G-7-302, as to any action brought under the authority of
+1542 Utah Constitution, Article I, Section 22, for the recovery of compensation from the
+1543 governmental entity when the governmental entity has taken or damaged private
+1544 property for public uses without just compensation;
+1545 [(e)] (f) as to any claim for attorney fees or costs under Section 63G-2-209, 63G-2-405,
+1546 or 63G-2-802;
+1547 [(f)] (g) for actual damages under Title 67, Chapter 21, Utah Protection of Public
+1548 Employees Act;
+1549 [(g)] (h) as to any action brought to obtain relief from a land use regulation that imposes
+1550 a substantial burden on the free exercise of religion under Title 63L, Chapter 5, Utah
+1551 Religious Land Use Act;
+1552 [(h)] (i) except as provided in Subsection 63G-7-201(3), as to any injury caused by:
+1553 (i) a defective, unsafe, or dangerous condition of any highway, road, street, alley,
+1554 crosswalk, sidewalk, culvert, tunnel, bridge, viaduct, or other structure located on
+1555 them; or
+1556 (ii) any defective or dangerous condition of a public building, structure, dam,
+1557 reservoir, or other public improvement;
+1558 [(i)] (j) subject to Subsections 63G-7-101(4) and 63G-7-201(4), as to any injury
+1559 proximately caused by a negligent act or omission of an employee committed within
+1560 the scope of employment;
+1561 [(j)] (k) notwithstanding Subsection 63G-7-101(4), as to a claim for an injury resulting
+- 46 -
+
+12-22 14:41 H.B. 145
+1562 from a sexual battery, as provided in Section 76-5-418, committed:
+1563 (i) against a student of a public elementary or secondary school, including a charter
+1564 school; and
+1565 (ii) by an employee of a public elementary or secondary school or charter school who:
+1566 (A) at the time of the sexual battery, held a position of special trust, as defined in
+1567 Section 76-5-404.1, with respect to the student;
+1568 (B) is criminally charged in connection with the sexual battery; and
+1569 (C) the public elementary or secondary school or charter school knew or in the
+1570 exercise of reasonable care should have known, at the time of the employee's
+1571 hiring, to be a sex offender, a kidnap offender, or a child abuse offender as
+1572 described in Section 53-29-202, required to register under Title 53, Chapter 29,
+1573 Sex, Kidnap, and Child Abuse Offender Registry, whose status as a sex
+1574 offender, kidnap offender, or child abuse offender would have been revealed in
+1575 a background check under Section 53G-11-402;
+1576 [(k)] (l) as to any action brought under Section 78B-6-2303;
+1577 [(l)] (m) as to any action brought to obtain relief under Title 53H, Chapter 7, Part 7,
+1578 Student Legal Representation;
+1579 [(m)] (n) as to any action brought under Section 53-30-301; and
+1580 [(n)] (o) as to any action or suit brought under Section 20A-19-301 and as to any
+1581 compensation or expenses awarded under Subsection 20A-19-301(5).
+1582 (3)(a) As used in this Subsection (3):
+1583 (i) "Code of conduct" means a code of conduct that:
+1584 (A) is not less stringent than a model code of conduct, created by the State Board
+1585 of Education, establishing a professional standard of care for preventing the
+1586 conduct described in Subsection (3)(a)(i)(D);
+1587 (B) is adopted by the applicable local education governing body;
+1588 (C) regulates behavior of a school employee toward a student; and
+1589 (D) includes a prohibition against any sexual conduct between an employee and a
+1590 student and against the employee and student sharing any sexually explicit or
+1591 lewd communication, image, or photograph.
+1592 (ii) "Local education agency" means:
+1593 (A) a school district;
+1594 (B) a charter school; or
+1595 (C) the Utah Schools for the Deaf and the Blind.
+- 47 -
+
+H.B. 145 12-22 14:41
+1596 (iii) "Local education governing board" means:
+1597 (A) for a school district, the local school board;
+1598 (B) for a charter school, the charter school governing board; or
+1599 (C) for the Utah Schools for the Deaf and the Blind, the state board.
+1600 (iv) "Public school" means a public elementary or secondary school.
+1601 (v) "Sexual abuse" means the offense described in Subsection 76-5-404.1(2).
+1602 (vi) "Sexual battery" means the offense described in Section 76-5-418, considering
+1603 the term "child" in that section to include an individual under 18 years old.
+1604 (b) Notwithstanding Subsection 63G-7-101(4), immunity from suit is waived as to a
+1605 claim against a local education agency for an injury resulting from a sexual battery or
+1606 sexual abuse committed against a student of a public school by a paid employee of
+1607 the public school who is criminally charged in connection with the sexual battery or
+1608 sexual abuse, unless:
+1609 (i) at the time of the sexual battery or sexual abuse, the public school was subject to a
+1610 code of conduct; and
+1611 (ii) before the sexual battery or sexual abuse occurred, the public school had:
+1612 (A) provided training on the code of conduct to the employee; and
+1613 (B) required the employee to sign a statement acknowledging that the employee
+1614 has read and understands the code of conduct.
+1615 (4)(a) As used in this Subsection (4):
+1616 (i) "Institution of higher education" means the same as that term is defined in Section
+1617 53H-1-101.
+1618 (ii) "Policy governing behavior" means a policy adopted by a higher education
+1619 institution or the Utah Board of Higher Education that:
+1620 (A) establishes a professional standard of care for preventing the conduct
+1621 described in Subsections (4)(a)(ii)(C) and (D);
+1622 (B) regulates behavior of a special trust employee toward a subordinate student;
+1623 (C) includes a prohibition against any sexual conduct between a special trust
+1624 employee and a subordinate student; and
+1625 (D) includes a prohibition against a special trust employee and subordinate student
+1626 sharing any sexually explicit or lewd communication, image, or photograph.
+1627 (iii) "Sexual battery" means the offense described in Section 76-5-418.
+1628 (iv) "Special trust employee" means an employee of an institution of higher education
+1629 who is in a position of special trust, as defined in Section 76-5-404.1, with a
+- 48 -
+
+12-22 14:41 H.B. 145
+1630 higher education student.
+1631 (v) "Subordinate student" means a student:
+1632 (A) of an institution of higher education; and
+1633 (B) whose educational opportunities could be adversely impacted by a special
+1634 trust employee.
+1635 (b) Notwithstanding Subsection 63G-7-101(4), immunity from suit is waived as to a
+1636 claim for an injury resulting from a sexual battery committed against a subordinate
+1637 student by a special trust employee, unless:
+1638 (i) the institution of higher education proves that the special trust employee's
+1639 behavior that otherwise would constitute a sexual battery was:
+1640 (A) with a subordinate student who was at least 18 years old at the time of the
+1641 behavior; and
+1642 (B) with the student's consent; or
+1643 (ii)(A) at the time of the sexual battery, the institution of higher education was
+1644 subject to a policy governing behavior; and
+1645 (B) before the sexual battery occurred, the higher education institution had taken
+1646 steps to implement and enforce the policy governing behavior.
+1647 Section 21. Section 72-1-212 is amended to read:
+1648 72-1-212 . Special use permitting -- Rulemaking.
+1649 (1) As used in this section:
+1650 (a) "Law enforcement agency" means the same as that term is defined in Section
+1651 53-1-102.
+1652 (b) "Special use permit" means a permit issued:
+1653 (i) for a special use or a special event that takes place on a highway; or
+1654 (ii) to a law enforcement agency to install an automatic license plate reader on a state
+1655 highway for the purpose of capturing license plate data of vehicles traveling on a
+1656 state highway, regardless of whether the device is installed on property owned by
+1657 the department or the law enforcement agency.
+1658 (2) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, and in
+1659 consultation with representatives of the Utah League of Cities and Towns and the Utah
+1660 Association of Counties, the department shall make rules that are not inconsistent with
+1661 this chapter or the constitution and laws of this state or of the United States governing
+1662 the issuance of a special use permit to maintain public safety and serve the needs of the
+1663 traveling public.
+- 49 -
+
+H.B. 145 12-22 14:41
+1664 (3) The rules described in Subsection (2) may:
+1665 (a) establish the highways for which the highest number of special use permits are
+1666 issued;
+1667 (b) develop, in consultation with municipalities, a limit on the number of special use
+1668 permits that may be issued in any calendar year on a particular highway;
+1669 (c) require a person to submit an application designated by the department before the
+1670 department issues a special use permit;
+1671 (d) limit the number of special use permits issued on any one day for any specified
+1672 location based on a first-come, first-served basis for completed applications;
+1673 (e) establish criteria for evaluating completed applications, such as historic use, potential
+1674 economic benefit, or other relevant factors;
+1675 (f) specify conditions that are required to be met before a special use permit may be
+1676 issued;
+1677 (g) establish a penalty for failure to fulfill conditions required by the special use permit,
+1678 including suspension of the special use permit or suspension of a future special use
+1679 permit;
+1680 (h) require an applicant to obtain insurance for certain special uses or special events; or
+1681 (i) provide other requirements to maintain public safety and serve the needs of the
+1682 traveling public.
+1683 (4) The limit on the number of special use permits described in Subsection (3)(b) may not
+1684 include:
+1685 (a) a special use permit issued for a municipality-sponsored special use or special event
+1686 on a highway within the jurisdiction of the municipality; or
+1687 (b) a special use permit issued to a law enforcement agency to install a device as part of
+1688 an [automatic license plate reader] enhanced surveillance system authorized by
+1689 Section [41-6a-2003] 63A-19-702.
+1690 (5) The rules described in Subsection (2) shall consider:
+1691 (a) traveler safety and mobility;
+1692 (b) the safety of special use or special event participants;
+1693 (c) emergency access;
+1694 (d) the mobility of residents close to the event or use;
+1695 (e) access and economic impact to businesses affected by changes to the normal
+1696 operation of highway traffic;
+1697 (f) past performance of an applicant's adherence to special use permit requirements; and
+- 50 -
+
+12-22 14:41 H.B. 145
+1698 (g) whether a law enforcement agency applying for a special use permit has published a
+1699 policy online as required by Section [41-6a-2003] 63A-19-707.
+1700 (6) Notwithstanding any other provision of this chapter, the department may also require a
+1701 law enforcement agency applying for a special use permit described in this section to
+1702 obtain an encroachment permit.
+1703 (7) The department shall adopt a fee schedule in accordance with Section 63J-1-504 that
+1704 reflects the cost of services provided by the department associated with special use
+1705 permits and with special uses or special events that take place on a highway.
+1706 (8) For a device installed in accordance with Section 41-6a-2003, the installation,
+1707 maintenance, data collection, and removal are the responsibility of the law enforcement
+1708 agency that obtains the special use permit.
+1709 (9)(a) The department shall preserve a record of special use permits issued to a law
+1710 enforcement agency, including the stated purpose for each permit.
+1711 (b) The department shall preserve a record identified in Subsection (9)(a) for at least five
+1712 years.
+1713 Section 22. Section 77-23d-102 is amended to read:
+1714 77-23d-102 . Definitions.
+1715 As used in this chapter:
+1716 (1) "Airport" means the same as that term is defined in Section 72-10-102.
+1717 (2) "Authorized property" means:
+1718 (a) a building or part of a building owned or leased by a law enforcement agency or a
+1719 correctional facility;
+1720 (b) critical infrastructure if owned or operated by a government entity;
+1721 (c) an elementary or secondary public or charter school;
+1722 (d) a courthouse; or
+1723 (e) an airport.
+1724 (3) "Biometric surveillance information" means the analysis of surveillance information
+1725 using biometric software to identify an individual's identity or location using the
+1726 individual's physical attributes or manner.
+1727 (4) "Critical infrastructure" means the same as that term is defined in Section 76-6-106.3.
+1728 (5) "Enhanced surveillance system" means the same as that term is defined in Section
+1729 63A-19-701.
+1730 [(5)] (6)(a) "Government entity" means the state, a county, a municipality, a higher
+1731 education institution, a special district, a special service district, charter school, or
+- 51 -
+
+H.B. 145 12-22 14:41
+1732 any other political subdivision of the state or an administrative subunit of a political
+1733 subdivision.
+1734 (b) "Government entity" includes a law enforcement entity or any other investigative
+1735 entity, agency, department, division, bureau, board, or commission, or an individual
+1736 acting or purporting to act for or on behalf of a state or local agency.
+1737 [(6)] (7) "Imaging surveillance device" means a device that uses radar, sonar, infrared, or
+1738 other remote sensing or detection technology used by the individual operating the device
+1739 to obtain information, not otherwise directly observable, about individuals, items, or
+1740 activities within a closed structure.
+1741 [(7)] (8) "Public safety threat" means a documented reasonable articulable suspicion of:
+1742 (a) a threat to commit a violent felony by a specific individual towards a person, a group
+1743 of people, or a place; or
+1744 (b) a threat by a specific individual to commit an offense under Section 76-5-107, Threat
+1745 of violence.
+1746 [(8)] (9) "Surveillance information" means future, current, or historical information
+1747 produced by the digital monitoring of an area that can be used to create biometric
+1748 surveillance information.
+1749 [(9)] (10) "Target" means a person or a structure upon which a government entity
+1750 intentionally collects or attempts to collect information using an imaging surveillance
+1751 device.
+1752 [(10)] (11) "Violent felony" means the same as that term is defined in Section 76-3-203.5.
+1753 Section 23. Section 77-23d-106 is amended to read:
+1754 77-23d-106 . Biometric surveillance information.
+1755 (1) Except as provided in Subsection (2), a government entity may not obtain biometric
+1756 surveillance information without:
+1757 (a) a search warrant; and
+1758 (b) an existing written policy that:
+1759 (i) concerns the government entity's use, management, and auditing of biometric
+1760 surveillance information; and
+1761 (ii) is posted and publicly available on:
+1762 (A) the government entity's website; or
+1763 (B) the Utah Public Notice Website created in Section 63A-16-601, if the
+1764 government entity does not have a website.
+1765 (2)(a) A government entity may obtain biometric surveillance information without a
+- 52 -
+
+12-22 14:41 H.B. 145
+1766 search warrant:
+1767 [(a)] (i) on authorized property;
+1768 [(b)] (ii) in accordance with a judicially recognized exception to warrant
+1769 requirements; or
+1770 [(c)] (iii) a public safety threat.
+1771 (b) A government entity may not obtain biometric surveillance information from an
+1772 enhanced surveillance system.
+1773 Section 24. Section 77-23e-102 is amended to read:
+1774 77-23e-102 . Definitions.
+1775 As used in this chapter:
+1776 (1) "Department" means the Department of Public Safety, created in Section 53-1-103.
+1777 (2) "Enhanced surveillance system" means the same as that term is defined in Section
+1778 63A-19-701.
+1779 [(2)] (3) "Facial biometric data" means data derived from a measurement, pattern, contour,
+1780 or other characteristic of an individual's face, either directly or from an image.
+1781 [(3)] (4)(a) "Facial recognition comparison" means the process of comparing an image or
+1782 facial biometric data to an image database.
+1783 (b) "Facial recognition comparison" does not include biometric surveillance information
+1784 as that term is defined in Section 77-23d-102.
+1785 [(4)] (5)(a) "Facial recognition system" means a computer system that, for the purpose of
+1786 attempting to determine the identity of an unknown individual, uses an algorithm to
+1787 compare biometric data of the face of the unknown individual to facial biometric data
+1788 of known individuals.
+1789 (b) "Facial recognition system" does not include:
+1790 (i) a system described in Subsection [(4)(a)] (5)(a) that is available for use, free of
+1791 charge, by the general public; or
+1792 (ii) a system a consumer uses for the consumer's private purposes.
+1793 [(5)] (6)(a) "Government entity" means:
+1794 (i) an executive department agency of the state;
+1795 (ii) the office of:
+1796 (A) the governor;
+1797 (B) the lieutenant governor;
+1798 (C) the state auditor;
+1799 (D) the attorney general; or
+- 53 -
+
+H.B. 145 12-22 14:41
+1800 (E) the state treasurer;
+1801 (iii) the Board of Pardons and Parole;
+1802 (iv) the Board of Examiners;
+1803 (v) the National Guard;
+1804 (vi) the Career Service Review Office;
+1805 (vii) the State Board of Education;
+1806 (viii) the Utah Board of Higher Education;
+1807 (ix) the State Archives;
+1808 (x) the Office of the Legislative Auditor General;
+1809 (xi) the Office of Legislative Fiscal Analyst;
+1810 (xii) the Office of Legislative Research and General Counsel;
+1811 (xiii) the Legislature;
+1812 (xiv) a legislative committee of the Legislature;
+1813 (xv) a court, the Judicial Council, the Administrative Office of the Courts, and
+1814 similar administrative units in the judicial branch;
+1815 (xvi) an institution of higher education as that term is defined in Section 53H-1-101;
+1816 (xvii) an entity within the system of public education that receives funding from the
+1817 state; or
+1818 (xviii) a political subdivision of the state as that term is defined in Section 63G-7-102.
+1819 (b) "Government entity" includes:
+1820 (i) every office, agency, board, bureau, committee, department, advisory board, or
+1821 commission of an entity described in Subsection [(5)(a)] (6)(a) that is funded or
+1822 established by the government to carry out the public's business; or
+1823 (ii) an individual acting as an agent of a government entity or acting on behalf of an
+1824 entity described in this Subsection [(5)] (6).
+1825 [(6)] (7)(a) "Image database" means a database maintained by a government entity that
+1826 contains images the government entity captures of an individual while the individual
+1827 interacts with the government entity.
+1828 (b) "Image database" does not include publicly available information.
+1829 [(7)] (8) "Law enforcement agency" means a public entity that exists primarily to prevent,
+1830 detect, or prosecute crime or enforce criminal statutes or ordinances.
+1831 [(8)] (9) "Trained employee" means an individual who is trained to make a facial
+1832 recognition comparison and identification and who has completed implicit bias training.
+1833 Section 25. Section 77-23e-103 is amended to read:
+- 54 -
+
+12-22 14:41 H.B. 145
+1834 77-23e-103 . Government use of facial recognition system with image database --
+1835 Restrictions -- Process -- Disclosure.
+1836 (1)(a) Except as provided in this section, in Section 77-23e-104, and in Section
+1837 77-23e-105, a government entity may not use a facial recognition system on an image
+1838 database.
+1839 (b) A government entity may not:
+1840 (i) incorporate the ability to conduct live or real-time facial recognition comparison
+1841 into any surveillance system; or
+1842 (ii) use facial recognition comparison as part of an enhanced surveillance system.
+1843 (2)(a)(i) Only a law enforcement agency may make a request for a government entity
+1844 to conduct a facial recognition comparison using a facial recognition system.
+1845 (ii) Except as provided in Subsection (2)(a)(iii), a law enforcement agency shall
+1846 submit a request for a facial recognition comparison on an image database in
+1847 writing to the government entity that manages the image database.
+1848 (iii) A law enforcement agency shall submit a request for a facial recognition
+1849 comparison on an image database shared with or maintained by the department in
+1850 accordance with Section 77-23e-104.
+1851 (b) A trained employee who is employed by the government entity that maintains or has
+1852 access to the image database shall complete the request if the request:
+1853 (i) is for a purpose described in Subsection (2)(c);
+1854 (ii) includes a case identification number; and
+1855 (iii) is, if it is a request made for the purpose of investigating a crime, supported by a
+1856 statement of the specific crime and factual narrative to support that there is a fair
+1857 probability that the individual who is the subject of the request is connected to the
+1858 crime.
+1859 (c) An individual described in Subsection (2)(b) shall only comply with requests made
+1860 for a purpose of:
+1861 (i) investigating a felony, a violent crime, or a threat to human life; or
+1862 (ii) identifying an individual who is:
+1863 (A) deceased;
+1864 (B) incapacitated; or
+1865 (C) at risk and otherwise unable to provide the law enforcement agency with his
+1866 or her identity.
+1867 (d) The law enforcement agency shall only use the facial recognition comparison:
+- 55 -
+
+H.B. 145 12-22 14:41
+1868 (i) in accordance with the requirements of law; and
+1869 (ii) in relation to a purpose described in Subsection (2)(c).
+1870 (3) A government entity may not use a facial recognition system for a civil immigration
+1871 violation.
+1872 (4) To make a facial recognition comparison, a trained employee described in Subsection
+1873 (2)(b) shall:
+1874 (a) use a facial recognition system that, in accordance with industry standards:
+1875 (i) makes the comparison using an algorithm that compares only facial biometric data;
+1876 (ii) is secure; and
+1877 (iii) is produced by a company that is currently in business;
+1878 (b) if the facial recognition system indicates a possible match, make an independent
+1879 visual comparison to determine whether the facial recognition system's possible
+1880 match is a probable match;
+1881 (c) if the trained employee determines that there is a possible match that is a probable
+1882 match, seek a second opinion from another trained employee or the trained
+1883 employee's supervisor; and
+1884 (d)(i) if the other trained employee or the trained employee's supervisor agrees that
+1885 the match is a probable match:
+1886 (A) report the result to the requesting law enforcement agency through an
+1887 encrypted method; and
+1888 (B) return to the requesting law enforcement agency only a result that all trained
+1889 employees agree is a probable match; or
+1890 (ii) if the other trained employee or the trained employee's supervisor disagrees that
+1891 there is a probable match, report the fact that the search returned no results to the
+1892 requesting law enforcement agency.
+1893 (5) When submitting a case to a prosecutor, a law enforcement agency of the state or of a
+1894 political subdivision shall disclose to the prosecutor, in writing:
+1895 (a) whether a facial recognition system was used in investigating the case; and
+1896 (b) if a facial recognition system was used:
+1897 (i) the information the law enforcement agency received in accordance with
+1898 Subsection (4)(d)(ii); and
+1899 (ii) a description of how the facial recognition comparison was used in the
+1900 investigation.
+1901 Section 26. Repealer.
+- 56 -
+
+12-22 14:41 H.B. 145
+1902 This bill repeals:
+1903 Section 41-6a-2001, Title.
+1904 Section 41-6a-2002, Definitions.
+1905 Section 41-6a-2003, Automatic license plate reader systems -- Restrictions.
+1906 Section 41-6a-2004, Captured plate data -- Preservation and disclosure.
+1907 Section 27. Effective Date.
+1908 This bill takes effect on May 5, 2027.
+- 57 -

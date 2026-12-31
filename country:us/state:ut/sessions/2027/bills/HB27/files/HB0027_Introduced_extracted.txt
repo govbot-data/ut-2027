@@ -1,0 +1,202 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-04 12:33 H.B. 27
+1 Colorado River Authority Membership Amendments
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Scott H. Chew
+Senate Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Legislative Water Development Commission recommended this bill.
+6 Legislative Vote: 8 voting for 0 voting against 6 absent
+7 General Description:
+8 This bill addresses membership on the Colorado River Authority of Utah.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ adds an additional member to the authority;
+1 2 ▸ addresses how members are appointed; and
+1 3 ▸ makes technical and conforming changes.
+14 Money Appropriated in this Bill:
+15 None
+16 Other Special Clauses:
+17 None
+18 Utah Code Sections Affected:
+19 AMENDS:
+20 73-35-202, as renumbered and amended by Laws of Utah 2026, Chapter 370
+21
+22 Be it enacted by the Legislature of the state of Utah:
+23 Section 1. Section 73-35-202 is amended to read:
+24 73-35-202 . Organization of the authority -- Annual conflict of interest disclosure
+25 statement -- Penalties.
+26 (1) The authority is composed of [10] 11 authority members:
+27 (a) the river commissioner, who is the chair of the authority;
+28 (b) [five] six authority members who represent Colorado River authority areas;
+29 (c) one authority member who represents tribal interests;
+30 (d) the director of the Division of Water Resources;
+H.B.
+27
+
+H.B. 27 12-04 12:33
+31 (e) the executive director of the department, who shall serve as a nonvoting member; and
+32 (f) the state engineer, who shall serve as a nonvoting member.
+33 (2) The [five] six Colorado River authority areas, defined by existing county boundaries that
+34 reflect the historic and current use of the Colorado River system, include:
+35 (a) the Central Utah Area composed of Salt Lake, Utah, Juab, Sanpete, Summit,
+36 Wasatch, Duchesne, and Uintah counties, located within the service area of the
+37 Central Utah Water Conservancy District;
+38 (b) the [Uintah Basin Area composed of ]Duchesne [and Uintah counties] Area
+39 composed of Duchesne county, notwithstanding that [these counties fall] the county
+40 falls within the Central Utah Area[, and Daggett county];
+41 (c) the Uintah Area, composed of Uintah and Daggett counties, notwithstanding that the
+42 Uintah county falls within the Central Utah Area;
+43 [(c)] (d) the Price and San Rafael Area composed of Carbon and Emery counties;
+44 [(d)] (e) the Virgin River Area composed of Kane and Washington counties; and
+45 [(e)] (f) the Southeastern Area composed of Garfield, Grand, San Juan, and Wayne
+46 counties.
+47 (3) The voting members of the authority are:
+48 (a) the river commissioner;
+49 (b) [five members ] six members representing areas described in Subsection (2)
+50 appointed as follows:
+51 (i) for a term that expires June 30, 2027:
+52 (A) a representative of the Central Utah Area appointed by the board of trustees of
+53 the Central Utah Water Conservancy District;
+54 (B) a representative of the [Uintah Basin] Duchesne Area appointed [jointly by the
+55 boards] by the board of trustees of the Duchesne County [and Uintah Water
+56 Conservancy Districts] Water Conservancy District;
+57 (C) a representative of the Uintah Area appointed jointly by the board of trustees
+58 of the Uintah Water Conservancy District and the Daggett County Commission;
+59 [(C)] (D) a representative of the Price and San Rafael Area appointed jointly by the
+60 county commission of Carbon County and the board of trustees of the Emery
+61 Water Conservancy District;
+62 [(D)] (E) a representative of the Virgin River Area appointed by the board of
+63 trustees of the Washington County Water Conservancy District; and
+64 [(E)] (F) a representative of the Southeastern Area appointed jointly by the boards
+- 2 -
+
+12-04 12:33 H.B. 27
+65 of trustees of the Grand County Water Conservancy District and the San Juan
+66 County Water Conservancy District; and
+67 (ii) in the case of a vacancy or for a term that begins on or after July 1, 2027, the
+68 following appointed by the governor with the advice and consent of the Senate in
+69 accordance with Title 63G, Chapter 24, Part 2, Vacancies:
+70 (A) a representative of the Central Utah Area appointed from three nominations
+71 submitted to the governor by the board of trustees of the Central Utah Water
+72 Conservancy District;
+73 (B) a representative of the [Uintah Basin Area] Duchesne Area appointed from
+74 three nominations submitted to the governor [jointly by the boards] by the board
+75 of trustees of the Duchesne County [and Uintah Water Conservancy Districts]
+76 Water Conservancy District;
+77 (C) a representative of the Uintah Area appointed from three nominations
+78 submitted to the governor jointly by the board of trustees of the Uintah Water
+79 Conservancy District and the Daggett County Commission;
+80 [(C)] (D) a representative of the Price and San Rafael Area appointed from three
+81 nominations submitted to the governor jointly by the county commission of
+82 Carbon County and the board of trustees of the Emery Water Conservancy
+83 District;
+84 [(D)] (E) a representative of the Virgin River Area appointed from three
+85 nominations submitted to the governor jointly by the board of trustees of the
+86 Washington County Water Conservancy District; and
+87 [(E)] (F) a representative of the Southeastern Area appointed from three
+88 nominations submitted to the governor jointly by the boards of trustees of the
+89 Grand County Water Conservancy District and the San Juan County Water
+90 Conservancy District;
+91 (c) the director of the Division of Water Resources; and
+92 (d) a representative of tribal interests who is:
+93 (i) appointed by the governor; and
+94 (ii) a member of a federally recognized Indian tribe if the tribe is, in whole or in part,
+95 located within the state and within the Colorado River system.
+96 (4)(a) A joint appointment required under Subsection (3)(b)(i) requires the agreement of
+97 all appointing authorities before the authority member seat is filled.
+98 (b) A joint nomination required under Subsection (3)(b)(ii) requires the agreement of all
+- 3 -
+
+H.B. 27 12-04 12:33
+99 nominating authorities before the nomination process is complete.
+100 (5) An authority member who is appointed under Subsection (3) shall:
+101 (a) be a resident of the state; and
+102 (b) have experience and a general knowledge of:
+103 (i) Colorado River issues and the use of the Colorado River system in the member's
+104 respective Colorado River authority area;
+105 (ii) the development of the use of the waters of the Colorado River system; and
+106 (iii) the rights of this state concerning the resources and benefits of the Colorado
+107 River system.
+108 (6)(a) The initial term of an appointed authority member appointed under Subsection
+109 (3)(b)(i) expires June 30, 2027. Before June 30, 2027, the authority shall adopt a
+110 system to stagger the terms of appointed authority members beginning July 1, 2027,
+111 and notify the governor of the duration of the term of the appointed authority
+112 member. The staggering of terms after July 1, 2027, shall result in approximately half
+113 of the appointed authority members' terms expiring every two years. After the
+114 respective terms of adjustment are complete, subsequent appointed authority
+115 members shall be appointed by the governor for four-year terms.
+116 (b) An authority member term shall end on June 30. A new term commences on July 1.
+117 (c) An authority member whose term has expired shall serve until replaced or
+118 reappointed by the governor.
+119 (d) The governor may at any time remove an appointed authority member for neglect of
+120 duty or malfeasance in office.
+121 (7) In the event of a vacancy in an appointed member of the authority, the chair shall notify
+122 the governor of the vacancy and ask that an authority member be promptly appointed.
+123 (8)(a) An authority member may not receive compensation or benefits for the authority
+124 member's service, but may receive per diem and travel expenses in accordance with:
+125 (i) Section 63A-3-106;
+126 (ii) Section 63A-3-107; and
+127 (iii) rules made by the Division of Finance in accordance with Sections 63A-3-106
+128 and 63A-3-107.
+129 (b) If an authority member is a full-time employee with either the state or a water
+130 conservancy district, the authority member is not eligible for the per diem
+131 compensation.
+132 (9) The executive director appointed under Section 73-35-401 shall provide staff services to
+- 4 -
+
+12-04 12:33 H.B. 27
+133 the authority.
+134 (10) An authority member shall, no sooner than January 1 and no later than January 31 of
+135 each year during which the authority member holds office on the authority:
+136 (a) prepare a written conflict of interest disclosure statement that contains a response to
+137 each item of information described in Subsection 20A-11-1604(6); and
+138 (b) submit the written disclosure statement to the executive director of the authority.
+139 (11)(a) No later than 10 business days after the date on which the authority member
+140 submits the written disclosure statement described in Subsection (10) to the executive
+141 director of the authority, the executive director of the authority shall:
+142 (i) post a copy of the written disclosure statement on the authority's website; and
+143 (ii) provide the lieutenant governor with a link to the electronic posting described in
+144 Subsection (11)(a)(i).
+145 (b) The executive director of the authority shall ensure that the authority member's
+146 written disclosure statement remains posted on the authority's website until the
+147 authority member leaves office.
+148 (12) The executive director of the authority shall take the action described in Subsection
+149 (13) if:
+150 (a) an authority member fails to timely file the written disclosure statement described in
+151 Subsection (10); or
+152 (b) a submitted written disclosure statement does not comply with the requirements of
+153 Subsection 20A-11-1604(6).
+154 (13) If a circumstance described in Subsection (12) occurs, the executive director of the
+155 authority shall, within five days after the day on which the executive director of the
+156 authority determines that a violation occurred, notify the authority member of the
+157 violation and direct the authority member to submit an amended written disclosure
+158 statement correcting the problem.
+159 (14)(a) It is unlawful for an authority member to fail to submit or amend a written
+160 disclosure statement within seven days after the day on which the authority member
+161 receives the notice described in Subsection (13).
+162 (b) An authority member who violates Subsection (14)(a) is guilty of a class B
+163 misdemeanor.
+164 (c) The executive director of the authority shall report a violation of Subsection (14)(a)
+165 to the attorney general.
+166 (d) In addition to the criminal penalty described in Subsection (14)(b), the executive
+- 5 -
+
+H.B. 27 12-04 12:33
+167 director of the authority shall impose a civil fine of $100 against an authority member
+168 who violates Subsection (14)(a).
+169 Section 2. Effective Date.
+170 This bill takes effect on May 5, 2027.
+- 6 -

@@ -1,0 +1,107 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+12-04 15:33 S.B. 25
+1 Judicial Performance Evaluation Commission Modifications
+2027 GENERAL SESSION
+STATE OF UTAH
+Chief Sponsor: Todd Weiler
+House Sponsor:
+2
+3 LONG TITLE
+4 Committee Note:
+5 The Judiciary Interim Committee recommended this bill.
+6 Legislative Vote: 10 voting for 1 voting against 5 absent
+7 General Description:
+8 This bill modifies provisions related to the Judicial Performance Evaluation Commission.
+9 Highlighted Provisions:
+10 This bill:
+1 1 ▸ describes the purpose of the Judicial Performance Evaluation Commission (commission);
+1 2 ▸ requires the commission to:
+13 ● report to the Judiciary Interim Committee regarding the commission's judicial
+14 performance evaluation process; and
+15 ● study additional measures for evaluating judicial performance; and
+1 6 ▸ makes technical and conforming changes.
+17 Money Appropriated in this Bill:
+18 None
+19 Other Special Clauses:
+20 None
+21 Utah Code Sections Affected:
+22 AMENDS:
+23 78A-12-103, as renumbered and amended by Laws of Utah 2026, Chapter 279
+24 78A-12-106, as enacted by Laws of Utah 2026, Chapter 279
+25
+26 Be it enacted by the Legislature of the state of Utah:
+27 Section 1. Section 78A-12-103 is amended to read:
+28 78A-12-103 . Judicial Performance Evaluation Commission -- Creation --
+29 Purpose -- Membership.
+30 (1) There is created an independent commission called the Judicial Performance Evaluation
+S.B.
+25
+
+S.B. 25 12-04 15:33
+31 Commission consisting of the following 13 members[, as follows]:
+32 (a) two members appointed by the president of the Senate, only one of whom may be a
+33 member of the Utah State Bar;
+34 (b) two members appointed by the speaker of the House of Representatives, only one of
+35 whom may be a member of the Utah State Bar;
+36 (c) four members appointed by the members of the Supreme Court, [at least one of
+37 whom, but not more than two of whom, may be a member] one or two of whom shall
+38 be members of the Utah State Bar;
+39 (d) four members appointed by the governor, [at least one of whom, but not more than
+40 two of whom, may be a member] one or two of whom shall be members of the Utah
+41 State Bar; and
+42 (e) the commissioner of the Department of Criminal Justice.
+43 (2) The commission's purpose is to:
+44 (a) conduct comprehensive and objective judicial performance evaluations;
+45 (b) provide voters with information to assist in making informed decisions regarding
+46 judicial retention;
+47 (c) provide judges with performance feedback; and
+48 (d) promote judicial accountability.
+49 [(2)] (3)(a) The president of the Senate and the speaker of the House of Representatives
+50 shall confer when appointing members under Subsections (1)(a) and (b) to ensure
+51 that [there is ]at least one [member from among their] of the four appointees [who ]is
+52 a member of the Utah State Bar.
+53 (b) A sitting legislator or a sitting judge may not serve as a commission member.
+54 [(3)] (4)(a) A member appointed under Subsection (1) shall be appointed for a four-year
+55 term.
+56 (b) A member may serve no more than three consecutive terms.
+57 [(4)] (5) At the time of appointment, the terms of commission members shall be staggered
+58 so that approximately half of commission members' terms expire every two years.
+59 [(5)] (6) When a vacancy occurs in the membership for any reason, the replacement shall be
+60 appointed for the unexpired term by the same appointing authority that appointed the
+61 member creating the vacancy.
+62 Section 2. Section 78A-12-106 is amended to read:
+63 78A-12-106 . Reports to Judiciary Interim Committee.
+64 [(1) Before October 1, 2026, the commission shall study whether the number of times that a
+- 2 -
+
+12-04 15:33 S.B. 25
+65 judge is overturned on appeal for an abuse of discretion should be included in a judicial
+66 performance evaluation.]
+67 [(2) No later than November 1, 2026, the commission shall provide a written report to the
+68 Judiciary Interim Committee regarding the outcome of the study described in Subsection
+69 (1).]
+70 (1) On or before October 1 of each year, the commission shall provide a written report to
+71 the Judiciary Interim Committee describing:
+72 (a) the commission's progress in improving the consistency, objectivity, and accuracy of
+73 judicial performance evaluations and information provided to voters;
+74 (b) any limitations on the commission's ability to carry out the purpose described in
+75 Subsection 78A-12-103(2); and
+76 (c) any legislative recommendations that would improve the commission's ability to
+77 carry out the purpose described in Subsection 78A-12-103(2).
+78 (2) On or before October 1, 2027, the commission shall:
+79 (a) study whether additional measures for evaluating judicial performance are feasible
+80 and would better advance the purpose described in Subsection 78A-12-103(2); and
+81 (b) provide a written report of the results of the study described in Subsection (2)(a) to
+82 the Judiciary Interim Committee.
+83 Section 3. Effective Date.
+84 This bill takes effect on May 5, 2027.
+- 3 -
