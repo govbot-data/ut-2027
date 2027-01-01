@@ -121,6 +121,7 @@
     "logs_latest_update": "2026-12-31T14:27:23Z",
     "text_extraction_latest_update": "2026-12-31T14:28:22.343536Z",
     "text_extraction_from_logs_update": "2026-12-31T14:27:23Z",
-    "text_extraction_from_content_update": ""
+    "text_extraction_from_content_update": "",
+    "substance_rebuild": "ut:2027-01-01-ut-settings"
   }
 }
